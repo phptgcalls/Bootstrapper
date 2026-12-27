@@ -9,7 +9,7 @@ aicompose.tones#6c9d0efe hash:long tones:Vector<AiComposeTone> users:Vector<User
 ```
 
 * ID : `#6c9d0efe`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 225](../../layer/225/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/aicompose.tones/](https://tl.liveproto.dev/constructor/aicompose.tones/)
 * Telegram docs : [core.telegram.org/constructor/aicompose.tones](https://core.telegram.org/constructor/aicompose.tones)

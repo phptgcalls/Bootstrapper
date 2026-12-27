@@ -9,7 +9,7 @@ messages.recentStickers#88d37c56 hash:long packs:Vector<StickerPack> stickers:Ve
 ```
 
 * ID : `#88d37c56`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 54](../../layer/54/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messages.recentStickers/](https://tl.liveproto.dev/constructor/messages.recentStickers/)
 * Telegram docs : [core.telegram.org/constructor/messages.recentStickers](https://core.telegram.org/constructor/messages.recentStickers)

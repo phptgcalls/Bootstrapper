@@ -9,8 +9,9 @@ messages.getDialogFilters#efd48c89 = messages.DialogFilters;
 ```
 
 * ID : `#efd48c89`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 111](../../layer/111/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.getDialogFilters/](https://tl.liveproto.dev/method/messages.getDialogFilters/)
 * Telegram docs : [core.telegram.org/method/messages.getDialogFilters](https://core.telegram.org/method/messages.getDialogFilters)
 

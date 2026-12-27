@@ -9,8 +9,9 @@ messages.getStickers#d5a5d3a1 emoticon:string hash:long = messages.Stickers;
 ```
 
 * ID : `#d5a5d3a1`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 76](../../layer/76/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.getStickers/](https://tl.liveproto.dev/method/messages.getStickers/)
 * Telegram docs : [core.telegram.org/method/messages.getStickers](https://core.telegram.org/method/messages.getStickers)
 
@@ -19,7 +20,7 @@ messages.getStickers#d5a5d3a1 emoticon:string hash:long = messages.Stickers;
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
 | `emoticon` | `string` | Required | The emoji |
-| `hash` | `long` | Required | Hash used for caching, for more info click here |
+| `hash` | `long` | Required | Hash used for caching, for more info click here. |
 
 ## Result
 
@@ -31,7 +32,7 @@ Constructors that can be returned : [`messages.stickersNotModified`](../../const
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `EMOTICON_EMPTY` | The emoji is empty |
+| 400 | `EMOTICON_EMPTY` | The emoji is empty. |
 
 ## Related
 

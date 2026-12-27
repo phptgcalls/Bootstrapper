@@ -2,15 +2,16 @@
 
 # auth.reportMissingCode
 
-Official apps only, reports that the SMS authentication code wasn't delivered
+Official apps only, reports that the SMS authentication code wasn't delivered.
 
 ```tl
 auth.reportMissingCode#cb9deff6 phone_number:string phone_code_hash:string mnc:string = Bool;
 ```
 
 * ID : `#cb9deff6`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 179](../../layer/179/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/auth.reportMissingCode/](https://tl.liveproto.dev/method/auth.reportMissingCode/)
 * Telegram docs : [core.telegram.org/method/auth.reportMissingCode](https://core.telegram.org/method/auth.reportMissingCode)
 
@@ -20,7 +21,7 @@ auth.reportMissingCode#cb9deff6 phone_number:string phone_code_hash:string mnc:s
 | --- | --- | --- | --- |
 | `phone_number` | `string` | Required | Phone number where we were supposed to receive the code |
 | `phone_code_hash` | `string` | Required | The phone code hash obtained from [auth.sendCode](../../method/auth.sendCode/README.md) |
-| `mnc` | `string` | Required | MNC of the current network operator |
+| `mnc` | `string` | Required | MNC of the current network operator. |
 
 ## Result
 
@@ -32,7 +33,7 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `PHONE_NUMBER_INVALID` | The phone number is invalid |
+| 400 | `PHONE_NUMBER_INVALID` | The phone number is invalid. |
 
 ## Related
 

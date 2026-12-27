@@ -7,7 +7,7 @@ messages.chatInviteJoinResultOk#445663a7 updates:Updates = messages.ChatInviteJo
 ```
 
 * ID : `#445663a7`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 226](../../layer/226/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messages.chatInviteJoinResultOk/](https://tl.liveproto.dev/constructor/messages.chatInviteJoinResultOk/)
 * Telegram docs : [core.telegram.org/constructor/messages.chatInviteJoinResultOk](https://core.telegram.org/constructor/messages.chatInviteJoinResultOk)

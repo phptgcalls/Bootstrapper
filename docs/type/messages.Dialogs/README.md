@@ -12,15 +12,15 @@ Object contains a list of chats with messages and auxiliary data
 
 | Constructor | ID | Description |
 | --- | --- | --- |
-| [`messages.dialogs`](../../constructor/messages.dialogs/README.md) | `#15ba6c40` | Full list of chats with messages and auxiliary data |
-| [`messages.dialogsSlice`](../../constructor/messages.dialogsSlice/README.md) | `#71e094f3` | Incomplete list of dialogs with messages and auxiliary data |
+| [`messages.dialogs`](../../constructor/messages.dialogs/README.md) | `#2dfdd993` | Full list of chats with messages and auxiliary data |
+| [`messages.dialogsSlice`](../../constructor/messages.dialogsSlice/README.md) | `#d1747044` | Incomplete list of dialogs with messages and auxiliary data |
 | [`messages.dialogsNotModified`](../../constructor/messages.dialogsNotModified/README.md) | `#f0e3e596` | Dialogs haven't changed |
 
 ## Signature
 
 ```tl
-messages.dialogs#15ba6c40 dialogs:Vector<Dialog> messages:Vector<Message> chats:Vector<Chat> users:Vector<User> = messages.Dialogs;
-messages.dialogsSlice#71e094f3 count:int dialogs:Vector<Dialog> messages:Vector<Message> chats:Vector<Chat> users:Vector<User> = messages.Dialogs;
+messages.dialogs#2dfdd993 flags:# topics:flags.0?Vector<ForumTopic> dialogs:Vector<Dialog> messages:Vector<Message> chats:Vector<Chat> users:Vector<User> = messages.Dialogs;
+messages.dialogsSlice#d1747044 flags:# count:int topics:flags.0?Vector<ForumTopic> dialogs:Vector<Dialog> messages:Vector<Message> chats:Vector<Chat> users:Vector<User> = messages.Dialogs;
 messages.dialogsNotModified#f0e3e596 count:int = messages.Dialogs;
 ```
 

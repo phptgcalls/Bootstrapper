@@ -9,7 +9,7 @@ inputPrivacyKeyStarGiftsAutoSave#e1732341 = InputPrivacyKey;
 ```
 
 * ID : `#e1732341`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 193](../../layer/193/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputPrivacyKeyStarGiftsAutoSave/](https://tl.liveproto.dev/constructor/inputPrivacyKeyStarGiftsAutoSave/)
 * Telegram docs : [core.telegram.org/constructor/inputPrivacyKeyStarGiftsAutoSave](https://core.telegram.org/constructor/inputPrivacyKeyStarGiftsAutoSave)

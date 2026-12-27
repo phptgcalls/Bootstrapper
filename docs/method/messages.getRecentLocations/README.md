@@ -2,15 +2,16 @@
 
 # messages.getRecentLocations
 
-Get all recent live locations sent to a specific chat: returns up to 1 location message ([messageMediaGeoLive](../../constructor/messageMediaGeoLive/README.md)) per chat participant
+Get all recent live locations sent to a specific chat: returns up to 1 location message ([messageMediaGeoLive](../../constructor/messageMediaGeoLive/README.md)) per chat participant.
 
 ```tl
 messages.getRecentLocations#702a40e0 peer:InputPeer limit:int hash:long = messages.Messages;
 ```
 
 * ID : `#702a40e0`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 72](../../layer/72/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.getRecentLocations/](https://tl.liveproto.dev/method/messages.getRecentLocations/)
 * Telegram docs : [core.telegram.org/method/messages.getRecentLocations](https://core.telegram.org/method/messages.getRecentLocations)
 
@@ -18,7 +19,7 @@ messages.getRecentLocations#702a40e0 peer:InputPeer limit:int hash:long = messag
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | Target group or private chat |
+| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | Target group or private chat. |
 | `limit` | `int` | Required | Maximum number of results to return, see pagination |
 | `hash` | `long` | Required | Hash used for caching, for more info click here |
 

@@ -9,7 +9,7 @@ emojiStatusCollectible#7184603b flags:# collectible_id:long document_id:long tit
 ```
 
 * ID : `#7184603b`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 198](../../layer/198/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/emojiStatusCollectible/](https://tl.liveproto.dev/constructor/emojiStatusCollectible/)
 * Telegram docs : [core.telegram.org/constructor/emojiStatusCollectible](https://core.telegram.org/constructor/emojiStatusCollectible)

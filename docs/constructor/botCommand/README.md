@@ -9,7 +9,7 @@ botCommand#9852d6d2 flags:# ephemeral:flags.0?true command:string description:st
 ```
 
 * ID : `#9852d6d2`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 31](../../layer/31/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/botCommand/](https://tl.liveproto.dev/constructor/botCommand/)
 * Telegram docs : [core.telegram.org/constructor/botCommand](https://core.telegram.org/constructor/botCommand)

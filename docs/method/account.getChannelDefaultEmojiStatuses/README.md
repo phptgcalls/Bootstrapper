@@ -2,15 +2,16 @@
 
 # account.getChannelDefaultEmojiStatuses
 
-Get a list of default suggested channel emoji statuses
+Get a list of default suggested channel emoji statuses.
 
 ```tl
 account.getChannelDefaultEmojiStatuses#7727a7d5 hash:long = account.EmojiStatuses;
 ```
 
 * ID : `#7727a7d5`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 169](../../layer/169/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.getChannelDefaultEmojiStatuses/](https://tl.liveproto.dev/method/account.getChannelDefaultEmojiStatuses/)
 * Telegram docs : [core.telegram.org/method/account.getChannelDefaultEmojiStatuses](https://core.telegram.org/method/account.getChannelDefaultEmojiStatuses)
 
@@ -18,7 +19,7 @@ account.getChannelDefaultEmojiStatuses#7727a7d5 hash:long = account.EmojiStatuse
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `hash` | `long` | Required | Hash used for caching, for more info click here |
+| `hash` | `long` | Required | Hash used for caching, for more info click here. |
 
 ## Result
 

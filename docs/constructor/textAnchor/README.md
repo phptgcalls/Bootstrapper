@@ -9,7 +9,7 @@ textAnchor#35553762 text:RichText name:string = RichText;
 ```
 
 * ID : `#35553762`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 89](../../layer/89/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/textAnchor/](https://tl.liveproto.dev/constructor/textAnchor/)
 * Telegram docs : [core.telegram.org/constructor/textAnchor](https://core.telegram.org/constructor/textAnchor)

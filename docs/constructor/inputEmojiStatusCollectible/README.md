@@ -9,7 +9,7 @@ inputEmojiStatusCollectible#7141dbf flags:# collectible_id:long until:flags.0?in
 ```
 
 * ID : `#07141dbf`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 198](../../layer/198/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputEmojiStatusCollectible/](https://tl.liveproto.dev/constructor/inputEmojiStatusCollectible/)
 * Telegram docs : [core.telegram.org/constructor/inputEmojiStatusCollectible](https://core.telegram.org/constructor/inputEmojiStatusCollectible)

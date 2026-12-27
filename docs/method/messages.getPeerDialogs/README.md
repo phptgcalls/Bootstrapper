@@ -9,8 +9,9 @@ messages.getPeerDialogs#e470bcfd peers:Vector<InputDialogPeer> = messages.PeerDi
 ```
 
 * ID : `#e470bcfd`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 52](../../layer/52/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.getPeerDialogs/](https://tl.liveproto.dev/method/messages.getPeerDialogs/)
 * Telegram docs : [core.telegram.org/method/messages.getPeerDialogs](https://core.telegram.org/method/messages.getPeerDialogs)
 
@@ -30,12 +31,12 @@ Constructors that can be returned : [`messages.peerDialogs`](../../constructor/m
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNEL_INVALID` | The provided channel is invalid |
-| 406 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup |
-| 400 | `FROZEN_PARTICIPANT_MISSING` | The current account is frozen, and cannot access the specified peer |
-| 400 | `INPUT_PEERS_EMPTY` | The specified peer array is empty |
-| 400 | `MSG_ID_INVALID` | Invalid message ID provided |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 400 | `CHANNEL_INVALID` | The provided channel is invalid. |
+| 406 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup. |
+| 400 | `FROZEN_PARTICIPANT_MISSING` | The current account is frozen, and cannot access the specified peer. |
+| 400 | `INPUT_PEERS_EMPTY` | The specified peer array is empty. |
+| 400 | `MSG_ID_INVALID` | Invalid message ID provided. |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Related
 

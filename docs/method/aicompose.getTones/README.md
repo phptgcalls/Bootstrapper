@@ -2,15 +2,16 @@
 
 # aicompose.getTones
 
-Fetch the list of saved AI composer tones of the current user
+Fetch the list of saved AI composer tones of the current user.
 
 ```tl
 aicompose.getTones#abd59201 hash:long = aicompose.Tones;
 ```
 
 * ID : `#abd59201`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 225](../../layer/225/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/aicompose.getTones/](https://tl.liveproto.dev/method/aicompose.getTones/)
 * Telegram docs : [core.telegram.org/method/aicompose.getTones](https://core.telegram.org/method/aicompose.getTones)
 
@@ -18,7 +19,7 @@ aicompose.getTones#abd59201 hash:long = aicompose.Tones;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `hash` | `long` | Required | Hash from a previously cached [aicompose.tones](../../constructor/aicompose.tones/README.md).hash to avoid refetching the list if it hasn't changed; initially 0 |
+| `hash` | `long` | Required | Hash from a previously cached [aicompose.tones](../../constructor/aicompose.tones/README.md).hash to avoid refetching the list if it hasn't changed; initially 0. |
 
 ## Result
 

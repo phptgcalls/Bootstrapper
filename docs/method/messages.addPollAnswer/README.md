@@ -9,8 +9,9 @@ messages.addPollAnswer#19bc4b6d peer:InputPeer msg_id:int answer:PollAnswer = Up
 ```
 
 * ID : `#19bc4b6d`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 224](../../layer/224/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.addPollAnswer/](https://tl.liveproto.dev/method/messages.addPollAnswer/)
 * Telegram docs : [core.telegram.org/method/messages.addPollAnswer](https://core.telegram.org/method/messages.addPollAnswer)
 
@@ -32,7 +33,7 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Related
 

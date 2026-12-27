@@ -9,8 +9,9 @@ account.setAccountTTL#2442485e ttl:AccountDaysTTL = Bool;
 ```
 
 * ID : `#2442485e`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 19](../../layer/19/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.setAccountTTL/](https://tl.liveproto.dev/method/account.setAccountTTL/)
 * Telegram docs : [core.telegram.org/method/account.setAccountTTL](https://core.telegram.org/method/account.setAccountTTL)
 
@@ -30,7 +31,7 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `TTL_DAYS_INVALID` | The provided TTL is invalid |
+| 400 | `TTL_DAYS_INVALID` | The provided TTL is invalid. |
 
 ## Related
 

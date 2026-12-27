@@ -9,7 +9,7 @@ messages.preparedInlineMessage#ff57708d query_id:long result:BotInlineResult pee
 ```
 
 * ID : `#ff57708d`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 193](../../layer/193/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messages.preparedInlineMessage/](https://tl.liveproto.dev/constructor/messages.preparedInlineMessage/)
 * Telegram docs : [core.telegram.org/constructor/messages.preparedInlineMessage](https://core.telegram.org/constructor/messages.preparedInlineMessage)

@@ -9,7 +9,7 @@ privacyValueAllowBots#21461b5d = PrivacyRule;
 ```
 
 * ID : `#21461b5d`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 193](../../layer/193/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/privacyValueAllowBots/](https://tl.liveproto.dev/constructor/privacyValueAllowBots/)
 * Telegram docs : [core.telegram.org/constructor/privacyValueAllowBots](https://core.telegram.org/constructor/privacyValueAllowBots)

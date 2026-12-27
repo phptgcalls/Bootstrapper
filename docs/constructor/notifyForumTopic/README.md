@@ -9,7 +9,7 @@ notifyForumTopic#226e6308 peer:Peer top_msg_id:int = NotifyPeer;
 ```
 
 * ID : `#226e6308`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 148](../../layer/148/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/notifyForumTopic/](https://tl.liveproto.dev/constructor/notifyForumTopic/)
 * Telegram docs : [core.telegram.org/constructor/notifyForumTopic](https://core.telegram.org/constructor/notifyForumTopic)

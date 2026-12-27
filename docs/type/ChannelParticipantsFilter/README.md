@@ -19,7 +19,7 @@ Filter for fetching channel participants
 | [`channelParticipantsBanned`](../../constructor/channelParticipantsBanned/README.md) | `#1427a5e1` | Fetch only banned participants |
 | [`channelParticipantsSearch`](../../constructor/channelParticipantsSearch/README.md) | `#0656ac4b` | Query participants by name |
 | [`channelParticipantsContacts`](../../constructor/channelParticipantsContacts/README.md) | `#bb6ae88d` | Fetch only participants that are also contacts |
-| [`channelParticipantsMentions`](../../constructor/channelParticipantsMentions/README.md) | `#e04b5ceb` |  |
+| [`channelParticipantsMentions`](../../constructor/channelParticipantsMentions/README.md) | `#e04b5ceb` | This filter is used when looking for supergroup members to mention. This filter will automatically remove anonymous admins, and return even non-parti… |
 
 ## Signature
 

@@ -9,7 +9,7 @@ messages.featuredStickers#be382906 flags:# premium:flags.0?true hash:long count:
 ```
 
 * ID : `#be382906`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 54](../../layer/54/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messages.featuredStickers/](https://tl.liveproto.dev/constructor/messages.featuredStickers/)
 * Telegram docs : [core.telegram.org/constructor/messages.featuredStickers](https://core.telegram.org/constructor/messages.featuredStickers)

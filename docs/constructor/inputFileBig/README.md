@@ -9,7 +9,7 @@ inputFileBig#fa4f0bb5 id:long parts:int name:string = InputFile;
 ```
 
 * ID : `#fa4f0bb5`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 9](../../layer/9/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputFileBig/](https://tl.liveproto.dev/constructor/inputFileBig/)
 * Telegram docs : [core.telegram.org/constructor/inputFileBig](https://core.telegram.org/constructor/inputFileBig)

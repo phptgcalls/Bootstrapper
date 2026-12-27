@@ -9,7 +9,7 @@ phone.joinAsPeers#afe5623f peers:Vector<Peer> chats:Vector<Chat> users:Vector<Us
 ```
 
 * ID : `#afe5623f`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 125](../../layer/125/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/phone.joinAsPeers/](https://tl.liveproto.dev/constructor/phone.joinAsPeers/)
 * Telegram docs : [core.telegram.org/constructor/phone.joinAsPeers](https://core.telegram.org/constructor/phone.joinAsPeers)

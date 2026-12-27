@@ -9,7 +9,7 @@ phone.groupCallStars#9d1dbd26 total_stars:long top_donors:Vector<GroupCallDonor>
 ```
 
 * ID : `#9d1dbd26`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 217](../../layer/217/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/phone.groupCallStars/](https://tl.liveproto.dev/constructor/phone.groupCallStars/)
 * Telegram docs : [core.telegram.org/constructor/phone.groupCallStars](https://core.telegram.org/constructor/phone.groupCallStars)

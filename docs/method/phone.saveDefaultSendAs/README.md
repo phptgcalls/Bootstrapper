@@ -2,15 +2,16 @@
 
 # phone.saveDefaultSendAs
 
-Save the default peer displayed as the author of live story comments and reactions, see in-call messages
+Save the default peer displayed as the author of live story comments and reactions, see in-call messages .
 
 ```tl
 phone.saveDefaultSendAs#4167add1 call:InputGroupCall send_as:InputPeer = Bool;
 ```
 
 * ID : `#4167add1`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 217](../../layer/217/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/phone.saveDefaultSendAs/](https://tl.liveproto.dev/method/phone.saveDefaultSendAs/)
 * Telegram docs : [core.telegram.org/method/phone.saveDefaultSendAs](https://core.telegram.org/method/phone.saveDefaultSendAs)
 
@@ -31,7 +32,7 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `GROUPCALL_INVALID` | The specified group call is invalid |
+| 400 | `GROUPCALL_INVALID` | The specified group call is invalid. |
 
 ## Related
 

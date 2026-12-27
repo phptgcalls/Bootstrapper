@@ -7,7 +7,7 @@ keyboardInlineButtonRow#19420af6 buttons:Vector<KeyboardInlineButton> = Keyboard
 ```
 
 * ID : `#19420af6`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 229](../../layer/229/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/keyboardInlineButtonRow/](https://tl.liveproto.dev/constructor/keyboardInlineButtonRow/)
 * Telegram docs : [core.telegram.org/constructor/keyboardInlineButtonRow](https://core.telegram.org/constructor/keyboardInlineButtonRow)

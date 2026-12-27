@@ -9,7 +9,7 @@ stories.storyViews#de9eed1d views:Vector<StoryViews> users:Vector<User> = storie
 ```
 
 * ID : `#de9eed1d`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 160](../../layer/160/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/stories.storyViews/](https://tl.liveproto.dev/constructor/stories.storyViews/)
 * Telegram docs : [core.telegram.org/constructor/stories.storyViews](https://core.telegram.org/constructor/stories.storyViews)

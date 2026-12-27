@@ -9,7 +9,7 @@ statsURL#47a971e0 url:string = StatsURL;
 ```
 
 * ID : `#47a971e0`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 91](../../layer/91/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/statsURL/](https://tl.liveproto.dev/constructor/statsURL/)
 * Telegram docs : [core.telegram.org/constructor/statsURL](https://core.telegram.org/constructor/statsURL)

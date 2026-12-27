@@ -2,15 +2,16 @@
 
 # aicompose.deleteTone
 
-Permanently delete a custom AI composer tone created by the current user
+Permanently delete a custom AI composer tone created by the current user.
 
 ```tl
 aicompose.deleteTone#dd39316a tone:InputAiComposeTone = Bool;
 ```
 
 * ID : `#dd39316a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 225](../../layer/225/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/aicompose.deleteTone/](https://tl.liveproto.dev/method/aicompose.deleteTone/)
 * Telegram docs : [core.telegram.org/method/aicompose.deleteTone](https://core.telegram.org/method/aicompose.deleteTone)
 
@@ -30,7 +31,7 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `AICOMPOSE_TONE_INVALID` | The specified tone is invalid |
+| 400 | `AICOMPOSE_TONE_INVALID` | The specified tone is invalid. |
 
 ## Related
 

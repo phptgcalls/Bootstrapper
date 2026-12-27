@@ -7,7 +7,7 @@ sendMessageRichMessageDraftAction#52564893 flags:# can_stop:flags.0?true keep_on
 ```
 
 * ID : `#52564893`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 227](../../layer/227/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/sendMessageRichMessageDraftAction/](https://tl.liveproto.dev/constructor/sendMessageRichMessageDraftAction/)
 * Telegram docs : [core.telegram.org/constructor/sendMessageRichMessageDraftAction](https://core.telegram.org/constructor/sendMessageRichMessageDraftAction)

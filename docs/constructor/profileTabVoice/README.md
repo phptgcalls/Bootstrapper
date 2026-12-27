@@ -9,7 +9,7 @@ profileTabVoice#e477092e = ProfileTab;
 ```
 
 * ID : `#e477092e`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 213](../../layer/213/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/profileTabVoice/](https://tl.liveproto.dev/constructor/profileTabVoice/)
 * Telegram docs : [core.telegram.org/constructor/profileTabVoice](https://core.telegram.org/constructor/profileTabVoice)
@@ -22,7 +22,7 @@ Other constructors of this type : [`profileTabPosts`](../../constructor/profileT
 
 ## Related
 
-[`profileTabFiles`](../../constructor/profileTabFiles/README.md) , [`profileTabGifs`](../../constructor/profileTabGifs/README.md) , [`profileTabGifts`](../../constructor/profileTabGifts/README.md) , [`profileTabLinks`](../../constructor/profileTabLinks/README.md) , [`profileTabMedia`](../../constructor/profileTabMedia/README.md) , [`profileTabMusic`](../../constructor/profileTabMusic/README.md) , [`profileTabPosts`](../../constructor/profileTabPosts/README.md) , [`userProfilePhoto`](../../constructor/userProfilePhoto/README.md)
+[`profileTabFiles`](../../constructor/profileTabFiles/README.md) , [`profileTabGifs`](../../constructor/profileTabGifs/README.md) , [`profileTabGifts`](../../constructor/profileTabGifts/README.md) , [`profileTabLinks`](../../constructor/profileTabLinks/README.md) , [`profileTabMedia`](../../constructor/profileTabMedia/README.md) , [`profileTabMusic`](../../constructor/profileTabMusic/README.md) , [`profileTabPosts`](../../constructor/profileTabPosts/README.md) , [`botProfileWidget`](../../constructor/botProfileWidget/README.md)
 
 ## Layer history
 

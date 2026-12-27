@@ -7,7 +7,7 @@ dialogPeerCommunity#2f65c8e4 community_id:long = DialogPeer;
 ```
 
 * ID : `#2f65c8e4`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 228](../../layer/228/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/dialogPeerCommunity/](https://tl.liveproto.dev/constructor/dialogPeerCommunity/)
 * Telegram docs : [core.telegram.org/constructor/dialogPeerCommunity](https://core.telegram.org/constructor/dialogPeerCommunity)

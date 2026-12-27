@@ -9,7 +9,7 @@ myBoost#c448415c flags:# slot:int peer:flags.0?Peer date:int expires:int cooldow
 ```
 
 * ID : `#c448415c`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 166](../../layer/166/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/myBoost/](https://tl.liveproto.dev/constructor/myBoost/)
 * Telegram docs : [core.telegram.org/constructor/myBoost](https://core.telegram.org/constructor/myBoost)

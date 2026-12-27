@@ -2,15 +2,16 @@
 
 # payments.getPremiumGiftCodeOptions
 
-Obtain a list of Telegram Premium giveaway/gift code options
+Obtain a list of Telegram Premium giveaway/gift code options.
 
 ```tl
 payments.getPremiumGiftCodeOptions#2757ba54 flags:# boost_peer:flags.0?InputPeer = Vector<PremiumGiftCodeOption>;
 ```
 
 * ID : `#2757ba54`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 166](../../layer/166/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/payments.getPremiumGiftCodeOptions/](https://tl.liveproto.dev/method/payments.getPremiumGiftCodeOptions/)
 * Telegram docs : [core.telegram.org/method/payments.getPremiumGiftCodeOptions](https://core.telegram.org/method/payments.getPremiumGiftCodeOptions)
 

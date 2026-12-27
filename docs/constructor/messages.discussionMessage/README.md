@@ -9,7 +9,7 @@ messages.discussionMessage#a6341782 flags:# messages:Vector<Message> max_id:flag
 ```
 
 * ID : `#a6341782`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 119](../../layer/119/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messages.discussionMessage/](https://tl.liveproto.dev/constructor/messages.discussionMessage/)
 * Telegram docs : [core.telegram.org/constructor/messages.discussionMessage](https://core.telegram.org/constructor/messages.discussionMessage)

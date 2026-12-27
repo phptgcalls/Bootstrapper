@@ -9,7 +9,7 @@ account.resetPasswordFailedWait#e3779861 retry_date:int = account.ResetPasswordR
 ```
 
 * ID : `#e3779861`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 131](../../layer/131/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/account.resetPasswordFailedWait/](https://tl.liveproto.dev/constructor/account.resetPasswordFailedWait/)
 * Telegram docs : [core.telegram.org/constructor/account.resetPasswordFailedWait](https://core.telegram.org/constructor/account.resetPasswordFailedWait)

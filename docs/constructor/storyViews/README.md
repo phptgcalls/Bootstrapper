@@ -9,7 +9,7 @@ storyViews#8d595cd6 flags:# has_viewers:flags.1?true views_count:int forwards_co
 ```
 
 * ID : `#8d595cd6`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 160](../../layer/160/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/storyViews/](https://tl.liveproto.dev/constructor/storyViews/)
 * Telegram docs : [core.telegram.org/constructor/storyViews](https://core.telegram.org/constructor/storyViews)

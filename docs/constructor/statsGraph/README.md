@@ -9,7 +9,7 @@ statsGraph#8ea464b6 flags:# json:DataJSON zoom_token:flags.0?string = StatsGraph
 ```
 
 * ID : `#8ea464b6`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 111](../../layer/111/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/statsGraph/](https://tl.liveproto.dev/constructor/statsGraph/)
 * Telegram docs : [core.telegram.org/constructor/statsGraph](https://core.telegram.org/constructor/statsGraph)

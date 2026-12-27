@@ -9,8 +9,9 @@ account.getContactSignUpNotification#9f07c728 = Bool;
 ```
 
 * ID : `#9f07c728`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 90](../../layer/90/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.getContactSignUpNotification/](https://tl.liveproto.dev/method/account.getContactSignUpNotification/)
 * Telegram docs : [core.telegram.org/method/account.getContactSignUpNotification](https://core.telegram.org/method/account.getContactSignUpNotification)
 

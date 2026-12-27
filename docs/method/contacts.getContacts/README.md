@@ -2,15 +2,16 @@
 
 # contacts.getContacts
 
-Returns the current user's contact list
+Returns the current user's contact list.
 
 ```tl
 contacts.getContacts#5dd69e12 hash:long = contacts.Contacts;
 ```
 
 * ID : `#5dd69e12`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/contacts.getContacts/](https://tl.liveproto.dev/method/contacts.getContacts/)
 * Telegram docs : [core.telegram.org/method/contacts.getContacts](https://core.telegram.org/method/contacts.getContacts)
 
@@ -18,7 +19,7 @@ contacts.getContacts#5dd69e12 hash:long = contacts.Contacts;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `hash` | `long` | Required | Hash used for caching, for more info click here.Note that the hash is computed using the usual algorithm, passing to the algorithm first the previously returned [contacts.contacts](../../constructor/contacts.contacts/README.md).saved\_count field, then max 100000 sorted user IDs from the contact list, including the ID of the currently logged in user if it is saved as a contact. Example: tdlib implementation |
+| `hash` | `long` | Required | Hash used for caching, for more info click here.Note that the hash is computed using the usual algorithm, passing to the algorithm first the previously returned [contacts.contacts](../../constructor/contacts.contacts/README.md).saved\_count field, then max 100000 sorted user IDs from the contact list, including the ID of the currently logged in user if it is saved as a contact. Example: tdlib implementation. |
 
 ## Result
 

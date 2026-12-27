@@ -12,7 +12,7 @@ Stickerpack
 
 | Constructor | ID | Description |
 | --- | --- | --- |
-| [`stickerPack`](../../constructor/stickerPack/README.md) | `#12b299d4` |  |
+| [`stickerPack`](../../constructor/stickerPack/README.md) | `#12b299d4` | A stickerpack is a group of stickers associated to the same emoji. It is not a sticker pack the way it is usually intended, you may be looking for a… |
 
 ## Signature
 

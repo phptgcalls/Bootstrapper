@@ -9,7 +9,7 @@ inputPrivacyKeyBirthday#d65a11cc = InputPrivacyKey;
 ```
 
 * ID : `#d65a11cc`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 177](../../layer/177/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputPrivacyKeyBirthday/](https://tl.liveproto.dev/constructor/inputPrivacyKeyBirthday/)
 * Telegram docs : [core.telegram.org/constructor/inputPrivacyKeyBirthday](https://core.telegram.org/constructor/inputPrivacyKeyBirthday)

@@ -9,8 +9,9 @@ messages.unpinAllMessages#62dd747 flags:# peer:InputPeer top_msg_id:flags.0?int 
 ```
 
 * ID : `#062dd747`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 120](../../layer/120/README.md)
+* Who can use the method : Accounts and bots
 * LiveProto TL : [tl.liveproto.dev/method/messages.unpinAllMessages/](https://tl.liveproto.dev/method/messages.unpinAllMessages/)
 * Telegram docs : [core.telegram.org/method/messages.unpinAllMessages](https://core.telegram.org/method/messages.unpinAllMessages)
 
@@ -21,7 +22,7 @@ messages.unpinAllMessages#62dd747 flags:# peer:InputPeer top_msg_id:flags.0?int 
 | `flags` | `#` | Bit field | Flags, see TL conditional fields |
 | `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | Chat where to unpin |
 | `top_msg_id` | `int` | Optional `flags.0` | Forum topic where to unpin |
-| `saved_peer_id` | [`InputPeer`](../../type/InputPeer/README.md) | Optional `flags.1` | If set, must be equal to the ID of a monoforum topic, and will unpin all messages pinned in the passed monoforum topic |
+| `saved_peer_id` | [`InputPeer`](../../type/InputPeer/README.md) | Optional `flags.1` | If set, must be equal to the ID of a monoforum topic, and will unpin all messages pinned in the passed monoforum topic. |
 
 ## Result
 
@@ -33,10 +34,10 @@ Constructors that can be returned : [`messages.affectedHistory`](../../construct
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHAT_ADMIN_REQUIRED` | You must be an admin in this chat to do this |
-| 400 | `CHAT_NOT_MODIFIED` | No changes were made to chat information because the new information you passed is identical to the current information |
-| 400 | `INPUT_USER_DEACTIVATED` | The specified user was deleted |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 400 | `CHAT_ADMIN_REQUIRED` | You must be an admin in this chat to do this. |
+| 400 | `CHAT_NOT_MODIFIED` | No changes were made to chat information because the new information you passed is identical to the current information. |
+| 400 | `INPUT_USER_DEACTIVATED` | The specified user was deleted. |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Related
 

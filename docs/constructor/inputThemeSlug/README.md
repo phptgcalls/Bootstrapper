@@ -9,7 +9,7 @@ inputThemeSlug#f5890df1 slug:string = InputTheme;
 ```
 
 * ID : `#f5890df1`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 105](../../layer/105/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputThemeSlug/](https://tl.liveproto.dev/constructor/inputThemeSlug/)
 * Telegram docs : [core.telegram.org/constructor/inputThemeSlug](https://core.telegram.org/constructor/inputThemeSlug)

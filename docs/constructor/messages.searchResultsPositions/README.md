@@ -9,7 +9,7 @@ messages.searchResultsPositions#53b22baf count:int positions:Vector<SearchResult
 ```
 
 * ID : `#53b22baf`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 134](../../layer/134/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messages.searchResultsPositions/](https://tl.liveproto.dev/constructor/messages.searchResultsPositions/)
 * Telegram docs : [core.telegram.org/constructor/messages.searchResultsPositions](https://core.telegram.org/constructor/messages.searchResultsPositions)

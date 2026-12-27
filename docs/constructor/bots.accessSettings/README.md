@@ -9,7 +9,7 @@ bots.accessSettings#dd1fbf93 flags:# restricted:flags.0?true add_users:flags.1?V
 ```
 
 * ID : `#dd1fbf93`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 225](../../layer/225/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/bots.accessSettings/](https://tl.liveproto.dev/constructor/bots.accessSettings/)
 * Telegram docs : [core.telegram.org/constructor/bots.accessSettings](https://core.telegram.org/constructor/bots.accessSettings)

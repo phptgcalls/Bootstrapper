@@ -9,7 +9,7 @@ inputChannelFromMessage#5b934f9d peer:InputPeer msg_id:int channel_id:long = Inp
 ```
 
 * ID : `#5b934f9d`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 100](../../layer/100/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputChannelFromMessage/](https://tl.liveproto.dev/constructor/inputChannelFromMessage/)
 * Telegram docs : [core.telegram.org/constructor/inputChannelFromMessage](https://core.telegram.org/constructor/inputChannelFromMessage)

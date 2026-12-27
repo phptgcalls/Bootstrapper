@@ -9,8 +9,9 @@ bots.getAdminedBots#b0711d83 = Vector<User>;
 ```
 
 * ID : `#b0711d83`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 195](../../layer/195/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/bots.getAdminedBots/](https://tl.liveproto.dev/method/bots.getAdminedBots/)
 * Telegram docs : [core.telegram.org/method/bots.getAdminedBots](https://core.telegram.org/method/bots.getAdminedBots)
 

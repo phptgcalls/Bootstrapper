@@ -32,6 +32,10 @@ inputAiComposeToneSingleUse#e0c35af custom_prompt:string = InputAiComposeTone;
 
 [`aicompose.deleteTone`](../../method/aicompose.deleteTone/README.md) , [`aicompose.getTone`](../../method/aicompose.getTone/README.md) , [`aicompose.getToneExample`](../../method/aicompose.getToneExample/README.md) , [`aicompose.saveTone`](../../method/aicompose.saveTone/README.md) , [`aicompose.updateTone`](../../method/aicompose.updateTone/README.md) , [`messages.composeMessageWithAI`](../../method/messages.composeMessageWithAI/README.md) , [`messages.composeRichMessageWithAI`](../../method/messages.composeRichMessageWithAI/README.md)
 
+### Contained in 1
+
+[`inputAiComposeStyle`](../../constructor/inputAiComposeStyle/README.md)
+
 ## Layer history
 
 * [Layer 225](../../layer/225/README.md) : Added

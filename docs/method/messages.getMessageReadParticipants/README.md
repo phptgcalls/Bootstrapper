@@ -2,15 +2,16 @@
 
 # messages.getMessageReadParticipants
 
-Get which users read a specific message: only available for groups and supergroups with less than chat\_read\_mark\_size\_threshold members, read receipts will be stored for chat\_read\_mark\_expire\_period seconds after the message was sent, see client configuration for more info
+Get which users read a specific message: only available for groups and supergroups with less than chat\_read\_mark\_size\_threshold members, read receipts will be stored for chat\_read\_mark\_expire\_period seconds after the message was sent, see client configuration for more info .
 
 ```tl
 messages.getMessageReadParticipants#31c1c44f peer:InputPeer msg_id:int = Vector<ReadParticipantDate>;
 ```
 
 * ID : `#31c1c44f`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 133](../../layer/133/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.getMessageReadParticipants/](https://tl.liveproto.dev/method/messages.getMessageReadParticipants/)
 * Telegram docs : [core.telegram.org/method/messages.getMessageReadParticipants](https://core.telegram.org/method/messages.getMessageReadParticipants)
 
@@ -31,10 +32,10 @@ Constructors that can be returned : [`readParticipantDate`](../../constructor/re
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHAT_TOO_BIG` | This method is not available for groups with more than chat\_read\_mark\_size\_threshold members, see client configuration |
-| 400 | `MSG_ID_INVALID` | Invalid message ID provided |
-| 400 | `MSG_TOO_OLD` | chat\_read\_mark\_expire\_period seconds have passed since the message was sent, read receipts were deleted |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 400 | `CHAT_TOO_BIG` | This method is not available for groups with more than chat\_read\_mark\_size\_threshold members, see client configuration . |
+| 400 | `MSG_ID_INVALID` | Invalid message ID provided. |
+| 400 | `MSG_TOO_OLD` | chat\_read\_mark\_expire\_period seconds have passed since the message was sent, read receipts were deleted. |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Related
 

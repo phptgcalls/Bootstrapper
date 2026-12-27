@@ -2,15 +2,16 @@
 
 # auth.checkRecoveryPassword
 
-Check if the 2FA recovery code sent using [auth.requestPasswordRecovery](../../method/auth.requestPasswordRecovery/README.md) is valid, before passing it to [auth.recoverPassword](../../method/auth.recoverPassword/README.md)
+Check if the 2FA recovery code sent using [auth.requestPasswordRecovery](../../method/auth.requestPasswordRecovery/README.md) is valid, before passing it to [auth.recoverPassword](../../method/auth.recoverPassword/README.md).
 
 ```tl
 auth.checkRecoveryPassword#d36bf79 code:string = Bool;
 ```
 
 * ID : `#0d36bf79`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 131](../../layer/131/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/auth.checkRecoveryPassword/](https://tl.liveproto.dev/method/auth.checkRecoveryPassword/)
 * Telegram docs : [core.telegram.org/method/auth.checkRecoveryPassword](https://core.telegram.org/method/auth.checkRecoveryPassword)
 
@@ -30,8 +31,8 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CODE_EMPTY` | The provided code is empty |
-| 400 | `PASSWORD_RECOVERY_EXPIRED` | The recovery code has expired |
+| 400 | `CODE_EMPTY` | The provided code is empty. |
+| 400 | `PASSWORD_RECOVERY_EXPIRED` | The recovery code has expired. |
 
 ## Related
 

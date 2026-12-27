@@ -9,7 +9,7 @@ disallowedGiftsSettings#71f276c4 flags:# disallow_unlimited_stargifts:flags.0?tr
 ```
 
 * ID : `#71f276c4`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 201](../../layer/201/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/disallowedGiftsSettings/](https://tl.liveproto.dev/constructor/disallowedGiftsSettings/)
 * Telegram docs : [core.telegram.org/constructor/disallowedGiftsSettings](https://core.telegram.org/constructor/disallowedGiftsSettings)
@@ -31,7 +31,7 @@ disallowedGiftsSettings#71f276c4 flags:# disallow_unlimited_stargifts:flags.0?tr
 
 ## Related
 
-[`codeSettings`](../../constructor/codeSettings/README.md) , [`peerSettings`](../../constructor/peerSettings/README.md) , [`starGift`](../../constructor/starGift/README.md) , [`themeSettings`](../../constructor/themeSettings/README.md) , [`autoDownloadSettings`](../../constructor/autoDownloadSettings/README.md) , [`autoSaveSettings`](../../constructor/autoSaveSettings/README.md) , [`botAppSettings`](../../constructor/botAppSettings/README.md) , [`botVerifierSettings`](../../constructor/botVerifierSettings/README.md)
+[`codeSettings`](../../constructor/codeSettings/README.md) , [`feedSettings`](../../constructor/feedSettings/README.md) , [`peerSettings`](../../constructor/peerSettings/README.md) , [`starGift`](../../constructor/starGift/README.md) , [`themeSettings`](../../constructor/themeSettings/README.md) , [`autoDownloadSettings`](../../constructor/autoDownloadSettings/README.md) , [`autoSaveSettings`](../../constructor/autoSaveSettings/README.md) , [`botAppSettings`](../../constructor/botAppSettings/README.md)
 
 ## Layer history
 

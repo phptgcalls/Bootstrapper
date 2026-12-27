@@ -2,15 +2,16 @@
 
 # account.initTakeoutSession
 
-Initialize a takeout session, see here for more info
+Initialize a takeout session, see here for more info.
 
 ```tl
 account.initTakeoutSession#8ef3eab0 flags:# contacts:flags.0?true message_users:flags.1?true message_chats:flags.2?true message_megagroups:flags.3?true message_channels:flags.4?true files:flags.5?true file_max_size:flags.5?long = account.Takeout;
 ```
 
 * ID : `#8ef3eab0`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 81](../../layer/81/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.initTakeoutSession/](https://tl.liveproto.dev/method/account.initTakeoutSession/)
 * Telegram docs : [core.telegram.org/method/account.initTakeoutSession](https://core.telegram.org/method/account.initTakeoutSession)
 
@@ -37,7 +38,7 @@ Constructors that can be returned : [`account.takeout`](../../constructor/accoun
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 420 | `TAKEOUT_INIT_DELAY_%d` | Sorry, for security reasons, you will be able to begin downloading your data in %d seconds. We have notified all your devices about the export request to make sure it's authorized and to give you time to react if it's not |
+| 420 | `TAKEOUT_INIT_DELAY_%d` | Sorry, for security reasons, you will be able to begin downloading your data in %d seconds. We have notified all your devices about the export request to make sure it's authorized and to give you time to react if it's not. |
 
 ## Related
 

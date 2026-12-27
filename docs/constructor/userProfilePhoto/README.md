@@ -9,7 +9,7 @@ userProfilePhoto#82d1f706 flags:# has_video:flags.0?true personal:flags.2?true p
 ```
 
 * ID : `#82d1f706`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/userProfilePhoto/](https://tl.liveproto.dev/constructor/userProfilePhoto/)
 * Telegram docs : [core.telegram.org/constructor/userProfilePhoto](https://core.telegram.org/constructor/userProfilePhoto)

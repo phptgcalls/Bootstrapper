@@ -9,7 +9,7 @@ statsGroupTopInviter#535f779d user_id:long invitations:int = StatsGroupTopInvite
 ```
 
 * ID : `#535f779d`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 116](../../layer/116/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/statsGroupTopInviter/](https://tl.liveproto.dev/constructor/statsGroupTopInviter/)
 * Telegram docs : [core.telegram.org/constructor/statsGroupTopInviter](https://core.telegram.org/constructor/statsGroupTopInviter)

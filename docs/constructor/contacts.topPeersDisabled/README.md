@@ -9,7 +9,7 @@ contacts.topPeersDisabled#b52c939d = contacts.TopPeers;
 ```
 
 * ID : `#b52c939d`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 82](../../layer/82/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/contacts.topPeersDisabled/](https://tl.liveproto.dev/constructor/contacts.topPeersDisabled/)
 * Telegram docs : [core.telegram.org/constructor/contacts.topPeersDisabled](https://core.telegram.org/constructor/contacts.topPeersDisabled)

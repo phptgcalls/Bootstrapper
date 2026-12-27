@@ -9,7 +9,7 @@ textEmpty#dc3d824f = RichText;
 ```
 
 * ID : `#dc3d824f`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 59](../../layer/59/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/textEmpty/](https://tl.liveproto.dev/constructor/textEmpty/)
 * Telegram docs : [core.telegram.org/constructor/textEmpty](https://core.telegram.org/constructor/textEmpty)

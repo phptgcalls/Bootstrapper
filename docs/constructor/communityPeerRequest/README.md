@@ -7,7 +7,7 @@ communityPeerRequest#7beafa85 flags:# visible:flags.0?true peer:Peer requested_b
 ```
 
 * ID : `#7beafa85`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 228](../../layer/228/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/communityPeerRequest/](https://tl.liveproto.dev/constructor/communityPeerRequest/)
 * Telegram docs : [core.telegram.org/constructor/communityPeerRequest](https://core.telegram.org/constructor/communityPeerRequest)

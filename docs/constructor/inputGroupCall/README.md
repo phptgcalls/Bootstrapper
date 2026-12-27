@@ -9,7 +9,7 @@ inputGroupCall#d8aa840f id:long access_hash:long = InputGroupCall;
 ```
 
 * ID : `#d8aa840f`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 122](../../layer/122/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputGroupCall/](https://tl.liveproto.dev/constructor/inputGroupCall/)
 * Telegram docs : [core.telegram.org/constructor/inputGroupCall](https://core.telegram.org/constructor/inputGroupCall)

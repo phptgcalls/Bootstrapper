@@ -2,15 +2,16 @@
 
 # messages.deleteParticipantReaction
 
-As an admin, remove all of a specific participant's reactions from a single message
+As an admin, remove all of a specific participant's reactions from a single message.
 
 ```tl
 messages.deleteParticipantReaction#e3b7f82c peer:InputPeer msg_id:int participant:InputPeer = Updates;
 ```
 
 * ID : `#e3b7f82c`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 225](../../layer/225/README.md)
+* Who can use the method : Accounts and bots
 * LiveProto TL : [tl.liveproto.dev/method/messages.deleteParticipantReaction/](https://tl.liveproto.dev/method/messages.deleteParticipantReaction/)
 * Telegram docs : [core.telegram.org/method/messages.deleteParticipantReaction](https://core.telegram.org/method/messages.deleteParticipantReaction)
 
@@ -32,7 +33,7 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Related
 

@@ -2,15 +2,16 @@
 
 # messages.getCustomEmojiDocuments
 
-Fetch custom emoji stickers
+Fetch custom emoji stickers .
 
 ```tl
 messages.getCustomEmojiDocuments#d9ab0f54 document_id:Vector<long> = Vector<Document>;
 ```
 
 * ID : `#d9ab0f54`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 144](../../layer/144/README.md)
+* Who can use the method : Accounts and bots
 * LiveProto TL : [tl.liveproto.dev/method/messages.getCustomEmojiDocuments/](https://tl.liveproto.dev/method/messages.getCustomEmojiDocuments/)
 * Telegram docs : [core.telegram.org/method/messages.getCustomEmojiDocuments](https://core.telegram.org/method/messages.getCustomEmojiDocuments)
 
@@ -18,7 +19,7 @@ messages.getCustomEmojiDocuments#d9ab0f54 document_id:Vector<long> = Vector<Docu
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `document_id` | `Vector<long>` | Required | Custom emoji IDs from a [messageEntityCustomEmoji](../../constructor/messageEntityCustomEmoji/README.md) |
+| `document_id` | `Vector<long>` | Required | Custom emoji IDs from a [messageEntityCustomEmoji](../../constructor/messageEntityCustomEmoji/README.md). |
 
 ## Result
 

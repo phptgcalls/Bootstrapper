@@ -9,8 +9,9 @@ account.getAuthorizationForm#a929597a bot_id:long scope:string public_key:string
 ```
 
 * ID : `#a929597a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 80](../../layer/80/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.getAuthorizationForm/](https://tl.liveproto.dev/method/account.getAuthorizationForm/)
 * Telegram docs : [core.telegram.org/method/account.getAuthorizationForm](https://core.telegram.org/method/account.getAuthorizationForm)
 
@@ -32,8 +33,8 @@ Constructors that can be returned : [`account.authorizationForm`](../../construc
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `BOT_INVALID` | This is not a valid bot |
-| 400 | `PUBLIC_KEY_REQUIRED` | A public key is required |
+| 400 | `BOT_INVALID` | This is not a valid bot. |
+| 400 | `PUBLIC_KEY_REQUIRED` | A public key is required. |
 
 ## Related
 

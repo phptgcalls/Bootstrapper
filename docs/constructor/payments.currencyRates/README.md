@@ -7,7 +7,7 @@ payments.currencyRates#bbcce4c2 rates:Vector<CurrencyRate> = payments.CurrencyRa
 ```
 
 * ID : `#bbcce4c2`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 230](../../layer/230/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/payments.currencyRates/](https://tl.liveproto.dev/constructor/payments.currencyRates/)
 * Telegram docs : [core.telegram.org/constructor/payments.currencyRates](https://core.telegram.org/constructor/payments.currencyRates)

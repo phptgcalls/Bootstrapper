@@ -9,7 +9,7 @@ exportedChatlistInvite#c5181ac flags:# title:string url:string peers:Vector<Peer
 ```
 
 * ID : `#0c5181ac`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 158](../../layer/158/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/exportedChatlistInvite/](https://tl.liveproto.dev/constructor/exportedChatlistInvite/)
 * Telegram docs : [core.telegram.org/constructor/exportedChatlistInvite](https://core.telegram.org/constructor/exportedChatlistInvite)

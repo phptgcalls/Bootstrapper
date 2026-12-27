@@ -9,7 +9,7 @@ langPackLanguage#eeca5ce3 flags:# official:flags.0?true rtl:flags.2?true beta:fl
 ```
 
 * ID : `#eeca5ce3`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 67](../../layer/67/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/langPackLanguage/](https://tl.liveproto.dev/constructor/langPackLanguage/)
 * Telegram docs : [core.telegram.org/constructor/langPackLanguage](https://core.telegram.org/constructor/langPackLanguage)

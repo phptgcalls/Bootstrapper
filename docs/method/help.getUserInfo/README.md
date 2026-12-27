@@ -2,15 +2,16 @@
 
 # help.getUserInfo
 
-Can only be used by TSF members to obtain internal information
+Can only be used by TSF members to obtain internal information.
 
 ```tl
 help.getUserInfo#38a08d3 user_id:InputUser = help.UserInfo;
 ```
 
 * ID : `#038a08d3`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 89](../../layer/89/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/help.getUserInfo/](https://tl.liveproto.dev/method/help.getUserInfo/)
 * Telegram docs : [core.telegram.org/method/help.getUserInfo](https://core.telegram.org/method/help.getUserInfo)
 
@@ -30,7 +31,7 @@ Constructors that can be returned : [`help.userInfoEmpty`](../../constructor/hel
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 403 | `USER_INVALID` | Invalid user provided |
+| 403 | `USER_INVALID` | Invalid user provided. |
 
 ## Related
 

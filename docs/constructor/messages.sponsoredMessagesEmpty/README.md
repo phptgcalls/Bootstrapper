@@ -9,7 +9,7 @@ messages.sponsoredMessagesEmpty#1839490f = messages.SponsoredMessages;
 ```
 
 * ID : `#1839490f`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 148](../../layer/148/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messages.sponsoredMessagesEmpty/](https://tl.liveproto.dev/constructor/messages.sponsoredMessagesEmpty/)
 * Telegram docs : [core.telegram.org/constructor/messages.sponsoredMessagesEmpty](https://core.telegram.org/constructor/messages.sponsoredMessagesEmpty)

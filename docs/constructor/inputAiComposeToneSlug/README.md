@@ -9,7 +9,7 @@ inputAiComposeToneSlug#1fa01357 slug:string = InputAiComposeTone;
 ```
 
 * ID : `#1fa01357`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 225](../../layer/225/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputAiComposeToneSlug/](https://tl.liveproto.dev/constructor/inputAiComposeToneSlug/)
 * Telegram docs : [core.telegram.org/constructor/inputAiComposeToneSlug](https://core.telegram.org/constructor/inputAiComposeToneSlug)
@@ -28,7 +28,7 @@ Other constructors of this type : [`inputAiComposeToneDefault`](../../constructo
 
 ## Related
 
-[`inputAiComposeToneDefault`](../../constructor/inputAiComposeToneDefault/README.md) , [`inputAiComposeToneID`](../../constructor/inputAiComposeToneID/README.md) , [`inputAiComposeToneSingleUse`](../../constructor/inputAiComposeToneSingleUse/README.md) , [`aiComposeTone`](../../constructor/aiComposeTone/README.md) , [`aiComposeToneDefault`](../../constructor/aiComposeToneDefault/README.md) , [`aiComposeToneExample`](../../constructor/aiComposeToneExample/README.md) , [`updateAiComposeTones`](../../constructor/updateAiComposeTones/README.md) , [`webPageAttributeAiComposeTone`](../../constructor/webPageAttributeAiComposeTone/README.md)
+[`inputAiComposeToneDefault`](../../constructor/inputAiComposeToneDefault/README.md) , [`inputAiComposeToneID`](../../constructor/inputAiComposeToneID/README.md) , [`inputAiComposeToneSingleUse`](../../constructor/inputAiComposeToneSingleUse/README.md) , [`aiComposeTone`](../../constructor/aiComposeTone/README.md) , [`aiComposeToneDefault`](../../constructor/aiComposeToneDefault/README.md) , [`aiComposeToneExample`](../../constructor/aiComposeToneExample/README.md) , [`inputAiComposeStyle`](../../constructor/inputAiComposeStyle/README.md) , [`updateAiComposeTones`](../../constructor/updateAiComposeTones/README.md)
 
 ## Layer history
 

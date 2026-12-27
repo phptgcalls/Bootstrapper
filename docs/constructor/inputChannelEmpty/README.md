@@ -9,7 +9,7 @@ inputChannelEmpty#ee8c1e86 = InputChannel;
 ```
 
 * ID : `#ee8c1e86`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 38](../../layer/38/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputChannelEmpty/](https://tl.liveproto.dev/constructor/inputChannelEmpty/)
 * Telegram docs : [core.telegram.org/constructor/inputChannelEmpty](https://core.telegram.org/constructor/inputChannelEmpty)

@@ -9,7 +9,7 @@ channels.sponsoredMessageReportResultReported#ad798849 = channels.SponsoredMessa
 ```
 
 * ID : `#ad798849`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 177](../../layer/177/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/channels.sponsoredMessageReportResultReported/](https://tl.liveproto.dev/constructor/channels.sponsoredMessageReportResultReported/)
 * Telegram docs : [core.telegram.org/constructor/channels.sponsoredMessageReportResultReported](https://core.telegram.org/constructor/channels.sponsoredMessageReportResultReported)

@@ -9,7 +9,7 @@ botCommandScopeChats#6fe1a881 = BotCommandScope;
 ```
 
 * ID : `#6fe1a881`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 130](../../layer/130/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/botCommandScopeChats/](https://tl.liveproto.dev/constructor/botCommandScopeChats/)
 * Telegram docs : [core.telegram.org/constructor/botCommandScopeChats](https://core.telegram.org/constructor/botCommandScopeChats)

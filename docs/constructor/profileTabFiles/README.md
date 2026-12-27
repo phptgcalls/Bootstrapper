@@ -9,7 +9,7 @@ profileTabFiles#ab339c00 = ProfileTab;
 ```
 
 * ID : `#ab339c00`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 213](../../layer/213/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/profileTabFiles/](https://tl.liveproto.dev/constructor/profileTabFiles/)
 * Telegram docs : [core.telegram.org/constructor/profileTabFiles](https://core.telegram.org/constructor/profileTabFiles)

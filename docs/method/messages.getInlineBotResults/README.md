@@ -9,8 +9,9 @@ messages.getInlineBotResults#514e999d flags:# bot:InputUser peer:InputPeer geo_p
 ```
 
 * ID : `#514e999d`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 45](../../layer/45/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.getInlineBotResults/](https://tl.liveproto.dev/method/messages.getInlineBotResults/)
 * Telegram docs : [core.telegram.org/method/messages.getInlineBotResults](https://core.telegram.org/method/messages.getInlineBotResults)
 
@@ -23,7 +24,7 @@ messages.getInlineBotResults#514e999d flags:# bot:InputUser peer:InputPeer geo_p
 | `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | The currently opened chat |
 | `geo_point` | [`InputGeoPoint`](../../type/InputGeoPoint/README.md) | Optional `flags.0` | The geolocation, if requested |
 | `query` | `string` | Required | The query |
-| `offset` | `string` | Required | The offset within the results, will be passed directly as-is to the bot |
+| `offset` | `string` | Required | The offset within the results, will be passed directly as-is to the bot. |
 
 ## Result
 
@@ -35,14 +36,14 @@ Constructors that can be returned : [`messages.botResults`](../../constructor/me
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `BOT_INLINE_DISABLED` | This bot can't be used in inline mode |
-| 400 | `BOT_INVALID` | This is not a valid bot |
-| 400 | `BOT_RESPONSE_TIMEOUT` | A timeout occurred while fetching data from the bot |
-| 400 | `CHANNEL_INVALID` | The provided channel is invalid |
-| 406 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup |
-| 400 | `INPUT_USER_DEACTIVATED` | The specified user was deleted |
-| 400 | `MSG_ID_INVALID` | Invalid message ID provided |
-| -503 | `Timeout` | Timeout while fetching data |
+| 400 | `BOT_INLINE_DISABLED` | This bot can't be used in inline mode. |
+| 400 | `BOT_INVALID` | This is not a valid bot. |
+| 400 | `BOT_RESPONSE_TIMEOUT` | A timeout occurred while fetching data from the bot. |
+| 400 | `CHANNEL_INVALID` | The provided channel is invalid. |
+| 406 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup. |
+| 400 | `INPUT_USER_DEACTIVATED` | The specified user was deleted. |
+| 400 | `MSG_ID_INVALID` | Invalid message ID provided. |
+| -503 | `Timeout` | Timeout while fetching data. |
 
 ## Related
 

@@ -9,7 +9,7 @@ chatInviteExported#a22cbd96 flags:# revoked:flags.0?true permanent:flags.5?true 
 ```
 
 * ID : `#a22cbd96`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 28](../../layer/28/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/chatInviteExported/](https://tl.liveproto.dev/constructor/chatInviteExported/)
 * Telegram docs : [core.telegram.org/constructor/chatInviteExported](https://core.telegram.org/constructor/chatInviteExported)

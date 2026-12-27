@@ -9,7 +9,7 @@ channelAdminLogEventActionToggleAutotranslation#c517f77e new_value:Bool = Channe
 ```
 
 * ID : `#c517f77e`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 203](../../layer/203/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/channelAdminLogEventActionToggleAutotranslation/](https://tl.liveproto.dev/constructor/channelAdminLogEventActionToggleAutotranslation/)
 * Telegram docs : [core.telegram.org/constructor/channelAdminLogEventActionToggleAutotranslation](https://core.telegram.org/constructor/channelAdminLogEventActionToggleAutotranslation)

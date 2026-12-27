@@ -9,7 +9,7 @@ requestPeerTypeUser#5f3b8a00 flags:# bot:flags.0?Bool premium:flags.1?Bool = Req
 ```
 
 * ID : `#5f3b8a00`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 152](../../layer/152/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/requestPeerTypeUser/](https://tl.liveproto.dev/constructor/requestPeerTypeUser/)
 * Telegram docs : [core.telegram.org/constructor/requestPeerTypeUser](https://core.telegram.org/constructor/requestPeerTypeUser)

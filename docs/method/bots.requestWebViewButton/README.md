@@ -2,15 +2,16 @@
 
 # bots.requestWebViewButton
 
-Bots may use this method to prepare a peer request button for a Mini App, see here for more info
+Bots may use this method to prepare a peer request button for a Mini App, see here for more info.
 
 ```tl
 bots.requestWebViewButton#31a2a35e user_id:InputUser button:KeyboardButton = bots.RequestedButton;
 ```
 
 * ID : `#31a2a35e`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 224](../../layer/224/README.md)
+* Who can use the method : Bots only
 * LiveProto TL : [tl.liveproto.dev/method/bots.requestWebViewButton/](https://tl.liveproto.dev/method/bots.requestWebViewButton/)
 * Telegram docs : [core.telegram.org/method/bots.requestWebViewButton](https://core.telegram.org/method/bots.requestWebViewButton)
 
@@ -31,9 +32,9 @@ Constructors that can be returned : [`bots.requestedButton`](../../constructor/b
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `BUTTON_INVALID` | The specified button is invalid |
-| 400 | `USER_BOT_REQUIRED` | This method can only be called by a bot |
-| 400 | `USER_ID_INVALID` | The provided user ID is invalid |
+| 400 | `BUTTON_INVALID` | The specified button is invalid. |
+| 400 | `USER_BOT_REQUIRED` | This method can only be called by a bot. |
+| 400 | `USER_ID_INVALID` | The provided user ID is invalid. |
 
 ## Related
 

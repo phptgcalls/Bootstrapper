@@ -2,15 +2,16 @@
 
 # messages.updateSavedReactionTag
 
-Update the description of a saved message tag
+Update the description of a saved message tag .
 
 ```tl
 messages.updateSavedReactionTag#60297dec flags:# reaction:Reaction title:flags.0?string = Bool;
 ```
 
 * ID : `#60297dec`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 171](../../layer/171/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.updateSavedReactionTag/](https://tl.liveproto.dev/method/messages.updateSavedReactionTag/)
 * Telegram docs : [core.telegram.org/method/messages.updateSavedReactionTag](https://core.telegram.org/method/messages.updateSavedReactionTag)
 
@@ -20,7 +21,7 @@ messages.updateSavedReactionTag#60297dec flags:# reaction:Reaction title:flags.0
 | --- | --- | --- | --- |
 | `flags` | `#` | Bit field | Flags, see TL conditional fields |
 | `reaction` | [`Reaction`](../../type/Reaction/README.md) | Required | Reaction associated to the tag |
-| `title` | `string` | Optional `flags.0` | Tag description, max 12 UTF-8 characters; to remove the description call the method without setting this flag |
+| `title` | `string` | Optional `flags.0` | Tag description, max 12 UTF-8 characters; to remove the description call the method without setting this flag. |
 
 ## Result
 
@@ -32,8 +33,8 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 403 | `PREMIUM_ACCOUNT_REQUIRED` | A premium account is required to execute this action |
-| 400 | `REACTION_INVALID` | The specified reaction is invalid |
+| 403 | `PREMIUM_ACCOUNT_REQUIRED` | A premium account is required to execute this action. |
+| 400 | `REACTION_INVALID` | The specified reaction is invalid. |
 
 ## Related
 

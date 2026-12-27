@@ -9,8 +9,9 @@ account.sendConfirmPhoneCode#1b3faa88 hash:string settings:CodeSettings = auth.S
 ```
 
 * ID : `#1b3faa88`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 54](../../layer/54/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.sendConfirmPhoneCode/](https://tl.liveproto.dev/method/account.sendConfirmPhoneCode/)
 * Telegram docs : [core.telegram.org/method/account.sendConfirmPhoneCode](https://core.telegram.org/method/account.sendConfirmPhoneCode)
 
@@ -31,7 +32,7 @@ Constructors that can be returned : [`auth.sentCode`](../../constructor/auth.sen
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `HASH_INVALID` | The provided hash is invalid |
+| 400 | `HASH_INVALID` | The provided hash is invalid. |
 
 ## Related
 

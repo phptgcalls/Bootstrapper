@@ -9,7 +9,7 @@ channels.sponsoredMessageReportResultAdsHidden#3e3bcf2f = channels.SponsoredMess
 ```
 
 * ID : `#3e3bcf2f`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 177](../../layer/177/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/channels.sponsoredMessageReportResultAdsHidden/](https://tl.liveproto.dev/constructor/channels.sponsoredMessageReportResultAdsHidden/)
 * Telegram docs : [core.telegram.org/constructor/channels.sponsoredMessageReportResultAdsHidden](https://core.telegram.org/constructor/channels.sponsoredMessageReportResultAdsHidden)

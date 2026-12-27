@@ -9,7 +9,7 @@ auth.sentCodeTypeApp#3dbb5986 length:int = auth.SentCodeType;
 ```
 
 * ID : `#3dbb5986`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 50](../../layer/50/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/auth.sentCodeTypeApp/](https://tl.liveproto.dev/constructor/auth.sentCodeTypeApp/)
 * Telegram docs : [core.telegram.org/constructor/auth.sentCodeTypeApp](https://core.telegram.org/constructor/auth.sentCodeTypeApp)

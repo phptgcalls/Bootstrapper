@@ -2,15 +2,16 @@
 
 # channels.toggleParticipantsHidden
 
-Hide or display the participants list in a supergroup
+Hide or display the participants list in a supergroup.
 
 ```tl
 channels.toggleParticipantsHidden#6a6e7854 channel:InputChannel enabled:Bool = Updates;
 ```
 
 * ID : `#6a6e7854`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 151](../../layer/151/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/channels.toggleParticipantsHidden/](https://tl.liveproto.dev/method/channels.toggleParticipantsHidden/)
 * Telegram docs : [core.telegram.org/method/channels.toggleParticipantsHidden](https://core.telegram.org/method/channels.toggleParticipantsHidden)
 
@@ -19,7 +20,7 @@ channels.toggleParticipantsHidden#6a6e7854 channel:InputChannel enabled:Bool = U
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
 | `channel` | [`InputChannel`](../../type/InputChannel/README.md) | Required | Supergroup ID |
-| `enabled` | [`Bool`](../../type/Bool/README.md) | Required | If true, will hide the participants list; otherwise will unhide it |
+| `enabled` | [`Bool`](../../type/Bool/README.md) | Required | If true, will hide the participants list; otherwise will unhide it. |
 
 ## Result
 
@@ -31,11 +32,11 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNEL_INVALID` | The provided channel is invalid |
-| 400 | `CHAT_ADMIN_REQUIRED` | You must be an admin in this chat to do this |
-| 400 | `CHAT_ID_INVALID` | The provided chat id is invalid |
-| 400 | `CHAT_NOT_MODIFIED` | No changes were made to chat information because the new information you passed is identical to the current information |
-| 400 | `PARTICIPANTS_TOO_FEW` | Not enough participants |
+| 400 | `CHANNEL_INVALID` | The provided channel is invalid. |
+| 400 | `CHAT_ADMIN_REQUIRED` | You must be an admin in this chat to do this. |
+| 400 | `CHAT_ID_INVALID` | The provided chat id is invalid. |
+| 400 | `CHAT_NOT_MODIFIED` | No changes were made to chat information because the new information you passed is identical to the current information. |
+| 400 | `PARTICIPANTS_TOO_FEW` | Not enough participants. |
 
 ## Related
 

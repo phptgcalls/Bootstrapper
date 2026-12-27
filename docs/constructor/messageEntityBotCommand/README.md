@@ -9,7 +9,7 @@ messageEntityBotCommand#6cef8ac7 offset:int length:int = MessageEntity;
 ```
 
 * ID : `#6cef8ac7`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 34](../../layer/34/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messageEntityBotCommand/](https://tl.liveproto.dev/constructor/messageEntityBotCommand/)
 * Telegram docs : [core.telegram.org/constructor/messageEntityBotCommand](https://core.telegram.org/constructor/messageEntityBotCommand)

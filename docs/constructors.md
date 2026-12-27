@@ -2,9 +2,9 @@
 
 # Constructors
 
-1,844 constructors , grouped by namespace and the family of their type
+1,897 constructors , grouped by namespace and the family of their type
 
-[global](#global) 1,382 , [account](#account) 40 , [aicompose](#aicompose) 2 , [auth](#auth) 29 , [bots](#bots) 6 , [channels](#channels) 8 , [chatlists](#chatlists) 5 , [communities](#communities) 2 , [contacts](#contacts) 13 , [ephemeral](#ephemeral) 2 , [fragment](#fragment) 1 , [help](#help) 32 , [messages](#messages) 99 , [mtproto](#mtproto) 38 , [payments](#payments) 39 , [phone](#phone) 8 , [photos](#photos) 3 , [premium](#premium) 3 , [secret](#secret) 67 , [smsjobs](#smsjobs) 2 , [stats](#stats) 6 , [stickers](#stickers) 1 , [storage](#storage) 10 , [stories](#stories) 11 , [toncenter](#toncenter) 2 , [updates](#updates) 8 , [upload](#upload) 5 , [users](#users) 5 , [wallet](#wallet) 15
+[global](#global) 1,421 , [account](#account) 41 , [aicompose](#aicompose) 2 , [auth](#auth) 29 , [bots](#bots) 6 , [channels](#channels) 8 , [chatlists](#chatlists) 5 , [communities](#communities) 2 , [contacts](#contacts) 13 , [ephemeral](#ephemeral) 2 , [feed](#feed) 8 , [fragment](#fragment) 1 , [help](#help) 32 , [messages](#messages) 99 , [mtproto](#mtproto) 38 , [payments](#payments) 44 , [phone](#phone) 8 , [photos](#photos) 3 , [premium](#premium) 3 , [secret](#secret) 67 , [smsjobs](#smsjobs) 2 , [stats](#stats) 6 , [stickers](#stickers) 1 , [storage](#storage) 10 , [stories](#stories) 11 , [toncenter](#toncenter) 2 , [updates](#updates) 8 , [upload](#upload) 5 , [users](#users) 5 , [wallet](#wallet) 15
 
 ## global
 
@@ -70,6 +70,7 @@
 | [`botMenuButtonCommands`](constructor/botMenuButtonCommands/README.md) | `#4258c205` | [`BotMenuButton`](type/BotMenuButton/README.md) | Bot menu button that opens the bot command list when clicked |
 | [`botMenuButtonDefault`](constructor/botMenuButtonDefault/README.md) | `#7533a588` | [`BotMenuButton`](type/BotMenuButton/README.md) | Placeholder bot menu button never returned to users: see the docs for more info |
 | [`botPreviewMedia`](constructor/botPreviewMedia/README.md) | `#23e91ba3` | [`BotPreviewMedia`](type/BotPreviewMedia/README.md) | Represents a Main Mini App preview media, see here for more info |
+| [`botProfileWidget`](constructor/botProfileWidget/README.md) | `#7c1a8022` | [`BotProfileWidget`](type/BotProfileWidget/README.md) |  |
 | [`botVerification`](constructor/botVerification/README.md) | `#f72e0ed9` | [`BotVerification`](type/BotVerification/README.md) | Describes a bot verification icon |
 | [`botVerifierSettings`](constructor/botVerifierSettings/README.md) | `#a12aefff` | [`BotVerifierSettings`](type/BotVerifierSettings/README.md) | Info about the current verifier bot |
 | [`businessAwayMessage`](constructor/businessAwayMessage/README.md) | `#ef156a5c` | [`BusinessAwayMessage`](type/BusinessAwayMessage/README.md) | Describes a Telegram Business away message, automatically sent to users writing to us when we're offline, during closing hours, while we're on vacati… |
@@ -165,7 +166,7 @@
 | [`channelParticipantsContacts`](constructor/channelParticipantsContacts/README.md) | `#bb6ae88d` | [`ChannelParticipantsFilter`](type/ChannelParticipantsFilter/README.md) | Fetch only participants that are also contacts |
 | [`channelParticipantSelf`](constructor/channelParticipantSelf/README.md) | `#a9478a1a` | [`ChannelParticipant`](type/ChannelParticipant/README.md) | Myself |
 | [`channelParticipantsKicked`](constructor/channelParticipantsKicked/README.md) | `#a3b54985` | [`ChannelParticipantsFilter`](type/ChannelParticipantsFilter/README.md) | Fetch only kicked participants |
-| [`channelParticipantsMentions`](constructor/channelParticipantsMentions/README.md) | `#e04b5ceb` | [`ChannelParticipantsFilter`](type/ChannelParticipantsFilter/README.md) |  |
+| [`channelParticipantsMentions`](constructor/channelParticipantsMentions/README.md) | `#e04b5ceb` | [`ChannelParticipantsFilter`](type/ChannelParticipantsFilter/README.md) | This filter is used when looking for supergroup members to mention. This filter will automatically remove anonymous admins, and return even non-parti… |
 | [`channelParticipantsRecent`](constructor/channelParticipantsRecent/README.md) | `#de3f3c79` | [`ChannelParticipantsFilter`](type/ChannelParticipantsFilter/README.md) | Fetch only recent participants |
 | [`channelParticipantsSearch`](constructor/channelParticipantsSearch/README.md) | `#0656ac4b` | [`ChannelParticipantsFilter`](type/ChannelParticipantsFilter/README.md) | Query participants by name |
 | [`chat`](constructor/chat/README.md) | `#41cbf256` | [`Chat`](type/Chat/README.md) | Info about a group |
@@ -197,7 +198,7 @@
 | [`codeSettings`](constructor/codeSettings/README.md) | `#ad253d78` | [`CodeSettings`](type/CodeSettings/README.md) | Settings used by telegram servers for sending the confirm code |
 | [`community`](constructor/community/README.md) | `#65efe954` | [`Chat`](type/Chat/README.md) |  |
 | [`communityForbidden`](constructor/communityForbidden/README.md) | `#fd3cdab8` | [`Chat`](type/Chat/README.md) |  |
-| [`communityFull`](constructor/communityFull/README.md) | `#cbb7a507` | [`ChatFull`](type/ChatFull/README.md) |  |
+| [`communityFull`](constructor/communityFull/README.md) | `#706702fb` | [`ChatFull`](type/ChatFull/README.md) |  |
 | [`communityPeer`](constructor/communityPeer/README.md) | `#76141ebd` | [`CommunityPeer`](type/CommunityPeer/README.md) |  |
 | [`communityPeerRequest`](constructor/communityPeerRequest/README.md) | `#7beafa85` | [`CommunityPeerRequest`](type/CommunityPeerRequest/README.md) |  |
 | [`config`](constructor/config/README.md) | `#cc1a241e` | [`Config`](type/Config/README.md) | Current configuration |
@@ -231,8 +232,8 @@
 | [`documentAttributeSticker`](constructor/documentAttributeSticker/README.md) | `#6319d612` | [`DocumentAttribute`](type/DocumentAttribute/README.md) | Defines a sticker |
 | [`documentAttributeVideo`](constructor/documentAttributeVideo/README.md) | `#43c57c48` | [`DocumentAttribute`](type/DocumentAttribute/README.md) | Defines a video |
 | [`documentEmpty`](constructor/documentEmpty/README.md) | `#36f8c871` | [`Document`](type/Document/README.md) | Empty constructor, document doesn't exist |
-| [`draftMessage`](constructor/draftMessage/README.md) | `#60fe3294` | [`DraftMessage`](type/DraftMessage/README.md) | Represents a message draft |
-| [`draftMessageEmpty`](constructor/draftMessageEmpty/README.md) | `#1b0c841a` | [`DraftMessage`](type/DraftMessage/README.md) | Empty draft |
+| [`draftMessage`](constructor/draftMessage/README.md) | `#9cb1d4fa` | [`DraftMessage`](type/DraftMessage/README.md) | Represents a message draft |
+| [`draftMessageEmpty`](constructor/draftMessageEmpty/README.md) | `#22c44bc8` | [`DraftMessage`](type/DraftMessage/README.md) | Empty draft |
 | [`emailVerificationApple`](constructor/emailVerificationApple/README.md) | `#96d074fd` | [`EmailVerification`](type/EmailVerification/README.md) | Apple ID email verification token |
 | [`emailVerificationCode`](constructor/emailVerificationCode/README.md) | `#922e55a9` | [`EmailVerification`](type/EmailVerification/README.md) | Email verification code |
 | [`emailVerificationGoogle`](constructor/emailVerificationGoogle/README.md) | `#db909ec2` | [`EmailVerification`](type/EmailVerification/README.md) | Google ID email verification token |
@@ -269,6 +270,12 @@
 | [`exportedNoPaidMessagesToken`](constructor/exportedNoPaidMessagesToken/README.md) | `#695dd042` | [`ExportedNoPaidMessagesToken`](type/ExportedNoPaidMessagesToken/README.md) |  |
 | [`exportedStoryLink`](constructor/exportedStoryLink/README.md) | `#3fc9053b` | [`ExportedStoryLink`](type/ExportedStoryLink/README.md) | Represents a story deep link |
 | [`factCheck`](constructor/factCheck/README.md) | `#b89bfccf` | [`FactCheck`](type/FactCheck/README.md) | Represents a fact-check created by an independent fact-checker |
+| [`feedItemInterestCategories`](constructor/feedItemInterestCategories/README.md) | `#6be7187b` | [`FeedItem`](type/FeedItem/README.md) |  |
+| [`feedItemMessage`](constructor/feedItemMessage/README.md) | `#7e73b3a5` | [`FeedItem`](type/FeedItem/README.md) |  |
+| [`feedItemMessageGroup`](constructor/feedItemMessageGroup/README.md) | `#652f4c71` | [`FeedItem`](type/FeedItem/README.md) |  |
+| [`feedPosition`](constructor/feedPosition/README.md) | `#5059dc73` | [`FeedPosition`](type/FeedPosition/README.md) |  |
+| [`feedSettings`](constructor/feedSettings/README.md) | `#721251fe` | [`FeedSettings`](type/FeedSettings/README.md) |  |
+| [`feedSourcesSettings`](constructor/feedSourcesSettings/README.md) | `#13e71cbc` | [`FeedSourcesSettings`](type/FeedSourcesSettings/README.md) |  |
 | [`fileHash`](constructor/fileHash/README.md) | `#f39b035c` | [`FileHash`](type/FileHash/README.md) | SHA256 Hash of an uploaded file, to be checked for validity after download |
 | [`folder`](constructor/folder/README.md) | `#ff544e65` | [`Folder`](type/Folder/README.md) | Folder |
 | [`folderPeer`](constructor/folderPeer/README.md) | `#e9baa668` | [`FolderPeer`](type/FolderPeer/README.md) | Peer in a folder |
@@ -308,6 +315,7 @@
 | [`inlineQueryPeerTypeMegagroup`](constructor/inlineQueryPeerTypeMegagroup/README.md) | `#5ec4be43` | [`InlineQueryPeerType`](type/InlineQueryPeerType/README.md) | Peer type: supergroup |
 | [`inlineQueryPeerTypePM`](constructor/inlineQueryPeerTypePM/README.md) | `#833c0fac` | [`InlineQueryPeerType`](type/InlineQueryPeerType/README.md) | Peer type: private chat |
 | [`inlineQueryPeerTypeSameBotPM`](constructor/inlineQueryPeerTypeSameBotPM/README.md) | `#3081ed9d` | [`InlineQueryPeerType`](type/InlineQueryPeerType/README.md) | Peer type: private chat with the bot itself |
+| [`inputAiComposeStyle`](constructor/inputAiComposeStyle/README.md) | `#a82101f0` | [`InputAiComposeStyle`](type/InputAiComposeStyle/README.md) |  |
 | [`inputAiComposeToneDefault`](constructor/inputAiComposeToneDefault/README.md) | `#1fe9a9bf` | [`InputAiComposeTone`](type/InputAiComposeTone/README.md) | References a built-in, default AI composer tone by its string identifier |
 | [`inputAiComposeToneID`](constructor/inputAiComposeToneID/README.md) | `#0773c080` | [`InputAiComposeTone`](type/InputAiComposeTone/README.md) | References a custom AI composer tone by its ID and access hash |
 | [`inputAiComposeToneSingleUse`](constructor/inputAiComposeToneSingleUse/README.md) | `#0e0c35af` | [`InputAiComposeTone`](type/InputAiComposeTone/README.md) |  |
@@ -367,6 +375,9 @@
 | [`inputEncryptedFileEmpty`](constructor/inputEncryptedFileEmpty/README.md) | `#1837c364` | [`InputEncryptedFile`](type/InputEncryptedFile/README.md) | Empty constructor |
 | [`inputEncryptedFileLocation`](constructor/inputEncryptedFileLocation/README.md) | `#f5235d55` | [`InputFileLocation`](type/InputFileLocation/README.md) | Location of encrypted secret chat file |
 | [`inputEncryptedFileUploaded`](constructor/inputEncryptedFileUploaded/README.md) | `#64bd0306` | [`InputEncryptedFile`](type/InputEncryptedFile/README.md) | Sets new encrypted file saved by parts using upload.saveFilePart method |
+| [`inputFeedEvent`](constructor/inputFeedEvent/README.md) | `#6f89170e` | [`InputFeedEvent`](type/InputFeedEvent/README.md) |  |
+| [`inputFeedPost`](constructor/inputFeedPost/README.md) | `#86083459` | [`InputFeedPost`](type/InputFeedPost/README.md) |  |
+| [`inputFeedPostText`](constructor/inputFeedPostText/README.md) | `#ebbccfce` | [`InputFeedPost`](type/InputFeedPost/README.md) |  |
 | [`inputFile`](constructor/inputFile/README.md) | `#f52ff27f` | [`InputFile`](type/InputFile/README.md) | Defines a file saved in parts using the method upload.saveFilePart |
 | [`inputFileBig`](constructor/inputFileBig/README.md) | `#fa4f0bb5` | [`InputFile`](type/InputFile/README.md) | Assigns a big file (over 10 MB in size), saved in part using the method upload.saveBigFilePart |
 | [`inputFileLocation`](constructor/inputFileLocation/README.md) | `#dfdaabe1` | [`InputFileLocation`](type/InputFileLocation/README.md) | DEPRECATED location of a photo |
@@ -425,7 +436,7 @@
 | [`inputMessageEntityMentionName`](constructor/inputMessageEntityMentionName/README.md) | `#208e68c9` | [`MessageEntity`](type/MessageEntity/README.md) | Message entity that can be used to create a user user mention: received mentions use the messageEntityMentionName constructor, instead |
 | [`inputMessageID`](constructor/inputMessageID/README.md) | `#a676a322` | [`InputMessage`](type/InputMessage/README.md) | Message by ID |
 | [`inputMessagePinned`](constructor/inputMessagePinned/README.md) | `#86872538` | [`InputMessage`](type/InputMessage/README.md) | Pinned message |
-| [`inputMessageReadMetric`](constructor/inputMessageReadMetric/README.md) | `#402b4495` | [`InputMessageReadMetric`](type/InputMessageReadMetric/README.md) | Read metric for a single message exposure, describing how long the message was visible in the chat viewport |
+| [`inputMessageReadMetric`](constructor/inputMessageReadMetric/README.md) | `#ea8fc40d` | [`InputMessageReadMetric`](type/InputMessageReadMetric/README.md) | Read metric for a single message exposure, describing how long the message was visible in the chat viewport |
 | [`inputMessageReplyTo`](constructor/inputMessageReplyTo/README.md) | `#bad88395` | [`InputMessage`](type/InputMessage/README.md) | Message to which the specified message replies to |
 | [`inputMessagesFilterChatPhotos`](constructor/inputMessagesFilterChatPhotos/README.md) | `#3a20ecb8` | [`MessagesFilter`](type/MessagesFilter/README.md) | Return only chat photo changes |
 | [`inputMessagesFilterContacts`](constructor/inputMessagesFilterContacts/README.md) | `#e062db83` | [`MessagesFilter`](type/MessagesFilter/README.md) | Return only messages containing contacts |
@@ -532,6 +543,9 @@
 | [`inputSecureValue`](constructor/inputSecureValue/README.md) | `#db21d0a7` | [`InputSecureValue`](type/InputSecureValue/README.md) | Secure value, for more info see the passport docs |
 | [`inputSendMessageRichMessageDraftAction`](constructor/inputSendMessageRichMessageDraftAction/README.md) | `#a937c7be` | [`SendMessageAction`](type/SendMessageAction/README.md) |  |
 | [`inputShareThemeGift`](constructor/inputShareThemeGift/README.md) | `#3fb92b5b` | [`ShareTheme`](type/ShareTheme/README.md) |  |
+| [`inputSimBindDiagnosticEvent`](constructor/inputSimBindDiagnosticEvent/README.md) | `#ca57b6f6` | [`InputSimBindDiagnosticEvent`](type/InputSimBindDiagnosticEvent/README.md) |  |
+| [`inputSimBindDiagnosticSubscription`](constructor/inputSimBindDiagnosticSubscription/README.md) | `#24ece61c` | [`InputSimBindDiagnosticSubscription`](type/InputSimBindDiagnosticSubscription/README.md) |  |
+| [`inputSimInfo`](constructor/inputSimInfo/README.md) | `#aa73cfff` | [`InputSimInfo`](type/InputSimInfo/README.md) |  |
 | [`inputSingleMedia`](constructor/inputSingleMedia/README.md) | `#1cc6e91f` | [`InputSingleMedia`](type/InputSingleMedia/README.md) | A single media in an album or grouped media sent with messages.sendMultiMedia |
 | [`inputStarGiftAuction`](constructor/inputStarGiftAuction/README.md) | `#02e16c98` | [`InputStarGiftAuction`](type/InputStarGiftAuction/README.md) | Used to fetch auctions using the ID of the linked collectible gift |
 | [`inputStarGiftAuctionSlug`](constructor/inputStarGiftAuctionSlug/README.md) | `#7ab58308` | [`InputStarGiftAuction`](type/InputStarGiftAuction/README.md) | Used to fetch auctions using the slug of an auction deep link |
@@ -614,6 +628,7 @@
 | [`message`](constructor/message/README.md) | `#7600b9d3` | [`Message`](type/Message/README.md) | A message |
 | [`messageActionBoostApply`](constructor/messageActionBoostApply/README.md) | `#cc02aa6d` | [`MessageAction`](type/MessageAction/README.md) | Some boosts were applied to the channel or supergroup |
 | [`messageActionBotAllowed`](constructor/messageActionBotAllowed/README.md) | `#c516d679` | [`MessageAction`](type/MessageAction/README.md) | We have given the bot permission to send us direct messages |
+| [`messageActionBotInvite`](constructor/messageActionBotInvite/README.md) | `#e509b17b` | [`MessageAction`](type/MessageAction/README.md) |  |
 | [`messageActionChangeCommunity`](constructor/messageActionChangeCommunity/README.md) | `#5d20bae8` | [`MessageAction`](type/MessageAction/README.md) |  |
 | [`messageActionChangeCreator`](constructor/messageActionChangeCreator/README.md) | `#e188503b` | [`MessageAction`](type/MessageAction/README.md) | Service message: emitted to a supergroup when ownership transfer completes after the old owner left the group (7 days after the old owner left withou… |
 | [`messageActionChannelCreate`](constructor/messageActionChannelCreate/README.md) | `#95d2ac92` | [`MessageAction`](type/MessageAction/README.md) | The channel was created |
@@ -640,7 +655,7 @@
 | [`messageActionGiftTon`](constructor/messageActionGiftTon/README.md) | `#a8a3c699` | [`MessageAction`](type/MessageAction/README.md) | You were gifted some Grams |
 | [`messageActionGiveawayLaunch`](constructor/messageActionGiveawayLaunch/README.md) | `#a80f51e4` | [`MessageAction`](type/MessageAction/README.md) | A giveaway was started |
 | [`messageActionGiveawayResults`](constructor/messageActionGiveawayResults/README.md) | `#87e2f155` | [`MessageAction`](type/MessageAction/README.md) | A giveaway has ended |
-| [`messageActionGramTransfer`](constructor/messageActionGramTransfer/README.md) | `#9329ea33` | [`MessageAction`](type/MessageAction/README.md) |  |
+| [`messageActionGramTransfer`](constructor/messageActionGramTransfer/README.md) | `#34f87469` | [`MessageAction`](type/MessageAction/README.md) |  |
 | [`messageActionGroupCall`](constructor/messageActionGroupCall/README.md) | `#7a0d7f42` | [`MessageAction`](type/MessageAction/README.md) | A video chat/livestream was started or terminated |
 | [`messageActionGroupCallScheduled`](constructor/messageActionGroupCallScheduled/README.md) | `#b3a07661` | [`MessageAction`](type/MessageAction/README.md) | A video chat/livestream was scheduled |
 | [`messageActionHistoryClear`](constructor/messageActionHistoryClear/README.md) | `#9fbab604` | [`MessageAction`](type/MessageAction/README.md) | Chat history was cleared |
@@ -669,6 +684,7 @@
 | [`messageActionSetChatWallPaper`](constructor/messageActionSetChatWallPaper/README.md) | `#5060a3f4` | [`MessageAction`](type/MessageAction/README.md) | The wallpaper of the current chat was changed |
 | [`messageActionSetMessagesTTL`](constructor/messageActionSetMessagesTTL/README.md) | `#3c134d7b` | [`MessageAction`](type/MessageAction/README.md) | The Time-To-Live of messages in this chat was changed |
 | [`messageActionStarGift`](constructor/messageActionStarGift/README.md) | `#ea2c31d3` | [`MessageAction`](type/MessageAction/README.md) | You received a gift, see here for more info |
+| [`messageActionStarGiftOnchainOffer`](constructor/messageActionStarGiftOnchainOffer/README.md) | `#444a6568` | [`MessageAction`](type/MessageAction/README.md) |  |
 | [`messageActionStarGiftPurchaseOffer`](constructor/messageActionStarGiftPurchaseOffer/README.md) | `#774278d4` | [`MessageAction`](type/MessageAction/README.md) | Contains an offer to purchase a collectible gift , see here for the full flow |
 | [`messageActionStarGiftPurchaseOfferDeclined`](constructor/messageActionStarGiftPurchaseOfferDeclined/README.md) | `#73ada76b` | [`MessageAction`](type/MessageAction/README.md) | A collectible gift purchase offer was declined, or the offer expired, see here for the full flow |
 | [`messageActionStarGiftUnique`](constructor/messageActionStarGiftUnique/README.md) | `#7e1c1187` | [`MessageAction`](type/MessageAction/README.md) | A gift was upgraded to a collectible gift |
@@ -691,7 +707,7 @@
 | [`messageEntityBotCommand`](constructor/messageEntityBotCommand/README.md) | `#6cef8ac7` | [`MessageEntity`](type/MessageEntity/README.md) | Message entity representing a bot /command |
 | [`messageEntityCashtag`](constructor/messageEntityCashtag/README.md) | `#4c4e743f` | [`MessageEntity`](type/MessageEntity/README.md) | Message entity representing a $cashtag |
 | [`messageEntityCode`](constructor/messageEntityCode/README.md) | `#28a20571` | [`MessageEntity`](type/MessageEntity/README.md) | Message entity representing a codeblock |
-| [`messageEntityCustomEmoji`](constructor/messageEntityCustomEmoji/README.md) | `#c8cf05f8` | [`MessageEntity`](type/MessageEntity/README.md) |  |
+| [`messageEntityCustomEmoji`](constructor/messageEntityCustomEmoji/README.md) | `#c8cf05f8` | [`MessageEntity`](type/MessageEntity/README.md) | Represents a custom emoji. Note that this entity must wrap exactly one regular emoji (the one contained in documentAttributeCustomEmoji.alt) in the r… |
 | [`messageEntityDiffDelete`](constructor/messageEntityDiffDelete/README.md) | `#0652c1c5` | [`MessageEntity`](type/MessageEntity/README.md) | Represents an diff deletion: render it by simply underlining the specified section and coloring it in red, see here for more info on how to render di… |
 | [`messageEntityDiffInsert`](constructor/messageEntityDiffInsert/README.md) | `#71777116` | [`MessageEntity`](type/MessageEntity/README.md) | Represents an diff addition: render it by simply underlining the specified section and coloring it in green, see here for more info on how to render… |
 | [`messageEntityDiffReplace`](constructor/messageEntityDiffReplace/README.md) | `#c6c1e5a7` | [`MessageEntity`](type/MessageEntity/README.md) | Represents an diff replacement, render it as follows: |
@@ -773,7 +789,7 @@
 | [`pageBlockAudio`](constructor/pageBlockAudio/README.md) | `#804361ea` | [`PageBlock`](type/PageBlock/README.md) | Audio |
 | [`pageBlockAuthorDate`](constructor/pageBlockAuthorDate/README.md) | `#baafe5e0` | [`PageBlock`](type/PageBlock/README.md) | Author and date of creation of article |
 | [`pageBlockBlockquote`](constructor/pageBlockBlockquote/README.md) | `#66d1670b` | [`PageBlock`](type/PageBlock/README.md) | Quote (equivalent to the HTML \<blockquote\>) |
-| [`pageBlockBlockquoteBlocks`](constructor/pageBlockBlockquoteBlocks/README.md) | `#0e6e47c4` | [`PageBlock`](type/PageBlock/README.md) |  |
+| [`pageBlockBlockquoteBlocks`](constructor/pageBlockBlockquoteBlocks/README.md) | `#2613f896` | [`PageBlock`](type/PageBlock/README.md) |  |
 | [`pageBlockButtonRow`](constructor/pageBlockButtonRow/README.md) | `#6d640318` | [`PageBlock`](type/PageBlock/README.md) |  |
 | [`pageBlockChannel`](constructor/pageBlockChannel/README.md) | `#ef1751b5` | [`PageBlock`](type/PageBlock/README.md) | Reference to a telegram channel |
 | [`pageBlockCollage`](constructor/pageBlockCollage/README.md) | `#65a0fa4d` | [`PageBlock`](type/PageBlock/README.md) | Collage of media |
@@ -836,7 +852,7 @@
 | [`peerLocated`](constructor/peerLocated/README.md) | `#ca461b5d` | [`PeerLocated`](type/PeerLocated/README.md) | Peer geolocated nearby |
 | [`peerNotifySettings`](constructor/peerNotifySettings/README.md) | `#99622c0c` | [`PeerNotifySettings`](type/PeerNotifySettings/README.md) | Notification settings |
 | [`peerSelfLocated`](constructor/peerSelfLocated/README.md) | `#f8ec284b` | [`PeerLocated`](type/PeerLocated/README.md) | Current peer |
-| [`peerSettings`](constructor/peerSettings/README.md) | `#f47741f7` | [`PeerSettings`](type/PeerSettings/README.md) | List of actions that are possible when interacting with this user, to be shown as suggested actions in the chat action bar , see here for more info |
+| [`peerSettings`](constructor/peerSettings/README.md) | `#2441c84b` | [`PeerSettings`](type/PeerSettings/README.md) | List of actions that are possible when interacting with this user, to be shown as suggested actions in the chat action bar , see here for more info |
 | [`peerStories`](constructor/peerStories/README.md) | `#9a35e999` | [`PeerStories`](type/PeerStories/README.md) | Stories associated to a peer |
 | [`peerUser`](constructor/peerUser/README.md) | `#59511722` | [`Peer`](type/Peer/README.md) | Chat partner |
 | [`pendingSuggestion`](constructor/pendingSuggestion/README.md) | `#e7e82e12` | [`PendingSuggestion`](type/PendingSuggestion/README.md) | Represents a custom pending suggestion |
@@ -1047,7 +1063,7 @@
 | [`starGiftAuctionUserState`](constructor/starGiftAuctionUserState/README.md) | `#2eeed1c4` | [`StarGiftAuctionUserState`](type/StarGiftAuctionUserState/README.md) | Contains information about the current user's state in an auction |
 | [`starGiftBackground`](constructor/starGiftBackground/README.md) | `#aff56398` | [`StarGiftBackground`](type/StarGiftBackground/README.md) | Contains the default background palette of a gift type |
 | [`starGiftCollection`](constructor/starGiftCollection/README.md) | `#9d6b13b0` | [`StarGiftCollection`](type/StarGiftCollection/README.md) | Represents a star gift collection |
-| [`starGiftUnique`](constructor/starGiftUnique/README.md) | `#85f0a9cd` | [`StarGift`](type/StarGift/README.md) | Represents a collectible star gift, see here for more info |
+| [`starGiftUnique`](constructor/starGiftUnique/README.md) | `#87214192` | [`StarGift`](type/StarGift/README.md) | Represents a collectible star gift, see here for more info |
 | [`starGiftUpgradePrice`](constructor/starGiftUpgradePrice/README.md) | `#99ea331d` | [`StarGiftUpgradePrice`](type/StarGiftUpgradePrice/README.md) | Indicates the price for a gift upgrade starting from a specific point in time |
 | [`starRefProgram`](constructor/starRefProgram/README.md) | `#dd0c66f2` | [`StarRefProgram`](type/StarRefProgram/README.md) | Info about an affiliate program offered by a bot |
 | [`starsAmount`](constructor/starsAmount/README.md) | `#bbb6b4a3` | [`StarsAmount`](type/StarsAmount/README.md) | Describes a real (i.e. possibly decimal) amount of Telegram Stars |
@@ -1077,13 +1093,13 @@
 | [`statsGroupTopAdmin`](constructor/statsGroupTopAdmin/README.md) | `#d7584c87` | [`StatsGroupTopAdmin`](type/StatsGroupTopAdmin/README.md) | Information about an active admin in a supergroup |
 | [`statsGroupTopInviter`](constructor/statsGroupTopInviter/README.md) | `#535f779d` | [`StatsGroupTopInviter`](type/StatsGroupTopInviter/README.md) | Information about an active supergroup inviter |
 | [`statsGroupTopPoster`](constructor/statsGroupTopPoster/README.md) | `#9d04af9b` | [`StatsGroupTopPoster`](type/StatsGroupTopPoster/README.md) | Information about an active user in a supergroup |
-| [`statsPercentValue`](constructor/statsPercentValue/README.md) | `#cbce2fe0` | [`StatsPercentValue`](type/StatsPercentValue/README.md) |  |
+| [`statsPercentValue`](constructor/statsPercentValue/README.md) | `#cbce2fe0` | [`StatsPercentValue`](type/StatsPercentValue/README.md) | Channel statistics percentage. Compute the percentage simply by doing part \* total / 100 |
 | [`statsURL`](constructor/statsURL/README.md) | `#47a971e0` | [`StatsURL`](type/StatsURL/README.md) | URL with chat statistics |
 | [`stickerKeyword`](constructor/stickerKeyword/README.md) | `#fcfeb29c` | [`StickerKeyword`](type/StickerKeyword/README.md) | Keywords for a certain sticker |
-| [`stickerPack`](constructor/stickerPack/README.md) | `#12b299d4` | [`StickerPack`](type/StickerPack/README.md) |  |
+| [`stickerPack`](constructor/stickerPack/README.md) | `#12b299d4` | [`StickerPack`](type/StickerPack/README.md) | A stickerpack is a group of stickers associated to the same emoji. It is not a sticker pack the way it is usually intended, you may be looking for a… |
 | [`stickerSet`](constructor/stickerSet/README.md) | `#2dd14edc` | [`StickerSet`](type/StickerSet/README.md) | Represents a stickerset (stickerpack) |
 | [`stickerSetCovered`](constructor/stickerSetCovered/README.md) | `#6410a5d2` | [`StickerSetCovered`](type/StickerSetCovered/README.md) | Stickerset with a single sticker as preview |
-| [`stickerSetFullCovered`](constructor/stickerSetFullCovered/README.md) | `#40d13c0e` | [`StickerSetCovered`](type/StickerSetCovered/README.md) |  |
+| [`stickerSetFullCovered`](constructor/stickerSetFullCovered/README.md) | `#40d13c0e` | [`StickerSetCovered`](type/StickerSetCovered/README.md) | Stickerset preview with all stickers of the stickerset included. Currently used only for custom emoji stickersets, to avoid a further call to message… |
 | [`stickerSetMultiCovered`](constructor/stickerSetMultiCovered/README.md) | `#3407e51b` | [`StickerSetCovered`](type/StickerSetCovered/README.md) | Stickerset, with multiple stickers as preview |
 | [`stickerSetNoCovered`](constructor/stickerSetNoCovered/README.md) | `#77b15d1c` | [`StickerSetCovered`](type/StickerSetCovered/README.md) | Just the stickerset information, with no previews |
 | [`storiesStealthMode`](constructor/storiesStealthMode/README.md) | `#712e27fd` | [`StoriesStealthMode`](type/StoriesStealthMode/README.md) | Information about the current stealth mode session |
@@ -1155,6 +1171,7 @@
 | [`topPeerCategoryGroups`](constructor/topPeerCategoryGroups/README.md) | `#bd17a14a` | [`TopPeerCategory`](type/TopPeerCategory/README.md) | Often-opened groups and supergroups |
 | [`topPeerCategoryPeers`](constructor/topPeerCategoryPeers/README.md) | `#fb834291` | [`TopPeerCategoryPeers`](type/TopPeerCategoryPeers/README.md) | Top peer category |
 | [`topPeerCategoryPhoneCalls`](constructor/topPeerCategoryPhoneCalls/README.md) | `#1e76a78c` | [`TopPeerCategory`](type/TopPeerCategory/README.md) | Most frequently called users |
+| [`transcriptionModel`](constructor/transcriptionModel/README.md) | `#00c16f15` | [`TranscriptionModel`](type/TranscriptionModel/README.md) |  |
 | [`true`](constructor/true/README.md) | `#3fedd339` | [`True`](type/True/README.md) | See predefined identifiers |
 | [`updateAiComposeTones`](constructor/updateAiComposeTones/README.md) | `#8c0f91fb` | [`Update`](type/Update/README.md) | The list of saved AI composer tones of the current user has changed, and should be refetched using aicompose.getTones |
 | [`updateAttachMenuBots`](constructor/updateAttachMenuBots/README.md) | `#17b7a20b` | [`Update`](type/Update/README.md) | The list of installed attachment menu entries has changed, use messages.getAttachMenuBots to fetch the updated list |
@@ -1174,6 +1191,9 @@
 | [`updateBotMessageReactions`](constructor/updateBotMessageReactions/README.md) | `#09cb7759` | [`Update`](type/Update/README.md) | Bots only: the number of reactions on a message with anonymous reactions has changed |
 | [`updateBotNewBusinessMessage`](constructor/updateBotNewBusinessMessage/README.md) | `#9ddb347c` | [`Update`](type/Update/README.md) | A message was received via a connected business chat |
 | [`updateBotPrecheckoutQuery`](constructor/updateBotPrecheckoutQuery/README.md) | `#8caa9a96` | [`Update`](type/Update/README.md) | This object contains information about an incoming pre-checkout query |
+| [`updateBotProfileWidget`](constructor/updateBotProfileWidget/README.md) | `#8ecbfbed` | [`Update`](type/Update/README.md) |  |
+| [`updateBotProfileWidgetData`](constructor/updateBotProfileWidgetData/README.md) | `#e8c61aa8` | [`Update`](type/Update/README.md) |  |
+| [`updateBotProfileWidgetQuery`](constructor/updateBotProfileWidgetQuery/README.md) | `#a9e0f526` | [`Update`](type/Update/README.md) |  |
 | [`updateBotPurchasedPaidMedia`](constructor/updateBotPurchasedPaidMedia/README.md) | `#283bd312` | [`Update`](type/Update/README.md) | Bots only: a user has purchased a paid media |
 | [`updateBotShippingQuery`](constructor/updateBotShippingQuery/README.md) | `#b5aefd7d` | [`Update`](type/Update/README.md) | This object contains information about an incoming shipping query |
 | [`updateBotStarsSubscription`](constructor/updateBotStarsSubscription/README.md) | `#6c0d8e23` | [`Update`](type/Update/README.md) |  |
@@ -1189,9 +1209,9 @@
 | [`updateChannelMessageViews`](constructor/updateChannelMessageViews/README.md) | `#f226ac08` | [`Update`](type/Update/README.md) | The view counter of a message in a channel has changed |
 | [`updateChannelParticipant`](constructor/updateChannelParticipant/README.md) | `#985d3abb` | [`Update`](type/Update/README.md) | A participant has left, joined, was banned or admined in a channel or supergroup |
 | [`updateChannelReadMessagesContents`](constructor/updateChannelReadMessagesContents/README.md) | `#25f324f7` | [`Update`](type/Update/README.md) | The specified channel/supergroup messages were read (emitted specifically for messages like voice messages or video, only once the media is watched a… |
-| [`updateChannelTooLong`](constructor/updateChannelTooLong/README.md) | `#108d941f` | [`Update`](type/Update/README.md) | There are new updates in the specified channel, the client must fetch them manually by invoking updates.getChannelDifference as specified in the docu… |
+| [`updateChannelTooLong`](constructor/updateChannelTooLong/README.md) | `#97926e24` | [`Update`](type/Update/README.md) | There are new updates in the specified channel, the client must fetch them manually by invoking updates.getChannelDifference as specified in the docu… |
 | [`updateChannelUserTyping`](constructor/updateChannelUserTyping/README.md) | `#8c88c923` | [`Update`](type/Update/README.md) | A user is typing in a supergroup, channel or message thread |
-| [`updateChannelViewForumAsMessages`](constructor/updateChannelViewForumAsMessages/README.md) | `#07b68920` | [`Update`](type/Update/README.md) |  |
+| [`updateChannelViewForumAsMessages`](constructor/updateChannelViewForumAsMessages/README.md) | `#07b68920` | [`Update`](type/Update/README.md) | Users may also choose to display messages from all topics as if they were sent to a normal group, using a "View as messages" setting in the local cli… |
 | [`updateChannelWebPage`](constructor/updateChannelWebPage/README.md) | `#2f2ba99f` | [`Update`](type/Update/README.md) | A webpage preview of a link in a channel/supergroup message was generated |
 | [`updateChat`](constructor/updateChat/README.md) | `#f89a6a4e` | [`Update`](type/Update/README.md) | Chat (chat and/or chatFull) information was updated |
 | [`updateChatDefaultBannedRights`](constructor/updateChatDefaultBannedRights/README.md) | `#54c01850` | [`Update`](type/Update/README.md) | Default banned rights in a basic group were updated |
@@ -1229,6 +1249,7 @@
 | [`updateEphemeralBotCallbackQuery`](constructor/updateEphemeralBotCallbackQuery/README.md) | `#7c1079d6` | [`Update`](type/Update/README.md) |  |
 | [`updateFavedStickers`](constructor/updateFavedStickers/README.md) | `#e511996d` | [`Update`](type/Update/README.md) | The list of favorited stickers was changed, the client should call messages.getFavedStickers to refetch the new list |
 | [`updateFolderPeers`](constructor/updateFolderPeers/README.md) | `#19360dc0` | [`Update`](type/Update/README.md) | The peer list of a peer folder was updated |
+| [`updateForYouSettings`](constructor/updateForYouSettings/README.md) | `#b61725ae` | [`Update`](type/Update/README.md) |  |
 | [`updateGeoLiveViewed`](constructor/updateGeoLiveViewed/README.md) | `#871fb939` | [`Update`](type/Update/README.md) | Live geoposition message was viewed |
 | [`updateGroupCall`](constructor/updateGroupCall/README.md) | `#9d2216e0` | [`Update`](type/Update/README.md) | Indicates that group call information changed, see applying group call updates |
 | [`updateGroupCallChainBlocks`](constructor/updateGroupCallChainBlocks/README.md) | `#a477288f` | [`Update`](type/Update/README.md) | Contains conference call blockchain blocks, see handling E2E group call updates |
@@ -1287,6 +1308,7 @@
 | [`updateReadChannelOutbox`](constructor/updateReadChannelOutbox/README.md) | `#b75f99a9` | [`Update`](type/Update/README.md) | Outgoing messages in a channel/supergroup were read |
 | [`updateReadFeaturedEmojiStickers`](constructor/updateReadFeaturedEmojiStickers/README.md) | `#fb4c496c` | [`Update`](type/Update/README.md) | Some featured custom emoji stickers were marked as read |
 | [`updateReadFeaturedStickers`](constructor/updateReadFeaturedStickers/README.md) | `#571d2742` | [`Update`](type/Update/README.md) | Some featured stickers were marked as read |
+| [`updateReadFeed`](constructor/updateReadFeed/README.md) | `#74585fb1` | [`Update`](type/Update/README.md) |  |
 | [`updateReadHistoryInbox`](constructor/updateReadHistoryInbox/README.md) | `#9e84bc99` | [`Update`](type/Update/README.md) | Incoming messages were read |
 | [`updateReadHistoryOutbox`](constructor/updateReadHistoryOutbox/README.md) | `#2f2f21bf` | [`Update`](type/Update/README.md) | Outgoing messages were read |
 | [`updateReadMessagesContents`](constructor/updateReadMessagesContents/README.md) | `#f8227181` | [`Update`](type/Update/README.md) | Contents of messages in the common message box were read (emitted specifically for messages like voice messages or video, only once the media is watc… |
@@ -1310,6 +1332,7 @@
 | [`updateShortChatMessage`](constructor/updateShortChatMessage/README.md) | `#4d6deea5` | [`Updates`](type/Updates/README.md) | Shortened constructor containing info on one new incoming text message from a chat |
 | [`updateShortMessage`](constructor/updateShortMessage/README.md) | `#313bc7f8` | [`Updates`](type/Updates/README.md) | Info about a message sent to (received from) another user |
 | [`updateShortSentMessage`](constructor/updateShortSentMessage/README.md) | `#9015e101` | [`Updates`](type/Updates/README.md) | Shortened constructor containing info on one outgoing message to a contact (the destination chat has to be extracted from the method call that return… |
+| [`updateSimBindState`](constructor/updateSimBindState/README.md) | `#c5adbac5` | [`Update`](type/Update/README.md) |  |
 | [`updateSmsJob`](constructor/updateSmsJob/README.md) | `#f16269d4` | [`Update`](type/Update/README.md) | A new SMS job was received |
 | [`updateStarGiftAuctionState`](constructor/updateStarGiftAuctionState/README.md) | `#48e246c2` | [`Update`](type/Update/README.md) | Contains updates to auction state, see here for more info on how to enable these updates |
 | [`updateStarGiftAuctionUserState`](constructor/updateStarGiftAuctionUserState/README.md) | `#dc58f31e` | [`Update`](type/Update/README.md) | Contains updates to auction state related to the current user, see here for more info on how to enable these updates |
@@ -1344,7 +1367,7 @@
 | [`urlAuthResultRequest`](constructor/urlAuthResultRequest/README.md) | `#bdca6167` | [`UrlAuthResult`](type/UrlAuthResult/README.md) | Details about the authorization request, for more info click here |
 | [`user`](constructor/user/README.md) | `#b1b8cc83` | [`User`](type/User/README.md) | Indicates info about a certain user |
 | [`userEmpty`](constructor/userEmpty/README.md) | `#d3bc4b7a` | [`User`](type/User/README.md) | Empty constructor, non-existent user |
-| [`userFull`](constructor/userFull/README.md) | `#b90c2afd` | [`UserFull`](type/UserFull/README.md) | Extended user info |
+| [`userFull`](constructor/userFull/README.md) | `#12c774ad` | [`UserFull`](type/UserFull/README.md) | Extended user info |
 | [`username`](constructor/username/README.md) | `#b4073647` | [`Username`](type/Username/README.md) | Contains information about a username |
 | [`userProfilePhoto`](constructor/userProfilePhoto/README.md) | `#82d1f706` | [`UserProfilePhoto`](type/UserProfilePhoto/README.md) | User profile photo |
 | [`userProfilePhotoEmpty`](constructor/userProfilePhotoEmpty/README.md) | `#4f11bae1` | [`UserProfilePhoto`](type/UserProfilePhoto/README.md) | Profile photo has not been set, or was hidden |
@@ -1358,13 +1381,29 @@
 | [`videoSize`](constructor/videoSize/README.md) | `#de33b094` | [`VideoSize`](type/VideoSize/README.md) | An animated profile picture in MPEG4 format |
 | [`videoSizeEmojiMarkup`](constructor/videoSizeEmojiMarkup/README.md) | `#f85c413c` | [`VideoSize`](type/VideoSize/README.md) | An animated profile picture based on a custom emoji sticker |
 | [`videoSizeStickerMarkup`](constructor/videoSizeStickerMarkup/README.md) | `#0da082fe` | [`VideoSize`](type/VideoSize/README.md) | An animated profile picture based on a sticker |
+| [`voipModel`](constructor/voipModel/README.md) | `#1736aece` | [`VoipModel`](type/VoipModel/README.md) |  |
+| [`walletOnchainGiftActionBuy`](constructor/walletOnchainGiftActionBuy/README.md) | `#f932b52d` | [`WalletOnchainGiftAction`](type/WalletOnchainGiftAction/README.md) |  |
+| [`walletOnchainGiftActionChangePrice`](constructor/walletOnchainGiftActionChangePrice/README.md) | `#480a59bd` | [`WalletOnchainGiftAction`](type/WalletOnchainGiftAction/README.md) |  |
+| [`walletOnchainGiftActionDelist`](constructor/walletOnchainGiftActionDelist/README.md) | `#9a082f8e` | [`WalletOnchainGiftAction`](type/WalletOnchainGiftAction/README.md) |  |
+| [`walletOnchainGiftActionOfferAccept`](constructor/walletOnchainGiftActionOfferAccept/README.md) | `#f4d60e48` | [`WalletOnchainGiftAction`](type/WalletOnchainGiftAction/README.md) |  |
+| [`walletOnchainGiftActionOfferCancel`](constructor/walletOnchainGiftActionOfferCancel/README.md) | `#65c8b78d` | [`WalletOnchainGiftAction`](type/WalletOnchainGiftAction/README.md) |  |
+| [`walletOnchainGiftActionOfferCreate`](constructor/walletOnchainGiftActionOfferCreate/README.md) | `#e50fd20e` | [`WalletOnchainGiftAction`](type/WalletOnchainGiftAction/README.md) |  |
+| [`walletOnchainGiftActionOfferDecline`](constructor/walletOnchainGiftActionOfferDecline/README.md) | `#c5a854ec` | [`WalletOnchainGiftAction`](type/WalletOnchainGiftAction/README.md) |  |
+| [`walletOnchainGiftActionOfferExpire`](constructor/walletOnchainGiftActionOfferExpire/README.md) | `#da858ed0` | [`WalletOnchainGiftAction`](type/WalletOnchainGiftAction/README.md) |  |
 | [`walletOwnershipProof`](constructor/walletOwnershipProof/README.md) | `#60bccb0d` | [`WalletOwnershipProof`](type/WalletOwnershipProof/README.md) |  |
+| [`walletStakingActionDeposit`](constructor/walletStakingActionDeposit/README.md) | `#55b9ed3b` | [`WalletStakingAction`](type/WalletStakingAction/README.md) |  |
+| [`walletStakingActionWithdraw`](constructor/walletStakingActionWithdraw/README.md) | `#0f18bd73` | [`WalletStakingAction`](type/WalletStakingAction/README.md) |  |
+| [`walletStakingActionWithdrawPending`](constructor/walletStakingActionWithdrawPending/README.md) | `#34e46ca8` | [`WalletStakingAction`](type/WalletStakingAction/README.md) |  |
+| [`walletStakingInfo`](constructor/walletStakingInfo/README.md) | `#d90a0d4a` | [`wallet.StakingInfo`](type/wallet.StakingInfo/README.md) |  |
+| [`walletStakingPrepared`](constructor/walletStakingPrepared/README.md) | `#3ea23faf` | [`wallet.StakingPrepared`](type/wallet.StakingPrepared/README.md) |  |
 | [`walletState`](constructor/walletState/README.md) | `#95c5346b` | [`WalletState`](type/WalletState/README.md) |  |
 | [`walletStateEmpty`](constructor/walletStateEmpty/README.md) | `#9cb9b2ec` | [`WalletState`](type/WalletState/README.md) |  |
 | [`walletTransaction`](constructor/walletTransaction/README.md) | `#952dc143` | [`WalletTransaction`](type/WalletTransaction/README.md) |  |
 | [`walletTransactionPeerAddress`](constructor/walletTransactionPeerAddress/README.md) | `#062cc1bc` | [`WalletTransactionPeer`](type/WalletTransactionPeer/README.md) |  |
 | [`walletTransactionPeerChannel`](constructor/walletTransactionPeerChannel/README.md) | `#54e70c31` | [`WalletTransactionPeer`](type/WalletTransactionPeer/README.md) |  |
+| [`walletTransactionPeerOnchainGift`](constructor/walletTransactionPeerOnchainGift/README.md) | `#4af4aff8` | [`WalletTransactionPeer`](type/WalletTransactionPeer/README.md) |  |
 | [`walletTransactionPeerOnramp`](constructor/walletTransactionPeerOnramp/README.md) | `#e595186e` | [`WalletTransactionPeer`](type/WalletTransactionPeer/README.md) |  |
+| [`walletTransactionPeerStaking`](constructor/walletTransactionPeerStaking/README.md) | `#9f7783f7` | [`WalletTransactionPeer`](type/WalletTransactionPeer/README.md) |  |
 | [`walletTransactionPeerTelegramGift`](constructor/walletTransactionPeerTelegramGift/README.md) | `#f4729499` | [`WalletTransactionPeer`](type/WalletTransactionPeer/README.md) |  |
 | [`walletTransactionPeerUnsupported`](constructor/walletTransactionPeerUnsupported/README.md) | `#728bed5a` | [`WalletTransactionPeer`](type/WalletTransactionPeer/README.md) |  |
 | [`walletTransactionPeerUser`](constructor/walletTransactionPeerUser/README.md) | `#d4ea706d` | [`WalletTransactionPeer`](type/WalletTransactionPeer/README.md) |  |
@@ -1428,6 +1467,7 @@
 | [`account.savedRingtones`](constructor/account.savedRingtones/README.md) | `#c1e92cc5` | [`account.SavedRingtones`](type/account.SavedRingtones/README.md) | A list of saved notification sounds |
 | [`account.savedRingtonesNotModified`](constructor/account.savedRingtonesNotModified/README.md) | `#fbf6e8b1` | [`account.SavedRingtones`](type/account.SavedRingtones/README.md) | The notification sound list hasn't changed |
 | [`account.sentEmailCode`](constructor/account.sentEmailCode/README.md) | `#811f854f` | [`account.SentEmailCode`](type/account.SentEmailCode/README.md) | The sent email code |
+| [`account.simBindState`](constructor/account.simBindState/README.md) | `#0ea80490` | [`account.SimBindState`](type/account.SimBindState/README.md) |  |
 | [`account.takeout`](constructor/account.takeout/README.md) | `#4dba4501` | [`account.Takeout`](type/account.Takeout/README.md) | Takeout info |
 | [`account.themes`](constructor/account.themes/README.md) | `#9a3d8c6d` | [`account.Themes`](type/account.Themes/README.md) | Installed themes |
 | [`account.themesNotModified`](constructor/account.themesNotModified/README.md) | `#f41eb622` | [`account.Themes`](type/account.Themes/README.md) | No new themes were installed |
@@ -1545,6 +1585,19 @@
 | [`ephemeral.welcomeMessages`](constructor/ephemeral.welcomeMessages/README.md) | `#104fc872` | [`ephemeral.WelcomeMessages`](type/ephemeral.WelcomeMessages/README.md) |  |
 | [`ephemeral.welcomeMessagesNotModified`](constructor/ephemeral.welcomeMessagesNotModified/README.md) | `#59ffdb31` | [`ephemeral.WelcomeMessages`](type/ephemeral.WelcomeMessages/README.md) |  |
 
+## feed
+
+| Constructor | ID | Type | Description |
+| --- | --- | --- | --- |
+| [`feed.feedMessages`](constructor/feed.feedMessages/README.md) | `#b5704d14` | [`feed.FeedMessages`](type/feed.FeedMessages/README.md) |  |
+| [`feed.feedMessagesNotModified`](constructor/feed.feedMessagesNotModified/README.md) | `#c7a196e2` | [`feed.FeedMessages`](type/feed.FeedMessages/README.md) |  |
+| [`feed.forYouFeed`](constructor/feed.forYouFeed/README.md) | `#bea16ebd` | [`feed.ForYouFeed`](type/feed.ForYouFeed/README.md) |  |
+| [`feed.hiddenChannel`](constructor/feed.hiddenChannel/README.md) | `#b1e5b0c4` | [`feed.HiddenChannel`](type/feed.HiddenChannel/README.md) |  |
+| [`feed.hiddenChannels`](constructor/feed.hiddenChannels/README.md) | `#0a5c48fa` | [`feed.HiddenChannels`](type/feed.HiddenChannels/README.md) |  |
+| [`feed.interestCategories`](constructor/feed.interestCategories/README.md) | `#ecb62fa0` | [`feed.InterestCategories`](type/feed.InterestCategories/README.md) |  |
+| [`feed.interestCategoriesNotModified`](constructor/feed.interestCategoriesNotModified/README.md) | `#79cf2195` | [`feed.InterestCategories`](type/feed.InterestCategories/README.md) |  |
+| [`feed.interestCategory`](constructor/feed.interestCategory/README.md) | `#6c4666e3` | [`feed.InterestCategory`](type/feed.InterestCategory/README.md) |  |
+
 ## fragment
 
 | Constructor | ID | Type | Description |
@@ -1621,9 +1674,9 @@
 | [`messages.dhConfig`](constructor/messages.dhConfig/README.md) | `#2c221edd` | [`messages.DhConfig`](type/messages.DhConfig/README.md) | New set of configuring parameters |
 | [`messages.dhConfigNotModified`](constructor/messages.dhConfigNotModified/README.md) | `#c0e24635` | [`messages.DhConfig`](type/messages.DhConfig/README.md) | Configuring parameters did not change |
 | [`messages.dialogFilters`](constructor/messages.dialogFilters/README.md) | `#2ad93719` | [`messages.DialogFilters`](type/messages.DialogFilters/README.md) | Folder and folder tags information |
-| [`messages.dialogs`](constructor/messages.dialogs/README.md) | `#15ba6c40` | [`messages.Dialogs`](type/messages.Dialogs/README.md) | Full list of chats with messages and auxiliary data |
+| [`messages.dialogs`](constructor/messages.dialogs/README.md) | `#2dfdd993` | [`messages.Dialogs`](type/messages.Dialogs/README.md) | Full list of chats with messages and auxiliary data |
 | [`messages.dialogsNotModified`](constructor/messages.dialogsNotModified/README.md) | `#f0e3e596` | [`messages.Dialogs`](type/messages.Dialogs/README.md) | Dialogs haven't changed |
-| [`messages.dialogsSlice`](constructor/messages.dialogsSlice/README.md) | `#71e094f3` | [`messages.Dialogs`](type/messages.Dialogs/README.md) | Incomplete list of dialogs with messages and auxiliary data |
+| [`messages.dialogsSlice`](constructor/messages.dialogsSlice/README.md) | `#d1747044` | [`messages.Dialogs`](type/messages.Dialogs/README.md) | Incomplete list of dialogs with messages and auxiliary data |
 | [`messages.discussionMessage`](constructor/messages.discussionMessage/README.md) | `#a6341782` | [`messages.DiscussionMessage`](type/messages.DiscussionMessage/README.md) | Information about a message thread |
 | [`messages.emojiGameDiceInfo`](constructor/messages.emojiGameDiceInfo/README.md) | `#44e56023` | [`messages.EmojiGameInfo`](type/messages.EmojiGameInfo/README.md) | Dice game information |
 | [`messages.emojiGameOutcome`](constructor/messages.emojiGameOutcome/README.md) | `#da2ad647` | [`messages.EmojiGameOutcome`](type/messages.EmojiGameOutcome/README.md) | Dice game outcome |
@@ -1637,14 +1690,14 @@
 | [`messages.favedStickersNotModified`](constructor/messages.favedStickersNotModified/README.md) | `#9e8fa6d3` | [`messages.FavedStickers`](type/messages.FavedStickers/README.md) | No new favorited stickers were found |
 | [`messages.featuredStickers`](constructor/messages.featuredStickers/README.md) | `#be382906` | [`messages.FeaturedStickers`](type/messages.FeaturedStickers/README.md) | Featured stickersets |
 | [`messages.featuredStickersNotModified`](constructor/messages.featuredStickersNotModified/README.md) | `#c6dc0c66` | [`messages.FeaturedStickers`](type/messages.FeaturedStickers/README.md) | Featured stickers haven't changed |
-| [`messages.forumTopics`](constructor/messages.forumTopics/README.md) | `#367617d3` | [`messages.ForumTopics`](type/messages.ForumTopics/README.md) | Contains information about multiple forum topics |
+| [`messages.forumTopics`](constructor/messages.forumTopics/README.md) | `#a9ce6e95` | [`messages.ForumTopics`](type/messages.ForumTopics/README.md) | Contains information about multiple forum topics |
 | [`messages.foundStickers`](constructor/messages.foundStickers/README.md) | `#82c9e290` | [`messages.FoundStickers`](type/messages.FoundStickers/README.md) | Found stickers |
 | [`messages.foundStickerSets`](constructor/messages.foundStickerSets/README.md) | `#8af09dd2` | [`messages.FoundStickerSets`](type/messages.FoundStickerSets/README.md) | Found stickersets |
 | [`messages.foundStickerSetsNotModified`](constructor/messages.foundStickerSetsNotModified/README.md) | `#0d54b65d` | [`messages.FoundStickerSets`](type/messages.FoundStickerSets/README.md) | No further results were found |
 | [`messages.foundStickersNotModified`](constructor/messages.foundStickersNotModified/README.md) | `#6010c534` | [`messages.FoundStickers`](type/messages.FoundStickers/README.md) | No new stickers were found for the specified query |
 | [`messages.highScores`](constructor/messages.highScores/README.md) | `#9a3bfd99` | [`messages.HighScores`](type/messages.HighScores/README.md) | Highscores in a game |
 | [`messages.historyImport`](constructor/messages.historyImport/README.md) | `#1662af0b` | [`messages.HistoryImport`](type/messages.HistoryImport/README.md) | ID of a specific chat import session, click here for more info |
-| [`messages.historyImportParsed`](constructor/messages.historyImportParsed/README.md) | `#5e0fb7b9` | [`messages.HistoryImportParsed`](type/messages.HistoryImportParsed/README.md) |  |
+| [`messages.historyImportParsed`](constructor/messages.historyImportParsed/README.md) | `#5e0fb7b9` | [`messages.HistoryImportParsed`](type/messages.HistoryImportParsed/README.md) | Contains information about a chat export file generated by a foreign chat app, click here for more info. If neither the pm or group flags are set, th… |
 | [`messages.inactiveChats`](constructor/messages.inactiveChats/README.md) | `#a927fec5` | [`messages.InactiveChats`](type/messages.InactiveChats/README.md) | Inactive chat list |
 | [`messages.invitedUsers`](constructor/messages.invitedUsers/README.md) | `#7f5defa6` | [`messages.InvitedUsers`](type/messages.InvitedUsers/README.md) | Contains info about successfully or unsuccessfully invited users |
 | [`messages.messageEditData`](constructor/messages.messageEditData/README.md) | `#26b5dde6` | [`messages.MessageEditData`](type/messages.MessageEditData/README.md) | Message edit data for media |
@@ -1654,7 +1707,7 @@
 | [`messages.messagesSlice`](constructor/messages.messagesSlice/README.md) | `#5f206716` | [`messages.Messages`](type/messages.Messages/README.md) | Incomplete list of messages and auxiliary data |
 | [`messages.messageViews`](constructor/messages.messageViews/README.md) | `#b6c4f543` | [`messages.MessageViews`](type/messages.MessageViews/README.md) | View, forward counter + info about replies |
 | [`messages.myStickers`](constructor/messages.myStickers/README.md) | `#faff629d` | [`messages.MyStickers`](type/messages.MyStickers/README.md) | The list of stickersets owned by the current account |
-| [`messages.peerDialogs`](constructor/messages.peerDialogs/README.md) | `#3371c354` | [`messages.PeerDialogs`](type/messages.PeerDialogs/README.md) | Dialog info of multiple peers |
+| [`messages.peerDialogs`](constructor/messages.peerDialogs/README.md) | `#a749f3e5` | [`messages.PeerDialogs`](type/messages.PeerDialogs/README.md) | Dialog info of multiple peers |
 | [`messages.peerSettings`](constructor/messages.peerSettings/README.md) | `#6880b94d` | [`messages.PeerSettings`](type/messages.PeerSettings/README.md) | Peer settings |
 | [`messages.preparedInlineMessage`](constructor/messages.preparedInlineMessage/README.md) | `#ff57708d` | [`messages.PreparedInlineMessage`](type/messages.PreparedInlineMessage/README.md) | Represents a prepared inline message received via a bot's mini app, that can be sent to some chats |
 | [`messages.quickReplies`](constructor/messages.quickReplies/README.md) | `#c68d6695` | [`messages.QuickReplies`](type/messages.QuickReplies/README.md) | Info about quick reply shortcuts |
@@ -1675,7 +1728,7 @@
 | [`messages.searchResultsPositions`](constructor/messages.searchResultsPositions/README.md) | `#53b22baf` | [`messages.SearchResultsPositions`](type/messages.SearchResultsPositions/README.md) | Information about sparse positions of messages |
 | [`messages.sentEncryptedFile`](constructor/messages.sentEncryptedFile/README.md) | `#9493ff32` | [`messages.SentEncryptedMessage`](type/messages.SentEncryptedMessage/README.md) | Message with a file enclosure sent to a protected chat |
 | [`messages.sentEncryptedMessage`](constructor/messages.sentEncryptedMessage/README.md) | `#560f8935` | [`messages.SentEncryptedMessage`](type/messages.SentEncryptedMessage/README.md) | Message without file attachments sent to an encrypted file |
-| [`messages.sponsoredMessages`](constructor/messages.sponsoredMessages/README.md) | `#ffda656d` | [`messages.SponsoredMessages`](type/messages.SponsoredMessages/README.md) | A set of sponsored messages associated to a channel |
+| [`messages.sponsoredMessages`](constructor/messages.sponsoredMessages/README.md) | `#9aa4ce9f` | [`messages.SponsoredMessages`](type/messages.SponsoredMessages/README.md) | A set of sponsored messages associated to a channel |
 | [`messages.sponsoredMessagesEmpty`](constructor/messages.sponsoredMessagesEmpty/README.md) | `#1839490f` | [`messages.SponsoredMessages`](type/messages.SponsoredMessages/README.md) | No sponsored messages are available |
 | [`messages.stickers`](constructor/messages.stickers/README.md) | `#30a6ec7e` | [`messages.Stickers`](type/messages.Stickers/README.md) | Found stickers |
 | [`messages.stickerSet`](constructor/messages.stickerSet/README.md) | `#6e153f16` | [`messages.StickerSet`](type/messages.StickerSet/README.md) | Stickerset and stickers inside it |
@@ -1765,6 +1818,11 @@
 | [`payments.starGiftCollections`](constructor/payments.starGiftCollections/README.md) | `#8a2932f3` | [`payments.StarGiftCollections`](type/payments.StarGiftCollections/README.md) | Represents a list of star gift collections |
 | [`payments.starGiftCollectionsNotModified`](constructor/payments.starGiftCollectionsNotModified/README.md) | `#a0ba4f17` | [`payments.StarGiftCollections`](type/payments.StarGiftCollections/README.md) | The list of star gift collections hasn't changed |
 | [`payments.starGiftDepositPayload`](constructor/payments.starGiftDepositPayload/README.md) | `#725bb4eb` | [`payments.StarGiftDepositPayload`](type/payments.StarGiftDepositPayload/README.md) |  |
+| [`payments.starGiftOnchainFixedSalePayload`](constructor/payments.starGiftOnchainFixedSalePayload/README.md) | `#82f9c2b7` | [`payments.StarGiftOnchainSalePayload`](type/payments.StarGiftOnchainSalePayload/README.md) |  |
+| [`payments.starGiftOnchainOfferTx`](constructor/payments.starGiftOnchainOfferTx/README.md) | `#fe5681cf` | [`payments.StarGiftOnchainOfferTx`](type/payments.StarGiftOnchainOfferTx/README.md) |  |
+| [`payments.starGiftOnchainOfferTxInitState`](constructor/payments.starGiftOnchainOfferTxInitState/README.md) | `#08d6e475` | [`payments.StarGiftOnchainOfferTxInitState`](type/payments.StarGiftOnchainOfferTxInitState/README.md) |  |
+| [`payments.starGiftOnchainOfferTxMessage`](constructor/payments.starGiftOnchainOfferTxMessage/README.md) | `#889c8615` | [`payments.StarGiftOnchainOfferTxMessage`](type/payments.StarGiftOnchainOfferTxMessage/README.md) |  |
+| [`payments.starGiftOnchainSalePayload`](constructor/payments.starGiftOnchainSalePayload/README.md) | `#3d1356f0` | [`payments.StarGiftOnchainSalePayload`](type/payments.StarGiftOnchainSalePayload/README.md) |  |
 | [`payments.starGifts`](constructor/payments.starGifts/README.md) | `#2ed82995` | [`payments.StarGifts`](type/payments.StarGifts/README.md) | Available gifts |
 | [`payments.starGiftsNotModified`](constructor/payments.starGiftsNotModified/README.md) | `#a388a368` | [`payments.StarGifts`](type/payments.StarGifts/README.md) | The list of available gifts hasn't changed |
 | [`payments.starGiftUpgradeAttributes`](constructor/payments.starGiftUpgradeAttributes/README.md) | `#46c6e36f` | [`payments.StarGiftUpgradeAttributes`](type/payments.StarGiftUpgradeAttributes/README.md) | List of just the collectible attributes that may appear for a gift type once it's upgraded to a collectible gift |
@@ -1946,12 +2004,12 @@
 
 | Constructor | ID | Type | Description |
 | --- | --- | --- | --- |
-| [`updates.channelDifference`](constructor/updates.channelDifference/README.md) | `#2064674e` | [`updates.ChannelDifference`](type/updates.ChannelDifference/README.md) | The new updates |
+| [`updates.channelDifference`](constructor/updates.channelDifference/README.md) | `#d29de13d` | [`updates.ChannelDifference`](type/updates.ChannelDifference/README.md) | The new updates |
 | [`updates.channelDifferenceEmpty`](constructor/updates.channelDifferenceEmpty/README.md) | `#3e11affb` | [`updates.ChannelDifference`](type/updates.ChannelDifference/README.md) | There are no new updates |
-| [`updates.channelDifferenceTooLong`](constructor/updates.channelDifferenceTooLong/README.md) | `#a4bcc6fe` | [`updates.ChannelDifference`](type/updates.ChannelDifference/README.md) | The passed pts is too old: one or more updates starting from the specified PTS were deleted from the message box of this channel |
-| [`updates.difference`](constructor/updates.difference/README.md) | `#00f49ca0` | [`updates.Difference`](type/updates.Difference/README.md) | Full list of occurred events |
+| [`updates.channelDifferenceTooLong`](constructor/updates.channelDifferenceTooLong/README.md) | `#15b37781` | [`updates.ChannelDifference`](type/updates.ChannelDifference/README.md) | The passed pts is too old: one or more updates starting from the specified PTS were deleted from the message box of this channel |
+| [`updates.difference`](constructor/updates.difference/README.md) | `#b78fca40` | [`updates.Difference`](type/updates.Difference/README.md) | Full list of occurred events |
 | [`updates.differenceEmpty`](constructor/updates.differenceEmpty/README.md) | `#5d75a138` | [`updates.Difference`](type/updates.Difference/README.md) | No events |
-| [`updates.differenceSlice`](constructor/updates.differenceSlice/README.md) | `#a8fb1981` | [`updates.Difference`](type/updates.Difference/README.md) | Incomplete list of occurred events |
+| [`updates.differenceSlice`](constructor/updates.differenceSlice/README.md) | `#07c52f53` | [`updates.Difference`](type/updates.Difference/README.md) | Incomplete list of occurred events |
 | [`updates.differenceTooLong`](constructor/updates.differenceTooLong/README.md) | `#4afe8f6d` | [`updates.Difference`](type/updates.Difference/README.md) | The difference is too long, and the specified state must be used to refetch updates |
 | [`updates.state`](constructor/updates.state/README.md) | `#a56c2a3e` | [`updates.State`](type/updates.State/README.md) | Updates state |
 

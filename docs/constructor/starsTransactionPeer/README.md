@@ -9,7 +9,7 @@ starsTransactionPeer#d80da15d peer:Peer = StarsTransactionPeer;
 ```
 
 * ID : `#d80da15d`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 181](../../layer/181/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/starsTransactionPeer/](https://tl.liveproto.dev/constructor/starsTransactionPeer/)
 * Telegram docs : [core.telegram.org/constructor/starsTransactionPeer](https://core.telegram.org/constructor/starsTransactionPeer)

@@ -9,7 +9,7 @@ inputDialogPeerFolder#64600527 folder_id:int = InputDialogPeer;
 ```
 
 * ID : `#64600527`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 99](../../layer/99/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputDialogPeerFolder/](https://tl.liveproto.dev/constructor/inputDialogPeerFolder/)
 * Telegram docs : [core.telegram.org/constructor/inputDialogPeerFolder](https://core.telegram.org/constructor/inputDialogPeerFolder)

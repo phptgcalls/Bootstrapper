@@ -2,15 +2,16 @@
 
 # contacts.updateContactNote
 
-Update the private note associated to a contact; see here for more info
+Update the private note associated to a contact; see here for more info.
 
 ```tl
 contacts.updateContactNote#139f63fb id:InputUser note:TextWithEntities = Bool;
 ```
 
 * ID : `#139f63fb`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 216](../../layer/216/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/contacts.updateContactNote/](https://tl.liveproto.dev/method/contacts.updateContactNote/)
 * Telegram docs : [core.telegram.org/method/contacts.updateContactNote](https://core.telegram.org/method/contacts.updateContactNote)
 
@@ -18,8 +19,8 @@ contacts.updateContactNote#139f63fb id:InputUser note:TextWithEntities = Bool;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `id` | [`InputUser`](../../type/InputUser/README.md) | Required | The contact |
-| `note` | [`TextWithEntities`](../../type/TextWithEntities/README.md) | Required | The note |
+| `id` | [`InputUser`](../../type/InputUser/README.md) | Required | The contact. |
+| `note` | [`TextWithEntities`](../../type/TextWithEntities/README.md) | Required | The note. |
 
 ## Result
 
@@ -31,8 +32,8 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CONTACT_ID_INVALID` | The provided contact ID is invalid |
-| 400 | `CONTACT_MISSING` | The specified user is not a contact |
+| 400 | `CONTACT_ID_INVALID` | The provided contact ID is invalid. |
+| 400 | `CONTACT_MISSING` | The specified user is not a contact. |
 
 ## Related
 

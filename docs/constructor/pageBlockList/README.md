@@ -9,7 +9,7 @@ pageBlockList#e4e88011 items:Vector<PageListItem> = PageBlock;
 ```
 
 * ID : `#e4e88011`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 59](../../layer/59/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/pageBlockList/](https://tl.liveproto.dev/constructor/pageBlockList/)
 * Telegram docs : [core.telegram.org/constructor/pageBlockList](https://core.telegram.org/constructor/pageBlockList)

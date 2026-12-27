@@ -9,8 +9,9 @@ account.clearRecentEmojiStatuses#18201aae = Bool;
 ```
 
 * ID : `#18201aae`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 145](../../layer/145/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.clearRecentEmojiStatuses/](https://tl.liveproto.dev/method/account.clearRecentEmojiStatuses/)
 * Telegram docs : [core.telegram.org/method/account.clearRecentEmojiStatuses](https://core.telegram.org/method/account.clearRecentEmojiStatuses)
 

@@ -9,8 +9,9 @@ messages.exportChatInvite#a455de90 flags:# legacy_revoke_permanent:flags.2?true 
 ```
 
 * ID : `#a455de90`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 28](../../layer/28/README.md)
+* Who can use the method : Accounts and bots
 * LiveProto TL : [tl.liveproto.dev/method/messages.exportChatInvite/](https://tl.liveproto.dev/method/messages.exportChatInvite/)
 * Telegram docs : [core.telegram.org/method/messages.exportChatInvite](https://core.telegram.org/method/messages.exportChatInvite)
 
@@ -19,13 +20,13 @@ messages.exportChatInvite#a455de90 flags:# legacy_revoke_permanent:flags.2?true 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
 | `flags` | `#` | Bit field | Flags, see TL conditional fields |
-| `legacy_revoke_permanent` | `true` | Flag `flags.2` | Legacy flag, reproducing legacy behavior of this method: if set, revokes all previous links before creating a new one. Kept for bot API BC, should not be used by modern clients |
+| `legacy_revoke_permanent` | `true` | Flag `flags.2` | Legacy flag, reproducing legacy behavior of this method: if set, revokes all previous links before creating a new one. Kept for bot API BC, should not be used by modern clients. |
 | `request_needed` | `true` | Flag `flags.3` | Whether admin confirmation is required before admitting each separate user into the chat |
 | `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | Chat |
 | `expire_date` | `int` | Optional `flags.0` | Expiration date |
 | `usage_limit` | `int` | Optional `flags.1` | Maximum number of users that can join using this link |
 | `title` | `string` | Optional `flags.4` | Description of the invite link, visible only to administrators |
-| `subscription_pricing` | [`StarsSubscriptionPricing`](../../type/StarsSubscriptionPricing/README.md) | Optional `flags.5` | For Telegram Star subscriptions , contains the pricing of the subscription the user must activate to join the private channel |
+| `subscription_pricing` | [`StarsSubscriptionPricing`](../../type/StarsSubscriptionPricing/README.md) | Optional `flags.5` | For Telegram Star subscriptions , contains the pricing of the subscription the user must activate to join the private channel. |
 
 ## Result
 
@@ -37,19 +38,19 @@ Constructors that can be returned : [`chatInviteExported`](../../constructor/cha
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNEL_INVALID` | The provided channel is invalid |
-| 400 | `CHANNEL_MONOFORUM_UNSUPPORTED` | Monoforums do not support this feature |
-| 400 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup |
-| 400 | `CHAT_ADMIN_REQUIRED` | You must be an admin in this chat to do this |
-| 400 | `CHAT_ID_INVALID` | The provided chat id is invalid |
-| 403 | `CHAT_WRITE_FORBIDDEN` | You can't write in this chat |
-| 400 | `EXPIRE_DATE_INVALID` | The specified expiration date is invalid |
-| 400 | `INPUT_USER_DEACTIVATED` | The specified user was deleted |
-| 400 | `MSG_ID_INVALID` | Invalid message ID provided |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
-| 400 | `PRICING_CHAT_INVALID` | The pricing for the subscription is invalid, the maximum price is specified in the stars\_subscription\_amount\_max config key |
-| 400 | `SUBSCRIPTION_PERIOD_INVALID` | The specified subscription\_pricing.period is invalid |
-| 400 | `USAGE_LIMIT_INVALID` | The specified usage limit is invalid |
+| 400 | `CHANNEL_INVALID` | The provided channel is invalid. |
+| 400 | `CHANNEL_MONOFORUM_UNSUPPORTED` | Monoforums do not support this feature. |
+| 400 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup. |
+| 400 | `CHAT_ADMIN_REQUIRED` | You must be an admin in this chat to do this. |
+| 400 | `CHAT_ID_INVALID` | The provided chat id is invalid. |
+| 403 | `CHAT_WRITE_FORBIDDEN` | You can't write in this chat. |
+| 400 | `EXPIRE_DATE_INVALID` | The specified expiration date is invalid. |
+| 400 | `INPUT_USER_DEACTIVATED` | The specified user was deleted. |
+| 400 | `MSG_ID_INVALID` | Invalid message ID provided. |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
+| 400 | `PRICING_CHAT_INVALID` | The pricing for the subscription is invalid, the maximum price is specified in the stars\_subscription\_amount\_max config key . |
+| 400 | `SUBSCRIPTION_PERIOD_INVALID` | The specified subscription\_pricing.period is invalid. |
+| 400 | `USAGE_LIMIT_INVALID` | The specified usage limit is invalid. |
 
 ## Related
 

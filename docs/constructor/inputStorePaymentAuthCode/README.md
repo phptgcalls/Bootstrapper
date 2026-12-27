@@ -9,7 +9,7 @@ inputStorePaymentAuthCode#3fc18057 flags:# restore:flags.0?true phone_number:str
 ```
 
 * ID : `#3fc18057`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 201](../../layer/201/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputStorePaymentAuthCode/](https://tl.liveproto.dev/constructor/inputStorePaymentAuthCode/)
 * Telegram docs : [core.telegram.org/constructor/inputStorePaymentAuthCode](https://core.telegram.org/constructor/inputStorePaymentAuthCode)

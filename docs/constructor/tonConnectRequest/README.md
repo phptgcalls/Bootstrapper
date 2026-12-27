@@ -7,7 +7,7 @@ tonConnectRequest#a15f8513 flags:# session_id:long msg_id:int body:bytes expires
 ```
 
 * ID : `#a15f8513`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 230](../../layer/230/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/tonConnectRequest/](https://tl.liveproto.dev/constructor/tonConnectRequest/)
 * Telegram docs : [core.telegram.org/constructor/tonConnectRequest](https://core.telegram.org/constructor/tonConnectRequest)

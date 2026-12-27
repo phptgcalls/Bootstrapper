@@ -2,15 +2,16 @@
 
 # account.getReactionsNotifySettings
 
-Get the current reaction notification settings
+Get the current reaction notification settings .
 
 ```tl
 account.getReactionsNotifySettings#6dd654c = ReactionsNotifySettings;
 ```
 
 * ID : `#06dd654c`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 178](../../layer/178/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.getReactionsNotifySettings/](https://tl.liveproto.dev/method/account.getReactionsNotifySettings/)
 * Telegram docs : [core.telegram.org/method/account.getReactionsNotifySettings](https://core.telegram.org/method/account.getReactionsNotifySettings)
 

@@ -9,8 +9,9 @@ invokeAfterMsgs#3dc4b4f0 {X:Type} msg_ids:Vector<long> query:!X = X;
 ```
 
 * ID : `#3dc4b4f0`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
+* Who can use the method : Accounts and bots
 * LiveProto TL : [tl.liveproto.dev/method/invokeAfterMsgs/](https://tl.liveproto.dev/method/invokeAfterMsgs/)
 * Telegram docs : [core.telegram.org/method/invokeAfterMsgs](https://core.telegram.org/method/invokeAfterMsgs)
 

@@ -9,8 +9,9 @@ payments.clearSavedInfo#d83d70c1 flags:# credentials:flags.0?true info:flags.1?t
 ```
 
 * ID : `#d83d70c1`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 64](../../layer/64/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/payments.clearSavedInfo/](https://tl.liveproto.dev/method/payments.clearSavedInfo/)
 * Telegram docs : [core.telegram.org/method/payments.clearSavedInfo](https://core.telegram.org/method/payments.clearSavedInfo)
 

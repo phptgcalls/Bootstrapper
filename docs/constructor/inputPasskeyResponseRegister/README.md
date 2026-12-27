@@ -9,7 +9,7 @@ inputPasskeyResponseRegister#3e63935c client_data:DataJSON attestation_data:byte
 ```
 
 * ID : `#3e63935c`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 219](../../layer/219/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputPasskeyResponseRegister/](https://tl.liveproto.dev/constructor/inputPasskeyResponseRegister/)
 * Telegram docs : [core.telegram.org/constructor/inputPasskeyResponseRegister](https://core.telegram.org/constructor/inputPasskeyResponseRegister)

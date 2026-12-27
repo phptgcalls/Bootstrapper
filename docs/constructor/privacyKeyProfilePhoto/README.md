@@ -9,7 +9,7 @@ privacyKeyProfilePhoto#96151fed = PrivacyKey;
 ```
 
 * ID : `#96151fed`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 97](../../layer/97/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/privacyKeyProfilePhoto/](https://tl.liveproto.dev/constructor/privacyKeyProfilePhoto/)
 * Telegram docs : [core.telegram.org/constructor/privacyKeyProfilePhoto](https://core.telegram.org/constructor/privacyKeyProfilePhoto)

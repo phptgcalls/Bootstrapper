@@ -2,15 +2,16 @@
 
 # messages.setBotShippingResults
 
-If you sent an invoice requesting a shipping address and the parameter is\_flexible was specified, the bot will receive an [updateBotShippingQuery](../../constructor/updateBotShippingQuery/README.md) update. Use this method to reply to shipping queries
+If you sent an invoice requesting a shipping address and the parameter is\_flexible was specified, the bot will receive an [updateBotShippingQuery](../../constructor/updateBotShippingQuery/README.md) update. Use this method to reply to shipping queries.
 
 ```tl
 messages.setBotShippingResults#e5f672fa flags:# query_id:long error:flags.0?string shipping_options:flags.1?Vector<ShippingOption> = Bool;
 ```
 
 * ID : `#e5f672fa`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 64](../../layer/64/README.md)
+* Who can use the method : Bots only
 * LiveProto TL : [tl.liveproto.dev/method/messages.setBotShippingResults/](https://tl.liveproto.dev/method/messages.setBotShippingResults/)
 * Telegram docs : [core.telegram.org/method/messages.setBotShippingResults](https://core.telegram.org/method/messages.setBotShippingResults)
 
@@ -20,8 +21,8 @@ messages.setBotShippingResults#e5f672fa flags:# query_id:long error:flags.0?stri
 | --- | --- | --- | --- |
 | `flags` | `#` | Bit field | Flags, see TL conditional fields |
 | `query_id` | `long` | Required | Unique identifier for the query to be answered |
-| `error` | `string` | Optional `flags.0` | Error message in human readable form that explains why it is impossible to complete the order (e.g. "Sorry, delivery to your desired address is unavailable"). Telegram will display this message to the user |
-| `shipping_options` | `Vector<`[`ShippingOption`](../../type/ShippingOption/README.md)`>` | Optional `flags.1` | A vector of available shipping options |
+| `error` | `string` | Optional `flags.0` | Error message in human readable form that explains why it is impossible to complete the order (e.g. "Sorry, delivery to your desired address is unavailable"). Telegram will display this message to the user. |
+| `shipping_options` | `Vector<`[`ShippingOption`](../../type/ShippingOption/README.md)`>` | Optional `flags.1` | A vector of available shipping options. |
 
 ## Result
 
@@ -33,8 +34,8 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `QUERY_ID_INVALID` | The query ID is invalid |
-| 400 | `USER_BOT_REQUIRED` | This method can only be called by a bot |
+| 400 | `QUERY_ID_INVALID` | The query ID is invalid. |
+| 400 | `USER_BOT_REQUIRED` | This method can only be called by a bot. |
 
 ## Related
 

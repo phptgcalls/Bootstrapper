@@ -9,7 +9,7 @@ emojiKeywordsDifference#5cc761bd lang_code:string from_version:int version:int k
 ```
 
 * ID : `#5cc761bd`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 97](../../layer/97/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/emojiKeywordsDifference/](https://tl.liveproto.dev/constructor/emojiKeywordsDifference/)
 * Telegram docs : [core.telegram.org/constructor/emojiKeywordsDifference](https://core.telegram.org/constructor/emojiKeywordsDifference)

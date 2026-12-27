@@ -7,7 +7,7 @@ textAutoUrl#ac6a83aa text:RichText = RichText;
 ```
 
 * ID : `#ac6a83aa`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 227](../../layer/227/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/textAutoUrl/](https://tl.liveproto.dev/constructor/textAutoUrl/)
 * Telegram docs : [core.telegram.org/constructor/textAutoUrl](https://core.telegram.org/constructor/textAutoUrl)

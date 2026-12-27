@@ -9,7 +9,7 @@ messages.sentEncryptedFile#9493ff32 date:int file:EncryptedFile = messages.SentE
 ```
 
 * ID : `#9493ff32`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 8](../../layer/8/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messages.sentEncryptedFile/](https://tl.liveproto.dev/constructor/messages.sentEncryptedFile/)
 * Telegram docs : [core.telegram.org/constructor/messages.sentEncryptedFile](https://core.telegram.org/constructor/messages.sentEncryptedFile)

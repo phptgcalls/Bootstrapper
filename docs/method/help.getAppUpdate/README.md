@@ -2,15 +2,16 @@
 
 # help.getAppUpdate
 
-Returns information on update availability for the current application
+Returns information on update availability for the current application.
 
 ```tl
 help.getAppUpdate#522d5a7d source:string = help.AppUpdate;
 ```
 
 * ID : `#522d5a7d`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/help.getAppUpdate/](https://tl.liveproto.dev/method/help.getAppUpdate/)
 * Telegram docs : [core.telegram.org/method/help.getAppUpdate](https://core.telegram.org/method/help.getAppUpdate)
 

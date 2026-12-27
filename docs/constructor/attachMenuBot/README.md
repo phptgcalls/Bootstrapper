@@ -9,7 +9,7 @@ attachMenuBot#d90d8dfe flags:# inactive:flags.0?true has_settings:flags.1?true r
 ```
 
 * ID : `#d90d8dfe`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 140](../../layer/140/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/attachMenuBot/](https://tl.liveproto.dev/constructor/attachMenuBot/)
 * Telegram docs : [core.telegram.org/constructor/attachMenuBot](https://core.telegram.org/constructor/attachMenuBot)

@@ -7,7 +7,7 @@ messages.getShareThemeBackdrops#f4599ef2 hash:int = ShareThemeBackdrops;
 ```
 
 * ID : `#f4599ef2`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 232](../../layer/232/README.md)
 * LiveProto TL : [tl.liveproto.dev/method/messages.getShareThemeBackdrops/](https://tl.liveproto.dev/method/messages.getShareThemeBackdrops/)
 * Telegram docs : [core.telegram.org/method/messages.getShareThemeBackdrops](https://core.telegram.org/method/messages.getShareThemeBackdrops)

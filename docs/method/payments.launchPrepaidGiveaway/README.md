@@ -2,15 +2,16 @@
 
 # payments.launchPrepaidGiveaway
 
-Launch a prepaid giveaway
+Launch a prepaid giveaway .
 
 ```tl
 payments.launchPrepaidGiveaway#5ff58f20 peer:InputPeer giveaway_id:long purpose:InputStorePaymentPurpose = Updates;
 ```
 
 * ID : `#5ff58f20`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 166](../../layer/166/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/payments.launchPrepaidGiveaway/](https://tl.liveproto.dev/method/payments.launchPrepaidGiveaway/)
 * Telegram docs : [core.telegram.org/method/payments.launchPrepaidGiveaway](https://core.telegram.org/method/payments.launchPrepaidGiveaway)
 
@@ -18,8 +19,8 @@ payments.launchPrepaidGiveaway#5ff58f20 peer:InputPeer giveaway_id:long purpose:
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | The peer where to launch the giveaway |
-| `giveaway_id` | `long` | Required | The prepaid giveaway ID |
+| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | The peer where to launch the giveaway. |
+| `giveaway_id` | `long` | Required | The prepaid giveaway ID. |
 | `purpose` | [`InputStorePaymentPurpose`](../../type/InputStorePaymentPurpose/README.md) | Required | Giveway parameters |
 
 ## Result
@@ -32,7 +33,7 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Related
 

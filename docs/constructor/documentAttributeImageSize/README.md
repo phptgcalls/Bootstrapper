@@ -9,7 +9,7 @@ documentAttributeImageSize#6c37c15c w:int h:int = DocumentAttribute;
 ```
 
 * ID : `#6c37c15c`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 22](../../layer/22/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/documentAttributeImageSize/](https://tl.liveproto.dev/constructor/documentAttributeImageSize/)
 * Telegram docs : [core.telegram.org/constructor/documentAttributeImageSize](https://core.telegram.org/constructor/documentAttributeImageSize)

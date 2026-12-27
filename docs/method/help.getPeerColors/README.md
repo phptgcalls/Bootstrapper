@@ -2,15 +2,16 @@
 
 # help.getPeerColors
 
-Get the set of accent color palettes that can be used for message accents
+Get the set of accent color palettes that can be used for message accents.
 
 ```tl
 help.getPeerColors#da80f42f hash:int = help.PeerColors;
 ```
 
 * ID : `#da80f42f`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 167](../../layer/167/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/help.getPeerColors/](https://tl.liveproto.dev/method/help.getPeerColors/)
 * Telegram docs : [core.telegram.org/method/help.getPeerColors](https://core.telegram.org/method/help.getPeerColors)
 
@@ -18,7 +19,7 @@ help.getPeerColors#da80f42f hash:int = help.PeerColors;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `hash` | `int` | Required | Hash used for caching, for more info click here |
+| `hash` | `int` | Required | Hash used for caching, for more info click here. |
 
 ## Result
 

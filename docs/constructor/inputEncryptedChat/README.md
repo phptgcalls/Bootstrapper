@@ -9,7 +9,7 @@ inputEncryptedChat#f141b5e1 chat_id:int access_hash:long = InputEncryptedChat;
 ```
 
 * ID : `#f141b5e1`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 8](../../layer/8/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputEncryptedChat/](https://tl.liveproto.dev/constructor/inputEncryptedChat/)
 * Telegram docs : [core.telegram.org/constructor/inputEncryptedChat](https://core.telegram.org/constructor/inputEncryptedChat)

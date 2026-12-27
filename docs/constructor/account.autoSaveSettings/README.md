@@ -9,7 +9,7 @@ account.autoSaveSettings#4c3e069d users_settings:AutoSaveSettings chats_settings
 ```
 
 * ID : `#4c3e069d`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 152](../../layer/152/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/account.autoSaveSettings/](https://tl.liveproto.dev/constructor/account.autoSaveSettings/)
 * Telegram docs : [core.telegram.org/constructor/account.autoSaveSettings](https://core.telegram.org/constructor/account.autoSaveSettings)

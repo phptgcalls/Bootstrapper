@@ -2,15 +2,16 @@
 
 # messages.declineUrlAuth
 
-Decline an incoming OAuth authorization request , notifying the server that the user refused the login request
+Decline an incoming OAuth authorization request , notifying the server that the user refused the login request.
 
 ```tl
 messages.declineUrlAuth#35436bbc url:string = Bool;
 ```
 
 * ID : `#35436bbc`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 223](../../layer/223/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.declineUrlAuth/](https://tl.liveproto.dev/method/messages.declineUrlAuth/)
 * Telegram docs : [core.telegram.org/method/messages.declineUrlAuth](https://core.telegram.org/method/messages.declineUrlAuth)
 
@@ -30,7 +31,7 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `URL_INVALID` | Invalid URL provided |
+| 400 | `URL_INVALID` | Invalid URL provided. |
 
 ## Related
 

@@ -2,15 +2,16 @@
 
 # bots.invokeWebViewCustomMethod
 
-Send a custom request from a mini bot app, triggered by a web\_app\_invoke\_custom\_method event
+Send a custom request from a mini bot app, triggered by a web\_app\_invoke\_custom\_method event .
 
 ```tl
 bots.invokeWebViewCustomMethod#87fc5e7 bot:InputUser custom_method:string params:DataJSON = DataJSON;
 ```
 
 * ID : `#087fc5e7`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 162](../../layer/162/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/bots.invokeWebViewCustomMethod/](https://tl.liveproto.dev/method/bots.invokeWebViewCustomMethod/)
 * Telegram docs : [core.telegram.org/method/bots.invokeWebViewCustomMethod](https://core.telegram.org/method/bots.invokeWebViewCustomMethod)
 
@@ -32,9 +33,9 @@ Constructors that can be returned : [`dataJSON`](../../constructor/dataJSON/READ
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `BOT_INVALID` | This is not a valid bot |
-| 400 | `DATA_JSON_INVALID` | The provided JSON data is invalid |
-| 400 | `METHOD_INVALID` | The specified method is invalid |
+| 400 | `BOT_INVALID` | This is not a valid bot. |
+| 400 | `DATA_JSON_INVALID` | The provided JSON data is invalid. |
+| 400 | `METHOD_INVALID` | The specified method is invalid. |
 
 ## Related
 

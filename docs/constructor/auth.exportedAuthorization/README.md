@@ -9,7 +9,7 @@ auth.exportedAuthorization#b434e2b8 id:long bytes:bytes = auth.ExportedAuthoriza
 ```
 
 * ID : `#b434e2b8`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/auth.exportedAuthorization/](https://tl.liveproto.dev/constructor/auth.exportedAuthorization/)
 * Telegram docs : [core.telegram.org/constructor/auth.exportedAuthorization](https://core.telegram.org/constructor/auth.exportedAuthorization)

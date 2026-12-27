@@ -9,7 +9,7 @@ account.passkeyRegistrationOptions#e16b5ce1 options:DataJSON = account.PasskeyRe
 ```
 
 * ID : `#e16b5ce1`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 219](../../layer/219/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/account.passkeyRegistrationOptions/](https://tl.liveproto.dev/constructor/account.passkeyRegistrationOptions/)
 * Telegram docs : [core.telegram.org/constructor/account.passkeyRegistrationOptions](https://core.telegram.org/constructor/account.passkeyRegistrationOptions)

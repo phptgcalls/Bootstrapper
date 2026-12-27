@@ -31,7 +31,7 @@ Message entities, representing styled text in a message
 | [`messageEntityStrike`](../../constructor/messageEntityStrike/README.md) | `#bf0693d4` | Message entity representing strikethrough text |
 | [`messageEntityBankCard`](../../constructor/messageEntityBankCard/README.md) | `#761e6af4` | Indicates a credit card number |
 | [`messageEntitySpoiler`](../../constructor/messageEntitySpoiler/README.md) | `#32ca960f` | Message entity representing a spoiler |
-| [`messageEntityCustomEmoji`](../../constructor/messageEntityCustomEmoji/README.md) | `#c8cf05f8` |  |
+| [`messageEntityCustomEmoji`](../../constructor/messageEntityCustomEmoji/README.md) | `#c8cf05f8` | Represents a custom emoji. Note that this entity must wrap exactly one regular emoji (the one contained in documentAttributeCustomEmoji.alt) in the r… |
 | [`messageEntityBlockquote`](../../constructor/messageEntityBlockquote/README.md) | `#f1ccaaac` | Message entity representing a block quote |
 | [`messageEntityFormattedDate`](../../constructor/messageEntityFormattedDate/README.md) | `#904ac7c7` | Represents a specific point in time, rendered as specified here |
 | [`messageEntityDiffInsert`](../../constructor/messageEntityDiffInsert/README.md) | `#71777116` | Represents an diff addition: render it by simply underlining the specified section and coloring it in green, see here for more info on how to render… |

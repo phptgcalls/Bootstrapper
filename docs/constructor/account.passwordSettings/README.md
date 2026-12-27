@@ -9,7 +9,7 @@ account.passwordSettings#9a5c33e5 flags:# email:flags.0?string secure_settings:f
 ```
 
 * ID : `#9a5c33e5`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 27](../../layer/27/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/account.passwordSettings/](https://tl.liveproto.dev/constructor/account.passwordSettings/)
 * Telegram docs : [core.telegram.org/constructor/account.passwordSettings](https://core.telegram.org/constructor/account.passwordSettings)

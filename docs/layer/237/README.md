@@ -32,12 +32,16 @@ Compared with layer 236
 + feed.translatePosts#e6d7795e posts:Vector<InputFeedPost> to_lang:string = messages.TranslatedText;
 ```
 
+[`account.reportSimBindDiagnostics`](../../method/account.reportSimBindDiagnostics/README.md) , [`feed.getHiddenChannels`](../../method/feed.getHiddenChannels/README.md) , [`feed.getSettings`](../../method/feed.getSettings/README.md) , [`feed.setChannelHidden`](../../method/feed.setChannelHidden/README.md) , [`feed.setExpandedView`](../../method/feed.setExpandedView/README.md) , [`feed.setForYouSettings`](../../method/feed.setForYouSettings/README.md) , [`feed.setSelectedTab`](../../method/feed.setSelectedTab/README.md) , [`feed.translatePosts`](../../method/feed.translatePosts/README.md)
+
 ### Changed 1
 
 ```diff
 - feed.getFeed#7e76d7d3 flags:# offset_to_max_read:flags.3?true filter_id:int offset_position:flags.0?FeedPosition add_offset:int limit:int max_position:flags.1?FeedPosition min_position:flags.2?FeedPosition hash:long = feed.FeedMessages;
 + feed.getFeed#9be28f71 flags:# offset_to_max_read:flags.3?true filter_id:int settings:flags.4?FeedSourcesSettings offset_position:flags.0?FeedPosition add_offset:int limit:int max_position:flags.1?FeedPosition min_position:flags.2?FeedPosition hash:long = feed.FeedMessages;
 ```
+
+[`feed.getFeed`](../../method/feed.getFeed/README.md)
 
 ## Constructors `+13 ~3`
 
@@ -59,6 +63,8 @@ Compared with layer 236
 + updateSimBindState#c5adbac5 state:account.SimBindState = Update;
 ```
 
+[`account.simBindState`](../../constructor/account.simBindState/README.md) , [`feed.hiddenChannel`](../../constructor/feed.hiddenChannel/README.md) , [`feed.hiddenChannels`](../../constructor/feed.hiddenChannels/README.md) , [`feedSettings`](../../constructor/feedSettings/README.md) , [`feedSourcesSettings`](../../constructor/feedSourcesSettings/README.md) , [`inputFeedPost`](../../constructor/inputFeedPost/README.md) , [`inputFeedPostText`](../../constructor/inputFeedPostText/README.md) , [`inputSimBindDiagnosticEvent`](../../constructor/inputSimBindDiagnosticEvent/README.md) , [`inputSimBindDiagnosticSubscription`](../../constructor/inputSimBindDiagnosticSubscription/README.md) , [`inputSimInfo`](../../constructor/inputSimInfo/README.md) , [`updateForYouSettings`](../../constructor/updateForYouSettings/README.md) , [`updateSimBindState`](../../constructor/updateSimBindState/README.md)
+
 ### Changed 3
 
 ```diff
@@ -70,10 +76,12 @@ Compared with layer 236
 + feed.feedMessagesNotModified#c7a196e2 settings:FeedSettings = feed.FeedMessages;
 ```
 
-[`authorization`](../../constructor/authorization/README.md)
+[`authorization`](../../constructor/authorization/README.md) , [`feed.feedMessages`](../../constructor/feed.feedMessages/README.md) , [`feed.feedMessagesNotModified`](../../constructor/feed.feedMessagesNotModified/README.md)
 
 ## Types `+10`
 
 ### Added 10
 
-`account.SimBindChallenge` , `account.SimBindState` , `feed.HiddenChannel` , `feed.HiddenChannels` , `FeedSettings` , `FeedSourcesSettings` , `InputFeedPost` , `InputSimBindDiagnosticEvent` , `InputSimBindDiagnosticSubscription` , `InputSimInfo`
+`account.SimBindChallenge`
+
+[`account.SimBindState`](../../type/account.SimBindState/README.md) , [`feed.HiddenChannel`](../../type/feed.HiddenChannel/README.md) , [`feed.HiddenChannels`](../../type/feed.HiddenChannels/README.md) , [`FeedSettings`](../../type/FeedSettings/README.md) , [`FeedSourcesSettings`](../../type/FeedSourcesSettings/README.md) , [`InputFeedPost`](../../type/InputFeedPost/README.md) , [`InputSimBindDiagnosticEvent`](../../type/InputSimBindDiagnosticEvent/README.md) , [`InputSimBindDiagnosticSubscription`](../../type/InputSimBindDiagnosticSubscription/README.md) , [`InputSimInfo`](../../type/InputSimInfo/README.md)

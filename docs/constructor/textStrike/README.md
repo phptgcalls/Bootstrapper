@@ -9,7 +9,7 @@ textStrike#9bf8bb95 text:RichText = RichText;
 ```
 
 * ID : `#9bf8bb95`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 59](../../layer/59/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/textStrike/](https://tl.liveproto.dev/constructor/textStrike/)
 * Telegram docs : [core.telegram.org/constructor/textStrike](https://core.telegram.org/constructor/textStrike)

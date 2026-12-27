@@ -7,7 +7,7 @@ wallet.transactions#4322d5a5 flags:# balance:long transactions:Vector<WalletTran
 ```
 
 * ID : `#4322d5a5`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 230](../../layer/230/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/wallet.transactions/](https://tl.liveproto.dev/constructor/wallet.transactions/)
 * Telegram docs : [core.telegram.org/constructor/wallet.transactions](https://core.telegram.org/constructor/wallet.transactions)

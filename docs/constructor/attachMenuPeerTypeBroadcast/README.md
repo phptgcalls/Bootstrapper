@@ -9,7 +9,7 @@ attachMenuPeerTypeBroadcast#7bfbdefc = AttachMenuPeerType;
 ```
 
 * ID : `#7bfbdefc`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * LiveProto TL : [tl.liveproto.dev/constructor/attachMenuPeerTypeBroadcast/](https://tl.liveproto.dev/constructor/attachMenuPeerTypeBroadcast/)
 * Telegram docs : [core.telegram.org/constructor/attachMenuPeerTypeBroadcast](https://core.telegram.org/constructor/attachMenuPeerTypeBroadcast)
 

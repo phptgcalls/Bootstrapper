@@ -2,15 +2,16 @@
 
 # messages.getEmojiGroups
 
-Represents a list of emoji categories
+Represents a list of emoji categories.
 
 ```tl
 messages.getEmojiGroups#7488ce5b hash:int = messages.EmojiGroups;
 ```
 
 * ID : `#7488ce5b`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 152](../../layer/152/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.getEmojiGroups/](https://tl.liveproto.dev/method/messages.getEmojiGroups/)
 * Telegram docs : [core.telegram.org/method/messages.getEmojiGroups](https://core.telegram.org/method/messages.getEmojiGroups)
 
@@ -18,7 +19,7 @@ messages.getEmojiGroups#7488ce5b hash:int = messages.EmojiGroups;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `hash` | `int` | Required | Hash used for caching, for more info click here |
+| `hash` | `int` | Required | Hash used for caching, for more info click here. |
 
 ## Result
 

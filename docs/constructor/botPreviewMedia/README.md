@@ -9,7 +9,7 @@ botPreviewMedia#23e91ba3 date:int media:MessageMedia = BotPreviewMedia;
 ```
 
 * ID : `#23e91ba3`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 185](../../layer/185/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/botPreviewMedia/](https://tl.liveproto.dev/constructor/botPreviewMedia/)
 * Telegram docs : [core.telegram.org/constructor/botPreviewMedia](https://core.telegram.org/constructor/botPreviewMedia)

@@ -9,8 +9,9 @@ account.getDefaultGroupPhotoEmojis#915860ae hash:long = EmojiList;
 ```
 
 * ID : `#915860ae`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 152](../../layer/152/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.getDefaultGroupPhotoEmojis/](https://tl.liveproto.dev/method/account.getDefaultGroupPhotoEmojis/)
 * Telegram docs : [core.telegram.org/method/account.getDefaultGroupPhotoEmojis](https://core.telegram.org/method/account.getDefaultGroupPhotoEmojis)
 
@@ -18,7 +19,7 @@ account.getDefaultGroupPhotoEmojis#915860ae hash:long = EmojiList;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `hash` | `long` | Required | Hash used for caching, for more info click here |
+| `hash` | `long` | Required | Hash used for caching, for more info click here. |
 
 ## Result
 

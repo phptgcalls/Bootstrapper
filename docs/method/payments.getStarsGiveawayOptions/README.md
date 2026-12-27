@@ -2,15 +2,16 @@
 
 # payments.getStarsGiveawayOptions
 
-Fetch a list of star giveaway options
+Fetch a list of star giveaway options .
 
 ```tl
 payments.getStarsGiveawayOptions#bd1efd3e = Vector<StarsGiveawayOption>;
 ```
 
 * ID : `#bd1efd3e`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 187](../../layer/187/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/payments.getStarsGiveawayOptions/](https://tl.liveproto.dev/method/payments.getStarsGiveawayOptions/)
 * Telegram docs : [core.telegram.org/method/payments.getStarsGiveawayOptions](https://core.telegram.org/method/payments.getStarsGiveawayOptions)
 

@@ -7,7 +7,7 @@ wallet.getUserAddresses#5275dfdd flags:# force:flags.0?true id:Vector<InputUser>
 ```
 
 * ID : `#5275dfdd`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 230](../../layer/230/README.md)
 * LiveProto TL : [tl.liveproto.dev/method/wallet.getUserAddresses/](https://tl.liveproto.dev/method/wallet.getUserAddresses/)
 * Telegram docs : [core.telegram.org/method/wallet.getUserAddresses](https://core.telegram.org/method/wallet.getUserAddresses)

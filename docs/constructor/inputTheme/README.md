@@ -9,7 +9,7 @@ inputTheme#3c5693e9 id:long access_hash:long = InputTheme;
 ```
 
 * ID : `#3c5693e9`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 105](../../layer/105/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputTheme/](https://tl.liveproto.dev/constructor/inputTheme/)
 * Telegram docs : [core.telegram.org/constructor/inputTheme](https://core.telegram.org/constructor/inputTheme)

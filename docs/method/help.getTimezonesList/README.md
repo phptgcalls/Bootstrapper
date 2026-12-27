@@ -2,15 +2,16 @@
 
 # help.getTimezonesList
 
-Returns timezone information that may be used elsewhere in the API, such as to set Telegram Business opening hours
+Returns timezone information that may be used elsewhere in the API, such as to set Telegram Business opening hours .
 
 ```tl
 help.getTimezonesList#49b30240 hash:int = help.TimezonesList;
 ```
 
 * ID : `#49b30240`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 176](../../layer/176/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/help.getTimezonesList/](https://tl.liveproto.dev/method/help.getTimezonesList/)
 * Telegram docs : [core.telegram.org/method/help.getTimezonesList](https://core.telegram.org/method/help.getTimezonesList)
 
@@ -18,7 +19,7 @@ help.getTimezonesList#49b30240 hash:int = help.TimezonesList;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `hash` | `int` | Required | Hash used for caching, for more info click here |
+| `hash` | `int` | Required | Hash used for caching, for more info click here. |
 
 ## Result
 

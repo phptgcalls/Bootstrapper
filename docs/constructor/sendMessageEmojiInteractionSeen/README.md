@@ -9,7 +9,7 @@ sendMessageEmojiInteractionSeen#b665902e emoticon:string = SendMessageAction;
 ```
 
 * ID : `#b665902e`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 133](../../layer/133/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/sendMessageEmojiInteractionSeen/](https://tl.liveproto.dev/constructor/sendMessageEmojiInteractionSeen/)
 * Telegram docs : [core.telegram.org/constructor/sendMessageEmojiInteractionSeen](https://core.telegram.org/constructor/sendMessageEmojiInteractionSeen)

@@ -9,7 +9,7 @@ botInfo#4d8a0299 flags:# has_preview_medias:flags.6?true user_id:flags.0?long de
 ```
 
 * ID : `#4d8a0299`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 31](../../layer/31/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/botInfo/](https://tl.liveproto.dev/constructor/botInfo/)
 * Telegram docs : [core.telegram.org/constructor/botInfo](https://core.telegram.org/constructor/botInfo)

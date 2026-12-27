@@ -9,7 +9,7 @@ messages.chats#64ff9fd5 chats:Vector<Chat> = messages.Chats;
 ```
 
 * ID : `#64ff9fd5`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messages.chats/](https://tl.liveproto.dev/constructor/messages.chats/)
 * Telegram docs : [core.telegram.org/constructor/messages.chats](https://core.telegram.org/constructor/messages.chats)

@@ -7,7 +7,7 @@ account.getWebBrowserSettings#56655768 hash:long = account.WebBrowserSettings;
 ```
 
 * ID : `#56655768`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 226](../../layer/226/README.md)
 * LiveProto TL : [tl.liveproto.dev/method/account.getWebBrowserSettings/](https://tl.liveproto.dev/method/account.getWebBrowserSettings/)
 * Telegram docs : [core.telegram.org/method/account.getWebBrowserSettings](https://core.telegram.org/method/account.getWebBrowserSettings)

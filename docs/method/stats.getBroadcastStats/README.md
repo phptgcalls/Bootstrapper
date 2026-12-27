@@ -9,8 +9,9 @@ stats.getBroadcastStats#ab42441a flags:# dark:flags.0?true channel:InputChannel 
 ```
 
 * ID : `#ab42441a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 111](../../layer/111/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/stats.getBroadcastStats/](https://tl.liveproto.dev/method/stats.getBroadcastStats/)
 * Telegram docs : [core.telegram.org/method/stats.getBroadcastStats](https://core.telegram.org/method/stats.getBroadcastStats)
 
@@ -32,10 +33,10 @@ Constructors that can be returned : [`stats.broadcastStats`](../../constructor/s
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `BROADCAST_REQUIRED` | This method can only be called on a channel, please use [stats.getMegagroupStats](../../method/stats.getMegagroupStats/README.md) for supergroups |
-| 400 | `CHANNEL_INVALID` | The provided channel is invalid |
-| 400 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup |
-| 403 | `CHAT_ADMIN_REQUIRED` | You must be an admin in this chat to do this |
+| 400 | `BROADCAST_REQUIRED` | This method can only be called on a channel, please use [stats.getMegagroupStats](../../method/stats.getMegagroupStats/README.md) for supergroups. |
+| 400 | `CHANNEL_INVALID` | The provided channel is invalid. |
+| 400 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup. |
+| 403 | `CHAT_ADMIN_REQUIRED` | You must be an admin in this chat to do this. |
 
 ## Related
 

@@ -9,7 +9,7 @@ updateShortSentMessage#9015e101 flags:# out:flags.1?true id:int pts:int pts_coun
 ```
 
 * ID : `#9015e101`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 36](../../layer/36/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/updateShortSentMessage/](https://tl.liveproto.dev/constructor/updateShortSentMessage/)
 * Telegram docs : [core.telegram.org/constructor/updateShortSentMessage](https://core.telegram.org/constructor/updateShortSentMessage)

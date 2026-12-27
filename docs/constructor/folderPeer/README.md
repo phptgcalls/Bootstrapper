@@ -9,7 +9,7 @@ folderPeer#e9baa668 peer:Peer folder_id:int = FolderPeer;
 ```
 
 * ID : `#e9baa668`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 99](../../layer/99/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/folderPeer/](https://tl.liveproto.dev/constructor/folderPeer/)
 * Telegram docs : [core.telegram.org/constructor/folderPeer](https://core.telegram.org/constructor/folderPeer)

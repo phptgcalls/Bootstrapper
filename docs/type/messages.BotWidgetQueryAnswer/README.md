@@ -20,9 +20,9 @@ messages.botWidgetQueryAnswer#95b73023 flags:# result:flags.0?string = messages.
 
 ## Used by
 
-### Returned by 1
+### Returned by 2
 
-[`messages.getBotWidgetQueryAnswer`](../../method/messages.getBotWidgetQueryAnswer/README.md)
+[`bots.getProfileWidgetQueryAnswer`](../../method/bots.getProfileWidgetQueryAnswer/README.md) , [`messages.getBotWidgetQueryAnswer`](../../method/messages.getBotWidgetQueryAnswer/README.md)
 
 ## Layer history
 

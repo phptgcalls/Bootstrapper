@@ -9,7 +9,7 @@ pageBlockChannel#ef1751b5 channel:Chat = PageBlock;
 ```
 
 * ID : `#ef1751b5`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 66](../../layer/66/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/pageBlockChannel/](https://tl.liveproto.dev/constructor/pageBlockChannel/)
 * Telegram docs : [core.telegram.org/constructor/pageBlockChannel](https://core.telegram.org/constructor/pageBlockChannel)

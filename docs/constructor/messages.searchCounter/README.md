@@ -9,7 +9,7 @@ messages.searchCounter#e844ebff flags:# inexact:flags.1?true filter:MessagesFilt
 ```
 
 * ID : `#e844ebff`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 100](../../layer/100/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messages.searchCounter/](https://tl.liveproto.dev/constructor/messages.searchCounter/)
 * Telegram docs : [core.telegram.org/constructor/messages.searchCounter](https://core.telegram.org/constructor/messages.searchCounter)

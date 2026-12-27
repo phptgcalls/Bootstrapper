@@ -9,8 +9,9 @@ upload.getFileHashes#9156982a location:InputFileLocation offset:long = Vector<Fi
 ```
 
 * ID : `#9156982a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 76](../../layer/76/README.md)
+* Who can use the method : Accounts and bots
 * LiveProto TL : [tl.liveproto.dev/method/upload.getFileHashes/](https://tl.liveproto.dev/method/upload.getFileHashes/)
 * Telegram docs : [core.telegram.org/method/upload.getFileHashes](https://core.telegram.org/method/upload.getFileHashes)
 
@@ -31,7 +32,7 @@ Constructors that can be returned : [`fileHash`](../../constructor/fileHash/READ
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `LOCATION_INVALID` | The provided location is invalid |
+| 400 | `LOCATION_INVALID` | The provided location is invalid. |
 
 ## Related
 

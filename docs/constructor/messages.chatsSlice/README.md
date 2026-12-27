@@ -9,7 +9,7 @@ messages.chatsSlice#9cd81144 count:int chats:Vector<Chat> = messages.Chats;
 ```
 
 * ID : `#9cd81144`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 58](../../layer/58/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messages.chatsSlice/](https://tl.liveproto.dev/constructor/messages.chatsSlice/)
 * Telegram docs : [core.telegram.org/constructor/messages.chatsSlice](https://core.telegram.org/constructor/messages.chatsSlice)

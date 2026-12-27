@@ -9,7 +9,7 @@ messages.emojiGroups#881fb94b hash:int groups:Vector<EmojiGroup> = messages.Emoj
 ```
 
 * ID : `#881fb94b`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 152](../../layer/152/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messages.emojiGroups/](https://tl.liveproto.dev/constructor/messages.emojiGroups/)
 * Telegram docs : [core.telegram.org/constructor/messages.emojiGroups](https://core.telegram.org/constructor/messages.emojiGroups)

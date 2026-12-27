@@ -9,8 +9,9 @@ messages.getOnlines#6e2be050 peer:InputPeer = ChatOnlines;
 ```
 
 * ID : `#6e2be050`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 91](../../layer/91/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.getOnlines/](https://tl.liveproto.dev/method/messages.getOnlines/)
 * Telegram docs : [core.telegram.org/method/messages.getOnlines](https://core.telegram.org/method/messages.getOnlines)
 
@@ -30,9 +31,9 @@ Constructors that can be returned : [`chatOnlines`](../../constructor/chatOnline
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup |
-| 400 | `CHAT_ID_INVALID` | The provided chat id is invalid |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 400 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup. |
+| 400 | `CHAT_ID_INVALID` | The provided chat id is invalid. |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Layer history
 

@@ -2,15 +2,16 @@
 
 # account.toggleConnectedBotPaused
 
-Pause or unpause a specific chat, temporarily disconnecting it from all business bots
+Pause or unpause a specific chat, temporarily disconnecting it from all business bots .
 
 ```tl
 account.toggleConnectedBotPaused#646e1097 peer:InputPeer paused:Bool = Bool;
 ```
 
 * ID : `#646e1097`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 177](../../layer/177/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.toggleConnectedBotPaused/](https://tl.liveproto.dev/method/account.toggleConnectedBotPaused/)
 * Telegram docs : [core.telegram.org/method/account.toggleConnectedBotPaused](https://core.telegram.org/method/account.toggleConnectedBotPaused)
 
@@ -31,7 +32,7 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Related
 

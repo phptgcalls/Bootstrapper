@@ -9,7 +9,7 @@ payments.giveawayInfoResults#e175e66f flags:# winner:flags.0?true refunded:flags
 ```
 
 * ID : `#e175e66f`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 166](../../layer/166/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/payments.giveawayInfoResults/](https://tl.liveproto.dev/constructor/payments.giveawayInfoResults/)
 * Telegram docs : [core.telegram.org/constructor/payments.giveawayInfoResults](https://core.telegram.org/constructor/payments.giveawayInfoResults)

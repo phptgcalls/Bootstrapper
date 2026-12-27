@@ -9,8 +9,9 @@ channels.getParticipants#77ced9d0 channel:InputChannel filter:ChannelParticipant
 ```
 
 * ID : `#77ced9d0`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 38](../../layer/38/README.md)
+* Who can use the method : Accounts and bots
 * LiveProto TL : [tl.liveproto.dev/method/channels.getParticipants/](https://tl.liveproto.dev/method/channels.getParticipants/)
 * Telegram docs : [core.telegram.org/method/channels.getParticipants](https://core.telegram.org/method/channels.getParticipants)
 
@@ -34,11 +35,11 @@ Constructors that can be returned : [`channels.channelParticipants`](../../const
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNEL_INVALID` | The provided channel is invalid |
-| 400 | `CHANNEL_MONOFORUM_UNSUPPORTED` | Monoforums do not support this feature |
-| 406 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup |
-| 403 | `CHAT_ADMIN_REQUIRED` | You must be an admin in this chat to do this |
-| 400 | `MSG_ID_INVALID` | Invalid message ID provided |
+| 400 | `CHANNEL_INVALID` | The provided channel is invalid. |
+| 400 | `CHANNEL_MONOFORUM_UNSUPPORTED` | Monoforums do not support this feature. |
+| 406 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup. |
+| 403 | `CHAT_ADMIN_REQUIRED` | You must be an admin in this chat to do this. |
+| 400 | `MSG_ID_INVALID` | Invalid message ID provided. |
 
 ## Related
 

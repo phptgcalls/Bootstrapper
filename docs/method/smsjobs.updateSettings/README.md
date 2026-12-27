@@ -2,15 +2,16 @@
 
 # smsjobs.updateSettings
 
-Update SMS job settings (official clients only)
+Update SMS job settings (official clients only).
 
 ```tl
 smsjobs.updateSettings#93fa0bf flags:# allow_international:flags.0?true = Bool;
 ```
 
 * ID : `#093fa0bf`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 175](../../layer/175/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/smsjobs.updateSettings/](https://tl.liveproto.dev/method/smsjobs.updateSettings/)
 * Telegram docs : [core.telegram.org/method/smsjobs.updateSettings](https://core.telegram.org/method/smsjobs.updateSettings)
 
@@ -31,7 +32,7 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `NOT_JOINED` | The current user hasn't joined the Peer-to-Peer Login Program |
+| 400 | `NOT_JOINED` | The current user hasn't joined the Peer-to-Peer Login Program. |
 
 ## Layer history
 

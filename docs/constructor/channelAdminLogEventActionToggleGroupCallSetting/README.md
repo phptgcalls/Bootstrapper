@@ -9,7 +9,7 @@ channelAdminLogEventActionToggleGroupCallSetting#56d6a247 join_muted:Bool = Chan
 ```
 
 * ID : `#56d6a247`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 122](../../layer/122/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/channelAdminLogEventActionToggleGroupCallSetting/](https://tl.liveproto.dev/constructor/channelAdminLogEventActionToggleGroupCallSetting/)
 * Telegram docs : [core.telegram.org/constructor/channelAdminLogEventActionToggleGroupCallSetting](https://core.telegram.org/constructor/channelAdminLogEventActionToggleGroupCallSetting)

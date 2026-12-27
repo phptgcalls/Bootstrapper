@@ -2,15 +2,16 @@
 
 # channels.setEmojiStickers
 
-Set a custom emoji stickerset for supergroups. Only usable after reaching at least the boost level specified in the group\_emoji\_stickers\_level\_min config parameter
+Set a custom emoji stickerset for supergroups. Only usable after reaching at least the boost level specified in the group\_emoji\_stickers\_level\_min config parameter.
 
 ```tl
 channels.setEmojiStickers#3cd930b7 channel:InputChannel stickerset:InputStickerSet = Bool;
 ```
 
 * ID : `#3cd930b7`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 174](../../layer/174/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/channels.setEmojiStickers/](https://tl.liveproto.dev/method/channels.setEmojiStickers/)
 * Telegram docs : [core.telegram.org/method/channels.setEmojiStickers](https://core.telegram.org/method/channels.setEmojiStickers)
 
@@ -31,7 +32,7 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNEL_INVALID` | The provided channel is invalid |
+| 400 | `CHANNEL_INVALID` | The provided channel is invalid. |
 
 ## Related
 

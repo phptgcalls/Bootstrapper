@@ -7,7 +7,7 @@ inputRichMessageHTML#dacb836a flags:# rtl:flags.0?true noautolink:flags.1?true h
 ```
 
 * ID : `#dacb836a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 227](../../layer/227/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputRichMessageHTML/](https://tl.liveproto.dev/constructor/inputRichMessageHTML/)
 * Telegram docs : [core.telegram.org/constructor/inputRichMessageHTML](https://core.telegram.org/constructor/inputRichMessageHTML)

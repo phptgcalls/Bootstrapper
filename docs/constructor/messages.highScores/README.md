@@ -9,7 +9,7 @@ messages.highScores#9a3bfd99 scores:Vector<HighScore> users:Vector<User> = messa
 ```
 
 * ID : `#9a3bfd99`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 57](../../layer/57/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messages.highScores/](https://tl.liveproto.dev/constructor/messages.highScores/)
 * Telegram docs : [core.telegram.org/constructor/messages.highScores](https://core.telegram.org/constructor/messages.highScores)

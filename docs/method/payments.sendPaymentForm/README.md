@@ -9,8 +9,9 @@ payments.sendPaymentForm#2d03522f flags:# form_id:long invoice:InputInvoice requ
 ```
 
 * ID : `#2d03522f`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 64](../../layer/64/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/payments.sendPaymentForm/](https://tl.liveproto.dev/method/payments.sendPaymentForm/)
 * Telegram docs : [core.telegram.org/method/payments.sendPaymentForm](https://core.telegram.org/method/payments.sendPaymentForm)
 
@@ -24,7 +25,7 @@ payments.sendPaymentForm#2d03522f flags:# form_id:long invoice:InputInvoice requ
 | `requested_info_id` | `string` | Optional `flags.0` | ID of saved and validated order info |
 | `shipping_option_id` | `string` | Optional `flags.1` | Chosen shipping option ID |
 | `credentials` | [`InputPaymentCredentials`](../../type/InputPaymentCredentials/README.md) | Required | Payment credentials |
-| `tip_amount` | `long` | Optional `flags.2` | Tip, in the smallest units of the currency (integer, not float/double). For example, for a price of US$ 1.45 pass amount = 145. See the exp parameter in currencies.json, it shows the number of digits past the decimal point for each currency (2 for the majority of currencies) |
+| `tip_amount` | `long` | Optional `flags.2` | Tip, in the smallest units of the currency (integer, not float/double). For example, for a price of US$ 1.45 pass amount = 145. See the exp parameter in currencies.json, it shows the number of digits past the decimal point for each currency (2 for the majority of currencies). |
 
 ## Result
 
@@ -36,12 +37,12 @@ Constructors that can be returned : [`payments.paymentResult`](../../constructor
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `FORM_UNSUPPORTED` | Please update your client |
-| 400 | `INVOICE_INVALID` | The specified invoice is invalid |
-| 400 | `MESSAGE_ID_INVALID` | The provided message id is invalid |
-| 400 | `PAYMENT_CREDENTIALS_INVALID` | The specified payment credentials are invalid |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
-| 400 | `TMP_PASSWORD_INVALID` | The passed tmp\_password is invalid |
+| 400 | `FORM_UNSUPPORTED` | Please update your client. |
+| 400 | `INVOICE_INVALID` | The specified invoice is invalid. |
+| 400 | `MESSAGE_ID_INVALID` | The provided message id is invalid. |
+| 400 | `PAYMENT_CREDENTIALS_INVALID` | The specified payment credentials are invalid. |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
+| 400 | `TMP_PASSWORD_INVALID` | The passed tmp\_password is invalid. |
 
 ## Related
 

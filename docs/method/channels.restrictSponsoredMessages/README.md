@@ -2,15 +2,16 @@
 
 # channels.restrictSponsoredMessages
 
-Disable ads on the specified channel, for all users
+Disable ads on the specified channel, for all users.
 
 ```tl
 channels.restrictSponsoredMessages#9ae91519 channel:InputChannel restricted:Bool = Updates;
 ```
 
 * ID : `#9ae91519`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 177](../../layer/177/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/channels.restrictSponsoredMessages/](https://tl.liveproto.dev/method/channels.restrictSponsoredMessages/)
 * Telegram docs : [core.telegram.org/method/channels.restrictSponsoredMessages](https://core.telegram.org/method/channels.restrictSponsoredMessages)
 
@@ -18,8 +19,8 @@ channels.restrictSponsoredMessages#9ae91519 channel:InputChannel restricted:Bool
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `channel` | [`InputChannel`](../../type/InputChannel/README.md) | Required | The channel |
-| `restricted` | [`Bool`](../../type/Bool/README.md) | Required | Whether to disable or re-enable ads |
+| `channel` | [`InputChannel`](../../type/InputChannel/README.md) | Required | The channel. |
+| `restricted` | [`Bool`](../../type/Bool/README.md) | Required | Whether to disable or re-enable ads. |
 
 ## Result
 
@@ -31,7 +32,7 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNEL_INVALID` | The provided channel is invalid |
+| 400 | `CHANNEL_INVALID` | The provided channel is invalid. |
 
 ## Related
 

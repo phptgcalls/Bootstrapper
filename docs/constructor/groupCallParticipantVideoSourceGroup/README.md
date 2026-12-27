@@ -9,7 +9,7 @@ groupCallParticipantVideoSourceGroup#dcb118b7 semantics:string sources:Vector<in
 ```
 
 * ID : `#dcb118b7`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 129](../../layer/129/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/groupCallParticipantVideoSourceGroup/](https://tl.liveproto.dev/constructor/groupCallParticipantVideoSourceGroup/)
 * Telegram docs : [core.telegram.org/constructor/groupCallParticipantVideoSourceGroup](https://core.telegram.org/constructor/groupCallParticipantVideoSourceGroup)

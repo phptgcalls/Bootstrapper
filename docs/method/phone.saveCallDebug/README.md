@@ -2,15 +2,16 @@
 
 # phone.saveCallDebug
 
-Send phone call debug data to server
+Send phone call debug data to server.
 
 ```tl
 phone.saveCallDebug#277add7e peer:InputPhoneCall debug:DataJSON = Bool;
 ```
 
 * ID : `#277add7e`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 65](../../layer/65/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/phone.saveCallDebug/](https://tl.liveproto.dev/method/phone.saveCallDebug/)
 * Telegram docs : [core.telegram.org/method/phone.saveCallDebug](https://core.telegram.org/method/phone.saveCallDebug)
 
@@ -31,8 +32,8 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CALL_PEER_INVALID` | The provided call peer object is invalid |
-| 400 | `DATA_JSON_INVALID` | The provided JSON data is invalid |
+| 400 | `CALL_PEER_INVALID` | The provided call peer object is invalid. |
+| 400 | `DATA_JSON_INVALID` | The provided JSON data is invalid. |
 
 ## Related
 

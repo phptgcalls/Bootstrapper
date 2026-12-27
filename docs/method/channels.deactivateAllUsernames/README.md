@@ -9,8 +9,9 @@ channels.deactivateAllUsernames#a245dd3 channel:InputChannel = Bool;
 ```
 
 * ID : `#0a245dd3`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 148](../../layer/148/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/channels.deactivateAllUsernames/](https://tl.liveproto.dev/method/channels.deactivateAllUsernames/)
 * Telegram docs : [core.telegram.org/method/channels.deactivateAllUsernames](https://core.telegram.org/method/channels.deactivateAllUsernames)
 
@@ -30,7 +31,7 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNEL_INVALID` | The provided channel is invalid |
+| 400 | `CHANNEL_INVALID` | The provided channel is invalid. |
 
 ## Related
 

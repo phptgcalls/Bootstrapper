@@ -2,15 +2,16 @@
 
 # account.resolveBusinessChatLink
 
-Resolve a business chat deep link
+Resolve a business chat deep link .
 
 ```tl
 account.resolveBusinessChatLink#5492e5ee slug:string = account.ResolvedBusinessChatLinks;
 ```
 
 * ID : `#5492e5ee`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 177](../../layer/177/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.resolveBusinessChatLink/](https://tl.liveproto.dev/method/account.resolveBusinessChatLink/)
 * Telegram docs : [core.telegram.org/method/account.resolveBusinessChatLink](https://core.telegram.org/method/account.resolveBusinessChatLink)
 
@@ -18,7 +19,7 @@ account.resolveBusinessChatLink#5492e5ee slug:string = account.ResolvedBusinessC
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `slug` | `string` | Required | Slug of the link, obtained as specified here |
+| `slug` | `string` | Required | Slug of the link, obtained as specified here . |
 
 ## Result
 
@@ -30,8 +31,8 @@ Constructors that can be returned : [`account.resolvedBusinessChatLinks`](../../
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHATLINK_SLUG_EMPTY` | The specified slug is empty |
-| 400 | `CHATLINK_SLUG_EXPIRED` | The specified business chat link has expired |
+| 400 | `CHATLINK_SLUG_EMPTY` | The specified slug is empty. |
+| 400 | `CHATLINK_SLUG_EXPIRED` | The specified business chat link has expired. |
 
 ## Related
 

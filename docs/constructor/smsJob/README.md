@@ -9,7 +9,7 @@ smsJob#e6a1eeb8 job_id:string phone_number:string text:string = SmsJob;
 ```
 
 * ID : `#e6a1eeb8`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 175](../../layer/175/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/smsJob/](https://tl.liveproto.dev/constructor/smsJob/)
 * Telegram docs : [core.telegram.org/constructor/smsJob](https://core.telegram.org/constructor/smsJob)

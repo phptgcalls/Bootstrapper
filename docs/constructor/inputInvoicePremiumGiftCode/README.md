@@ -9,7 +9,7 @@ inputInvoicePremiumGiftCode#98986c0d purpose:InputStorePaymentPurpose option:Pre
 ```
 
 * ID : `#98986c0d`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 166](../../layer/166/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputInvoicePremiumGiftCode/](https://tl.liveproto.dev/constructor/inputInvoicePremiumGiftCode/)
 * Telegram docs : [core.telegram.org/constructor/inputInvoicePremiumGiftCode](https://core.telegram.org/constructor/inputInvoicePremiumGiftCode)

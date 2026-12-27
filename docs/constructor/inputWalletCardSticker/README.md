@@ -7,7 +7,7 @@ inputWalletCardSticker#57df45a7 coordinates:MediaAreaCoordinates nft_address:str
 ```
 
 * ID : `#57df45a7`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 232](../../layer/232/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputWalletCardSticker/](https://tl.liveproto.dev/constructor/inputWalletCardSticker/)
 * Telegram docs : [core.telegram.org/constructor/inputWalletCardSticker](https://core.telegram.org/constructor/inputWalletCardSticker)

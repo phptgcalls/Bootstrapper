@@ -9,7 +9,7 @@ auth.sentCodeTypeMissedCall#82006484 prefix:string length:int = auth.SentCodeTyp
 ```
 
 * ID : `#82006484`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 135](../../layer/135/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/auth.sentCodeTypeMissedCall/](https://tl.liveproto.dev/constructor/auth.sentCodeTypeMissedCall/)
 * Telegram docs : [core.telegram.org/constructor/auth.sentCodeTypeMissedCall](https://core.telegram.org/constructor/auth.sentCodeTypeMissedCall)

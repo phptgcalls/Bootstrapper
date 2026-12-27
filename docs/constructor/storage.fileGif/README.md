@@ -9,7 +9,7 @@ storage.fileGif#cae1aadf = storage.FileType;
 ```
 
 * ID : `#cae1aadf`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/storage.fileGif/](https://tl.liveproto.dev/constructor/storage.fileGif/)
 * Telegram docs : [core.telegram.org/constructor/storage.fileGif](https://core.telegram.org/constructor/storage.fileGif)

@@ -2,15 +2,16 @@
 
 # messages.sendWebViewData
 
-Used by the user to relay data from an opened reply keyboard bot mini app to the bot that owns it
+Used by the user to relay data from an opened reply keyboard bot mini app to the bot that owns it.
 
 ```tl
 messages.sendWebViewData#dc0242c8 bot:InputUser random_id:long button_text:string data:string = Updates;
 ```
 
 * ID : `#dc0242c8`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 140](../../layer/140/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.sendWebViewData/](https://tl.liveproto.dev/method/messages.sendWebViewData/)
 * Telegram docs : [core.telegram.org/method/messages.sendWebViewData](https://core.telegram.org/method/messages.sendWebViewData)
 
@@ -19,9 +20,9 @@ messages.sendWebViewData#dc0242c8 bot:InputUser random_id:long button_text:strin
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
 | `bot` | [`InputUser`](../../type/InputUser/README.md) | Required | Bot that owns the web app |
-| `random_id` | `long` | Required | Unique client message ID to prevent duplicate sending of the same event. See here for more info on random ID deduplication and [updateMessageID](../../constructor/updateMessageID/README.md) mapping |
-| `button_text` | `string` | Required | Text of the keyboardButtonSimpleWebView that was pressed to open the web app |
-| `data` | `string` | Required | Data to relay to the bot, obtained from a web\_app\_data\_send JS event |
+| `random_id` | `long` | Required | Unique client message ID to prevent duplicate sending of the same event. See here for more info on random ID deduplication and [updateMessageID](../../constructor/updateMessageID/README.md) mapping. |
+| `button_text` | `string` | Required | Text of the keyboardButtonSimpleWebView that was pressed to open the web app. |
+| `data` | `string` | Required | Data to relay to the bot, obtained from a web\_app\_data\_send JS event. |
 
 ## Result
 
@@ -33,7 +34,7 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `BOT_INVALID` | This is not a valid bot |
+| 400 | `BOT_INVALID` | This is not a valid bot. |
 
 ## Related
 

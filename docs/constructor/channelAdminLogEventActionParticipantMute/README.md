@@ -9,7 +9,7 @@ channelAdminLogEventActionParticipantMute#f92424d2 participant:GroupCallParticip
 ```
 
 * ID : `#f92424d2`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 122](../../layer/122/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/channelAdminLogEventActionParticipantMute/](https://tl.liveproto.dev/constructor/channelAdminLogEventActionParticipantMute/)
 * Telegram docs : [core.telegram.org/constructor/channelAdminLogEventActionParticipantMute](https://core.telegram.org/constructor/channelAdminLogEventActionParticipantMute)

@@ -2,15 +2,16 @@
 
 # account.updateStatus
 
-Updates online user status
+Updates online user status.
 
 ```tl
 account.updateStatus#6628562c offline:Bool = Bool;
 ```
 
 * ID : `#6628562c`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.updateStatus/](https://tl.liveproto.dev/method/account.updateStatus/)
 * Telegram docs : [core.telegram.org/method/account.updateStatus](https://core.telegram.org/method/account.updateStatus)
 
@@ -18,7 +19,7 @@ account.updateStatus#6628562c offline:Bool = Bool;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `offline` | [`Bool`](../../type/Bool/README.md) | Required | If ([boolTrue](../../constructor/boolTrue/README.md)) is transmitted, user status will change to ([userStatusOffline](../../constructor/userStatusOffline/README.md)) |
+| `offline` | [`Bool`](../../type/Bool/README.md) | Required | If ([boolTrue](../../constructor/boolTrue/README.md)) is transmitted, user status will change to ([userStatusOffline](../../constructor/userStatusOffline/README.md)). |
 
 ## Result
 

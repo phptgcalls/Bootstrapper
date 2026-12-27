@@ -9,7 +9,7 @@ pollResults#ba7bb15e flags:# min:flags.0?true has_unread_votes:flags.6?true can_
 ```
 
 * ID : `#ba7bb15e`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 91](../../layer/91/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/pollResults/](https://tl.liveproto.dev/constructor/pollResults/)
 * Telegram docs : [core.telegram.org/constructor/pollResults](https://core.telegram.org/constructor/pollResults)

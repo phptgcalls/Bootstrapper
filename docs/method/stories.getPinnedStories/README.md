@@ -2,15 +2,16 @@
 
 # stories.getPinnedStories
 
-Fetch the stories pinned on a peer's profile
+Fetch the stories pinned on a peer's profile.
 
 ```tl
 stories.getPinnedStories#5821a5dc peer:InputPeer offset_id:int limit:int = stories.Stories;
 ```
 
 * ID : `#5821a5dc`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 160](../../layer/160/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/stories.getPinnedStories/](https://tl.liveproto.dev/method/stories.getPinnedStories/)
 * Telegram docs : [core.telegram.org/method/stories.getPinnedStories](https://core.telegram.org/method/stories.getPinnedStories)
 
@@ -32,9 +33,9 @@ Constructors that can be returned : [`stories.stories`](../../constructor/storie
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNEL_INVALID` | The provided channel is invalid |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
-| 400 | `USER_ID_INVALID` | The provided user ID is invalid |
+| 400 | `CHANNEL_INVALID` | The provided channel is invalid. |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
+| 400 | `USER_ID_INVALID` | The provided user ID is invalid. |
 
 ## Related
 

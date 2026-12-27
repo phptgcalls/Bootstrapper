@@ -2,15 +2,16 @@
 
 # phone.joinGroupCallPresentation
 
-Start screen sharing in a non-RTMP video chat/livestream or conference. Presentations are not supported in live stories or RTMP-mode video chats/livestreams, see here for more info
+Start screen sharing in a non-RTMP video chat/livestream or conference. Presentations are not supported in live stories or RTMP-mode video chats/livestreams, see here for more info.
 
 ```tl
 phone.joinGroupCallPresentation#cbea6bc4 call:InputGroupCall params:DataJSON = Updates;
 ```
 
 * ID : `#cbea6bc4`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 129](../../layer/129/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/phone.joinGroupCallPresentation/](https://tl.liveproto.dev/method/phone.joinGroupCallPresentation/)
 * Telegram docs : [core.telegram.org/method/phone.joinGroupCallPresentation](https://core.telegram.org/method/phone.joinGroupCallPresentation)
 
@@ -31,8 +32,8 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `GROUPCALL_INVALID` | The specified group call is invalid |
-| 403 | `PARTICIPANT_JOIN_MISSING` | Trying to enable a presentation, when the user hasn't joined the Video Chat with [phone.joinGroupCall](../../method/phone.joinGroupCall/README.md) |
+| 400 | `GROUPCALL_INVALID` | The specified group call is invalid. |
+| 403 | `PARTICIPANT_JOIN_MISSING` | Trying to enable a presentation, when the user hasn't joined the Video Chat with [phone.joinGroupCall](../../method/phone.joinGroupCall/README.md). |
 
 ## Related
 

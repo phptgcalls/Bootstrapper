@@ -9,8 +9,9 @@ auth.importWebTokenAuthorization#2db873a9 api_id:int api_hash:string web_auth_to
 ```
 
 * ID : `#2db873a9`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 150](../../layer/150/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/auth.importWebTokenAuthorization/](https://tl.liveproto.dev/method/auth.importWebTokenAuthorization/)
 * Telegram docs : [core.telegram.org/method/auth.importWebTokenAuthorization](https://core.telegram.org/method/auth.importWebTokenAuthorization)
 
@@ -32,8 +33,8 @@ Constructors that can be returned : [`auth.authorization`](../../constructor/aut
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `API_ID_INVALID` | API ID invalid |
-| 400 | `WEBAUTH_TOKEN_EXPIRED` | The specified auth token has expired |
+| 400 | `API_ID_INVALID` | API ID invalid. |
+| 400 | `WEBAUTH_TOKEN_EXPIRED` | The specified auth token has expired. |
 
 ## Related
 

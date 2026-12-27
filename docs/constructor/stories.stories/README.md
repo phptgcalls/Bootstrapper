@@ -9,7 +9,7 @@ stories.stories#63c3dd0a flags:# count:int stories:Vector<StoryItem> pinned_to_t
 ```
 
 * ID : `#63c3dd0a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 160](../../layer/160/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/stories.stories/](https://tl.liveproto.dev/constructor/stories.stories/)
 * Telegram docs : [core.telegram.org/constructor/stories.stories](https://core.telegram.org/constructor/stories.stories)

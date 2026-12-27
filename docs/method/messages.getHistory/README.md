@@ -2,15 +2,16 @@
 
 # messages.getHistory
 
-Returns the message history in a peer
+Returns the message history in a peer.
 
 ```tl
 messages.getHistory#4423e6c5 peer:InputPeer offset_id:int offset_date:int add_offset:int limit:int max_id:int min_id:int hash:long = messages.Messages;
 ```
 
 * ID : `#4423e6c5`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.getHistory/](https://tl.liveproto.dev/method/messages.getHistory/)
 * Telegram docs : [core.telegram.org/method/messages.getHistory](https://core.telegram.org/method/messages.getHistory)
 
@@ -21,7 +22,7 @@ messages.getHistory#4423e6c5 peer:InputPeer offset_id:int offset_date:int add_of
 | `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | Target peer |
 | `offset_id` | `int` | Required | Only return messages starting from the specified message ID |
 | `offset_date` | `int` | Required | Only return messages sent before the specified date |
-| `add_offset` | `int` | Required | Number of list elements to be skipped, negative values are also accepted |
+| `add_offset` | `int` | Required | Number of list elements to be skipped, negative values are also accepted. |
 | `limit` | `int` | Required | Number of results to return |
 | `max_id` | `int` | Required | If a positive value was transferred, the method will return only messages with IDs less than max\_id |
 | `min_id` | `int` | Required | If a positive value was transferred, the method will return only messages with IDs more than min\_id |
@@ -37,14 +38,14 @@ Constructors that can be returned : [`messages.messages`](../../constructor/mess
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNEL_INVALID` | The provided channel is invalid |
-| 406 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup |
-| 400 | `CHAT_ID_INVALID` | The provided chat id is invalid |
-| 400 | `CHAT_NOT_MODIFIED` | No changes were made to chat information because the new information you passed is identical to the current information |
-| 400 | `FROZEN_PARTICIPANT_MISSING` | The current account is frozen, and cannot access the specified peer |
-| 400 | `MSG_ID_INVALID` | Invalid message ID provided |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
-| 400 | `TAKEOUT_INVALID` | The specified takeout ID is invalid |
+| 400 | `CHANNEL_INVALID` | The provided channel is invalid. |
+| 406 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup. |
+| 400 | `CHAT_ID_INVALID` | The provided chat id is invalid. |
+| 400 | `CHAT_NOT_MODIFIED` | No changes were made to chat information because the new information you passed is identical to the current information. |
+| 400 | `FROZEN_PARTICIPANT_MISSING` | The current account is frozen, and cannot access the specified peer. |
+| 400 | `MSG_ID_INVALID` | Invalid message ID provided. |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
+| 400 | `TAKEOUT_INVALID` | The specified takeout ID is invalid. |
 
 ## Related
 

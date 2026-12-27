@@ -9,7 +9,7 @@ botMenuButton#c7b57ce6 text:string url:string = BotMenuButton;
 ```
 
 * ID : `#c7b57ce6`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 140](../../layer/140/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/botMenuButton/](https://tl.liveproto.dev/constructor/botMenuButton/)
 * Telegram docs : [core.telegram.org/constructor/botMenuButton](https://core.telegram.org/constructor/botMenuButton)

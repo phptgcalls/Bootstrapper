@@ -9,7 +9,7 @@ stories.peerStories#cae68768 stories:PeerStories chats:Vector<Chat> users:Vector
 ```
 
 * ID : `#cae68768`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 164](../../layer/164/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/stories.peerStories/](https://tl.liveproto.dev/constructor/stories.peerStories/)
 * Telegram docs : [core.telegram.org/constructor/stories.peerStories](https://core.telegram.org/constructor/stories.peerStories)

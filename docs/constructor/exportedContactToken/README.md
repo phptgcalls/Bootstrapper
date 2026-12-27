@@ -9,7 +9,7 @@ exportedContactToken#41bf109b url:string expires:int = ExportedContactToken;
 ```
 
 * ID : `#41bf109b`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 150](../../layer/150/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/exportedContactToken/](https://tl.liveproto.dev/constructor/exportedContactToken/)
 * Telegram docs : [core.telegram.org/constructor/exportedContactToken](https://core.telegram.org/constructor/exportedContactToken)

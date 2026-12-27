@@ -9,8 +9,9 @@ premium.getBoostsList#60f67660 flags:# gifts:flags.0?true peer:InputPeer offset:
 ```
 
 * ID : `#60f67660`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 166](../../layer/166/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/premium.getBoostsList/](https://tl.liveproto.dev/method/premium.getBoostsList/)
 * Telegram docs : [core.telegram.org/method/premium.getBoostsList](https://core.telegram.org/method/premium.getBoostsList)
 
@@ -34,8 +35,8 @@ Constructors that can be returned : [`premium.boostsList`](../../constructor/pre
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHAT_ADMIN_REQUIRED` | You must be an admin in this chat to do this |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 400 | `CHAT_ADMIN_REQUIRED` | You must be an admin in this chat to do this. |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Related
 

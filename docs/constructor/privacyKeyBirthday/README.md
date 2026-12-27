@@ -9,7 +9,7 @@ privacyKeyBirthday#2000a518 = PrivacyKey;
 ```
 
 * ID : `#2000a518`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 177](../../layer/177/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/privacyKeyBirthday/](https://tl.liveproto.dev/constructor/privacyKeyBirthday/)
 * Telegram docs : [core.telegram.org/constructor/privacyKeyBirthday](https://core.telegram.org/constructor/privacyKeyBirthday)

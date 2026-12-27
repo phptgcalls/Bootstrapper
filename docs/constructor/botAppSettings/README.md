@@ -9,7 +9,7 @@ botAppSettings#c99b1950 flags:# placeholder_path:flags.0?bytes background_color:
 ```
 
 * ID : `#c99b1950`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 193](../../layer/193/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/botAppSettings/](https://tl.liveproto.dev/constructor/botAppSettings/)
 * Telegram docs : [core.telegram.org/constructor/botAppSettings](https://core.telegram.org/constructor/botAppSettings)

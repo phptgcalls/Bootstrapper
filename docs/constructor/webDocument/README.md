@@ -9,7 +9,7 @@ webDocument#1c570ed1 url:string access_hash:long size:int mime_type:string attri
 ```
 
 * ID : `#1c570ed1`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 64](../../layer/64/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/webDocument/](https://tl.liveproto.dev/constructor/webDocument/)
 * Telegram docs : [core.telegram.org/constructor/webDocument](https://core.telegram.org/constructor/webDocument)

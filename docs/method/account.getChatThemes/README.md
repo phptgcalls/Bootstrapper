@@ -2,15 +2,16 @@
 
 # account.getChatThemes
 
-Get all available chat themes
+Get all available chat themes .
 
 ```tl
 account.getChatThemes#d638de89 hash:long = account.Themes;
 ```
 
 * ID : `#d638de89`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 132](../../layer/132/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.getChatThemes/](https://tl.liveproto.dev/method/account.getChatThemes/)
 * Telegram docs : [core.telegram.org/method/account.getChatThemes](https://core.telegram.org/method/account.getChatThemes)
 
@@ -18,7 +19,7 @@ account.getChatThemes#d638de89 hash:long = account.Themes;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `hash` | `long` | Required | Hash used for caching, for more info click here |
+| `hash` | `long` | Required | Hash used for caching, for more info click here. |
 
 ## Result
 

@@ -9,8 +9,9 @@ chatlists.getExportedInvites#ce03da83 chatlist:InputChatlist = chatlists.Exporte
 ```
 
 * ID : `#ce03da83`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 158](../../layer/158/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/chatlists.getExportedInvites/](https://tl.liveproto.dev/method/chatlists.getExportedInvites/)
 * Telegram docs : [core.telegram.org/method/chatlists.getExportedInvites](https://core.telegram.org/method/chatlists.getExportedInvites)
 
@@ -30,7 +31,7 @@ Constructors that can be returned : [`chatlists.exportedInvites`](../../construc
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `FILTER_ID_INVALID` | The specified filter ID is invalid |
+| 400 | `FILTER_ID_INVALID` | The specified filter ID is invalid. |
 
 ## Related
 

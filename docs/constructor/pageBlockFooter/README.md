@@ -9,7 +9,7 @@ pageBlockFooter#48870999 text:RichText = PageBlock;
 ```
 
 * ID : `#48870999`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 59](../../layer/59/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/pageBlockFooter/](https://tl.liveproto.dev/constructor/pageBlockFooter/)
 * Telegram docs : [core.telegram.org/constructor/pageBlockFooter](https://core.telegram.org/constructor/pageBlockFooter)

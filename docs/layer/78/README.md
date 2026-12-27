@@ -94,6 +94,8 @@ Compared with layer 77
 - updateReadFeed#6fa68e41 flags:# feed_id:int max_position:FeedPosition unread_count:flags.0?int unread_muted_count:flags.0?int = Update;
 ```
 
+[`feedPosition`](../../constructor/feedPosition/README.md) , [`updateReadFeed`](../../constructor/updateReadFeed/README.md)
+
 ## Types `+4 -4`
 
 ### Added 4
@@ -104,4 +106,6 @@ Compared with layer 77
 
 ### Removed 4
 
-`channels.FeedSources` , `FeedBroadcasts` , `FeedPosition` , `messages.FeedMessages`
+`channels.FeedSources` , `FeedBroadcasts` , `messages.FeedMessages`
+
+[`FeedPosition`](../../type/FeedPosition/README.md)

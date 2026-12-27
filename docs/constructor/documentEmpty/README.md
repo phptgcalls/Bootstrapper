@@ -9,7 +9,7 @@ documentEmpty#36f8c871 id:long = Document;
 ```
 
 * ID : `#36f8c871`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 10](../../layer/10/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/documentEmpty/](https://tl.liveproto.dev/constructor/documentEmpty/)
 * Telegram docs : [core.telegram.org/constructor/documentEmpty](https://core.telegram.org/constructor/documentEmpty)

@@ -9,7 +9,7 @@ topPeer#edcdc05b peer:Peer rating:double = TopPeer;
 ```
 
 * ID : `#edcdc05b`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 52](../../layer/52/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/topPeer/](https://tl.liveproto.dev/constructor/topPeer/)
 * Telegram docs : [core.telegram.org/constructor/topPeer](https://core.telegram.org/constructor/topPeer)

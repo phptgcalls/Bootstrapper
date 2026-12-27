@@ -9,8 +9,9 @@ messages.deleteTopicHistory#d2816f10 peer:InputPeer top_msg_id:int = messages.Af
 ```
 
 * ID : `#d2816f10`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 216](../../layer/216/README.md)
+* Who can use the method : Accounts and bots
 * LiveProto TL : [tl.liveproto.dev/method/messages.deleteTopicHistory/](https://tl.liveproto.dev/method/messages.deleteTopicHistory/)
 * Telegram docs : [core.telegram.org/method/messages.deleteTopicHistory](https://core.telegram.org/method/messages.deleteTopicHistory)
 
@@ -18,7 +19,7 @@ messages.deleteTopicHistory#d2816f10 peer:InputPeer top_msg_id:int = messages.Af
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | The supergroup forum, private chat (for forum-enabled bots) or bot forum (for users) where the topic is located |
+| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | The supergroup forum, private chat (for forum-enabled bots) or bot forum (for users) where the topic is located. |
 | `top_msg_id` | `int` | Required | Topic ID |
 
 ## Result
@@ -31,7 +32,7 @@ Constructors that can be returned : [`messages.affectedHistory`](../../construct
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNEL_INVALID` | The provided channel is invalid |
+| 400 | `CHANNEL_INVALID` | The provided channel is invalid. |
 
 ## Related
 

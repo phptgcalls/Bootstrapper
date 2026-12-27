@@ -9,7 +9,7 @@ account.autoDownloadSettings#63cacf26 low:AutoDownloadSettings medium:AutoDownlo
 ```
 
 * ID : `#63cacf26`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 96](../../layer/96/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/account.autoDownloadSettings/](https://tl.liveproto.dev/constructor/account.autoDownloadSettings/)
 * Telegram docs : [core.telegram.org/constructor/account.autoDownloadSettings](https://core.telegram.org/constructor/account.autoDownloadSettings)

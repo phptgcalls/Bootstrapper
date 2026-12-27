@@ -7,7 +7,7 @@ inputReplyToEphemeralMessage#4119b95e id:int = InputReplyTo;
 ```
 
 * ID : `#4119b95e`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 228](../../layer/228/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputReplyToEphemeralMessage/](https://tl.liveproto.dev/constructor/inputReplyToEphemeralMessage/)
 * Telegram docs : [core.telegram.org/constructor/inputReplyToEphemeralMessage](https://core.telegram.org/constructor/inputReplyToEphemeralMessage)

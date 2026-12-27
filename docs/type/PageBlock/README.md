@@ -50,7 +50,7 @@ Represents an instant view page element
 | [`pageBlockMath`](../../constructor/pageBlockMath/README.md) | `#59080c20` |  |
 | [`pageBlockThinking`](../../constructor/pageBlockThinking/README.md) | `#3c29a3e2` |  |
 | [`inputPageBlockMap`](../../constructor/inputPageBlockMap/README.md) | `#574b617f` |  |
-| [`pageBlockBlockquoteBlocks`](../../constructor/pageBlockBlockquoteBlocks/README.md) | `#0e6e47c4` |  |
+| [`pageBlockBlockquoteBlocks`](../../constructor/pageBlockBlockquoteBlocks/README.md) | `#2613f896` |  |
 | [`pageBlockButtonRow`](../../constructor/pageBlockButtonRow/README.md) | `#6d640318` |  |
 | [`pageBlockDocument`](../../constructor/pageBlockDocument/README.md) | `#38fa3ba3` |  |
 
@@ -95,7 +95,7 @@ pageBlockHeading6#682a41a9 text:RichText = PageBlock;
 pageBlockMath#59080c20 source:string = PageBlock;
 pageBlockThinking#3c29a3e2 text:RichText = PageBlock;
 inputPageBlockMap#574b617f geo:InputGeoPoint zoom:int w:int h:int caption:PageCaption = PageBlock;
-pageBlockBlockquoteBlocks#e6e47c4 blocks:Vector<PageBlock> caption:RichText = PageBlock;
+pageBlockBlockquoteBlocks#2613f896 flags:# collapsed:flags.0?true blocks:Vector<PageBlock> caption:RichText = PageBlock;
 pageBlockButtonRow#6d640318 flags:# align_left:flags.0?true align_center:flags.1?true align_right:flags.2?true buttons:Vector<PageButton> = PageBlock;
 pageBlockDocument#38fa3ba3 document_id:long caption:PageCaption = PageBlock;
 ```

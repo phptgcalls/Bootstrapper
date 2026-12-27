@@ -9,7 +9,7 @@ inputStickerSetItem#32da9e9c flags:# document:InputDocument emoji:string mask_co
 ```
 
 * ID : `#32da9e9c`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 67](../../layer/67/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputStickerSetItem/](https://tl.liveproto.dev/constructor/inputStickerSetItem/)
 * Telegram docs : [core.telegram.org/constructor/inputStickerSetItem](https://core.telegram.org/constructor/inputStickerSetItem)

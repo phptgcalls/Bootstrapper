@@ -9,7 +9,7 @@ starsTransactionPeerPlayMarket#7b560a0b = StarsTransactionPeer;
 ```
 
 * ID : `#7b560a0b`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 181](../../layer/181/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/starsTransactionPeerPlayMarket/](https://tl.liveproto.dev/constructor/starsTransactionPeerPlayMarket/)
 * Telegram docs : [core.telegram.org/constructor/starsTransactionPeerPlayMarket](https://core.telegram.org/constructor/starsTransactionPeerPlayMarket)

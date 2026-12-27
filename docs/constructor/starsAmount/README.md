@@ -9,7 +9,7 @@ starsAmount#bbb6b4a3 amount:long nanos:int = StarsAmount;
 ```
 
 * ID : `#bbb6b4a3`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 195](../../layer/195/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/starsAmount/](https://tl.liveproto.dev/constructor/starsAmount/)
 * Telegram docs : [core.telegram.org/constructor/starsAmount](https://core.telegram.org/constructor/starsAmount)

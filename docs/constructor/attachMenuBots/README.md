@@ -9,7 +9,7 @@ attachMenuBots#3c4301c0 hash:long bots:Vector<AttachMenuBot> users:Vector<User> 
 ```
 
 * ID : `#3c4301c0`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 140](../../layer/140/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/attachMenuBots/](https://tl.liveproto.dev/constructor/attachMenuBots/)
 * Telegram docs : [core.telegram.org/constructor/attachMenuBots](https://core.telegram.org/constructor/attachMenuBots)

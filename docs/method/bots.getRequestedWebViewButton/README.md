@@ -2,15 +2,16 @@
 
 # bots.getRequestedWebViewButton
 
-Fetch the peer request button a bot prepared for a Mini App with [bots.requestWebViewButton](../../method/bots.requestWebViewButton/README.md), invoked when the Mini App emits a web\_app\_request\_chat event, see here for more info
+Fetch the peer request button a bot prepared for a Mini App with [bots.requestWebViewButton](../../method/bots.requestWebViewButton/README.md), invoked when the Mini App emits a web\_app\_request\_chat event, see here for more info.
 
 ```tl
 bots.getRequestedWebViewButton#bf25b7f3 bot:InputUser webapp_req_id:string = KeyboardButton;
 ```
 
 * ID : `#bf25b7f3`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 224](../../layer/224/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/bots.getRequestedWebViewButton/](https://tl.liveproto.dev/method/bots.getRequestedWebViewButton/)
 * Telegram docs : [core.telegram.org/method/bots.getRequestedWebViewButton](https://core.telegram.org/method/bots.getRequestedWebViewButton)
 
@@ -31,8 +32,8 @@ Constructors that can be returned : [`keyboardButton`](../../constructor/keyboar
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `BOT_ID_INVALID` | The specified bot ID is invalid |
-| 400 | `WEBAPP_REQ_ID_INVALID` | The specified webapp\_req\_id is invalid |
+| 400 | `BOT_ID_INVALID` | The specified bot ID is invalid. |
+| 400 | `WEBAPP_REQ_ID_INVALID` | The specified webapp\_req\_id is invalid. |
 
 ## Related
 

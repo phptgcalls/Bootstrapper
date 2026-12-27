@@ -9,8 +9,9 @@ account.changePhone#70c32edb phone_number:string phone_code_hash:string phone_co
 ```
 
 * ID : `#70c32edb`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 20](../../layer/20/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.changePhone/](https://tl.liveproto.dev/method/account.changePhone/)
 * Telegram docs : [core.telegram.org/method/account.changePhone](https://core.telegram.org/method/account.changePhone)
 
@@ -32,11 +33,11 @@ Constructors that can be returned : [`userEmpty`](../../constructor/userEmpty/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `PHONE_CODE_EMPTY` | phone\_code is missing |
-| 400 | `PHONE_CODE_EXPIRED` | The phone code you provided has expired |
-| 400 | `PHONE_CODE_INVALID` | The provided phone code is invalid |
-| 406 | `PHONE_NUMBER_INVALID` | The phone number is invalid |
-| 400 | `PHONE_NUMBER_OCCUPIED` | The phone number is already in use |
+| 400 | `PHONE_CODE_EMPTY` | phone\_code is missing. |
+| 400 | `PHONE_CODE_EXPIRED` | The phone code you provided has expired. |
+| 400 | `PHONE_CODE_INVALID` | The provided phone code is invalid. |
+| 406 | `PHONE_NUMBER_INVALID` | The phone number is invalid. |
+| 400 | `PHONE_NUMBER_OCCUPIED` | The phone number is already in use. |
 
 ## Related
 

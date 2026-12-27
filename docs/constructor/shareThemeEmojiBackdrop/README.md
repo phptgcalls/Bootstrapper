@@ -7,7 +7,7 @@ shareThemeEmojiBackdrop#64b334e1 flags:# backdrop_id:flags.0?int emojis:flags.1?
 ```
 
 * ID : `#64b334e1`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 232](../../layer/232/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/shareThemeEmojiBackdrop/](https://tl.liveproto.dev/constructor/shareThemeEmojiBackdrop/)
 * Telegram docs : [core.telegram.org/constructor/shareThemeEmojiBackdrop](https://core.telegram.org/constructor/shareThemeEmojiBackdrop)

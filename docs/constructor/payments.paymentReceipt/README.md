@@ -9,7 +9,7 @@ payments.paymentReceipt#70c4fe03 flags:# date:int bot_id:long provider_id:long t
 ```
 
 * ID : `#70c4fe03`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 64](../../layer/64/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/payments.paymentReceipt/](https://tl.liveproto.dev/constructor/payments.paymentReceipt/)
 * Telegram docs : [core.telegram.org/constructor/payments.paymentReceipt](https://core.telegram.org/constructor/payments.paymentReceipt)

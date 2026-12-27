@@ -9,8 +9,9 @@ messages.savePreparedInlineMessage#f21f7f2f flags:# result:InputBotInlineResult 
 ```
 
 * ID : `#f21f7f2f`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 193](../../layer/193/README.md)
+* Who can use the method : Bots only
 * LiveProto TL : [tl.liveproto.dev/method/messages.savePreparedInlineMessage/](https://tl.liveproto.dev/method/messages.savePreparedInlineMessage/)
 * Telegram docs : [core.telegram.org/method/messages.savePreparedInlineMessage](https://core.telegram.org/method/messages.savePreparedInlineMessage)
 
@@ -33,10 +34,10 @@ Constructors that can be returned : [`messages.botPreparedInlineMessage`](../../
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `RESULT_ID_INVALID` | One of the specified result IDs is invalid |
-| 400 | `SEND_MESSAGE_GAME_INVALID` | An [inputBotInlineMessageGame](../../constructor/inputBotInlineMessageGame/README.md) can only be contained in an [inputBotInlineResultGame](../../constructor/inputBotInlineResultGame/README.md), not in an [inputBotInlineResult](../../constructor/inputBotInlineResult/README.md)/[inputBotInlineResultPhoto](../../constructor/inputBotInlineResultPhoto/README.md)/etc |
-| 400 | `USER_BOT_REQUIRED` | This method can only be called by a bot |
-| 400 | `USER_ID_INVALID` | The provided user ID is invalid |
+| 400 | `RESULT_ID_INVALID` | One of the specified result IDs is invalid. |
+| 400 | `SEND_MESSAGE_GAME_INVALID` | An [inputBotInlineMessageGame](../../constructor/inputBotInlineMessageGame/README.md) can only be contained in an [inputBotInlineResultGame](../../constructor/inputBotInlineResultGame/README.md), not in an [inputBotInlineResult](../../constructor/inputBotInlineResult/README.md)/[inputBotInlineResultPhoto](../../constructor/inputBotInlineResultPhoto/README.md)/etc. |
+| 400 | `USER_BOT_REQUIRED` | This method can only be called by a bot. |
+| 400 | `USER_ID_INVALID` | The provided user ID is invalid. |
 
 ## Related
 

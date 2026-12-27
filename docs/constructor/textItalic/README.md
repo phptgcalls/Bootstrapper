@@ -9,7 +9,7 @@ textItalic#d912a59c text:RichText = RichText;
 ```
 
 * ID : `#d912a59c`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 59](../../layer/59/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/textItalic/](https://tl.liveproto.dev/constructor/textItalic/)
 * Telegram docs : [core.telegram.org/constructor/textItalic](https://core.telegram.org/constructor/textItalic)

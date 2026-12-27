@@ -9,7 +9,7 @@ inputSavedStarGiftSlug#2085c238 slug:string = InputSavedStarGift;
 ```
 
 * ID : `#2085c238`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 203](../../layer/203/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputSavedStarGiftSlug/](https://tl.liveproto.dev/constructor/inputSavedStarGiftSlug/)
 * Telegram docs : [core.telegram.org/constructor/inputSavedStarGiftSlug](https://core.telegram.org/constructor/inputSavedStarGiftSlug)

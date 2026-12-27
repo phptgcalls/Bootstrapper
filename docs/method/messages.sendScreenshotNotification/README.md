@@ -9,8 +9,9 @@ messages.sendScreenshotNotification#a1405817 peer:InputPeer reply_to:InputReplyT
 ```
 
 * ID : `#a1405817`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 70](../../layer/70/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.sendScreenshotNotification/](https://tl.liveproto.dev/method/messages.sendScreenshotNotification/)
 * Telegram docs : [core.telegram.org/method/messages.sendScreenshotNotification](https://core.telegram.org/method/messages.sendScreenshotNotification)
 
@@ -19,8 +20,8 @@ messages.sendScreenshotNotification#a1405817 peer:InputPeer reply_to:InputReplyT
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
 | `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | Other user |
-| `reply_to` | [`InputReplyTo`](../../type/InputReplyTo/README.md) | Required | Indicates the message that was screenshotted (the specified message ID can also be 0 to avoid indicating any specific message) |
-| `random_id` | `long` | Required | Random ID to avoid message resending. See here for more info on random ID deduplication and [updateMessageID](../../constructor/updateMessageID/README.md) mapping |
+| `reply_to` | [`InputReplyTo`](../../type/InputReplyTo/README.md) | Required | Indicates the message that was screenshotted (the specified message ID can also be 0 to avoid indicating any specific message). |
+| `random_id` | `long` | Required | Random ID to avoid message resending. See here for more info on random ID deduplication and [updateMessageID](../../constructor/updateMessageID/README.md) mapping. |
 
 ## Result
 
@@ -32,11 +33,11 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `INPUT_USER_DEACTIVATED` | The specified user was deleted |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
-| 400 | `REPLY_MESSAGE_ID_INVALID` | The specified reply-to message ID is invalid |
-| 400 | `STORY_ID_INVALID` | The specified story ID is invalid |
-| 400 | `YOU_BLOCKED_USER` | You blocked this user |
+| 400 | `INPUT_USER_DEACTIVATED` | The specified user was deleted. |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
+| 400 | `REPLY_MESSAGE_ID_INVALID` | The specified reply-to message ID is invalid. |
+| 400 | `STORY_ID_INVALID` | The specified story ID is invalid. |
+| 400 | `YOU_BLOCKED_USER` | You blocked this user. |
 
 ## Layer history
 

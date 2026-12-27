@@ -9,8 +9,9 @@ messages.saveGif#327a30cb id:InputDocument unsave:Bool = Bool;
 ```
 
 * ID : `#327a30cb`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 44](../../layer/44/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.saveGif/](https://tl.liveproto.dev/method/messages.saveGif/)
 * Telegram docs : [core.telegram.org/method/messages.saveGif](https://core.telegram.org/method/messages.saveGif)
 
@@ -31,7 +32,7 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `GIF_ID_INVALID` | The provided GIF ID is invalid |
+| 400 | `GIF_ID_INVALID` | The provided GIF ID is invalid. |
 
 ## Related
 

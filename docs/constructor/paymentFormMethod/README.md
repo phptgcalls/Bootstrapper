@@ -9,7 +9,7 @@ paymentFormMethod#88f8f21b url:string title:string = PaymentFormMethod;
 ```
 
 * ID : `#88f8f21b`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 144](../../layer/144/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/paymentFormMethod/](https://tl.liveproto.dev/constructor/paymentFormMethod/)
 * Telegram docs : [core.telegram.org/constructor/paymentFormMethod](https://core.telegram.org/constructor/paymentFormMethod)

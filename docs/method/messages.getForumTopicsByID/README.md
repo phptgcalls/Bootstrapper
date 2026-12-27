@@ -9,8 +9,9 @@ messages.getForumTopicsByID#af0a4a08 peer:InputPeer topics:Vector<int> = message
 ```
 
 * ID : `#af0a4a08`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 216](../../layer/216/README.md)
+* Who can use the method : Accounts and bots
 * LiveProto TL : [tl.liveproto.dev/method/messages.getForumTopicsByID/](https://tl.liveproto.dev/method/messages.getForumTopicsByID/)
 * Telegram docs : [core.telegram.org/method/messages.getForumTopicsByID](https://core.telegram.org/method/messages.getForumTopicsByID)
 
@@ -18,7 +19,7 @@ messages.getForumTopicsByID#af0a4a08 peer:InputPeer topics:Vector<int> = message
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | The supergroup forum, private chat (for forum-enabled bots) or bot forum (for users) where the topic is located |
+| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | The supergroup forum, private chat (for forum-enabled bots) or bot forum (for users) where the topic is located. |
 | `topics` | `Vector<int>` | Required | Topic IDs |
 
 ## Result
@@ -31,8 +32,8 @@ Constructors that can be returned : [`messages.forumTopics`](../../constructor/m
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNEL_INVALID` | The provided channel is invalid |
-| 400 | `TOPICS_EMPTY` | You specified no topic IDs |
+| 400 | `CHANNEL_INVALID` | The provided channel is invalid. |
+| 400 | `TOPICS_EMPTY` | You specified no topic IDs. |
 
 ## Related
 

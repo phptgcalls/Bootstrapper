@@ -9,7 +9,7 @@ messageMediaGeoLive#b940c666 flags:# geo:GeoPoint heading:flags.0?int period:int
 ```
 
 * ID : `#b940c666`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 72](../../layer/72/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messageMediaGeoLive/](https://tl.liveproto.dev/constructor/messageMediaGeoLive/)
 * Telegram docs : [core.telegram.org/constructor/messageMediaGeoLive](https://core.telegram.org/constructor/messageMediaGeoLive)

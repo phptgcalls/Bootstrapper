@@ -9,7 +9,7 @@ inputReportReasonSpam#58dbcab8 = ReportReason;
 ```
 
 * ID : `#58dbcab8`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 43](../../layer/43/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputReportReasonSpam/](https://tl.liveproto.dev/constructor/inputReportReasonSpam/)
 * Telegram docs : [core.telegram.org/constructor/inputReportReasonSpam](https://core.telegram.org/constructor/inputReportReasonSpam)

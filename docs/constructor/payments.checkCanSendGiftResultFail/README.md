@@ -9,7 +9,7 @@ payments.checkCanSendGiftResultFail#d5e58274 reason:TextWithEntities = payments.
 ```
 
 * ID : `#d5e58274`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 213](../../layer/213/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/payments.checkCanSendGiftResultFail/](https://tl.liveproto.dev/constructor/payments.checkCanSendGiftResultFail/)
 * Telegram docs : [core.telegram.org/constructor/payments.checkCanSendGiftResultFail](https://core.telegram.org/constructor/payments.checkCanSendGiftResultFail)

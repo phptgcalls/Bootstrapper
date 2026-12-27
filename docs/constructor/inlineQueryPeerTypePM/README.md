@@ -9,7 +9,7 @@ inlineQueryPeerTypePM#833c0fac = InlineQueryPeerType;
 ```
 
 * ID : `#833c0fac`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 122](../../layer/122/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inlineQueryPeerTypePM/](https://tl.liveproto.dev/constructor/inlineQueryPeerTypePM/)
 * Telegram docs : [core.telegram.org/constructor/inlineQueryPeerTypePM](https://core.telegram.org/constructor/inlineQueryPeerTypePM)

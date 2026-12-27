@@ -9,7 +9,7 @@ peerLocated#ca461b5d peer:Peer expires:int distance:int = PeerLocated;
 ```
 
 * ID : `#ca461b5d`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 102](../../layer/102/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/peerLocated/](https://tl.liveproto.dev/constructor/peerLocated/)
 * Telegram docs : [core.telegram.org/constructor/peerLocated](https://core.telegram.org/constructor/peerLocated)

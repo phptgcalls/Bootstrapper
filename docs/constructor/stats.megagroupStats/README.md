@@ -9,7 +9,7 @@ stats.megagroupStats#ef7ff916 period:StatsDateRangeDays members:StatsAbsValueAnd
 ```
 
 * ID : `#ef7ff916`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 116](../../layer/116/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/stats.megagroupStats/](https://tl.liveproto.dev/constructor/stats.megagroupStats/)
 * Telegram docs : [core.telegram.org/constructor/stats.megagroupStats](https://core.telegram.org/constructor/stats.megagroupStats)

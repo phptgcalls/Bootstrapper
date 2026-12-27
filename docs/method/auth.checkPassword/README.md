@@ -2,15 +2,16 @@
 
 # auth.checkPassword
 
-Try logging to an account protected by a 2FA password
+Try logging to an account protected by a 2FA password.
 
 ```tl
 auth.checkPassword#d18b4d16 password:InputCheckPasswordSRP = auth.Authorization;
 ```
 
 * ID : `#d18b4d16`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 27](../../layer/27/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/auth.checkPassword/](https://tl.liveproto.dev/method/auth.checkPassword/)
 * Telegram docs : [core.telegram.org/method/auth.checkPassword](https://core.telegram.org/method/auth.checkPassword)
 
@@ -30,10 +31,10 @@ Constructors that can be returned : [`auth.authorization`](../../constructor/aut
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 500 | `AUTH_KEY_UNSYNCHRONIZED` | Internal error, please repeat the method call |
-| 400 | `PASSWORD_HASH_INVALID` | The provided password hash is invalid |
-| 400 | `SRP_ID_INVALID` | Invalid SRP ID provided |
-| 400 | `SRP_PASSWORD_CHANGED` | Password has changed |
+| 500 | `AUTH_KEY_UNSYNCHRONIZED` | Internal error, please repeat the method call. |
+| 400 | `PASSWORD_HASH_INVALID` | The provided password hash is invalid. |
+| 400 | `SRP_ID_INVALID` | Invalid SRP ID provided. |
+| 400 | `SRP_PASSWORD_CHANGED` | Password has changed. |
 
 ## Related
 

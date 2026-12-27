@@ -9,7 +9,7 @@ inputInvoiceStars#65f00ce3 purpose:InputStorePaymentPurpose = InputInvoice;
 ```
 
 * ID : `#65f00ce3`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 181](../../layer/181/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputInvoiceStars/](https://tl.liveproto.dev/constructor/inputInvoiceStars/)
 * Telegram docs : [core.telegram.org/constructor/inputInvoiceStars](https://core.telegram.org/constructor/inputInvoiceStars)

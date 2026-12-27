@@ -9,7 +9,7 @@ secureValueTypePassport#3dac6a00 = SecureValueType;
 ```
 
 * ID : `#3dac6a00`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 80](../../layer/80/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/secureValueTypePassport/](https://tl.liveproto.dev/constructor/secureValueTypePassport/)
 * Telegram docs : [core.telegram.org/constructor/secureValueTypePassport](https://core.telegram.org/constructor/secureValueTypePassport)

@@ -9,7 +9,7 @@ starsTransactionPeerUnsupported#95f2bfe4 = StarsTransactionPeer;
 ```
 
 * ID : `#95f2bfe4`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 181](../../layer/181/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/starsTransactionPeerUnsupported/](https://tl.liveproto.dev/constructor/starsTransactionPeerUnsupported/)
 * Telegram docs : [core.telegram.org/constructor/starsTransactionPeerUnsupported](https://core.telegram.org/constructor/starsTransactionPeerUnsupported)

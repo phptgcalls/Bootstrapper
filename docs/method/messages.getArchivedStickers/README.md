@@ -9,8 +9,9 @@ messages.getArchivedStickers#57f17692 flags:# masks:flags.0?true emojis:flags.1?
 ```
 
 * ID : `#57f17692`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 54](../../layer/54/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.getArchivedStickers/](https://tl.liveproto.dev/method/messages.getArchivedStickers/)
 * Telegram docs : [core.telegram.org/method/messages.getArchivedStickers](https://core.telegram.org/method/messages.getArchivedStickers)
 

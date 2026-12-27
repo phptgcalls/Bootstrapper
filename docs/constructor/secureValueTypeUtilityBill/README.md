@@ -9,7 +9,7 @@ secureValueTypeUtilityBill#fc36954e = SecureValueType;
 ```
 
 * ID : `#fc36954e`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 80](../../layer/80/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/secureValueTypeUtilityBill/](https://tl.liveproto.dev/constructor/secureValueTypeUtilityBill/)
 * Telegram docs : [core.telegram.org/constructor/secureValueTypeUtilityBill](https://core.telegram.org/constructor/secureValueTypeUtilityBill)

@@ -2,15 +2,16 @@
 
 # messages.discardEncryption
 
-Cancels a request for creation and/or delete info on secret chat
+Cancels a request for creation and/or delete info on secret chat.
 
 ```tl
 messages.discardEncryption#f393aea0 flags:# delete_history:flags.0?true chat_id:int = Bool;
 ```
 
 * ID : `#f393aea0`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 8](../../layer/8/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.discardEncryption/](https://tl.liveproto.dev/method/messages.discardEncryption/)
 * Telegram docs : [core.telegram.org/method/messages.discardEncryption](https://core.telegram.org/method/messages.discardEncryption)
 
@@ -32,10 +33,10 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHAT_ID_EMPTY` | The provided chat ID is empty |
-| 400 | `ENCRYPTION_ALREADY_ACCEPTED` | Secret chat already accepted |
-| 400 | `ENCRYPTION_ALREADY_DECLINED` | The secret chat was already declined |
-| 400 | `ENCRYPTION_ID_INVALID` | The provided secret chat ID is invalid |
+| 400 | `CHAT_ID_EMPTY` | The provided chat ID is empty. |
+| 400 | `ENCRYPTION_ALREADY_ACCEPTED` | Secret chat already accepted. |
+| 400 | `ENCRYPTION_ALREADY_DECLINED` | The secret chat was already declined. |
+| 400 | `ENCRYPTION_ID_INVALID` | The provided secret chat ID is invalid. |
 
 ## Related
 

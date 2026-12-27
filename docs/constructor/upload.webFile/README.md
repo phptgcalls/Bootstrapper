@@ -9,7 +9,7 @@ upload.webFile#21e753bc size:int mime_type:string file_type:storage.FileType mti
 ```
 
 * ID : `#21e753bc`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 64](../../layer/64/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/upload.webFile/](https://tl.liveproto.dev/constructor/upload.webFile/)
 * Telegram docs : [core.telegram.org/constructor/upload.webFile](https://core.telegram.org/constructor/upload.webFile)

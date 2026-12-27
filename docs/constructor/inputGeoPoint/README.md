@@ -9,7 +9,7 @@ inputGeoPoint#48222faf flags:# lat:double long:double accuracy_radius:flags.0?in
 ```
 
 * ID : `#48222faf`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputGeoPoint/](https://tl.liveproto.dev/constructor/inputGeoPoint/)
 * Telegram docs : [core.telegram.org/constructor/inputGeoPoint](https://core.telegram.org/constructor/inputGeoPoint)

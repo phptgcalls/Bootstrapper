@@ -2,15 +2,16 @@
 
 # phone.leaveGroupCall
 
-Leave a group call without ending it for other participants. This method can be used with all group call types, see here for more info
+Leave a group call without ending it for other participants. This method can be used with all group call types, see here for more info.
 
 ```tl
 phone.leaveGroupCall#500377f9 call:InputGroupCall source:int = Updates;
 ```
 
 * ID : `#500377f9`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 122](../../layer/122/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/phone.leaveGroupCall/](https://tl.liveproto.dev/method/phone.leaveGroupCall/)
 * Telegram docs : [core.telegram.org/method/phone.leaveGroupCall](https://core.telegram.org/method/phone.leaveGroupCall)
 
@@ -31,7 +32,7 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `GROUPCALL_INVALID` | The specified group call is invalid |
+| 400 | `GROUPCALL_INVALID` | The specified group call is invalid. |
 
 ## Related
 

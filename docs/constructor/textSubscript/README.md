@@ -9,7 +9,7 @@ textSubscript#ed6a8504 text:RichText = RichText;
 ```
 
 * ID : `#ed6a8504`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 88](../../layer/88/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/textSubscript/](https://tl.liveproto.dev/constructor/textSubscript/)
 * Telegram docs : [core.telegram.org/constructor/textSubscript](https://core.telegram.org/constructor/textSubscript)

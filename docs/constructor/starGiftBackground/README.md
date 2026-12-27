@@ -9,7 +9,7 @@ starGiftBackground#aff56398 center_color:int edge_color:int text_color:int = Sta
 ```
 
 * ID : `#aff56398`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 220](../../layer/220/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/starGiftBackground/](https://tl.liveproto.dev/constructor/starGiftBackground/)
 * Telegram docs : [core.telegram.org/constructor/starGiftBackground](https://core.telegram.org/constructor/starGiftBackground)

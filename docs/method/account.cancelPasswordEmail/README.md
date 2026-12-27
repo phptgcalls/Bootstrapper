@@ -2,15 +2,16 @@
 
 # account.cancelPasswordEmail
 
-Cancel the code that was sent to verify an email to use as 2FA recovery method
+Cancel the code that was sent to verify an email to use as 2FA recovery method.
 
 ```tl
 account.cancelPasswordEmail#c1cbd5b6 = Bool;
 ```
 
 * ID : `#c1cbd5b6`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 89](../../layer/89/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.cancelPasswordEmail/](https://tl.liveproto.dev/method/account.cancelPasswordEmail/)
 * Telegram docs : [core.telegram.org/method/account.cancelPasswordEmail](https://core.telegram.org/method/account.cancelPasswordEmail)
 
@@ -24,7 +25,7 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `EMAIL_HASH_EXPIRED` | Email hash expired |
+| 400 | `EMAIL_HASH_EXPIRED` | Email hash expired. |
 
 ## Related
 

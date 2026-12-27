@@ -2,15 +2,16 @@
 
 # messages.deleteHistory
 
-Deletes communication history
+Deletes communication history.
 
 ```tl
 messages.deleteHistory#b08f922a flags:# just_clear:flags.0?true revoke:flags.1?true peer:InputPeer max_id:int min_date:flags.2?int max_date:flags.3?int = messages.AffectedHistory;
 ```
 
 * ID : `#b08f922a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.deleteHistory/](https://tl.liveproto.dev/method/messages.deleteHistory/)
 * Telegram docs : [core.telegram.org/method/messages.deleteHistory](https://core.telegram.org/method/messages.deleteHistory)
 
@@ -36,15 +37,15 @@ Constructors that can be returned : [`messages.affectedHistory`](../../construct
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup |
-| 400 | `CHAT_ADMIN_REQUIRED` | You must be an admin in this chat to do this |
-| 400 | `CHAT_ID_INVALID` | The provided chat id is invalid |
-| 400 | `CHAT_REVOKE_DATE_UNSUPPORTED` | min\_date and max\_date are not available for using with non-user peers |
-| 400 | `MAX_DATE_INVALID` | The specified maximum date is invalid |
-| 400 | `MESSAGE_ID_INVALID` | The provided message id is invalid |
-| 400 | `MIN_DATE_INVALID` | The specified minimum date is invalid |
-| 400 | `MSG_ID_INVALID` | Invalid message ID provided |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 400 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup. |
+| 400 | `CHAT_ADMIN_REQUIRED` | You must be an admin in this chat to do this. |
+| 400 | `CHAT_ID_INVALID` | The provided chat id is invalid. |
+| 400 | `CHAT_REVOKE_DATE_UNSUPPORTED` | min\_date and max\_date are not available for using with non-user peers. |
+| 400 | `MAX_DATE_INVALID` | The specified maximum date is invalid. |
+| 400 | `MESSAGE_ID_INVALID` | The provided message id is invalid. |
+| 400 | `MIN_DATE_INVALID` | The specified minimum date is invalid. |
+| 400 | `MSG_ID_INVALID` | Invalid message ID provided. |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Related
 

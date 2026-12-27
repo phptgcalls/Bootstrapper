@@ -9,7 +9,7 @@ geoPointAddress#de4c5d93 flags:# country_iso2:string state:flags.0?string city:f
 ```
 
 * ID : `#de4c5d93`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 182](../../layer/182/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/geoPointAddress/](https://tl.liveproto.dev/constructor/geoPointAddress/)
 * Telegram docs : [core.telegram.org/constructor/geoPointAddress](https://core.telegram.org/constructor/geoPointAddress)

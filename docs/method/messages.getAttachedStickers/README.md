@@ -9,8 +9,9 @@ messages.getAttachedStickers#cc5b67cc media:InputStickeredMedia = Vector<Sticker
 ```
 
 * ID : `#cc5b67cc`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 56](../../layer/56/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.getAttachedStickers/](https://tl.liveproto.dev/method/messages.getAttachedStickers/)
 * Telegram docs : [core.telegram.org/method/messages.getAttachedStickers](https://core.telegram.org/method/messages.getAttachedStickers)
 
@@ -30,7 +31,7 @@ Constructors that can be returned : [`stickerSetCovered`](../../constructor/stic
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `MEDIA_EMPTY` | The provided media object is invalid |
+| 400 | `MEDIA_EMPTY` | The provided media object is invalid. |
 
 ## Related
 

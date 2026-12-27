@@ -2,15 +2,16 @@
 
 # account.getSavedMusicIds
 
-Fetch the full list of only the IDs of songs currently added to the profile, see here for more info
+Fetch the full list of only the IDs of songs currently added to the profile, see here for more info.
 
 ```tl
 account.getSavedMusicIds#e09d5faf hash:long = account.SavedMusicIds;
 ```
 
 * ID : `#e09d5faf`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 213](../../layer/213/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.getSavedMusicIds/](https://tl.liveproto.dev/method/account.getSavedMusicIds/)
 * Telegram docs : [core.telegram.org/method/account.getSavedMusicIds](https://core.telegram.org/method/account.getSavedMusicIds)
 
@@ -18,7 +19,7 @@ account.getSavedMusicIds#e09d5faf hash:long = account.SavedMusicIds;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `hash` | `long` | Required | Hash generated from the previously returned list of IDs |
+| `hash` | `long` | Required | Hash generated from the previously returned list of IDs. |
 
 ## Result
 

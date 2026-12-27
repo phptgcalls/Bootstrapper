@@ -9,7 +9,7 @@ photoPathSize#d8214d41 type:string bytes:bytes = PhotoSize;
 ```
 
 * ID : `#d8214d41`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 121](../../layer/121/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/photoPathSize/](https://tl.liveproto.dev/constructor/photoPathSize/)
 * Telegram docs : [core.telegram.org/constructor/photoPathSize](https://core.telegram.org/constructor/photoPathSize)

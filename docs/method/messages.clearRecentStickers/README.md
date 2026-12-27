@@ -9,8 +9,9 @@ messages.clearRecentStickers#8999602d flags:# attached:flags.0?true = Bool;
 ```
 
 * ID : `#8999602d`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 54](../../layer/54/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.clearRecentStickers/](https://tl.liveproto.dev/method/messages.clearRecentStickers/)
 * Telegram docs : [core.telegram.org/method/messages.clearRecentStickers](https://core.telegram.org/method/messages.clearRecentStickers)
 

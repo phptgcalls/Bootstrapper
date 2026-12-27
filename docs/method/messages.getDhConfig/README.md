@@ -2,15 +2,16 @@
 
 # messages.getDhConfig
 
-Returns configuration parameters for Diffie-Hellman key generation. Can also return a random sequence of bytes of required length
+Returns configuration parameters for Diffie-Hellman key generation. Can also return a random sequence of bytes of required length.
 
 ```tl
 messages.getDhConfig#26cf8950 version:int random_length:int = messages.DhConfig;
 ```
 
 * ID : `#26cf8950`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 8](../../layer/8/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.getDhConfig/](https://tl.liveproto.dev/method/messages.getDhConfig/)
 * Telegram docs : [core.telegram.org/method/messages.getDhConfig](https://core.telegram.org/method/messages.getDhConfig)
 
@@ -31,7 +32,7 @@ Constructors that can be returned : [`messages.dhConfigNotModified`](../../const
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `RANDOM_LENGTH_INVALID` | Random length invalid |
+| 400 | `RANDOM_LENGTH_INVALID` | Random length invalid. |
 
 ## Layer history
 

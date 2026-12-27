@@ -9,7 +9,7 @@ savedStarGift#41df43fc flags:# name_hidden:flags.0?true unsaved:flags.5?true ref
 ```
 
 * ID : `#41df43fc`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 198](../../layer/198/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/savedStarGift/](https://tl.liveproto.dev/constructor/savedStarGift/)
 * Telegram docs : [core.telegram.org/constructor/savedStarGift](https://core.telegram.org/constructor/savedStarGift)

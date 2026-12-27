@@ -9,8 +9,9 @@ messages.getPollVotes#b86e380e flags:# peer:InputPeer id:int option:flags.0?byte
 ```
 
 * ID : `#b86e380e`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 109](../../layer/109/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.getPollVotes/](https://tl.liveproto.dev/method/messages.getPollVotes/)
 * Telegram docs : [core.telegram.org/method/messages.getPollVotes](https://core.telegram.org/method/messages.getPollVotes)
 
@@ -22,7 +23,7 @@ messages.getPollVotes#b86e380e flags:# peer:InputPeer id:int option:flags.0?byte
 | `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | Chat where the poll was sent |
 | `id` | `int` | Required | Message ID |
 | `option` | `bytes` | Optional `flags.0` | Get only results for the specified poll option |
-| `offset` | `string` | Optional `flags.1` | Offset for results, taken from the next\_offset field of [messages.votesList](../../constructor/messages.votesList/README.md), initially an empty string. Note: if no more results are available, the method call will return an empty next\_offset; thus, avoid providing the next\_offset returned in [messages.votesList](../../constructor/messages.votesList/README.md) if it is empty, to avoid an infinite loop |
+| `offset` | `string` | Optional `flags.1` | Offset for results, taken from the next\_offset field of [messages.votesList](../../constructor/messages.votesList/README.md), initially an empty string. Note: if no more results are available, the method call will return an empty next\_offset; thus, avoid providing the next\_offset returned in [messages.votesList](../../constructor/messages.votesList/README.md) if it is empty, to avoid an infinite loop. |
 | `limit` | `int` | Required | Number of results to return |
 
 ## Result
@@ -35,9 +36,9 @@ Constructors that can be returned : [`messages.votesList`](../../constructor/mes
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 403 | `BROADCAST_FORBIDDEN` | Channel poll voters and reactions cannot be fetched to prevent deanonymization |
-| 400 | `MSG_ID_INVALID` | Invalid message ID provided |
-| 403 | `POLL_VOTE_REQUIRED` | Cast a vote in the poll before calling this method |
+| 403 | `BROADCAST_FORBIDDEN` | Channel poll voters and reactions cannot be fetched to prevent deanonymization. |
+| 400 | `MSG_ID_INVALID` | Invalid message ID provided. |
+| 403 | `POLL_VOTE_REQUIRED` | Cast a vote in the poll before calling this method. |
 
 ## Related
 

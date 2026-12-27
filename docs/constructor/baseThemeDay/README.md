@@ -9,7 +9,7 @@ baseThemeDay#fbd81688 = BaseTheme;
 ```
 
 * ID : `#fbd81688`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 107](../../layer/107/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/baseThemeDay/](https://tl.liveproto.dev/constructor/baseThemeDay/)
 * Telegram docs : [core.telegram.org/constructor/baseThemeDay](https://core.telegram.org/constructor/baseThemeDay)

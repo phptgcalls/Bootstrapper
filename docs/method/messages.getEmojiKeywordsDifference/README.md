@@ -2,15 +2,16 @@
 
 # messages.getEmojiKeywordsDifference
 
-Get changed emoji keywords
+Get changed emoji keywords .
 
 ```tl
 messages.getEmojiKeywordsDifference#1508b6af lang_code:string from_version:int = EmojiKeywordsDifference;
 ```
 
 * ID : `#1508b6af`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 97](../../layer/97/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.getEmojiKeywordsDifference/](https://tl.liveproto.dev/method/messages.getEmojiKeywordsDifference/)
 * Telegram docs : [core.telegram.org/method/messages.getEmojiKeywordsDifference](https://core.telegram.org/method/messages.getEmojiKeywordsDifference)
 

@@ -9,8 +9,9 @@ messages.getScheduledMessages#bdbb0464 peer:InputPeer id:Vector<int> = messages.
 ```
 
 * ID : `#bdbb0464`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 105](../../layer/105/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.getScheduledMessages/](https://tl.liveproto.dev/method/messages.getScheduledMessages/)
 * Telegram docs : [core.telegram.org/method/messages.getScheduledMessages](https://core.telegram.org/method/messages.getScheduledMessages)
 
@@ -31,9 +32,9 @@ Constructors that can be returned : [`messages.messages`](../../constructor/mess
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNEL_INVALID` | The provided channel is invalid |
-| 400 | `CHAT_ADMIN_REQUIRED` | You must be an admin in this chat to do this |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 400 | `CHANNEL_INVALID` | The provided channel is invalid. |
+| 400 | `CHAT_ADMIN_REQUIRED` | You must be an admin in this chat to do this. |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Related
 

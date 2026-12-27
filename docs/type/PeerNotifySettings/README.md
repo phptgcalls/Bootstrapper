@@ -26,9 +26,9 @@ peerNotifySettings#99622c0c flags:# show_previews:flags.0?Bool silent:flags.1?Bo
 
 [`account.getNotifySettings`](../../method/account.getNotifySettings/README.md)
 
-### Contained in 7
+### Contained in 8
 
-[`channelFull`](../../constructor/channelFull/README.md) , [`chatFull`](../../constructor/chatFull/README.md) , [`dialog`](../../constructor/dialog/README.md) , [`dialogCommunity`](../../constructor/dialogCommunity/README.md) , [`forumTopic`](../../constructor/forumTopic/README.md) , [`updateNotifySettings`](../../constructor/updateNotifySettings/README.md) , [`userFull`](../../constructor/userFull/README.md)
+[`channelFull`](../../constructor/channelFull/README.md) , [`chatFull`](../../constructor/chatFull/README.md) , [`communityFull`](../../constructor/communityFull/README.md) , [`dialog`](../../constructor/dialog/README.md) , [`dialogCommunity`](../../constructor/dialogCommunity/README.md) , [`forumTopic`](../../constructor/forumTopic/README.md) , [`updateNotifySettings`](../../constructor/updateNotifySettings/README.md) , [`userFull`](../../constructor/userFull/README.md)
 
 ## Layer history
 

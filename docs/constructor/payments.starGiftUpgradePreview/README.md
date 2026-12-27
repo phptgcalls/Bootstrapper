@@ -9,7 +9,7 @@ payments.starGiftUpgradePreview#3de1dfed sample_attributes:Vector<StarGiftAttrib
 ```
 
 * ID : `#3de1dfed`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 196](../../layer/196/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/payments.starGiftUpgradePreview/](https://tl.liveproto.dev/constructor/payments.starGiftUpgradePreview/)
 * Telegram docs : [core.telegram.org/constructor/payments.starGiftUpgradePreview](https://core.telegram.org/constructor/payments.starGiftUpgradePreview)

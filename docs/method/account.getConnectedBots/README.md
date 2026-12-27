@@ -9,8 +9,9 @@ account.getConnectedBots#4ea4c80f = account.ConnectedBots;
 ```
 
 * ID : `#4ea4c80f`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 176](../../layer/176/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.getConnectedBots/](https://tl.liveproto.dev/method/account.getConnectedBots/)
 * Telegram docs : [core.telegram.org/method/account.getConnectedBots](https://core.telegram.org/method/account.getConnectedBots)
 

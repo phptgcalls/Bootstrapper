@@ -2,15 +2,16 @@
 
 # phone.requestCall
 
-Start a telegram phone call, see here for more info on the full flow
+Start a telegram phone call, see here for more info on the full flow.
 
 ```tl
 phone.requestCall#42ff96ed flags:# video:flags.0?true user_id:InputUser random_id:int g_a_hash:bytes protocol:PhoneCallProtocol = phone.PhoneCall;
 ```
 
 * ID : `#42ff96ed`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 65](../../layer/65/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/phone.requestCall/](https://tl.liveproto.dev/method/phone.requestCall/)
 * Telegram docs : [core.telegram.org/method/phone.requestCall](https://core.telegram.org/method/phone.requestCall)
 
@@ -21,7 +22,7 @@ phone.requestCall#42ff96ed flags:# video:flags.0?true user_id:InputUser random_i
 | `flags` | `#` | Bit field | Flags, see TL conditional fields |
 | `video` | `true` | Flag `flags.0` | Whether to start a video call |
 | `user_id` | [`InputUser`](../../type/InputUser/README.md) | Required | Destination of the phone call |
-| `random_id` | `int` | Required | Random ID to avoid resending the same object. See here for more info on random ID deduplication and [updateMessageID](../../constructor/updateMessageID/README.md) mapping |
+| `random_id` | `int` | Required | Random ID to avoid resending the same object. See here for more info on random ID deduplication and [updateMessageID](../../constructor/updateMessageID/README.md) mapping. |
 | `g_a_hash` | `bytes` | Required | Parameter for E2E encryption key exchange |
 | `protocol` | [`PhoneCallProtocol`](../../type/PhoneCallProtocol/README.md) | Required | Phone call settings |
 
@@ -35,14 +36,14 @@ Constructors that can be returned : [`phone.phoneCall`](../../constructor/phone.
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CALL_PROTOCOL_FLAGS_INVALID` | Call protocol flags invalid |
-| 400 | `CALL_PROTOCOL_LAYER_INVALID` | The specified protocol layer version range is invalid |
-| 400 | `INPUT_USER_DEACTIVATED` | The specified user was deleted |
-| 400 | `PARTICIPANT_VERSION_OUTDATED` | The other participant does not use an up to date telegram client with support for calls |
-| 500 | `RANDOM_ID_DUPLICATE` | You provided a random ID that was already used |
-| 400 | `USER_ID_INVALID` | The provided user ID is invalid |
-| 403 | `USER_IS_BLOCKED` | You were blocked by this user |
-| 403 | `USER_PRIVACY_RESTRICTED` | The user's privacy settings do not allow you to do this |
+| 400 | `CALL_PROTOCOL_FLAGS_INVALID` | Call protocol flags invalid. |
+| 400 | `CALL_PROTOCOL_LAYER_INVALID` | The specified protocol layer version range is invalid. |
+| 400 | `INPUT_USER_DEACTIVATED` | The specified user was deleted. |
+| 400 | `PARTICIPANT_VERSION_OUTDATED` | The other participant does not use an up to date telegram client with support for calls. |
+| 500 | `RANDOM_ID_DUPLICATE` | You provided a random ID that was already used. |
+| 400 | `USER_ID_INVALID` | The provided user ID is invalid. |
+| 403 | `USER_IS_BLOCKED` | You were blocked by this user. |
+| 403 | `USER_PRIVACY_RESTRICTED` | The user's privacy settings do not allow you to do this. |
 
 ## Related
 

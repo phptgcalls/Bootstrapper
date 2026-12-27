@@ -7,7 +7,7 @@ wallet.enableBackup#4500c525 flags:# parts:Vector<bytes> new_public_key:flags.1?
 ```
 
 * ID : `#4500c525`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 230](../../layer/230/README.md)
 * LiveProto TL : [tl.liveproto.dev/method/wallet.enableBackup/](https://tl.liveproto.dev/method/wallet.enableBackup/)
 * Telegram docs : [core.telegram.org/method/wallet.enableBackup](https://core.telegram.org/method/wallet.enableBackup)

@@ -9,7 +9,7 @@ account.connectedBots#17d7f87b connected_bots:Vector<ConnectedBot> users:Vector<
 ```
 
 * ID : `#17d7f87b`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 176](../../layer/176/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/account.connectedBots/](https://tl.liveproto.dev/constructor/account.connectedBots/)
 * Telegram docs : [core.telegram.org/constructor/account.connectedBots](https://core.telegram.org/constructor/account.connectedBots)

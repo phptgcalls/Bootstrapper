@@ -9,7 +9,7 @@ messageEntityCashtag#4c4e743f offset:int length:int = MessageEntity;
 ```
 
 * ID : `#4c4e743f`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 76](../../layer/76/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messageEntityCashtag/](https://tl.liveproto.dev/constructor/messageEntityCashtag/)
 * Telegram docs : [core.telegram.org/constructor/messageEntityCashtag](https://core.telegram.org/constructor/messageEntityCashtag)

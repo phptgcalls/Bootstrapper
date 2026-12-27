@@ -2,15 +2,16 @@
 
 # invokeWithoutUpdates
 
-Invoke a request without subscribing the used connection for updates (this is enabled by default for file queries)
+Invoke a request without subscribing the used connection for updates (this is enabled by default for file queries).
 
 ```tl
 invokeWithoutUpdates#bf9459b7 {X:Type} query:!X = X;
 ```
 
 * ID : `#bf9459b7`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 28](../../layer/28/README.md)
+* Who can use the method : Accounts and bots
 * LiveProto TL : [tl.liveproto.dev/method/invokeWithoutUpdates/](https://tl.liveproto.dev/method/invokeWithoutUpdates/)
 * Telegram docs : [core.telegram.org/method/invokeWithoutUpdates](https://core.telegram.org/method/invokeWithoutUpdates)
 

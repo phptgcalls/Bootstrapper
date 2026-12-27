@@ -9,7 +9,7 @@ forumTopic#fcdad815 flags:# my:flags.1?true closed:flags.2?true pinned:flags.3?t
 ```
 
 * ID : `#fcdad815`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 148](../../layer/148/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/forumTopic/](https://tl.liveproto.dev/constructor/forumTopic/)
 * Telegram docs : [core.telegram.org/constructor/forumTopic](https://core.telegram.org/constructor/forumTopic)

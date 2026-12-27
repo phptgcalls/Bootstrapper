@@ -2,14 +2,15 @@
 
 # help.saveAppLog
 
-Saves logs of application on the server
+Saves logs of application on the server.
 
 ```tl
 help.saveAppLog#6f02f748 events:Vector<InputAppEvent> = Bool;
 ```
 
 * ID : `#6f02f748`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/help.saveAppLog/](https://tl.liveproto.dev/method/help.saveAppLog/)
 * Telegram docs : [core.telegram.org/method/help.saveAppLog](https://core.telegram.org/method/help.saveAppLog)
 

@@ -9,7 +9,7 @@ messageEntityPhone#9b69e34b offset:int length:int = MessageEntity;
 ```
 
 * ID : `#9b69e34b`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 76](../../layer/76/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messageEntityPhone/](https://tl.liveproto.dev/constructor/messageEntityPhone/)
 * Telegram docs : [core.telegram.org/constructor/messageEntityPhone](https://core.telegram.org/constructor/messageEntityPhone)

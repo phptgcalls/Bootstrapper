@@ -9,7 +9,7 @@ inputPeerChat#35a95cb9 chat_id:long = InputPeer;
 ```
 
 * ID : `#35a95cb9`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputPeerChat/](https://tl.liveproto.dev/constructor/inputPeerChat/)
 * Telegram docs : [core.telegram.org/constructor/inputPeerChat](https://core.telegram.org/constructor/inputPeerChat)

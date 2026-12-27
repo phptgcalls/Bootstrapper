@@ -9,8 +9,9 @@ messages.getSearchCounters#1bbcf300 flags:# peer:InputPeer saved_peer_id:flags.2
 ```
 
 * ID : `#1bbcf300`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 100](../../layer/100/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.getSearchCounters/](https://tl.liveproto.dev/method/messages.getSearchCounters/)
 * Telegram docs : [core.telegram.org/method/messages.getSearchCounters](https://core.telegram.org/method/messages.getSearchCounters)
 
@@ -20,7 +21,7 @@ messages.getSearchCounters#1bbcf300 flags:# peer:InputPeer saved_peer_id:flags.2
 | --- | --- | --- | --- |
 | `flags` | `#` | Bit field | Flags, see TL conditional fields |
 | `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | Peer where to search |
-| `saved_peer_id` | [`InputPeer`](../../type/InputPeer/README.md) | Optional `flags.2` | Search within the saved message dialog with this ID |
+| `saved_peer_id` | [`InputPeer`](../../type/InputPeer/README.md) | Optional `flags.2` | Search within the saved message dialog with this ID. |
 | `top_msg_id` | `int` | Optional `flags.0` | If set, consider only messages within the specified forum topic |
 | `filters` | `Vector<`[`MessagesFilter`](../../type/MessagesFilter/README.md)`>` | Required | Search filters |
 
@@ -34,7 +35,7 @@ Constructors that can be returned : [`messages.searchCounter`](../../constructor
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Layer history
 

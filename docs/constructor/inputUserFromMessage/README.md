@@ -9,7 +9,7 @@ inputUserFromMessage#1da448e2 peer:InputPeer msg_id:int user_id:long = InputUser
 ```
 
 * ID : `#1da448e2`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 100](../../layer/100/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputUserFromMessage/](https://tl.liveproto.dev/constructor/inputUserFromMessage/)
 * Telegram docs : [core.telegram.org/constructor/inputUserFromMessage](https://core.telegram.org/constructor/inputUserFromMessage)

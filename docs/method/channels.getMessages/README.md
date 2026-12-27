@@ -9,8 +9,9 @@ channels.getMessages#ad8c9a23 channel:InputChannel id:Vector<InputMessage> = mes
 ```
 
 * ID : `#ad8c9a23`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 38](../../layer/38/README.md)
+* Who can use the method : Accounts and bots
 * LiveProto TL : [tl.liveproto.dev/method/channels.getMessages/](https://tl.liveproto.dev/method/channels.getMessages/)
 * Telegram docs : [core.telegram.org/method/channels.getMessages](https://core.telegram.org/method/channels.getMessages)
 
@@ -31,13 +32,13 @@ Constructors that can be returned : [`messages.messages`](../../constructor/mess
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNEL_INVALID` | The provided channel is invalid |
-| 406 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup |
-| 400 | `CHAT_NOT_MODIFIED` | No changes were made to chat information because the new information you passed is identical to the current information |
-| 400 | `FROZEN_PARTICIPANT_MISSING` | The current account is frozen, and cannot access the specified peer |
-| 400 | `MESSAGE_IDS_EMPTY` | No message ids were provided |
-| 400 | `MSG_ID_INVALID` | Invalid message ID provided |
-| 400 | `USER_BANNED_IN_CHANNEL` | You're banned from sending messages in supergroups/channels |
+| 400 | `CHANNEL_INVALID` | The provided channel is invalid. |
+| 406 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup. |
+| 400 | `CHAT_NOT_MODIFIED` | No changes were made to chat information because the new information you passed is identical to the current information. |
+| 400 | `FROZEN_PARTICIPANT_MISSING` | The current account is frozen, and cannot access the specified peer. |
+| 400 | `MESSAGE_IDS_EMPTY` | No message ids were provided. |
+| 400 | `MSG_ID_INVALID` | Invalid message ID provided. |
+| 400 | `USER_BANNED_IN_CHANNEL` | You're banned from sending messages in supergroups/channels. |
 
 ## Related
 

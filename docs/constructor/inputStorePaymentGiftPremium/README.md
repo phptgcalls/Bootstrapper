@@ -9,7 +9,7 @@ inputStorePaymentGiftPremium#616f7fe8 user_id:InputUser currency:string amount:l
 ```
 
 * ID : `#616f7fe8`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 144](../../layer/144/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputStorePaymentGiftPremium/](https://tl.liveproto.dev/constructor/inputStorePaymentGiftPremium/)
 * Telegram docs : [core.telegram.org/constructor/inputStorePaymentGiftPremium](https://core.telegram.org/constructor/inputStorePaymentGiftPremium)

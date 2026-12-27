@@ -9,7 +9,7 @@ notifyUsers#b4c83b4c = NotifyPeer;
 ```
 
 * ID : `#b4c83b4c`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 14](../../layer/14/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/notifyUsers/](https://tl.liveproto.dev/constructor/notifyUsers/)
 * Telegram docs : [core.telegram.org/constructor/notifyUsers](https://core.telegram.org/constructor/notifyUsers)

@@ -2,15 +2,16 @@
 
 # messages.getSearchResultsPositions
 
-Returns sparse positions of messages of the specified type in the chat to be used for shared media scroll implementation
+Returns sparse positions of messages of the specified type in the chat to be used for shared media scroll implementation.
 
 ```tl
 messages.getSearchResultsPositions#9c7f2f10 flags:# peer:InputPeer saved_peer_id:flags.2?InputPeer filter:MessagesFilter offset_id:int limit:int = messages.SearchResultsPositions;
 ```
 
 * ID : `#9c7f2f10`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 134](../../layer/134/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.getSearchResultsPositions/](https://tl.liveproto.dev/method/messages.getSearchResultsPositions/)
 * Telegram docs : [core.telegram.org/method/messages.getSearchResultsPositions](https://core.telegram.org/method/messages.getSearchResultsPositions)
 
@@ -20,8 +21,8 @@ messages.getSearchResultsPositions#9c7f2f10 flags:# peer:InputPeer saved_peer_id
 | --- | --- | --- | --- |
 | `flags` | `#` | Bit field | Flags, see TL conditional fields |
 | `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | Peer where to search |
-| `saved_peer_id` | [`InputPeer`](../../type/InputPeer/README.md) | Optional `flags.2` | Search within the saved message dialog with this ID |
-| `filter` | [`MessagesFilter`](../../type/MessagesFilter/README.md) | Required | Message filter, [inputMessagesFilterEmpty](../../constructor/inputMessagesFilterEmpty/README.md), [inputMessagesFilterMyMentions](../../constructor/inputMessagesFilterMyMentions/README.md) filters are not supported by this method |
+| `saved_peer_id` | [`InputPeer`](../../type/InputPeer/README.md) | Optional `flags.2` | Search within the saved message dialog with this ID. |
+| `filter` | [`MessagesFilter`](../../type/MessagesFilter/README.md) | Required | Message filter, [inputMessagesFilterEmpty](../../constructor/inputMessagesFilterEmpty/README.md), [inputMessagesFilterMyMentions](../../constructor/inputMessagesFilterMyMentions/README.md) filters are not supported by this method. |
 | `offset_id` | `int` | Required | Offsets for pagination, for more info click here |
 | `limit` | `int` | Required | Maximum number of results to return, see pagination |
 
@@ -35,7 +36,7 @@ Constructors that can be returned : [`messages.searchResultsPositions`](../../co
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Related
 

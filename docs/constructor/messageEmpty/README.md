@@ -9,7 +9,7 @@ messageEmpty#90a6ca84 flags:# id:int peer_id:flags.0?Peer = Message;
 ```
 
 * ID : `#90a6ca84`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messageEmpty/](https://tl.liveproto.dev/constructor/messageEmpty/)
 * Telegram docs : [core.telegram.org/constructor/messageEmpty](https://core.telegram.org/constructor/messageEmpty)

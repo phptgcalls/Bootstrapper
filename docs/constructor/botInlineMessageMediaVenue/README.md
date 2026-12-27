@@ -9,7 +9,7 @@ botInlineMessageMediaVenue#8a86659c flags:# geo:GeoPoint title:string address:st
 ```
 
 * ID : `#8a86659c`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 51](../../layer/51/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/botInlineMessageMediaVenue/](https://tl.liveproto.dev/constructor/botInlineMessageMediaVenue/)
 * Telegram docs : [core.telegram.org/constructor/botInlineMessageMediaVenue](https://core.telegram.org/constructor/botInlineMessageMediaVenue)

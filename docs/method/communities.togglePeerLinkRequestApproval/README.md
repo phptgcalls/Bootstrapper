@@ -7,7 +7,7 @@ communities.togglePeerLinkRequestApproval#8c8219a8 flags:# reject:flags.0?true c
 ```
 
 * ID : `#8c8219a8`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 228](../../layer/228/README.md)
 * LiveProto TL : [tl.liveproto.dev/method/communities.togglePeerLinkRequestApproval/](https://tl.liveproto.dev/method/communities.togglePeerLinkRequestApproval/)
 * Telegram docs : [core.telegram.org/method/communities.togglePeerLinkRequestApproval](https://core.telegram.org/method/communities.togglePeerLinkRequestApproval)

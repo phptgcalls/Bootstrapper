@@ -2,15 +2,16 @@
 
 # payments.assignPlayMarketTransaction
 
-Informs server about a purchase made through the Play Store: for official applications only
+Informs server about a purchase made through the Play Store: for official applications only.
 
 ```tl
 payments.assignPlayMarketTransaction#dffd50d3 receipt:DataJSON purpose:InputStorePaymentPurpose = Updates;
 ```
 
 * ID : `#dffd50d3`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 143](../../layer/143/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/payments.assignPlayMarketTransaction/](https://tl.liveproto.dev/method/payments.assignPlayMarketTransaction/)
 * Telegram docs : [core.telegram.org/method/payments.assignPlayMarketTransaction](https://core.telegram.org/method/payments.assignPlayMarketTransaction)
 
@@ -31,7 +32,7 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `DATA_JSON_INVALID` | The provided JSON data is invalid |
+| 400 | `DATA_JSON_INVALID` | The provided JSON data is invalid. |
 
 ## Related
 

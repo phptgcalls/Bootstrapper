@@ -9,7 +9,7 @@ messages.myStickers#faff629d count:int sets:Vector<StickerSetCovered> = messages
 ```
 
 * ID : `#faff629d`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 177](../../layer/177/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messages.myStickers/](https://tl.liveproto.dev/constructor/messages.myStickers/)
 * Telegram docs : [core.telegram.org/constructor/messages.myStickers](https://core.telegram.org/constructor/messages.myStickers)

@@ -9,7 +9,7 @@ availableReaction#c077ec01 flags:# inactive:flags.0?true premium:flags.2?true re
 ```
 
 * ID : `#c077ec01`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 136](../../layer/136/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/availableReaction/](https://tl.liveproto.dev/constructor/availableReaction/)
 * Telegram docs : [core.telegram.org/constructor/availableReaction](https://core.telegram.org/constructor/availableReaction)

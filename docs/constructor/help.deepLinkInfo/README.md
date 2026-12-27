@@ -9,7 +9,7 @@ help.deepLinkInfo#6a4ee832 flags:# update_app:flags.0?true message:string entiti
 ```
 
 * ID : `#6a4ee832`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 80](../../layer/80/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/help.deepLinkInfo/](https://tl.liveproto.dev/constructor/help.deepLinkInfo/)
 * Telegram docs : [core.telegram.org/constructor/help.deepLinkInfo](https://core.telegram.org/constructor/help.deepLinkInfo)

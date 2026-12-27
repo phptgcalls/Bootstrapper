@@ -9,7 +9,7 @@ connectedBotStarRef#19a13f71 flags:# revoked:flags.1?true url:string date:int bo
 ```
 
 * ID : `#19a13f71`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 195](../../layer/195/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/connectedBotStarRef/](https://tl.liveproto.dev/constructor/connectedBotStarRef/)
 * Telegram docs : [core.telegram.org/constructor/connectedBotStarRef](https://core.telegram.org/constructor/connectedBotStarRef)

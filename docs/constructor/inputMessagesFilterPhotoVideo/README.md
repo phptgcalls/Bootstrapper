@@ -9,7 +9,7 @@ inputMessagesFilterPhotoVideo#56e9f0e4 = MessagesFilter;
 ```
 
 * ID : `#56e9f0e4`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputMessagesFilterPhotoVideo/](https://tl.liveproto.dev/constructor/inputMessagesFilterPhotoVideo/)
 * Telegram docs : [core.telegram.org/constructor/inputMessagesFilterPhotoVideo](https://core.telegram.org/constructor/inputMessagesFilterPhotoVideo)

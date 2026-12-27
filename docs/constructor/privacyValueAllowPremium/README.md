@@ -9,7 +9,7 @@ privacyValueAllowPremium#ece9814b = PrivacyRule;
 ```
 
 * ID : `#ece9814b`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 177](../../layer/177/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/privacyValueAllowPremium/](https://tl.liveproto.dev/constructor/privacyValueAllowPremium/)
 * Telegram docs : [core.telegram.org/constructor/privacyValueAllowPremium](https://core.telegram.org/constructor/privacyValueAllowPremium)

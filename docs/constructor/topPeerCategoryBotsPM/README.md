@@ -9,7 +9,7 @@ topPeerCategoryBotsPM#ab661b5b = TopPeerCategory;
 ```
 
 * ID : `#ab661b5b`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 52](../../layer/52/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/topPeerCategoryBotsPM/](https://tl.liveproto.dev/constructor/topPeerCategoryBotsPM/)
 * Telegram docs : [core.telegram.org/constructor/topPeerCategoryBotsPM](https://core.telegram.org/constructor/topPeerCategoryBotsPM)

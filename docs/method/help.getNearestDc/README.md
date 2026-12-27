@@ -2,15 +2,16 @@
 
 # help.getNearestDc
 
-Returns info on data center nearest to the user
+Returns info on data center nearest to the user.
 
 ```tl
 help.getNearestDc#1fb33026 = NearestDc;
 ```
 
 * ID : `#1fb33026`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/help.getNearestDc/](https://tl.liveproto.dev/method/help.getNearestDc/)
 * Telegram docs : [core.telegram.org/method/help.getNearestDc](https://core.telegram.org/method/help.getNearestDc)
 

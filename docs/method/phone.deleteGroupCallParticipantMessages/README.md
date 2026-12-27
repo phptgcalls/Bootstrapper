@@ -2,15 +2,16 @@
 
 # phone.deleteGroupCallParticipantMessages
 
-As an admin, delete all messages from a specific participant in the in-call message overlay of a video chat/livestream or live story, including in RTMP mode
+As an admin, delete all messages from a specific participant in the in-call message overlay of a video chat/livestream or live story, including in RTMP mode.
 
 ```tl
 phone.deleteGroupCallParticipantMessages#1dbfeca0 flags:# report_spam:flags.0?true call:InputGroupCall participant:InputPeer = Updates;
 ```
 
 * ID : `#1dbfeca0`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 217](../../layer/217/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/phone.deleteGroupCallParticipantMessages/](https://tl.liveproto.dev/method/phone.deleteGroupCallParticipantMessages/)
 * Telegram docs : [core.telegram.org/method/phone.deleteGroupCallParticipantMessages](https://core.telegram.org/method/phone.deleteGroupCallParticipantMessages)
 
@@ -33,7 +34,7 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `GROUPCALL_INVALID` | The specified group call is invalid |
+| 400 | `GROUPCALL_INVALID` | The specified group call is invalid. |
 
 ## Related
 

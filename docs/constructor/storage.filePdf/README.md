@@ -9,7 +9,7 @@ storage.filePdf#ae1e508d = storage.FileType;
 ```
 
 * ID : `#ae1e508d`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/storage.filePdf/](https://tl.liveproto.dev/constructor/storage.filePdf/)
 * Telegram docs : [core.telegram.org/constructor/storage.filePdf](https://core.telegram.org/constructor/storage.filePdf)

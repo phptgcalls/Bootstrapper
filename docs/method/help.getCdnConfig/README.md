@@ -2,15 +2,16 @@
 
 # help.getCdnConfig
 
-Get configuration for CDN file downloads
+Get configuration for CDN file downloads.
 
 ```tl
 help.getCdnConfig#52029342 = CdnConfig;
 ```
 
 * ID : `#52029342`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 66](../../layer/66/README.md)
+* Who can use the method : Accounts and bots
 * LiveProto TL : [tl.liveproto.dev/method/help.getCdnConfig/](https://tl.liveproto.dev/method/help.getCdnConfig/)
 * Telegram docs : [core.telegram.org/method/help.getCdnConfig](https://core.telegram.org/method/help.getCdnConfig)
 

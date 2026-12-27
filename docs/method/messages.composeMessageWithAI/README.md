@@ -9,8 +9,9 @@ messages.composeMessageWithAI#daecc589 flags:# proofread:flags.0?true emojify:fl
 ```
 
 * ID : `#daecc589`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 224](../../layer/224/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.composeMessageWithAI/](https://tl.liveproto.dev/method/messages.composeMessageWithAI/)
 * Telegram docs : [core.telegram.org/method/messages.composeMessageWithAI](https://core.telegram.org/method/messages.composeMessageWithAI)
 
@@ -36,9 +37,9 @@ Constructors that can be returned : [`messages.composedMessageWithAI`](../../con
 | Code | Error | Description |
 | --- | --- | --- |
 | 400 | `AICOMPOSE_FLOOD_PREMIUM` | You've reached the daily limit of AI text transformations, upgrade to Telegram Premium to get 50x times more AI text transformations per day! |
-| 500 | `AICOMPOSE_TIMEOUT` | A timeout occurred while composing the message |
-| 400 | `AI_COMPOSE_TASK_MISSING` | No AI task was specified. The caller must provide at least one of: proofread, translate (with a target language), tone, or emojify |
-| 400 | `MESSAGE_EMPTY` | The provided message is empty |
+| 500 | `AICOMPOSE_TIMEOUT` | A timeout occurred while composing the message. |
+| 400 | `AI_COMPOSE_TASK_MISSING` | No AI task was specified. The caller must provide at least one of: proofread, translate (with a target language), tone, or emojify. |
+| 400 | `MESSAGE_EMPTY` | The provided message is empty. |
 
 ## Related
 

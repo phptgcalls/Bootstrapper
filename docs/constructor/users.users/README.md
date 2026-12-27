@@ -9,7 +9,7 @@ users.users#62d706b8 users:Vector<User> = users.Users;
 ```
 
 * ID : `#62d706b8`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 196](../../layer/196/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/users.users/](https://tl.liveproto.dev/constructor/users.users/)
 * Telegram docs : [core.telegram.org/constructor/users.users](https://core.telegram.org/constructor/users.users)

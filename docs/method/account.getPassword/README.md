@@ -9,8 +9,9 @@ account.getPassword#548a30f5 = account.Password;
 ```
 
 * ID : `#548a30f5`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 27](../../layer/27/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.getPassword/](https://tl.liveproto.dev/method/account.getPassword/)
 * Telegram docs : [core.telegram.org/method/account.getPassword](https://core.telegram.org/method/account.getPassword)
 

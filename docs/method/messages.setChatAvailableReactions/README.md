@@ -9,8 +9,9 @@ messages.setChatAvailableReactions#864b2581 flags:# peer:InputPeer available_rea
 ```
 
 * ID : `#864b2581`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 136](../../layer/136/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.setChatAvailableReactions/](https://tl.liveproto.dev/method/messages.setChatAvailableReactions/)
 * Telegram docs : [core.telegram.org/method/messages.setChatAvailableReactions](https://core.telegram.org/method/messages.setChatAvailableReactions)
 
@@ -21,8 +22,8 @@ messages.setChatAvailableReactions#864b2581 flags:# peer:InputPeer available_rea
 | `flags` | `#` | Bit field | Flags, see TL conditional fields |
 | `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | Group where to apply changes |
 | `available_reactions` | [`ChatReactions`](../../type/ChatReactions/README.md) | Required | Allowed reaction emojis |
-| `reactions_limit` | `int` | Optional `flags.0` | This flag may be used to impose a custom limit of unique reactions (i.e. a customizable version of appConfig.reactions\_uniq\_max); this field and the other info set by the method will then be available to users in [channelFull](../../constructor/channelFull/README.md) and [chatFull](../../constructor/chatFull/README.md). If this flag is not set, the previously configured reactions\_limit will not be altered |
-| `paid_enabled` | [`Bool`](../../type/Bool/README.md) | Optional `flags.1` | If this flag is set and a Bool is passed, the method will enable or disable paid message reactions . If this flag is not set, the previously stored setting will not be changed |
+| `reactions_limit` | `int` | Optional `flags.0` | This flag may be used to impose a custom limit of unique reactions (i.e. a customizable version of appConfig.reactions\_uniq\_max); this field and the other info set by the method will then be available to users in [channelFull](../../constructor/channelFull/README.md) and [chatFull](../../constructor/chatFull/README.md). If this flag is not set, the previously configured reactions\_limit will not be altered. |
+| `paid_enabled` | [`Bool`](../../type/Bool/README.md) | Optional `flags.1` | If this flag is set and a Bool is passed, the method will enable or disable paid message reactions . If this flag is not set, the previously stored setting will not be changed. |
 
 ## Result
 
@@ -34,12 +35,12 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHAT_ADMIN_REQUIRED` | You must be an admin in this chat to do this |
-| 400 | `CHAT_NOT_MODIFIED` | No changes were made to chat information because the new information you passed is identical to the current information |
-| 400 | `DOCUMENT_INVALID` | The specified document is invalid |
-| 400 | `LIMIT_PER_POST_INVALID` | The specified reactions\_limit value is invalid |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
-| 400 | `REACTION_INVALID` | The specified reaction is invalid |
+| 400 | `CHAT_ADMIN_REQUIRED` | You must be an admin in this chat to do this. |
+| 400 | `CHAT_NOT_MODIFIED` | No changes were made to chat information because the new information you passed is identical to the current information. |
+| 400 | `DOCUMENT_INVALID` | The specified document is invalid. |
+| 400 | `LIMIT_PER_POST_INVALID` | The specified reactions\_limit value is invalid. |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
+| 400 | `REACTION_INVALID` | The specified reaction is invalid. |
 
 ## Related
 

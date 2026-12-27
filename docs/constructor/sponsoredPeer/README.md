@@ -9,7 +9,7 @@ sponsoredPeer#c69708d3 flags:# random_id:bytes peer:Peer sponsor_info:flags.0?st
 ```
 
 * ID : `#c69708d3`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 201](../../layer/201/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/sponsoredPeer/](https://tl.liveproto.dev/constructor/sponsoredPeer/)
 * Telegram docs : [core.telegram.org/constructor/sponsoredPeer](https://core.telegram.org/constructor/sponsoredPeer)

@@ -9,7 +9,7 @@ account.businessChatLinks#ec43a2d1 links:Vector<BusinessChatLink> chats:Vector<C
 ```
 
 * ID : `#ec43a2d1`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 177](../../layer/177/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/account.businessChatLinks/](https://tl.liveproto.dev/constructor/account.businessChatLinks/)
 * Telegram docs : [core.telegram.org/constructor/account.businessChatLinks](https://core.telegram.org/constructor/account.businessChatLinks)

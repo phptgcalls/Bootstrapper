@@ -2,12 +2,14 @@
 
 # messageEntityCustomEmoji
 
+Represents a custom emoji. Note that this entity must wrap exactly one regular emoji (the one contained in [documentAttributeCustomEmoji](../../constructor/documentAttributeCustomEmoji/README.md).alt) in the related text, otherwise the server will ignore it.
+
 ```tl
 messageEntityCustomEmoji#c8cf05f8 offset:int length:int document_id:long = MessageEntity;
 ```
 
 * ID : `#c8cf05f8`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 144](../../layer/144/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messageEntityCustomEmoji/](https://tl.liveproto.dev/constructor/messageEntityCustomEmoji/)
 * Telegram docs : [core.telegram.org/constructor/messageEntityCustomEmoji](https://core.telegram.org/constructor/messageEntityCustomEmoji)
@@ -18,7 +20,7 @@ messageEntityCustomEmoji#c8cf05f8 offset:int length:int document_id:long = Messa
 | --- | --- | --- | --- |
 | `offset` | `int` | Required | Offset of message entity within message (in UTF-16 code units) |
 | `length` | `int` | Required | Length of message entity within message (in UTF-16 code units) |
-| `document_id` | `long` | Required | Document ID of the custom emoji, use [messages.getCustomEmojiDocuments](../../method/messages.getCustomEmojiDocuments/README.md) to fetch the emoji animation and the actual emoji it represents |
+| `document_id` | `long` | Required | Document ID of the custom emoji, use [messages.getCustomEmojiDocuments](../../method/messages.getCustomEmojiDocuments/README.md) to fetch the emoji animation and the actual emoji it represents. |
 
 ## Type
 

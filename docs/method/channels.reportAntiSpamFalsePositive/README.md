@@ -9,8 +9,9 @@ channels.reportAntiSpamFalsePositive#a850a693 channel:InputChannel msg_id:int = 
 ```
 
 * ID : `#a850a693`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 150](../../layer/150/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/channels.reportAntiSpamFalsePositive/](https://tl.liveproto.dev/method/channels.reportAntiSpamFalsePositive/)
 * Telegram docs : [core.telegram.org/method/channels.reportAntiSpamFalsePositive](https://core.telegram.org/method/channels.reportAntiSpamFalsePositive)
 
@@ -31,7 +32,7 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNEL_INVALID` | The provided channel is invalid |
+| 400 | `CHANNEL_INVALID` | The provided channel is invalid. |
 
 ## Related
 

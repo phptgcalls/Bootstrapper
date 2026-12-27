@@ -9,8 +9,9 @@ channels.togglePreHistoryHidden#eabbb94c channel:InputChannel enabled:Bool = Upd
 ```
 
 * ID : `#eabbb94c`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 72](../../layer/72/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/channels.togglePreHistoryHidden/](https://tl.liveproto.dev/method/channels.togglePreHistoryHidden/)
 * Telegram docs : [core.telegram.org/method/channels.togglePreHistoryHidden](https://core.telegram.org/method/channels.togglePreHistoryHidden)
 
@@ -31,13 +32,13 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNEL_INVALID` | The provided channel is invalid |
-| 400 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup |
-| 400 | `CHAT_ADMIN_REQUIRED` | You must be an admin in this chat to do this |
-| 400 | `CHAT_ID_INVALID` | The provided chat id is invalid |
-| 400 | `CHAT_LINK_EXISTS` | The chat is public, you can't hide the history to new users |
-| 400 | `CHAT_NOT_MODIFIED` | No changes were made to chat information because the new information you passed is identical to the current information |
-| 400 | `FORUM_ENABLED` | You can't execute the specified action because the group is a forum, disable forum functionality to continue |
+| 400 | `CHANNEL_INVALID` | The provided channel is invalid. |
+| 400 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup. |
+| 400 | `CHAT_ADMIN_REQUIRED` | You must be an admin in this chat to do this. |
+| 400 | `CHAT_ID_INVALID` | The provided chat id is invalid. |
+| 400 | `CHAT_LINK_EXISTS` | The chat is public, you can't hide the history to new users. |
+| 400 | `CHAT_NOT_MODIFIED` | No changes were made to chat information because the new information you passed is identical to the current information. |
+| 400 | `FORUM_ENABLED` | You can't execute the specified action because the group is a forum, disable forum functionality to continue. |
 
 ## Related
 

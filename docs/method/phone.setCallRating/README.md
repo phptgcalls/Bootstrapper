@@ -2,15 +2,16 @@
 
 # phone.setCallRating
 
-Rate a call, returns info about the rating message sent to the official VoIP bot, see here for more info on the full flow
+Rate a call, returns info about the rating message sent to the official VoIP bot, see here for more info on the full flow.
 
 ```tl
 phone.setCallRating#59ead627 flags:# user_initiative:flags.0?true peer:InputPhoneCall rating:int comment:string = Updates;
 ```
 
 * ID : `#59ead627`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 65](../../layer/65/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/phone.setCallRating/](https://tl.liveproto.dev/method/phone.setCallRating/)
 * Telegram docs : [core.telegram.org/method/phone.setCallRating](https://core.telegram.org/method/phone.setCallRating)
 
@@ -19,10 +20,10 @@ phone.setCallRating#59ead627 flags:# user_initiative:flags.0?true peer:InputPhon
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
 | `flags` | `#` | Bit field | Flags, see TL conditional fields |
-| `user_initiative` | `true` | Flag `flags.0` | Whether the user decided on their own initiative to rate the call, must NOT be set if rating was requested by the server with [phoneCallDiscarded](../../constructor/phoneCallDiscarded/README.md).need\_rating |
+| `user_initiative` | `true` | Flag `flags.0` | Whether the user decided on their own initiative to rate the call, must NOT be set if rating was requested by the server with [phoneCallDiscarded](../../constructor/phoneCallDiscarded/README.md).need\_rating. |
 | `peer` | [`InputPhoneCall`](../../type/InputPhoneCall/README.md) | Required | The call to rate |
 | `rating` | `int` | Required | Rating in 1-5 stars |
-| `comment` | `string` | Required | An additional comment with problem hashtags, see here for more info on the full flow |
+| `comment` | `string` | Required | An additional comment with problem hashtags, see here for more info on the full flow. |
 
 ## Result
 
@@ -34,7 +35,7 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CALL_PEER_INVALID` | The provided call peer object is invalid |
+| 400 | `CALL_PEER_INVALID` | The provided call peer object is invalid. |
 
 ## Related
 

@@ -9,7 +9,7 @@ payments.checkedGiftCode#eb983f8f flags:# via_giveaway:flags.2?true from_id:flag
 ```
 
 * ID : `#eb983f8f`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 166](../../layer/166/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/payments.checkedGiftCode/](https://tl.liveproto.dev/constructor/payments.checkedGiftCode/)
 * Telegram docs : [core.telegram.org/constructor/payments.checkedGiftCode](https://core.telegram.org/constructor/payments.checkedGiftCode)

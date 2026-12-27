@@ -2,15 +2,16 @@
 
 # contacts.block
 
-Adds a peer to a blocklist, see here for more info
+Adds a peer to a blocklist, see here for more info.
 
 ```tl
 contacts.block#2e2e8734 flags:# my_stories_from:flags.0?true id:InputPeer = Bool;
 ```
 
 * ID : `#2e2e8734`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/contacts.block/](https://tl.liveproto.dev/method/contacts.block/)
 * Telegram docs : [core.telegram.org/method/contacts.block](https://core.telegram.org/method/contacts.block)
 
@@ -19,7 +20,7 @@ contacts.block#2e2e8734 flags:# my_stories_from:flags.0?true id:InputPeer = Bool
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
 | `flags` | `#` | Bit field | Flags, see TL conditional fields |
-| `my_stories_from` | `true` | Flag `flags.0` | Whether the peer should be added to the story blocklist; if not set, the peer will be added to the main blocklist, see here for more info |
+| `my_stories_from` | `true` | Flag `flags.0` | Whether the peer should be added to the story blocklist; if not set, the peer will be added to the main blocklist, see here for more info. |
 | `id` | [`InputPeer`](../../type/InputPeer/README.md) | Required | Peer |
 
 ## Result
@@ -32,11 +33,11 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup |
-| 400 | `CONTACT_ID_INVALID` | The provided contact ID is invalid |
-| 400 | `INPUT_USER_DEACTIVATED` | The specified user was deleted |
-| 400 | `MSG_ID_INVALID` | Invalid message ID provided |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 400 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup. |
+| 400 | `CONTACT_ID_INVALID` | The provided contact ID is invalid. |
+| 400 | `INPUT_USER_DEACTIVATED` | The specified user was deleted. |
+| 400 | `MSG_ID_INVALID` | Invalid message ID provided. |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Related
 

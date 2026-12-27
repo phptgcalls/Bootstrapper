@@ -7,7 +7,7 @@ auth.cancelWebTokenAuthorization#490dada1 web_auth_token:string = Bool;
 ```
 
 * ID : `#490dada1`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 230](../../layer/230/README.md)
 * LiveProto TL : [tl.liveproto.dev/method/auth.cancelWebTokenAuthorization/](https://tl.liveproto.dev/method/auth.cancelWebTokenAuthorization/)
 * Telegram docs : [core.telegram.org/method/auth.cancelWebTokenAuthorization](https://core.telegram.org/method/auth.cancelWebTokenAuthorization)

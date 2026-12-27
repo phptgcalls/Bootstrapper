@@ -9,8 +9,9 @@ messages.readFeaturedStickers#5b118126 id:Vector<long> = Bool;
 ```
 
 * ID : `#5b118126`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 54](../../layer/54/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.readFeaturedStickers/](https://tl.liveproto.dev/method/messages.readFeaturedStickers/)
 * Telegram docs : [core.telegram.org/method/messages.readFeaturedStickers](https://core.telegram.org/method/messages.readFeaturedStickers)
 

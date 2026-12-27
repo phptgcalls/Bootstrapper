@@ -2,15 +2,16 @@
 
 # account.confirmPasswordEmail
 
-Verify an email to use as 2FA recovery method
+Verify an email to use as 2FA recovery method.
 
 ```tl
 account.confirmPasswordEmail#8fdf1920 code:string = Bool;
 ```
 
 * ID : `#8fdf1920`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 89](../../layer/89/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.confirmPasswordEmail/](https://tl.liveproto.dev/method/account.confirmPasswordEmail/)
 * Telegram docs : [core.telegram.org/method/account.confirmPasswordEmail](https://core.telegram.org/method/account.confirmPasswordEmail)
 
@@ -30,8 +31,8 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CODE_INVALID` | Code invalid |
-| 400 | `EMAIL_HASH_EXPIRED` | Email hash expired |
+| 400 | `CODE_INVALID` | Code invalid. |
+| 400 | `EMAIL_HASH_EXPIRED` | Email hash expired. |
 
 ## Related
 

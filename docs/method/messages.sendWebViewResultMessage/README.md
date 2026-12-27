@@ -2,15 +2,16 @@
 
 # messages.sendWebViewResultMessage
 
-Terminate webview interaction started with [messages.requestWebView](../../method/messages.requestWebView/README.md), sending the specified message to the chat on behalf of the user
+Terminate webview interaction started with [messages.requestWebView](../../method/messages.requestWebView/README.md), sending the specified message to the chat on behalf of the user.
 
 ```tl
 messages.sendWebViewResultMessage#a4314f5 bot_query_id:string result:InputBotInlineResult = WebViewMessageSent;
 ```
 
 * ID : `#0a4314f5`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 140](../../layer/140/README.md)
+* Who can use the method : Bots only
 * LiveProto TL : [tl.liveproto.dev/method/messages.sendWebViewResultMessage/](https://tl.liveproto.dev/method/messages.sendWebViewResultMessage/)
 * Telegram docs : [core.telegram.org/method/messages.sendWebViewResultMessage](https://core.telegram.org/method/messages.sendWebViewResultMessage)
 
@@ -31,8 +32,8 @@ Constructors that can be returned : [`webViewMessageSent`](../../constructor/web
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `QUERY_ID_INVALID` | The query ID is invalid |
-| 400 | `USER_BOT_REQUIRED` | This method can only be called by a bot |
+| 400 | `QUERY_ID_INVALID` | The query ID is invalid. |
+| 400 | `USER_BOT_REQUIRED` | This method can only be called by a bot. |
 
 ## Related
 

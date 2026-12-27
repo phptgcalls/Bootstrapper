@@ -9,8 +9,9 @@ account.getGlobalPrivacySettings#eb2b4cf6 = GlobalPrivacySettings;
 ```
 
 * ID : `#eb2b4cf6`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 116](../../layer/116/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.getGlobalPrivacySettings/](https://tl.liveproto.dev/method/account.getGlobalPrivacySettings/)
 * Telegram docs : [core.telegram.org/method/account.getGlobalPrivacySettings](https://core.telegram.org/method/account.getGlobalPrivacySettings)
 

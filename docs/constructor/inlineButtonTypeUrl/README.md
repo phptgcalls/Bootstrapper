@@ -7,7 +7,7 @@ inlineButtonTypeUrl#eca4f8d4 url:string = InlineButtonType;
 ```
 
 * ID : `#eca4f8d4`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 229](../../layer/229/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inlineButtonTypeUrl/](https://tl.liveproto.dev/constructor/inlineButtonTypeUrl/)
 * Telegram docs : [core.telegram.org/constructor/inlineButtonTypeUrl](https://core.telegram.org/constructor/inlineButtonTypeUrl)

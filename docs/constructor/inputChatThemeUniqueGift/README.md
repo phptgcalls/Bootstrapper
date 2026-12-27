@@ -9,7 +9,7 @@ inputChatThemeUniqueGift#87e5dfe4 slug:string = InputChatTheme;
 ```
 
 * ID : `#87e5dfe4`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 214](../../layer/214/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputChatThemeUniqueGift/](https://tl.liveproto.dev/constructor/inputChatThemeUniqueGift/)
 * Telegram docs : [core.telegram.org/constructor/inputChatThemeUniqueGift](https://core.telegram.org/constructor/inputChatThemeUniqueGift)

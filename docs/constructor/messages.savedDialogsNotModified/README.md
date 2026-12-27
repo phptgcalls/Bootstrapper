@@ -9,7 +9,7 @@ messages.savedDialogsNotModified#c01f6fe8 count:int = messages.SavedDialogs;
 ```
 
 * ID : `#c01f6fe8`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 170](../../layer/170/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messages.savedDialogsNotModified/](https://tl.liveproto.dev/constructor/messages.savedDialogsNotModified/)
 * Telegram docs : [core.telegram.org/constructor/messages.savedDialogsNotModified](https://core.telegram.org/constructor/messages.savedDialogsNotModified)

@@ -2,15 +2,16 @@
 
 # channels.setBoostsToUnblockRestrictions
 
-Admins with ban\_users admin rights may allow users that apply a certain number of booosts to the group to bypass slow mode and other supergroup restrictions, see here for more info
+Admins with ban\_users admin rights may allow users that apply a certain number of booosts to the group to bypass slow mode and other supergroup restrictions, see here for more info.
 
 ```tl
 channels.setBoostsToUnblockRestrictions#ad399cee channel:InputChannel boosts:int = Updates;
 ```
 
 * ID : `#ad399cee`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 174](../../layer/174/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/channels.setBoostsToUnblockRestrictions/](https://tl.liveproto.dev/method/channels.setBoostsToUnblockRestrictions/)
 * Telegram docs : [core.telegram.org/method/channels.setBoostsToUnblockRestrictions](https://core.telegram.org/method/channels.setBoostsToUnblockRestrictions)
 
@@ -18,8 +19,8 @@ channels.setBoostsToUnblockRestrictions#ad399cee channel:InputChannel boosts:int
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `channel` | [`InputChannel`](../../type/InputChannel/README.md) | Required | The supergroup |
-| `boosts` | `int` | Required | The number of required boosts (1-8, 0 to disable) |
+| `channel` | [`InputChannel`](../../type/InputChannel/README.md) | Required | The supergroup. |
+| `boosts` | `int` | Required | The number of required boosts (1-8, 0 to disable). |
 
 ## Result
 
@@ -31,7 +32,7 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNEL_INVALID` | The provided channel is invalid |
+| 400 | `CHANNEL_INVALID` | The provided channel is invalid. |
 
 ## Layer history
 

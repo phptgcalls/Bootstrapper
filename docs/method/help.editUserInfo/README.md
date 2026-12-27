@@ -9,8 +9,9 @@ help.editUserInfo#66b91b70 user_id:InputUser message:string entities:Vector<Mess
 ```
 
 * ID : `#66b91b70`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 89](../../layer/89/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/help.editUserInfo/](https://tl.liveproto.dev/method/help.editUserInfo/)
 * Telegram docs : [core.telegram.org/method/help.editUserInfo](https://core.telegram.org/method/help.editUserInfo)
 
@@ -32,8 +33,8 @@ Constructors that can be returned : [`help.userInfoEmpty`](../../constructor/hel
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `ENTITY_BOUNDS_INVALID` | A specified entity offset or length is invalid, see here for info on how to properly compute the entity offset/length |
-| 403 | `USER_INVALID` | Invalid user provided |
+| 400 | `ENTITY_BOUNDS_INVALID` | A specified entity offset or length is invalid, see here for info on how to properly compute the entity offset/length. |
+| 403 | `USER_INVALID` | Invalid user provided. |
 
 ## Related
 

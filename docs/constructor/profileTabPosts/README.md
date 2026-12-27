@@ -9,7 +9,7 @@ profileTabPosts#b98cd696 = ProfileTab;
 ```
 
 * ID : `#b98cd696`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 213](../../layer/213/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/profileTabPosts/](https://tl.liveproto.dev/constructor/profileTabPosts/)
 * Telegram docs : [core.telegram.org/constructor/profileTabPosts](https://core.telegram.org/constructor/profileTabPosts)

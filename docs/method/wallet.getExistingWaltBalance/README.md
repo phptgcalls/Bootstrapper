@@ -7,7 +7,7 @@ wallet.getExistingWaltBalance#691f4360 = wallet.ExistingBalance;
 ```
 
 * ID : `#691f4360`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 230](../../layer/230/README.md)
 * LiveProto TL : [tl.liveproto.dev/method/wallet.getExistingWaltBalance/](https://tl.liveproto.dev/method/wallet.getExistingWaltBalance/)
 * Telegram docs : [core.telegram.org/method/wallet.getExistingWaltBalance](https://core.telegram.org/method/wallet.getExistingWaltBalance)

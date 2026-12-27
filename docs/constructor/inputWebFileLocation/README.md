@@ -9,7 +9,7 @@ inputWebFileLocation#c239d686 url:string access_hash:long = InputWebFileLocation
 ```
 
 * ID : `#c239d686`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 64](../../layer/64/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputWebFileLocation/](https://tl.liveproto.dev/constructor/inputWebFileLocation/)
 * Telegram docs : [core.telegram.org/constructor/inputWebFileLocation](https://core.telegram.org/constructor/inputWebFileLocation)

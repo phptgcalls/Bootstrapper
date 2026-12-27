@@ -9,7 +9,7 @@ pageBlockEmbed#a8718dc5 flags:# full_width:flags.0?true allow_scrolling:flags.3?
 ```
 
 * ID : `#a8718dc5`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 59](../../layer/59/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/pageBlockEmbed/](https://tl.liveproto.dev/constructor/pageBlockEmbed/)
 * Telegram docs : [core.telegram.org/constructor/pageBlockEmbed](https://core.telegram.org/constructor/pageBlockEmbed)

@@ -9,7 +9,7 @@ photoEmpty#2331b22d id:long = Photo;
 ```
 
 * ID : `#2331b22d`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/photoEmpty/](https://tl.liveproto.dev/constructor/photoEmpty/)
 * Telegram docs : [core.telegram.org/constructor/photoEmpty](https://core.telegram.org/constructor/photoEmpty)

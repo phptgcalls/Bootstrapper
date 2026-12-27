@@ -2,15 +2,16 @@
 
 # account.getDefaultBackgroundEmojis
 
-Get a set of suggested custom emoji stickers that can be used in an accent color pattern
+Get a set of suggested custom emoji stickers that can be used in an accent color pattern.
 
 ```tl
 account.getDefaultBackgroundEmojis#a60ab9ce hash:long = EmojiList;
 ```
 
 * ID : `#a60ab9ce`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 166](../../layer/166/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.getDefaultBackgroundEmojis/](https://tl.liveproto.dev/method/account.getDefaultBackgroundEmojis/)
 * Telegram docs : [core.telegram.org/method/account.getDefaultBackgroundEmojis](https://core.telegram.org/method/account.getDefaultBackgroundEmojis)
 
@@ -18,7 +19,7 @@ account.getDefaultBackgroundEmojis#a60ab9ce hash:long = EmojiList;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `hash` | `long` | Required | Hash used for caching, for more info click here |
+| `hash` | `long` | Required | Hash used for caching, for more info click here. |
 
 ## Result
 

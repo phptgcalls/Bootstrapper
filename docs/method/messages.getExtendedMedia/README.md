@@ -2,15 +2,16 @@
 
 # messages.getExtendedMedia
 
-Fetch updated information about paid media, see here for the full flow
+Fetch updated information about paid media, see here for the full flow.
 
 ```tl
 messages.getExtendedMedia#84f80814 peer:InputPeer id:Vector<int> = Updates;
 ```
 
 * ID : `#84f80814`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 146](../../layer/146/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.getExtendedMedia/](https://tl.liveproto.dev/method/messages.getExtendedMedia/)
 * Telegram docs : [core.telegram.org/method/messages.getExtendedMedia](https://core.telegram.org/method/messages.getExtendedMedia)
 
@@ -18,8 +19,8 @@ messages.getExtendedMedia#84f80814 peer:InputPeer id:Vector<int> = Updates;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | Peer with visible paid media messages |
-| `id` | `Vector<int>` | Required | IDs of currently visible messages containing paid media |
+| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | Peer with visible paid media messages. |
+| `id` | `Vector<int>` | Required | IDs of currently visible messages containing paid media. |
 
 ## Result
 

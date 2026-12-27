@@ -9,7 +9,7 @@ help.termsOfServiceUpdate#28ecf961 expires:int terms_of_service:help.TermsOfServ
 ```
 
 * ID : `#28ecf961`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 80](../../layer/80/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/help.termsOfServiceUpdate/](https://tl.liveproto.dev/constructor/help.termsOfServiceUpdate/)
 * Telegram docs : [core.telegram.org/constructor/help.termsOfServiceUpdate](https://core.telegram.org/constructor/help.termsOfServiceUpdate)

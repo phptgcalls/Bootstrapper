@@ -7,7 +7,7 @@ messageMediaWidget#2238f214 flags:# is_copy:flags.0?true can_query:flags.1?true 
 ```
 
 * ID : `#2238f214`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 233](../../layer/233/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messageMediaWidget/](https://tl.liveproto.dev/constructor/messageMediaWidget/)
 * Telegram docs : [core.telegram.org/constructor/messageMediaWidget](https://core.telegram.org/constructor/messageMediaWidget)

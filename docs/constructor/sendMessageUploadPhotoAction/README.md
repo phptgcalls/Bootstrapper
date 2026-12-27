@@ -9,7 +9,7 @@ sendMessageUploadPhotoAction#d1d34a26 progress:int = SendMessageAction;
 ```
 
 * ID : `#d1d34a26`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 17](../../layer/17/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/sendMessageUploadPhotoAction/](https://tl.liveproto.dev/constructor/sendMessageUploadPhotoAction/)
 * Telegram docs : [core.telegram.org/constructor/sendMessageUploadPhotoAction](https://core.telegram.org/constructor/sendMessageUploadPhotoAction)

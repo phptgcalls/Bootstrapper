@@ -9,7 +9,7 @@ storyItem#16a4b93c flags:# pinned:flags.5?true public:flags.7?true close_friends
 ```
 
 * ID : `#16a4b93c`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 160](../../layer/160/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/storyItem/](https://tl.liveproto.dev/constructor/storyItem/)
 * Telegram docs : [core.telegram.org/constructor/storyItem](https://core.telegram.org/constructor/storyItem)

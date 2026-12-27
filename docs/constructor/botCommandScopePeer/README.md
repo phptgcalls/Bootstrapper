@@ -9,7 +9,7 @@ botCommandScopePeer#db9d897d peer:InputPeer = BotCommandScope;
 ```
 
 * ID : `#db9d897d`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 130](../../layer/130/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/botCommandScopePeer/](https://tl.liveproto.dev/constructor/botCommandScopePeer/)
 * Telegram docs : [core.telegram.org/constructor/botCommandScopePeer](https://core.telegram.org/constructor/botCommandScopePeer)

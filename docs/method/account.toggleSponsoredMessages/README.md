@@ -2,15 +2,16 @@
 
 # account.toggleSponsoredMessages
 
-Disable or re-enable Telegram ads for the current Premium account
+Disable or re-enable Telegram ads for the current Premium account.
 
 ```tl
 account.toggleSponsoredMessages#b9d9a38d enabled:Bool = Bool;
 ```
 
 * ID : `#b9d9a38d`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 178](../../layer/178/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.toggleSponsoredMessages/](https://tl.liveproto.dev/method/account.toggleSponsoredMessages/)
 * Telegram docs : [core.telegram.org/method/account.toggleSponsoredMessages](https://core.telegram.org/method/account.toggleSponsoredMessages)
 
@@ -18,7 +19,7 @@ account.toggleSponsoredMessages#b9d9a38d enabled:Bool = Bool;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `enabled` | [`Bool`](../../type/Bool/README.md) | Required | Enable or disable ads |
+| `enabled` | [`Bool`](../../type/Bool/README.md) | Required | Enable or disable ads. |
 
 ## Result
 

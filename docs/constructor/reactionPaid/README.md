@@ -9,7 +9,7 @@ reactionPaid#523da4eb = Reaction;
 ```
 
 * ID : `#523da4eb`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 186](../../layer/186/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/reactionPaid/](https://tl.liveproto.dev/constructor/reactionPaid/)
 * Telegram docs : [core.telegram.org/constructor/reactionPaid](https://core.telegram.org/constructor/reactionPaid)

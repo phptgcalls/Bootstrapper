@@ -9,8 +9,9 @@ messages.sendEncryptedFile#5559481d flags:# silent:flags.0?true peer:InputEncryp
 ```
 
 * ID : `#5559481d`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 8](../../layer/8/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.sendEncryptedFile/](https://tl.liveproto.dev/method/messages.sendEncryptedFile/)
 * Telegram docs : [core.telegram.org/method/messages.sendEncryptedFile](https://core.telegram.org/method/messages.sendEncryptedFile)
 
@@ -21,7 +22,7 @@ messages.sendEncryptedFile#5559481d flags:# silent:flags.0?true peer:InputEncryp
 | `flags` | `#` | Bit field | Flags, see TL conditional fields |
 | `silent` | `true` | Flag `flags.0` | Whether to send the file without triggering a notification |
 | `peer` | [`InputEncryptedChat`](../../type/InputEncryptedChat/README.md) | Required | Secret chat ID |
-| `random_id` | `long` | Required | Unique client message ID necessary to prevent message resending. See here for more info on random ID deduplication and [updateMessageID](../../constructor/updateMessageID/README.md) mapping |
+| `random_id` | `long` | Required | Unique client message ID necessary to prevent message resending. See here for more info on random ID deduplication and [updateMessageID](../../constructor/updateMessageID/README.md) mapping. |
 | `data` | `bytes` | Required | TL-serialization of DecryptedMessage type, encrypted with a key generated during chat initialization |
 | `file` | [`InputEncryptedFile`](../../type/InputEncryptedFile/README.md) | Required | File attachment for the secret chat |
 
@@ -35,12 +36,12 @@ Constructors that can be returned : [`messages.sentEncryptedMessage`](../../cons
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHAT_ID_INVALID` | The provided chat id is invalid |
-| 400 | `DATA_TOO_LONG` | Data too long |
-| 400 | `ENCRYPTION_DECLINED` | The secret chat was declined |
-| 400 | `FILE_EMTPY` | An empty file was provided |
-| 400 | `MD5_CHECKSUM_INVALID` | The MD5 checksums do not match |
-| 400 | `MSG_WAIT_FAILED` | A waiting call returned an error |
+| 400 | `CHAT_ID_INVALID` | The provided chat id is invalid. |
+| 400 | `DATA_TOO_LONG` | Data too long. |
+| 400 | `ENCRYPTION_DECLINED` | The secret chat was declined. |
+| 400 | `FILE_EMTPY` | An empty file was provided. |
+| 400 | `MD5_CHECKSUM_INVALID` | The MD5 checksums do not match. |
+| 400 | `MSG_WAIT_FAILED` | A waiting call returned an error. |
 
 ## Related
 

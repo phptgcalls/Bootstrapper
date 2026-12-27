@@ -9,7 +9,7 @@ channelAdminLogEventActionPinTopic#5d8d353b flags:# prev_topic:flags.0?ForumTopi
 ```
 
 * ID : `#5d8d353b`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 148](../../layer/148/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/channelAdminLogEventActionPinTopic/](https://tl.liveproto.dev/constructor/channelAdminLogEventActionPinTopic/)
 * Telegram docs : [core.telegram.org/constructor/channelAdminLogEventActionPinTopic](https://core.telegram.org/constructor/channelAdminLogEventActionPinTopic)

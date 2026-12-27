@@ -9,7 +9,7 @@ chatlists.chatlistUpdates#93bd878d missing_peers:Vector<Peer> chats:Vector<Chat>
 ```
 
 * ID : `#93bd878d`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 158](../../layer/158/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/chatlists.chatlistUpdates/](https://tl.liveproto.dev/constructor/chatlists.chatlistUpdates/)
 * Telegram docs : [core.telegram.org/constructor/chatlists.chatlistUpdates](https://core.telegram.org/constructor/chatlists.chatlistUpdates)

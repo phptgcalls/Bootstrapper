@@ -9,7 +9,7 @@ messageReportOption#7903e3d9 text:string option:bytes = MessageReportOption;
 ```
 
 * ID : `#7903e3d9`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 189](../../layer/189/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messageReportOption/](https://tl.liveproto.dev/constructor/messageReportOption/)
 * Telegram docs : [core.telegram.org/constructor/messageReportOption](https://core.telegram.org/constructor/messageReportOption)

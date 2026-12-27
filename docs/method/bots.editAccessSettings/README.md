@@ -2,15 +2,16 @@
 
 # bots.editAccessSettings
 
-Edit the access restriction settings of a managed bot; can only be called by the manager bot
+Edit the access restriction settings of a managed bot; can only be called by the manager bot.
 
 ```tl
 bots.editAccessSettings#31813cd8 flags:# restricted:flags.0?true bot:InputUser add_users:flags.1?Vector<InputUser> = Bool;
 ```
 
 * ID : `#31813cd8`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 225](../../layer/225/README.md)
+* Who can use the method : Bots only
 * LiveProto TL : [tl.liveproto.dev/method/bots.editAccessSettings/](https://tl.liveproto.dev/method/bots.editAccessSettings/)
 * Telegram docs : [core.telegram.org/method/bots.editAccessSettings](https://core.telegram.org/method/bots.editAccessSettings)
 
@@ -33,12 +34,12 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `BOT_INVALID` | This is not a valid bot |
-| 400 | `USER_BOT_REQUIRED` | This method can only be called by a bot |
+| 400 | `BOT_INVALID` | This is not a valid bot. |
+| 400 | `USER_BOT_REQUIRED` | This method can only be called by a bot. |
 
 ## Related
 
-[`bots.getAccessSettings`](../../method/bots.getAccessSettings/README.md)
+[`bots.getAccessSettings`](../../method/bots.getAccessSettings/README.md) , [`bots.setBotSettings`](../../method/bots.setBotSettings/README.md)
 
 ## Layer history
 

@@ -2,15 +2,16 @@
 
 # stickers.removeStickerFromSet
 
-Remove a sticker from the set where it belongs. The sticker set must have been created by the current user/bot
+Remove a sticker from the set where it belongs. The sticker set must have been created by the current user/bot.
 
 ```tl
 stickers.removeStickerFromSet#f7760f51 sticker:InputDocument = messages.StickerSet;
 ```
 
 * ID : `#f7760f51`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 68](../../layer/68/README.md)
+* Who can use the method : Accounts and bots
 * LiveProto TL : [tl.liveproto.dev/method/stickers.removeStickerFromSet/](https://tl.liveproto.dev/method/stickers.removeStickerFromSet/)
 * Telegram docs : [core.telegram.org/method/stickers.removeStickerFromSet](https://core.telegram.org/method/stickers.removeStickerFromSet)
 
@@ -30,7 +31,7 @@ Constructors that can be returned : [`messages.stickerSet`](../../constructor/me
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `STICKER_INVALID` | The provided sticker is invalid |
+| 400 | `STICKER_INVALID` | The provided sticker is invalid. |
 
 ## Related
 

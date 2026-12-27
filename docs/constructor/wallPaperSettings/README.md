@@ -9,7 +9,7 @@ wallPaperSettings#372efcd0 flags:# blur:flags.1?true motion:flags.2?true backgro
 ```
 
 * ID : `#372efcd0`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 95](../../layer/95/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/wallPaperSettings/](https://tl.liveproto.dev/constructor/wallPaperSettings/)
 * Telegram docs : [core.telegram.org/constructor/wallPaperSettings](https://core.telegram.org/constructor/wallPaperSettings)
@@ -35,7 +35,7 @@ wallPaperSettings#372efcd0 flags:# blur:flags.1?true motion:flags.2?true backgro
 
 ## Related
 
-[`wallPaper`](../../constructor/wallPaper/README.md) , [`inputWallPaper`](../../constructor/inputWallPaper/README.md) , [`inputWallPaperSlug`](../../constructor/inputWallPaperSlug/README.md) , [`wallPaperNoFile`](../../constructor/wallPaperNoFile/README.md) , [`inputWallPaperNoFile`](../../constructor/inputWallPaperNoFile/README.md) , [`messageActionSetChatWallPaper`](../../constructor/messageActionSetChatWallPaper/README.md) , [`codeSettings`](../../constructor/codeSettings/README.md) , [`peerSettings`](../../constructor/peerSettings/README.md)
+[`wallPaper`](../../constructor/wallPaper/README.md) , [`inputWallPaper`](../../constructor/inputWallPaper/README.md) , [`inputWallPaperSlug`](../../constructor/inputWallPaperSlug/README.md) , [`wallPaperNoFile`](../../constructor/wallPaperNoFile/README.md) , [`inputWallPaperNoFile`](../../constructor/inputWallPaperNoFile/README.md) , [`messageActionSetChatWallPaper`](../../constructor/messageActionSetChatWallPaper/README.md) , [`codeSettings`](../../constructor/codeSettings/README.md) , [`feedSettings`](../../constructor/feedSettings/README.md)
 
 ## Layer history
 

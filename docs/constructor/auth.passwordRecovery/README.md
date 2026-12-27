@@ -9,7 +9,7 @@ auth.passwordRecovery#137948a5 email_pattern:string = auth.PasswordRecovery;
 ```
 
 * ID : `#137948a5`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 27](../../layer/27/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/auth.passwordRecovery/](https://tl.liveproto.dev/constructor/auth.passwordRecovery/)
 * Telegram docs : [core.telegram.org/constructor/auth.passwordRecovery](https://core.telegram.org/constructor/auth.passwordRecovery)

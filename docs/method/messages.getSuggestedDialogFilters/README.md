@@ -9,8 +9,9 @@ messages.getSuggestedDialogFilters#a29cd42c = Vector<DialogFilterSuggested>;
 ```
 
 * ID : `#a29cd42c`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 111](../../layer/111/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.getSuggestedDialogFilters/](https://tl.liveproto.dev/method/messages.getSuggestedDialogFilters/)
 * Telegram docs : [core.telegram.org/method/messages.getSuggestedDialogFilters](https://core.telegram.org/method/messages.getSuggestedDialogFilters)
 

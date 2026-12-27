@@ -9,7 +9,7 @@ recentMeUrlUser#b92c09e2 url:string user_id:long = RecentMeUrl;
 ```
 
 * ID : `#b92c09e2`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 72](../../layer/72/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/recentMeUrlUser/](https://tl.liveproto.dev/constructor/recentMeUrlUser/)
 * Telegram docs : [core.telegram.org/constructor/recentMeUrlUser](https://core.telegram.org/constructor/recentMeUrlUser)

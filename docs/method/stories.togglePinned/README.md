@@ -9,8 +9,9 @@ stories.togglePinned#9a75a1ef peer:InputPeer id:Vector<int> pinned:Bool = Vector
 ```
 
 * ID : `#9a75a1ef`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 160](../../layer/160/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/stories.togglePinned/](https://tl.liveproto.dev/method/stories.togglePinned/)
 * Telegram docs : [core.telegram.org/method/stories.togglePinned](https://core.telegram.org/method/stories.togglePinned)
 
@@ -30,7 +31,7 @@ stories.togglePinned#9a75a1ef peer:InputPeer id:Vector<int> pinned:Bool = Vector
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Related
 

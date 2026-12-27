@@ -9,7 +9,7 @@ encryptedMessage#ed18c118 random_id:long chat_id:int date:int bytes:bytes file:E
 ```
 
 * ID : `#ed18c118`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 8](../../layer/8/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/encryptedMessage/](https://tl.liveproto.dev/constructor/encryptedMessage/)
 * Telegram docs : [core.telegram.org/constructor/encryptedMessage](https://core.telegram.org/constructor/encryptedMessage)

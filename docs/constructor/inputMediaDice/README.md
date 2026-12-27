@@ -9,7 +9,7 @@ inputMediaDice#e66fbf7b emoticon:string = InputMedia;
 ```
 
 * ID : `#e66fbf7b`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 111](../../layer/111/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputMediaDice/](https://tl.liveproto.dev/constructor/inputMediaDice/)
 * Telegram docs : [core.telegram.org/constructor/inputMediaDice](https://core.telegram.org/constructor/inputMediaDice)

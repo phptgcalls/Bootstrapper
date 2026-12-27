@@ -2,9 +2,9 @@
 
 # Types
 
-697 boxed types , grouped by namespace and family
+725 boxed types , grouped by namespace and family
 
-[global](#global) 419 , [account](#account) 29 , [aicompose](#aicompose) 1 , [auth](#auth) 10 , [bots](#bots) 6 , [channels](#channels) 5 , [chatlists](#chatlists) 4 , [communities](#communities) 2 , [contacts](#contacts) 8 , [ephemeral](#ephemeral) 1 , [fragment](#fragment) 1 , [help](#help) 21 , [messages](#messages) 68 , [mtproto](#mtproto) 24 , [payments](#payments) 30 , [phone](#phone) 8 , [photos](#photos) 2 , [premium](#premium) 3 , [secret](#secret) 10 , [smsjobs](#smsjobs) 2 , [stats](#stats) 6 , [stickers](#stickers) 1 , [storage](#storage) 1 , [stories](#stories) 9 , [toncenter](#toncenter) 2 , [updates](#updates) 3 , [upload](#upload) 3 , [users](#users) 3 , [wallet](#wallet) 15
+[global](#global) 434 , [account](#account) 30 , [aicompose](#aicompose) 1 , [auth](#auth) 10 , [bots](#bots) 6 , [channels](#channels) 5 , [chatlists](#chatlists) 4 , [communities](#communities) 2 , [contacts](#contacts) 8 , [ephemeral](#ephemeral) 1 , [feed](#feed) 6 , [fragment](#fragment) 1 , [help](#help) 21 , [messages](#messages) 68 , [mtproto](#mtproto) 24 , [payments](#payments) 34 , [phone](#phone) 8 , [photos](#photos) 2 , [premium](#premium) 3 , [secret](#secret) 10 , [smsjobs](#smsjobs) 2 , [stats](#stats) 6 , [stickers](#stickers) 1 , [storage](#storage) 1 , [stories](#stories) 9 , [toncenter](#toncenter) 2 , [updates](#updates) 3 , [upload](#upload) 3 , [users](#users) 3 , [wallet](#wallet) 17
 
 ## global
 
@@ -41,6 +41,7 @@
 | [`BotInlineResult`](type/BotInlineResult/README.md) | 2 | Results of an inline query |
 | [`BotMenuButton`](type/BotMenuButton/README.md) | 3 | Indicates the action to execute when pressing the in-UI menu button for bots |
 | [`BotPreviewMedia`](type/BotPreviewMedia/README.md) | 1 | Represents a Main Mini App preview media, see here for more info |
+| [`BotProfileWidget`](type/BotProfileWidget/README.md) | 1 |  |
 | [`BotVerification`](type/BotVerification/README.md) | 1 | Describes a bot verification icon |
 | [`BotVerifierSettings`](type/BotVerifierSettings/README.md) | 1 | Info about the current verifier bot |
 | [`BusinessAwayMessage`](type/BusinessAwayMessage/README.md) | 1 | Describes a Telegram Business away message, automatically sent to users writing to us when we're offline, during closing hours, while we're on vacati… |
@@ -119,6 +120,10 @@
 | [`ExportedNoPaidMessagesToken`](type/ExportedNoPaidMessagesToken/README.md) | 1 |  |
 | [`ExportedStoryLink`](type/ExportedStoryLink/README.md) | 1 | Represents a story deep link |
 | [`FactCheck`](type/FactCheck/README.md) | 1 | Represents a fact-check created by an independent fact-checker |
+| [`FeedItem`](type/FeedItem/README.md) | 3 |  |
+| [`FeedPosition`](type/FeedPosition/README.md) | 1 |  |
+| [`FeedSettings`](type/FeedSettings/README.md) | 1 |  |
+| [`FeedSourcesSettings`](type/FeedSourcesSettings/README.md) | 1 |  |
 | [`FileHash`](type/FileHash/README.md) | 1 | Hash of an uploaded file, to be checked for validity after download |
 | [`Folder`](type/Folder/README.md) | 1 | A folder |
 | [`FolderPeer`](type/FolderPeer/README.md) | 1 | Peer associated to folder |
@@ -141,6 +146,7 @@
 | [`InlineBotWebView`](type/InlineBotWebView/README.md) | 1 | Specifies an inline mode mini app button, shown on top of the inline query results list |
 | [`InlineButtonType`](type/InlineButtonType/README.md) | 12 |  |
 | [`InlineQueryPeerType`](type/InlineQueryPeerType/README.md) | 6 | Inline query peer type |
+| [`InputAiComposeStyle`](type/InputAiComposeStyle/README.md) | 1 |  |
 | [`InputAiComposeTone`](type/InputAiComposeTone/README.md) | 4 | References an AI composer tone , either a built-in default tone or a custom one (by ID or slug) |
 | [`InputAppEvent`](type/InputAppEvent/README.md) | 1 | Object contains info about an event that occurred in the application |
 | [`InputBotApp`](type/InputBotApp/README.md) | 2 | Used to fetch information about a direct link Mini App |
@@ -165,6 +171,8 @@
 | [`InputDocument`](type/InputDocument/README.md) | 2 | Defines a document for subsequent interaction |
 | [`InputEncryptedChat`](type/InputEncryptedChat/README.md) | 1 | An e2e encrypted chat |
 | [`InputEncryptedFile`](type/InputEncryptedFile/README.md) | 4 | Object sets encrypted file for attachment |
+| [`InputFeedEvent`](type/InputFeedEvent/README.md) | 1 |  |
+| [`InputFeedPost`](type/InputFeedPost/README.md) | 2 |  |
 | [`InputFile`](type/InputFile/README.md) | 3 | Defines a file uploaded by the client |
 | [`InputFileLocation`](type/InputFileLocation/README.md) | 10 | Defines the location of a file for download |
 | [`InputFolderPeer`](type/InputFolderPeer/README.md) | 1 | Peer in a folder |
@@ -192,6 +200,9 @@
 | [`InputSavedStarGift`](type/InputSavedStarGift/README.md) | 3 | Points to a gift |
 | [`InputSecureFile`](type/InputSecureFile/README.md) | 2 | Secure passport file, for more info see the passport docs |
 | [`InputSecureValue`](type/InputSecureValue/README.md) | 1 | Secure value, for more info see the passport docs |
+| [`InputSimBindDiagnosticEvent`](type/InputSimBindDiagnosticEvent/README.md) | 1 |  |
+| [`InputSimBindDiagnosticSubscription`](type/InputSimBindDiagnosticSubscription/README.md) | 1 |  |
+| [`InputSimInfo`](type/InputSimInfo/README.md) | 1 |  |
 | [`InputSingleMedia`](type/InputSingleMedia/README.md) | 1 | A single media in an album or grouped media sent with messages.sendMultiMedia |
 | [`InputStarGiftAuction`](type/InputStarGiftAuction/README.md) | 2 | Identifies a collectible gift auction , either by the ID of the linked collectible gift or by an auction deep link slug |
 | [`InputStarsTransaction`](type/InputStarsTransaction/README.md) | 1 | Used to fetch info about a Telegram Star transaction |
@@ -225,7 +236,7 @@
 | [`MediaArea`](type/MediaArea/README.md) | 9 | Represents a story media area |
 | [`MediaAreaCoordinates`](type/MediaAreaCoordinates/README.md) | 1 | Coordinates and size of a clickable rectangular area on top of a story |
 | [`Message`](type/Message/README.md) | 3 | Object describing a message |
-| [`MessageAction`](type/MessageAction/README.md) | 72 | Object describing actions connected to a service message |
+| [`MessageAction`](type/MessageAction/README.md) | 74 | Object describing actions connected to a service message |
 | [`MessageEntity`](type/MessageEntity/README.md) | 26 | Message entities, representing styled text in a message |
 | [`MessageExtendedMedia`](type/MessageExtendedMedia/README.md) | 2 | Paid media, see here for more info |
 | [`MessageFwdHeader`](type/MessageFwdHeader/README.md) | 1 | Info about a forwarded message |
@@ -403,8 +414,9 @@
 | [`TopPeer`](type/TopPeer/README.md) | 1 | Top peer |
 | [`TopPeerCategory`](type/TopPeerCategory/README.md) | 10 | Top peer category |
 | [`TopPeerCategoryPeers`](type/TopPeerCategoryPeers/README.md) | 1 | Top peers by top peer category |
+| [`TranscriptionModel`](type/TranscriptionModel/README.md) | 1 |  |
 | [`True`](type/True/README.md) | 1 | See predefined identifiers |
-| [`Update`](type/Update/README.md) | 176 | Object contains info on events occurred |
+| [`Update`](type/Update/README.md) | 182 | Object contains info on events occurred |
 | [`Updates`](type/Updates/README.md) | 7 | Object which is perceived by the client without a call on its part when an event occurs |
 | [`UrlAuthResult`](type/UrlAuthResult/README.md) | 3 | URL authorization result |
 | [`User`](type/User/README.md) | 2 | Object defines a user |
@@ -414,10 +426,13 @@
 | [`UserStatus`](type/UserStatus/README.md) | 6 | User online status |
 | [`UserWallet`](type/UserWallet/README.md) | 1 |  |
 | [`VideoSize`](type/VideoSize/README.md) | 3 | Represents an animated video thumbnail |
+| [`VoipModel`](type/VoipModel/README.md) | 1 |  |
+| [`WalletOnchainGiftAction`](type/WalletOnchainGiftAction/README.md) | 8 |  |
 | [`WalletOwnershipProof`](type/WalletOwnershipProof/README.md) | 1 |  |
+| [`WalletStakingAction`](type/WalletStakingAction/README.md) | 3 |  |
 | [`WalletState`](type/WalletState/README.md) | 2 |  |
 | [`WalletTransaction`](type/WalletTransaction/README.md) | 1 |  |
-| [`WalletTransactionPeer`](type/WalletTransactionPeer/README.md) | 6 |  |
+| [`WalletTransactionPeer`](type/WalletTransactionPeer/README.md) | 8 |  |
 | [`WalletUserAddress`](type/WalletUserAddress/README.md) | 1 |  |
 | [`WallPaper`](type/WallPaper/README.md) | 2 | Object contains info on a wallpaper |
 | [`WallPaperSettings`](type/WallPaperSettings/README.md) | 1 | Wallpaper rendering information |
@@ -457,6 +472,7 @@
 | [`account.SavedRingtone`](type/account.SavedRingtone/README.md) | 2 | Contains information about a saved notification sound |
 | [`account.SavedRingtones`](type/account.SavedRingtones/README.md) | 2 | Contains a list of saved notification sounds |
 | [`account.SentEmailCode`](type/account.SentEmailCode/README.md) | 1 | The email code that was sent |
+| [`account.SimBindState`](type/account.SimBindState/README.md) | 1 |  |
 | [`account.Takeout`](type/account.Takeout/README.md) | 1 | Takeout info |
 | [`account.Themes`](type/account.Themes/README.md) | 2 | Installed themes |
 | [`account.TmpPassword`](type/account.TmpPassword/README.md) | 1 | Temporary password |
@@ -540,6 +556,17 @@
 | Type | Constructors | Description |
 | --- | --- | --- |
 | [`ephemeral.WelcomeMessages`](type/ephemeral.WelcomeMessages/README.md) | 2 |  |
+
+## feed
+
+| Type | Constructors | Description |
+| --- | --- | --- |
+| [`feed.FeedMessages`](type/feed.FeedMessages/README.md) | 2 |  |
+| [`feed.ForYouFeed`](type/feed.ForYouFeed/README.md) | 1 |  |
+| [`feed.HiddenChannel`](type/feed.HiddenChannel/README.md) | 1 |  |
+| [`feed.HiddenChannels`](type/feed.HiddenChannels/README.md) | 1 |  |
+| [`feed.InterestCategories`](type/feed.InterestCategories/README.md) | 2 |  |
+| [`feed.InterestCategory`](type/feed.InterestCategory/README.md) | 1 |  |
 
 ## fragment
 
@@ -697,6 +724,10 @@
 | [`payments.StarGiftAuctionState`](type/payments.StarGiftAuctionState/README.md) | 1 | Describes a collectible gift auction |
 | [`payments.StarGiftCollections`](type/payments.StarGiftCollections/README.md) | 2 | Represents a list of star gift collections |
 | [`payments.StarGiftDepositPayload`](type/payments.StarGiftDepositPayload/README.md) | 1 |  |
+| [`payments.StarGiftOnchainOfferTx`](type/payments.StarGiftOnchainOfferTx/README.md) | 1 |  |
+| [`payments.StarGiftOnchainOfferTxInitState`](type/payments.StarGiftOnchainOfferTxInitState/README.md) | 1 |  |
+| [`payments.StarGiftOnchainOfferTxMessage`](type/payments.StarGiftOnchainOfferTxMessage/README.md) | 1 |  |
+| [`payments.StarGiftOnchainSalePayload`](type/payments.StarGiftOnchainSalePayload/README.md) | 2 |  |
 | [`payments.StarGifts`](type/payments.StarGifts/README.md) | 2 | Available gifts |
 | [`payments.StarGiftUpgradeAttributes`](type/payments.StarGiftUpgradeAttributes/README.md) | 1 | List of just the collectible attributes that may appear for a gift type once it's upgraded to a collectible gift |
 | [`payments.StarGiftUpgradePreview`](type/payments.StarGiftUpgradePreview/README.md) | 1 | A preview of the possible attributes (chosen randomly) a gift can receive after upgrading it to a collectible gift , see here for more info |
@@ -842,6 +873,8 @@
 | [`wallet.NftItems`](type/wallet.NftItems/README.md) | 1 |  |
 | [`wallet.ProofChallenge`](type/wallet.ProofChallenge/README.md) | 1 |  |
 | [`wallet.SecretPhraseParts`](type/wallet.SecretPhraseParts/README.md) | 1 |  |
+| [`wallet.StakingInfo`](type/wallet.StakingInfo/README.md) | 1 |  |
+| [`wallet.StakingPrepared`](type/wallet.StakingPrepared/README.md) | 1 |  |
 | [`wallet.TonConnectChallenge`](type/wallet.TonConnectChallenge/README.md) | 1 |  |
 | [`wallet.TonConnectPending`](type/wallet.TonConnectPending/README.md) | 1 |  |
 | [`wallet.TonConnectSessions`](type/wallet.TonConnectSessions/README.md) | 1 |  |

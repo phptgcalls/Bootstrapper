@@ -9,7 +9,7 @@ messages.botResults#e021f2f6 flags:# gallery:flags.0?true query_id:long next_off
 ```
 
 * ID : `#e021f2f6`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 44](../../layer/44/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messages.botResults/](https://tl.liveproto.dev/constructor/messages.botResults/)
 * Telegram docs : [core.telegram.org/constructor/messages.botResults](https://core.telegram.org/constructor/messages.botResults)

@@ -9,7 +9,7 @@ inputBotInlineResultPhoto#a8d864a7 id:string type:string photo:InputPhoto send_m
 ```
 
 * ID : `#a8d864a7`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 51](../../layer/51/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputBotInlineResultPhoto/](https://tl.liveproto.dev/constructor/inputBotInlineResultPhoto/)
 * Telegram docs : [core.telegram.org/constructor/inputBotInlineResultPhoto](https://core.telegram.org/constructor/inputBotInlineResultPhoto)

@@ -2,15 +2,16 @@
 
 # account.verifyEmail
 
-Verify an email address
+Verify an email address.
 
 ```tl
 account.verifyEmail#32da4cf purpose:EmailVerifyPurpose verification:EmailVerification = account.EmailVerified;
 ```
 
 * ID : `#032da4cf`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 80](../../layer/80/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.verifyEmail/](https://tl.liveproto.dev/method/account.verifyEmail/)
 * Telegram docs : [core.telegram.org/method/account.verifyEmail](https://core.telegram.org/method/account.verifyEmail)
 
@@ -31,12 +32,12 @@ Constructors that can be returned : [`account.emailVerified`](../../constructor/
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CODE_INVALID` | Code invalid |
-| 400 | `EMAIL_INVALID` | The specified email is invalid |
-| 400 | `EMAIL_NOT_ALLOWED` | The specified email cannot be used to complete the operation |
-| 400 | `EMAIL_VERIFY_EXPIRED` | The verification email has expired |
-| 400 | `PHONE_CODE_EXPIRED` | The phone code you provided has expired |
-| 400 | `PHONE_NUMBER_INVALID` | The phone number is invalid |
+| 400 | `CODE_INVALID` | Code invalid. |
+| 400 | `EMAIL_INVALID` | The specified email is invalid. |
+| 400 | `EMAIL_NOT_ALLOWED` | The specified email cannot be used to complete the operation. |
+| 400 | `EMAIL_VERIFY_EXPIRED` | The verification email has expired. |
+| 400 | `PHONE_CODE_EXPIRED` | The phone code you provided has expired. |
+| 400 | `PHONE_NUMBER_INVALID` | The phone number is invalid. |
 
 ## Related
 

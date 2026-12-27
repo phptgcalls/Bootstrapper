@@ -9,7 +9,7 @@ starGiftAuctionRound#3aae0528 num:int duration:int = StarGiftAuctionRound;
 ```
 
 * ID : `#3aae0528`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 220](../../layer/220/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/starGiftAuctionRound/](https://tl.liveproto.dev/constructor/starGiftAuctionRound/)
 * Telegram docs : [core.telegram.org/constructor/starGiftAuctionRound](https://core.telegram.org/constructor/starGiftAuctionRound)

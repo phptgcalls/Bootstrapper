@@ -9,7 +9,7 @@ stickers.suggestedShortName#85fea03f short_name:string = stickers.SuggestedShort
 ```
 
 * ID : `#85fea03f`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 130](../../layer/130/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/stickers.suggestedShortName/](https://tl.liveproto.dev/constructor/stickers.suggestedShortName/)
 * Telegram docs : [core.telegram.org/constructor/stickers.suggestedShortName](https://core.telegram.org/constructor/stickers.suggestedShortName)

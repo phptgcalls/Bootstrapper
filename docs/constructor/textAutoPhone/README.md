@@ -7,7 +7,7 @@ textAutoPhone#24c26789 text:RichText = RichText;
 ```
 
 * ID : `#24c26789`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 227](../../layer/227/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/textAutoPhone/](https://tl.liveproto.dev/constructor/textAutoPhone/)
 * Telegram docs : [core.telegram.org/constructor/textAutoPhone](https://core.telegram.org/constructor/textAutoPhone)

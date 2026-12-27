@@ -2,15 +2,16 @@
 
 # messages.readSavedHistory
 
-Mark messages as read in a monoforum topic
+Mark messages as read in a monoforum topic .
 
 ```tl
 messages.readSavedHistory#ba4a3b5b parent_peer:InputPeer peer:InputPeer max_id:int = Bool;
 ```
 
 * ID : `#ba4a3b5b`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 204](../../layer/204/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.readSavedHistory/](https://tl.liveproto.dev/method/messages.readSavedHistory/)
 * Telegram docs : [core.telegram.org/method/messages.readSavedHistory](https://core.telegram.org/method/messages.readSavedHistory)
 
@@ -18,9 +19,9 @@ messages.readSavedHistory#ba4a3b5b parent_peer:InputPeer peer:InputPeer max_id:i
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `parent_peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | ID of the monoforum group |
-| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | ID of the topic |
-| `max_id` | `int` | Required | If a positive value is passed, only messages with identifiers less than or equal to the given one will be read |
+| `parent_peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | ID of the monoforum group. |
+| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | ID of the topic. |
+| `max_id` | `int` | Required | If a positive value is passed, only messages with identifiers less than or equal to the given one will be read. |
 
 ## Result
 
@@ -32,8 +33,8 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHAT_ADMIN_REQUIRED` | You must be an admin in this chat to do this |
-| 400 | `PARENT_PEER_INVALID` | The specified parent\_peer is invalid |
+| 400 | `CHAT_ADMIN_REQUIRED` | You must be an admin in this chat to do this. |
+| 400 | `PARENT_PEER_INVALID` | The specified parent\_peer is invalid. |
 
 ## Related
 

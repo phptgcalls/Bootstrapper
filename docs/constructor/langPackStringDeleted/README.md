@@ -9,7 +9,7 @@ langPackStringDeleted#2979eeb2 key:string = LangPackString;
 ```
 
 * ID : `#2979eeb2`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 67](../../layer/67/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/langPackStringDeleted/](https://tl.liveproto.dev/constructor/langPackStringDeleted/)
 * Telegram docs : [core.telegram.org/constructor/langPackStringDeleted](https://core.telegram.org/constructor/langPackStringDeleted)

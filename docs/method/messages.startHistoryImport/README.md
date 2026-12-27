@@ -2,13 +2,16 @@
 
 # messages.startHistoryImport
 
+Complete the history import process, importing all messages into the chat. To be called only after initializing the import with [messages.initHistoryImport](../../method/messages.initHistoryImport/README.md) and uploading all files using [messages.uploadImportedMedia](../../method/messages.uploadImportedMedia/README.md).
+
 ```tl
 messages.startHistoryImport#b43df344 peer:InputPeer import_id:long = Bool;
 ```
 
 * ID : `#b43df344`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 123](../../layer/123/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.startHistoryImport/](https://tl.liveproto.dev/method/messages.startHistoryImport/)
 * Telegram docs : [core.telegram.org/method/messages.startHistoryImport](https://core.telegram.org/method/messages.startHistoryImport)
 
@@ -17,7 +20,7 @@ messages.startHistoryImport#b43df344 peer:InputPeer import_id:long = Bool;
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
 | `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | The Telegram chat where the messages should be imported, click here for more info |
-| `import_id` | `long` | Required | Identifier of a history import session, returned by [messages.initHistoryImport](../../method/messages.initHistoryImport/README.md) |
+| `import_id` | `long` | Required | Identifier of a history import session, returned by [messages.initHistoryImport](../../method/messages.initHistoryImport/README.md). |
 
 ## Result
 
@@ -29,9 +32,9 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHAT_ADMIN_REQUIRED` | You must be an admin in this chat to do this |
-| 400 | `IMPORT_ID_INVALID` | The specified import ID is invalid |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 400 | `CHAT_ADMIN_REQUIRED` | You must be an admin in this chat to do this. |
+| 400 | `IMPORT_ID_INVALID` | The specified import ID is invalid. |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Related
 

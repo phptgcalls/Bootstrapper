@@ -9,7 +9,7 @@ statsAbsValueAndPrev#cb43acde current:double previous:double = StatsAbsValueAndP
 ```
 
 * ID : `#cb43acde`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 111](../../layer/111/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/statsAbsValueAndPrev/](https://tl.liveproto.dev/constructor/statsAbsValueAndPrev/)
 * Telegram docs : [core.telegram.org/constructor/statsAbsValueAndPrev](https://core.telegram.org/constructor/statsAbsValueAndPrev)

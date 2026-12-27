@@ -9,7 +9,7 @@ baseThemeArctic#5b11125a = BaseTheme;
 ```
 
 * ID : `#5b11125a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 107](../../layer/107/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/baseThemeArctic/](https://tl.liveproto.dev/constructor/baseThemeArctic/)
 * Telegram docs : [core.telegram.org/constructor/baseThemeArctic](https://core.telegram.org/constructor/baseThemeArctic)

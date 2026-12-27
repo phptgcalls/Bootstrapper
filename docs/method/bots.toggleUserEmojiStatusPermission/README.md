@@ -9,8 +9,9 @@ bots.toggleUserEmojiStatusPermission#6de6392 bot:InputUser enabled:Bool = Bool;
 ```
 
 * ID : `#06de6392`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 193](../../layer/193/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/bots.toggleUserEmojiStatusPermission/](https://tl.liveproto.dev/method/bots.toggleUserEmojiStatusPermission/)
 * Telegram docs : [core.telegram.org/method/bots.toggleUserEmojiStatusPermission](https://core.telegram.org/method/bots.toggleUserEmojiStatusPermission)
 
@@ -31,7 +32,7 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `BOT_INVALID` | This is not a valid bot |
+| 400 | `BOT_INVALID` | This is not a valid bot. |
 
 ## Related
 

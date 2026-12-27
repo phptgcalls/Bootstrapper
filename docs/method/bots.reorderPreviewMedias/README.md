@@ -2,15 +2,16 @@
 
 # bots.reorderPreviewMedias
 
-Reorder a main mini app previews, see here for more info
+Reorder a main mini app previews, see here for more info.
 
 ```tl
 bots.reorderPreviewMedias#b627f3aa bot:InputUser lang_code:string order:Vector<InputMedia> = Bool;
 ```
 
 * ID : `#b627f3aa`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 185](../../layer/185/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/bots.reorderPreviewMedias/](https://tl.liveproto.dev/method/bots.reorderPreviewMedias/)
 * Telegram docs : [core.telegram.org/method/bots.reorderPreviewMedias](https://core.telegram.org/method/bots.reorderPreviewMedias)
 
@@ -18,9 +19,9 @@ bots.reorderPreviewMedias#b627f3aa bot:InputUser lang_code:string order:Vector<I
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `bot` | [`InputUser`](../../type/InputUser/README.md) | Required | The bot that owns the Main Mini App |
-| `lang_code` | `string` | Required | ISO 639-1 language code, indicating the localization of the previews to reorder |
-| `order` | `Vector<`[`InputMedia`](../../type/InputMedia/README.md)`>` | Required | New order of the previews |
+| `bot` | [`InputUser`](../../type/InputUser/README.md) | Required | The bot that owns the Main Mini App. |
+| `lang_code` | `string` | Required | ISO 639-1 language code, indicating the localization of the previews to reorder. |
+| `order` | `Vector<`[`InputMedia`](../../type/InputMedia/README.md)`>` | Required | New order of the previews. |
 
 ## Result
 
@@ -32,7 +33,7 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `BOT_INVALID` | This is not a valid bot |
+| 400 | `BOT_INVALID` | This is not a valid bot. |
 
 ## Related
 

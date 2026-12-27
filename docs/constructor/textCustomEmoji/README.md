@@ -7,7 +7,7 @@ textCustomEmoji#a26156c0 document_id:long alt:string = RichText;
 ```
 
 * ID : `#a26156c0`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 227](../../layer/227/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/textCustomEmoji/](https://tl.liveproto.dev/constructor/textCustomEmoji/)
 * Telegram docs : [core.telegram.org/constructor/textCustomEmoji](https://core.telegram.org/constructor/textCustomEmoji)

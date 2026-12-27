@@ -9,8 +9,9 @@ messages.updateDialogFiltersOrder#c563c1e4 order:Vector<int> = Bool;
 ```
 
 * ID : `#c563c1e4`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 111](../../layer/111/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.updateDialogFiltersOrder/](https://tl.liveproto.dev/method/messages.updateDialogFiltersOrder/)
 * Telegram docs : [core.telegram.org/method/messages.updateDialogFiltersOrder](https://core.telegram.org/method/messages.updateDialogFiltersOrder)
 

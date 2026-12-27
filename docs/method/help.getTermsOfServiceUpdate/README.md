@@ -9,8 +9,9 @@ help.getTermsOfServiceUpdate#2ca51fd1 = help.TermsOfServiceUpdate;
 ```
 
 * ID : `#2ca51fd1`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 80](../../layer/80/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/help.getTermsOfServiceUpdate/](https://tl.liveproto.dev/method/help.getTermsOfServiceUpdate/)
 * Telegram docs : [core.telegram.org/method/help.getTermsOfServiceUpdate](https://core.telegram.org/method/help.getTermsOfServiceUpdate)
 

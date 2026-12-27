@@ -9,7 +9,7 @@ privacyValueAllowCloseFriends#f7e8d89b = PrivacyRule;
 ```
 
 * ID : `#f7e8d89b`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 160](../../layer/160/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/privacyValueAllowCloseFriends/](https://tl.liveproto.dev/constructor/privacyValueAllowCloseFriends/)
 * Telegram docs : [core.telegram.org/constructor/privacyValueAllowCloseFriends](https://core.telegram.org/constructor/privacyValueAllowCloseFriends)

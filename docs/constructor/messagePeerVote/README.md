@@ -9,7 +9,7 @@ messagePeerVote#b6cc2d5c peer:Peer option:bytes date:int = MessagePeerVote;
 ```
 
 * ID : `#b6cc2d5c`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 159](../../layer/159/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messagePeerVote/](https://tl.liveproto.dev/constructor/messagePeerVote/)
 * Telegram docs : [core.telegram.org/constructor/messagePeerVote](https://core.telegram.org/constructor/messagePeerVote)

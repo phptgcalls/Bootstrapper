@@ -9,7 +9,7 @@ textPhone#1ccb966a text:RichText phone:string = RichText;
 ```
 
 * ID : `#1ccb966a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 88](../../layer/88/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/textPhone/](https://tl.liveproto.dev/constructor/textPhone/)
 * Telegram docs : [core.telegram.org/constructor/textPhone](https://core.telegram.org/constructor/textPhone)

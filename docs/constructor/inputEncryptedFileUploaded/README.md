@@ -9,7 +9,7 @@ inputEncryptedFileUploaded#64bd0306 id:long parts:int md5_checksum:string key_fi
 ```
 
 * ID : `#64bd0306`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 8](../../layer/8/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputEncryptedFileUploaded/](https://tl.liveproto.dev/constructor/inputEncryptedFileUploaded/)
 * Telegram docs : [core.telegram.org/constructor/inputEncryptedFileUploaded](https://core.telegram.org/constructor/inputEncryptedFileUploaded)

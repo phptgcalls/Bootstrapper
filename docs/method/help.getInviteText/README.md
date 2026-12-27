@@ -2,15 +2,16 @@
 
 # help.getInviteText
 
-Returns localized text of a text message with an invitation
+Returns localized text of a text message with an invitation.
 
 ```tl
 help.getInviteText#4d392343 = help.InviteText;
 ```
 
 * ID : `#4d392343`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/help.getInviteText/](https://tl.liveproto.dev/method/help.getInviteText/)
 * Telegram docs : [core.telegram.org/method/help.getInviteText](https://core.telegram.org/method/help.getInviteText)
 

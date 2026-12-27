@@ -9,7 +9,7 @@ pendingSuggestion#e7e82e12 suggestion:string title:TextWithEntities description:
 ```
 
 * ID : `#e7e82e12`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 203](../../layer/203/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/pendingSuggestion/](https://tl.liveproto.dev/constructor/pendingSuggestion/)
 * Telegram docs : [core.telegram.org/constructor/pendingSuggestion](https://core.telegram.org/constructor/pendingSuggestion)
@@ -29,7 +29,7 @@ pendingSuggestion#e7e82e12 suggestion:string title:TextWithEntities description:
 
 ## Related
 
-[`webPagePending`](../../constructor/webPagePending/README.md) , [`updatePendingJoinRequests`](../../constructor/updatePendingJoinRequests/README.md) , [`messageActionNewCreatorPending`](../../constructor/messageActionNewCreatorPending/README.md) , [`updateWalletTonConnectPendingDisconnect`](../../constructor/updateWalletTonConnectPendingDisconnect/README.md)
+[`webPagePending`](../../constructor/webPagePending/README.md) , [`updatePendingJoinRequests`](../../constructor/updatePendingJoinRequests/README.md) , [`messageActionNewCreatorPending`](../../constructor/messageActionNewCreatorPending/README.md) , [`walletStakingActionWithdrawPending`](../../constructor/walletStakingActionWithdrawPending/README.md) , [`updateWalletTonConnectPendingDisconnect`](../../constructor/updateWalletTonConnectPendingDisconnect/README.md)
 
 ## Layer history
 

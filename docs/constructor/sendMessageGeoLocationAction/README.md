@@ -9,7 +9,7 @@ sendMessageGeoLocationAction#176f8ba1 = SendMessageAction;
 ```
 
 * ID : `#176f8ba1`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 17](../../layer/17/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/sendMessageGeoLocationAction/](https://tl.liveproto.dev/constructor/sendMessageGeoLocationAction/)
 * Telegram docs : [core.telegram.org/constructor/sendMessageGeoLocationAction](https://core.telegram.org/constructor/sendMessageGeoLocationAction)

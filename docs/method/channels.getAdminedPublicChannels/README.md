@@ -2,15 +2,16 @@
 
 # channels.getAdminedPublicChannels
 
-Get channels/supergroups/geogroups we're admin in. Usually called when the user exceeds the limit for owned public channels/supergroups/geogroups, and the user is given the choice to remove one of his channels/supergroups/geogroups
+Get channels/supergroups/geogroups we're admin in. Usually called when the user exceeds the limit for owned public channels/supergroups/geogroups, and the user is given the choice to remove one of his channels/supergroups/geogroups.
 
 ```tl
 channels.getAdminedPublicChannels#f8b036af flags:# by_location:flags.0?true check_limit:flags.1?true for_personal:flags.2?true for_community_peer:flags.3?true = messages.Chats;
 ```
 
 * ID : `#f8b036af`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 55](../../layer/55/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/channels.getAdminedPublicChannels/](https://tl.liveproto.dev/method/channels.getAdminedPublicChannels/)
 * Telegram docs : [core.telegram.org/method/channels.getAdminedPublicChannels](https://core.telegram.org/method/channels.getAdminedPublicChannels)
 
@@ -20,8 +21,8 @@ channels.getAdminedPublicChannels#f8b036af flags:# by_location:flags.0?true chec
 | --- | --- | --- | --- |
 | `flags` | `#` | Bit field | Flags, see TL conditional fields |
 | `by_location` | `true` | Flag `flags.0` | Get geogroups |
-| `check_limit` | `true` | Flag `flags.1` | If set and the user has reached the limit of owned public channels/supergroups/geogroups, instead of returning the channel list one of the specified errors will be returned.Useful to check if a new public channel can indeed be created, even before asking the user to enter a channel username to use in [channels.checkUsername](../../method/channels.checkUsername/README.md)/[channels.updateUsername](../../method/channels.updateUsername/README.md) |
-| `for_personal` | `true` | Flag `flags.2` | Set this flag to only fetch the full list of channels that may be passed to [account.updatePersonalChannel](../../method/account.updatePersonalChannel/README.md) to display them on our profile page |
+| `check_limit` | `true` | Flag `flags.1` | If set and the user has reached the limit of owned public channels/supergroups/geogroups, instead of returning the channel list one of the specified errors will be returned.Useful to check if a new public channel can indeed be created, even before asking the user to enter a channel username to use in [channels.checkUsername](../../method/channels.checkUsername/README.md)/[channels.updateUsername](../../method/channels.updateUsername/README.md). |
+| `for_personal` | `true` | Flag `flags.2` | Set this flag to only fetch the full list of channels that may be passed to [account.updatePersonalChannel](../../method/account.updatePersonalChannel/README.md) to display them on our profile page. |
 | `for_community_peer` | `true` | Flag `flags.3` |  |
 
 ## Result
@@ -34,8 +35,8 @@ Constructors that can be returned : [`messages.chats`](../../constructor/message
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNELS_ADMIN_LOCATED_TOO_MUCH` | The user has reached the limit of public geogroups |
-| 400 | `CHANNELS_ADMIN_PUBLIC_TOO_MUCH` | You're admin of too many public channels, make some channels private to change the username of this channel |
+| 400 | `CHANNELS_ADMIN_LOCATED_TOO_MUCH` | The user has reached the limit of public geogroups. |
+| 400 | `CHANNELS_ADMIN_PUBLIC_TOO_MUCH` | You're admin of too many public channels, make some channels private to change the username of this channel. |
 
 ## Related
 

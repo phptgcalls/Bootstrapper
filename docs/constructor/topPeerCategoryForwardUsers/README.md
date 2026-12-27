@@ -9,7 +9,7 @@ topPeerCategoryForwardUsers#a8406ca9 = TopPeerCategory;
 ```
 
 * ID : `#a8406ca9`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 100](../../layer/100/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/topPeerCategoryForwardUsers/](https://tl.liveproto.dev/constructor/topPeerCategoryForwardUsers/)
 * Telegram docs : [core.telegram.org/constructor/topPeerCategoryForwardUsers](https://core.telegram.org/constructor/topPeerCategoryForwardUsers)

@@ -9,8 +9,9 @@ channels.getAdminLog#33ddf480 flags:# channel:InputChannel q:string events_filte
 ```
 
 * ID : `#33ddf480`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 68](../../layer/68/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/channels.getAdminLog/](https://tl.liveproto.dev/method/channels.getAdminLog/)
 * Telegram docs : [core.telegram.org/method/channels.getAdminLog](https://core.telegram.org/method/channels.getAdminLog)
 
@@ -37,11 +38,11 @@ Constructors that can be returned : [`channels.adminLogResults`](../../construct
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNEL_INVALID` | The provided channel is invalid |
-| 406 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup |
-| 403 | `CHAT_ADMIN_REQUIRED` | You must be an admin in this chat to do this |
-| 403 | `CHAT_WRITE_FORBIDDEN` | You can't write in this chat |
-| 400 | `MSG_ID_INVALID` | Invalid message ID provided |
+| 400 | `CHANNEL_INVALID` | The provided channel is invalid. |
+| 406 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup. |
+| 403 | `CHAT_ADMIN_REQUIRED` | You must be an admin in this chat to do this. |
+| 403 | `CHAT_WRITE_FORBIDDEN` | You can't write in this chat. |
+| 400 | `MSG_ID_INVALID` | Invalid message ID provided. |
 
 ## Related
 

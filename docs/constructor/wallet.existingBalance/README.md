@@ -7,7 +7,7 @@ wallet.existingBalance#bde90a8d flags:# has_balance:flags.0?true url:string = wa
 ```
 
 * ID : `#bde90a8d`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 230](../../layer/230/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/wallet.existingBalance/](https://tl.liveproto.dev/constructor/wallet.existingBalance/)
 * Telegram docs : [core.telegram.org/constructor/wallet.existingBalance](https://core.telegram.org/constructor/wallet.existingBalance)

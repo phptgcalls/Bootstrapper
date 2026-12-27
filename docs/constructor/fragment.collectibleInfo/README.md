@@ -9,7 +9,7 @@ fragment.collectibleInfo#6ebdff91 purchase_date:int currency:string amount:long 
 ```
 
 * ID : `#6ebdff91`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 177](../../layer/177/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/fragment.collectibleInfo/](https://tl.liveproto.dev/constructor/fragment.collectibleInfo/)
 * Telegram docs : [core.telegram.org/constructor/fragment.collectibleInfo](https://core.telegram.org/constructor/fragment.collectibleInfo)

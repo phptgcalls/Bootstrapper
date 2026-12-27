@@ -9,7 +9,7 @@ messages.dialogFilters#2ad93719 flags:# tags_enabled:flags.0?true filters:Vector
 ```
 
 * ID : `#2ad93719`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 176](../../layer/176/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messages.dialogFilters/](https://tl.liveproto.dev/constructor/messages.dialogFilters/)
 * Telegram docs : [core.telegram.org/constructor/messages.dialogFilters](https://core.telegram.org/constructor/messages.dialogFilters)

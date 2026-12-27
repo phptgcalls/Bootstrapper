@@ -9,8 +9,9 @@ channels.exportMessageLink#e63fadeb flags:# grouped:flags.0?true thread:flags.1?
 ```
 
 * ID : `#e63fadeb`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 48](../../layer/48/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/channels.exportMessageLink/](https://tl.liveproto.dev/method/channels.exportMessageLink/)
 * Telegram docs : [core.telegram.org/method/channels.exportMessageLink](https://core.telegram.org/method/channels.exportMessageLink)
 
@@ -34,10 +35,10 @@ Constructors that can be returned : [`exportedMessageLink`](../../constructor/ex
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNEL_INVALID` | The provided channel is invalid |
-| 400 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup |
-| 400 | `MESSAGE_ID_INVALID` | The provided message id is invalid |
-| 400 | `MSG_ID_INVALID` | Invalid message ID provided |
+| 400 | `CHANNEL_INVALID` | The provided channel is invalid. |
+| 400 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup. |
+| 400 | `MESSAGE_ID_INVALID` | The provided message id is invalid. |
+| 400 | `MSG_ID_INVALID` | Invalid message ID provided. |
 
 ## Related
 

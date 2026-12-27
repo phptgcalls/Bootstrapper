@@ -9,7 +9,7 @@ secureValueError#869d758f type:SecureValueType hash:bytes text:string = SecureVa
 ```
 
 * ID : `#869d758f`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 85](../../layer/85/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/secureValueError/](https://tl.liveproto.dev/constructor/secureValueError/)
 * Telegram docs : [core.telegram.org/constructor/secureValueError](https://core.telegram.org/constructor/secureValueError)

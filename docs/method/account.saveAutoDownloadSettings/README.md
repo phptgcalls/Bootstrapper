@@ -9,8 +9,9 @@ account.saveAutoDownloadSettings#76f36233 flags:# low:flags.0?true high:flags.1?
 ```
 
 * ID : `#76f36233`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 96](../../layer/96/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.saveAutoDownloadSettings/](https://tl.liveproto.dev/method/account.saveAutoDownloadSettings/)
 * Telegram docs : [core.telegram.org/method/account.saveAutoDownloadSettings](https://core.telegram.org/method/account.saveAutoDownloadSettings)
 

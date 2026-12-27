@@ -5,11 +5,11 @@
 Incomplete list of occurred events
 
 ```tl
-updates.differenceSlice#a8fb1981 new_messages:Vector<Message> new_encrypted_messages:Vector<EncryptedMessage> other_updates:Vector<Update> chats:Vector<Chat> users:Vector<User> intermediate_state:updates.State = updates.Difference;
+updates.differenceSlice#7c52f53 flags:# topics:flags.0?Vector<ForumTopic> new_messages:Vector<Message> new_encrypted_messages:Vector<EncryptedMessage> other_updates:Vector<Update> chats:Vector<Chat> users:Vector<User> intermediate_state:updates.State = updates.Difference;
 ```
 
-* ID : `#a8fb1981`
-* Schema : API , Layer 233
+* ID : `#07c52f53`
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/updates.differenceSlice/](https://tl.liveproto.dev/constructor/updates.differenceSlice/)
 * Telegram docs : [core.telegram.org/constructor/updates.differenceSlice](https://core.telegram.org/constructor/updates.differenceSlice)
@@ -18,6 +18,8 @@ updates.differenceSlice#a8fb1981 new_messages:Vector<Message> new_encrypted_mess
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
+| `flags` | `#` | Bit field |  |
+| `topics` | `Vector<`[`ForumTopic`](../../type/ForumTopic/README.md)`>` | Optional `flags.0` |  |
 | `new_messages` | `Vector<`[`Message`](../../type/Message/README.md)`>` | Required | List of new messages |
 | `new_encrypted_messages` | `Vector<`[`EncryptedMessage`](../../type/EncryptedMessage/README.md)`>` | Required | New messages from the encrypted event sequence |
 | `other_updates` | `Vector<`[`Update`](../../type/Update/README.md)`>` | Required | List of updates |

@@ -9,8 +9,9 @@ channels.reportSpam#f44a8315 channel:InputChannel participant:InputPeer id:Vecto
 ```
 
 * ID : `#f44a8315`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 38](../../layer/38/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/channels.reportSpam/](https://tl.liveproto.dev/method/channels.reportSpam/)
 * Telegram docs : [core.telegram.org/method/channels.reportSpam](https://core.telegram.org/method/channels.reportSpam)
 
@@ -32,11 +33,11 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNEL_INVALID` | The provided channel is invalid |
-| 400 | `CHAT_ADMIN_REQUIRED` | You must be an admin in this chat to do this |
-| 400 | `INPUT_USER_DEACTIVATED` | The specified user was deleted |
-| 400 | `MSG_ID_INVALID` | Invalid message ID provided |
-| 400 | `USER_ID_INVALID` | The provided user ID is invalid |
+| 400 | `CHANNEL_INVALID` | The provided channel is invalid. |
+| 400 | `CHAT_ADMIN_REQUIRED` | You must be an admin in this chat to do this. |
+| 400 | `INPUT_USER_DEACTIVATED` | The specified user was deleted. |
+| 400 | `MSG_ID_INVALID` | Invalid message ID provided. |
+| 400 | `USER_ID_INVALID` | The provided user ID is invalid. |
 
 ## Related
 

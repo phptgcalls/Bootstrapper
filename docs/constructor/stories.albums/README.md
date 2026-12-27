@@ -9,7 +9,7 @@ stories.albums#c3987a3a hash:long albums:Vector<StoryAlbum> = stories.Albums;
 ```
 
 * ID : `#c3987a3a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 211](../../layer/211/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/stories.albums/](https://tl.liveproto.dev/constructor/stories.albums/)
 * Telegram docs : [core.telegram.org/constructor/stories.albums](https://core.telegram.org/constructor/stories.albums)

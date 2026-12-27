@@ -9,7 +9,7 @@ users.usersSlice#315a4974 count:int users:Vector<User> = users.Users;
 ```
 
 * ID : `#315a4974`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 196](../../layer/196/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/users.usersSlice/](https://tl.liveproto.dev/constructor/users.usersSlice/)
 * Telegram docs : [core.telegram.org/constructor/users.usersSlice](https://core.telegram.org/constructor/users.usersSlice)

@@ -9,7 +9,7 @@ payments.starGiftsNotModified#a388a368 = payments.StarGifts;
 ```
 
 * ID : `#a388a368`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 189](../../layer/189/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/payments.starGiftsNotModified/](https://tl.liveproto.dev/constructor/payments.starGiftsNotModified/)
 * Telegram docs : [core.telegram.org/constructor/payments.starGiftsNotModified](https://core.telegram.org/constructor/payments.starGiftsNotModified)

@@ -9,8 +9,9 @@ messages.viewSponsoredMessage#269e3643 random_id:bytes = Bool;
 ```
 
 * ID : `#269e3643`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 192](../../layer/192/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.viewSponsoredMessage/](https://tl.liveproto.dev/method/messages.viewSponsoredMessage/)
 * Telegram docs : [core.telegram.org/method/messages.viewSponsoredMessage](https://core.telegram.org/method/messages.viewSponsoredMessage)
 
@@ -18,7 +19,7 @@ messages.viewSponsoredMessage#269e3643 random_id:bytes = Bool;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `random_id` | `bytes` | Required | The ad's unique ID. See here for more info on random ID deduplication and [updateMessageID](../../constructor/updateMessageID/README.md) mapping |
+| `random_id` | `bytes` | Required | The ad's unique ID. See here for more info on random ID deduplication and [updateMessageID](../../constructor/updateMessageID/README.md) mapping. |
 
 ## Result
 

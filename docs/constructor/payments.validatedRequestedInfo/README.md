@@ -9,7 +9,7 @@ payments.validatedRequestedInfo#d1451883 flags:# id:flags.0?string shipping_opti
 ```
 
 * ID : `#d1451883`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 64](../../layer/64/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/payments.validatedRequestedInfo/](https://tl.liveproto.dev/constructor/payments.validatedRequestedInfo/)
 * Telegram docs : [core.telegram.org/constructor/payments.validatedRequestedInfo](https://core.telegram.org/constructor/payments.validatedRequestedInfo)

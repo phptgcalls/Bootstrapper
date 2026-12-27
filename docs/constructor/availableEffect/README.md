@@ -9,7 +9,7 @@ availableEffect#93c3e27e flags:# premium_required:flags.2?true id:long emoticon:
 ```
 
 * ID : `#93c3e27e`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 180](../../layer/180/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/availableEffect/](https://tl.liveproto.dev/constructor/availableEffect/)
 * Telegram docs : [core.telegram.org/constructor/availableEffect](https://core.telegram.org/constructor/availableEffect)

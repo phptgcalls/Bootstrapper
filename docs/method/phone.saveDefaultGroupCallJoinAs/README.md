@@ -2,15 +2,16 @@
 
 # phone.saveDefaultGroupCallJoinAs
 
-Set the default peer used to join a video chat/livestream associated with a specific dialog
+Set the default peer used to join a video chat/livestream associated with a specific dialog.
 
 ```tl
 phone.saveDefaultGroupCallJoinAs#575e1f8c peer:InputPeer join_as:InputPeer = Bool;
 ```
 
 * ID : `#575e1f8c`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 127](../../layer/127/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/phone.saveDefaultGroupCallJoinAs/](https://tl.liveproto.dev/method/phone.saveDefaultGroupCallJoinAs/)
 * Telegram docs : [core.telegram.org/method/phone.saveDefaultGroupCallJoinAs](https://core.telegram.org/method/phone.saveDefaultGroupCallJoinAs)
 
@@ -31,8 +32,8 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `JOIN_AS_PEER_INVALID` | The specified peer cannot be used to join a group call |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 400 | `JOIN_AS_PEER_INVALID` | The specified peer cannot be used to join a group call. |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Related
 

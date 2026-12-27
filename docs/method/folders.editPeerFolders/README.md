@@ -9,8 +9,9 @@ folders.editPeerFolders#6847d0ab folder_peers:Vector<InputFolderPeer> = Updates;
 ```
 
 * ID : `#6847d0ab`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 99](../../layer/99/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/folders.editPeerFolders/](https://tl.liveproto.dev/method/folders.editPeerFolders/)
 * Telegram docs : [core.telegram.org/method/folders.editPeerFolders](https://core.telegram.org/method/folders.editPeerFolders)
 
@@ -30,10 +31,10 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNEL_INVALID` | The provided channel is invalid |
-| 400 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup |
-| 400 | `CHAT_ID_INVALID` | The provided chat id is invalid |
-| 400 | `FOLDER_ID_INVALID` | Invalid folder ID |
+| 400 | `CHANNEL_INVALID` | The provided channel is invalid. |
+| 400 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup. |
+| 400 | `CHAT_ID_INVALID` | The provided chat id is invalid. |
+| 400 | `FOLDER_ID_INVALID` | Invalid folder ID. |
 
 ## Layer history
 

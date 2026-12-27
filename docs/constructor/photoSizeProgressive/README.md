@@ -9,7 +9,7 @@ photoSizeProgressive#fa3efb95 type:string w:int h:int sizes:Vector<int> = PhotoS
 ```
 
 * ID : `#fa3efb95`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 119](../../layer/119/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/photoSizeProgressive/](https://tl.liveproto.dev/constructor/photoSizeProgressive/)
 * Telegram docs : [core.telegram.org/constructor/photoSizeProgressive](https://core.telegram.org/constructor/photoSizeProgressive)

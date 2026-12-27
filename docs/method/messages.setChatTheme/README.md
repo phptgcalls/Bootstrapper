@@ -2,15 +2,16 @@
 
 # messages.setChatTheme
 
-Change the chat theme of a certain chat, see here for more info
+Change the chat theme of a certain chat, see here for more info.
 
 ```tl
 messages.setChatTheme#81202c9 peer:InputPeer theme:InputChatTheme = Updates;
 ```
 
 * ID : `#081202c9`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 132](../../layer/132/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.setChatTheme/](https://tl.liveproto.dev/method/messages.setChatTheme/)
 * Telegram docs : [core.telegram.org/method/messages.setChatTheme](https://core.telegram.org/method/messages.setChatTheme)
 
@@ -19,7 +20,7 @@ messages.setChatTheme#81202c9 peer:InputPeer theme:InputChatTheme = Updates;
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
 | `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | Private chat where to change theme |
-| `theme` | [`InputChatTheme`](../../type/InputChatTheme/README.md) | Required | The theme to set |
+| `theme` | [`InputChatTheme`](../../type/InputChatTheme/README.md) | Required | The theme to set. |
 
 ## Result
 
@@ -31,9 +32,9 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `EMOJI_INVALID` | The specified theme emoji is valid |
-| 400 | `EMOJI_NOT_MODIFIED` | The theme wasn't changed |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 400 | `EMOJI_INVALID` | The specified theme emoji is valid. |
+| 400 | `EMOJI_NOT_MODIFIED` | The theme wasn't changed. |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Related
 

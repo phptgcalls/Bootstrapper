@@ -2,15 +2,16 @@
 
 # aicompose.createTone
 
-Create a new custom AI composer tone
+Create a new custom AI composer tone .
 
 ```tl
 aicompose.createTone#4aa83913 flags:# display_author:flags.0?true emoji_id:long title:string prompt:string = AiComposeTone;
 ```
 
 * ID : `#4aa83913`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 225](../../layer/225/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/aicompose.createTone/](https://tl.liveproto.dev/method/aicompose.createTone/)
 * Telegram docs : [core.telegram.org/method/aicompose.createTone](https://core.telegram.org/method/aicompose.createTone)
 
@@ -34,7 +35,7 @@ Constructors that can be returned : [`aiComposeTone`](../../constructor/aiCompos
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `AICOMPOSE_TONE_TITLE_INVALID` | The specified tone title is invalid |
+| 400 | `AICOMPOSE_TONE_TITLE_INVALID` | The specified tone title is invalid. |
 
 ## Related
 

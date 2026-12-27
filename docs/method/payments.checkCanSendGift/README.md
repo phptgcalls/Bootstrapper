@@ -2,15 +2,16 @@
 
 # payments.checkCanSendGift
 
-Check if the specified gift can be sent
+Check if the specified gift can be sent.
 
 ```tl
 payments.checkCanSendGift#c0c4edc9 gift_id:long = payments.CheckCanSendGiftResult;
 ```
 
 * ID : `#c0c4edc9`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 213](../../layer/213/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/payments.checkCanSendGift/](https://tl.liveproto.dev/method/payments.checkCanSendGift/)
 * Telegram docs : [core.telegram.org/method/payments.checkCanSendGift](https://core.telegram.org/method/payments.checkCanSendGift)
 
@@ -18,7 +19,7 @@ payments.checkCanSendGift#c0c4edc9 gift_id:long = payments.CheckCanSendGiftResul
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `gift_id` | `long` | Required | Gift ID |
+| `gift_id` | `long` | Required | Gift ID. |
 
 ## Result
 
@@ -30,11 +31,11 @@ Constructors that can be returned : [`payments.checkCanSendGiftResultOk`](../../
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `STARGIFT_INVALID` | The passed gift is invalid |
+| 400 | `STARGIFT_INVALID` | The passed gift is invalid. |
 
 ## Related
 
-[`payments.checkGiftCode`](../../method/payments.checkGiftCode/README.md) , [`payments.sendStarGiftOffer`](../../method/payments.sendStarGiftOffer/README.md) , [`payments.applyGiftCode`](../../method/payments.applyGiftCode/README.md) , [`payments.canPurchaseStore`](../../method/payments.canPurchaseStore/README.md) , [`payments.convertStarGift`](../../method/payments.convertStarGift/README.md) , [`payments.craftStarGift`](../../method/payments.craftStarGift/README.md) , [`payments.deleteStarGift`](../../method/payments.deleteStarGift/README.md) , [`payments.depositStarGift`](../../method/payments.depositStarGift/README.md)
+[`payments.checkGiftCode`](../../method/payments.checkGiftCode/README.md) , [`payments.sendStarGiftOffer`](../../method/payments.sendStarGiftOffer/README.md) , [`payments.sendStarGiftOnchainOffer`](../../method/payments.sendStarGiftOnchainOffer/README.md) , [`payments.applyGiftCode`](../../method/payments.applyGiftCode/README.md) , [`payments.canPurchaseStore`](../../method/payments.canPurchaseStore/README.md) , [`payments.convertStarGift`](../../method/payments.convertStarGift/README.md) , [`payments.craftStarGift`](../../method/payments.craftStarGift/README.md) , [`payments.deleteStarGift`](../../method/payments.deleteStarGift/README.md)
 
 ## Layer history
 

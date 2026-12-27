@@ -2,15 +2,16 @@
 
 # stories.startLive
 
-Start a live story, optionally using RTMP livestream mode, see here for the full flow
+Start a live story, optionally using RTMP livestream mode, see here for the full flow.
 
 ```tl
 stories.startLive#d069ccde flags:# pinned:flags.2?true noforwards:flags.4?true rtmp_stream:flags.5?true peer:InputPeer caption:flags.0?string entities:flags.1?Vector<MessageEntity> privacy_rules:Vector<InputPrivacyRule> random_id:long messages_enabled:flags.6?Bool send_paid_messages_stars:flags.7?long = Updates;
 ```
 
 * ID : `#d069ccde`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 217](../../layer/217/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/stories.startLive/](https://tl.liveproto.dev/method/stories.startLive/)
 * Telegram docs : [core.telegram.org/method/stories.startLive](https://core.telegram.org/method/stories.startLive)
 
@@ -26,7 +27,7 @@ stories.startLive#d069ccde flags:# pinned:flags.2?true noforwards:flags.4?true r
 | `caption` | `string` | Optional `flags.0` | Live story caption |
 | `entities` | `Vector<`[`MessageEntity`](../../type/MessageEntity/README.md)`>` | Optional `flags.1` | Message entities for styled text |
 | `privacy_rules` | `Vector<`[`InputPrivacyRule`](../../type/InputPrivacyRule/README.md)`>` | Required | Privacy rules defining who can view the live story |
-| `random_id` | `long` | Required | Client-generated random ID used to prevent duplicate live stories. See here for more info on random ID deduplication and [updateMessageID](../../constructor/updateMessageID/README.md) mapping |
+| `random_id` | `long` | Required | Client-generated random ID used to prevent duplicate live stories. See here for more info on random ID deduplication and [updateMessageID](../../constructor/updateMessageID/README.md) mapping. |
 | `messages_enabled` | [`Bool`](../../type/Bool/README.md) | Optional `flags.6` | Whether the in-call message overlay should be enabled |
 | `send_paid_messages_stars` | `long` | Optional `flags.7` | Minimum Telegram Stars donation required from users other than the live story owner for each comment; the owner may always comment without donating, and 0 allows free comments for everyone |
 
@@ -40,10 +41,10 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNEL_MONOFORUM_UNSUPPORTED` | Monoforums do not support this feature |
-| 400 | `CHAT_ADMIN_REQUIRED` | You must be an admin in this chat to do this |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
-| 400 | `STORY_LIVE_ALREADY_%d` | This peer already has an active live story, and its ID is equal to %d |
+| 400 | `CHANNEL_MONOFORUM_UNSUPPORTED` | Monoforums do not support this feature. |
+| 400 | `CHAT_ADMIN_REQUIRED` | You must be an admin in this chat to do this. |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
+| 400 | `STORY_LIVE_ALREADY_%d` | This peer already has an active live story, and its ID is equal to %d. |
 
 ## Layer history
 

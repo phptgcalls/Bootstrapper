@@ -9,8 +9,9 @@ contacts.deleteByPhones#1013fd9e phones:Vector<string> = Bool;
 ```
 
 * ID : `#1013fd9e`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 91](../../layer/91/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/contacts.deleteByPhones/](https://tl.liveproto.dev/method/contacts.deleteByPhones/)
 * Telegram docs : [core.telegram.org/method/contacts.deleteByPhones](https://core.telegram.org/method/contacts.deleteByPhones)
 

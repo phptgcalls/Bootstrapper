@@ -9,7 +9,7 @@ starGiftAttributeRarityEpic#78fbf3a8 = StarGiftAttributeRarity;
 ```
 
 * ID : `#78fbf3a8`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 222](../../layer/222/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/starGiftAttributeRarityEpic/](https://tl.liveproto.dev/constructor/starGiftAttributeRarityEpic/)
 * Telegram docs : [core.telegram.org/constructor/starGiftAttributeRarityEpic](https://core.telegram.org/constructor/starGiftAttributeRarityEpic)

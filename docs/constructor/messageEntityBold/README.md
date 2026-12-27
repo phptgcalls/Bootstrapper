@@ -9,7 +9,7 @@ messageEntityBold#bd610bc9 offset:int length:int = MessageEntity;
 ```
 
 * ID : `#bd610bc9`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 34](../../layer/34/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messageEntityBold/](https://tl.liveproto.dev/constructor/messageEntityBold/)
 * Telegram docs : [core.telegram.org/constructor/messageEntityBold](https://core.telegram.org/constructor/messageEntityBold)

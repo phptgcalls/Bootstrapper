@@ -9,7 +9,7 @@ inputBotInlineMessageID#890c3d89 dc_id:int id:long access_hash:long = InputBotIn
 ```
 
 * ID : `#890c3d89`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 51](../../layer/51/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputBotInlineMessageID/](https://tl.liveproto.dev/constructor/inputBotInlineMessageID/)
 * Telegram docs : [core.telegram.org/constructor/inputBotInlineMessageID](https://core.telegram.org/constructor/inputBotInlineMessageID)

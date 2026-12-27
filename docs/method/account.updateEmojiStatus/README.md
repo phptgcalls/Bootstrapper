@@ -9,8 +9,9 @@ account.updateEmojiStatus#fbd3de6b emoji_status:EmojiStatus = Bool;
 ```
 
 * ID : `#fbd3de6b`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 145](../../layer/145/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.updateEmojiStatus/](https://tl.liveproto.dev/method/account.updateEmojiStatus/)
 * Telegram docs : [core.telegram.org/method/account.updateEmojiStatus](https://core.telegram.org/method/account.updateEmojiStatus)
 
@@ -30,9 +31,9 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `COLLECTIBLE_INVALID` | The specified collectible is invalid |
-| 400 | `DOCUMENT_INVALID` | The specified document is invalid |
-| 403 | `PREMIUM_ACCOUNT_REQUIRED` | A premium account is required to execute this action |
+| 400 | `COLLECTIBLE_INVALID` | The specified collectible is invalid. |
+| 400 | `DOCUMENT_INVALID` | The specified document is invalid. |
+| 403 | `PREMIUM_ACCOUNT_REQUIRED` | A premium account is required to execute this action. |
 
 ## Related
 

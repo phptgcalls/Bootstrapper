@@ -7,7 +7,7 @@ messages.editMessageWidgetData#f624bc1e flags:# peer:InputPeer id:int public_dat
 ```
 
 * ID : `#f624bc1e`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 233](../../layer/233/README.md)
 * LiveProto TL : [tl.liveproto.dev/method/messages.editMessageWidgetData/](https://tl.liveproto.dev/method/messages.editMessageWidgetData/)
 * Telegram docs : [core.telegram.org/method/messages.editMessageWidgetData](https://core.telegram.org/method/messages.editMessageWidgetData)

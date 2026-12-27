@@ -9,7 +9,7 @@ starGiftAuctionState#771a4e66 version:int start_date:int end_date:int min_bid_am
 ```
 
 * ID : `#771a4e66`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 218](../../layer/218/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/starGiftAuctionState/](https://tl.liveproto.dev/constructor/starGiftAuctionState/)
 * Telegram docs : [core.telegram.org/constructor/starGiftAuctionState](https://core.telegram.org/constructor/starGiftAuctionState)

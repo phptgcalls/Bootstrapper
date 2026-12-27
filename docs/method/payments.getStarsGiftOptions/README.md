@@ -2,15 +2,16 @@
 
 # payments.getStarsGiftOptions
 
-Obtain a list of Telegram Stars gift options as [starsGiftOption](../../constructor/starsGiftOption/README.md) constructors
+Obtain a list of Telegram Stars gift options as [starsGiftOption](../../constructor/starsGiftOption/README.md) constructors.
 
 ```tl
 payments.getStarsGiftOptions#d3c96bc8 flags:# user_id:flags.0?InputUser = Vector<StarsGiftOption>;
 ```
 
 * ID : `#d3c96bc8`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 185](../../layer/185/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/payments.getStarsGiftOptions/](https://tl.liveproto.dev/method/payments.getStarsGiftOptions/)
 * Telegram docs : [core.telegram.org/method/payments.getStarsGiftOptions](https://core.telegram.org/method/payments.getStarsGiftOptions)
 
@@ -19,7 +20,7 @@ payments.getStarsGiftOptions#d3c96bc8 flags:# user_id:flags.0?InputUser = Vector
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
 | `flags` | `#` | Bit field | Flags, see TL conditional fields |
-| `user_id` | [`InputUser`](../../type/InputUser/README.md) | Optional `flags.0` | Receiver of the gift (optional) |
+| `user_id` | [`InputUser`](../../type/InputUser/README.md) | Optional `flags.0` | Receiver of the gift (optional). |
 
 ## Result
 
@@ -31,9 +32,9 @@ Constructors that can be returned : [`starsGiftOption`](../../constructor/starsG
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `INPUT_USER_DEACTIVATED` | The specified user was deleted |
-| 400 | `USER_GIFT_UNAVAILABLE` | Gifts are not available in the current region (stars\_gifts\_enabled is equal to false) |
-| 400 | `USER_ID_INVALID` | The provided user ID is invalid |
+| 400 | `INPUT_USER_DEACTIVATED` | The specified user was deleted. |
+| 400 | `USER_GIFT_UNAVAILABLE` | Gifts are not available in the current region (stars\_gifts\_enabled is equal to false). |
+| 400 | `USER_ID_INVALID` | The provided user ID is invalid. |
 
 ## Related
 

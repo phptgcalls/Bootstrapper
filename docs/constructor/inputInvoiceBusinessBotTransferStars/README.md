@@ -9,7 +9,7 @@ inputInvoiceBusinessBotTransferStars#f4997e42 bot:InputUser stars:long = InputIn
 ```
 
 * ID : `#f4997e42`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 202](../../layer/202/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputInvoiceBusinessBotTransferStars/](https://tl.liveproto.dev/constructor/inputInvoiceBusinessBotTransferStars/)
 * Telegram docs : [core.telegram.org/constructor/inputInvoiceBusinessBotTransferStars](https://core.telegram.org/constructor/inputInvoiceBusinessBotTransferStars)

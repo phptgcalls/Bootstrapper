@@ -9,7 +9,7 @@ inputPrivacyKeySavedMusic#4dbe9226 = InputPrivacyKey;
 ```
 
 * ID : `#4dbe9226`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 217](../../layer/217/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputPrivacyKeySavedMusic/](https://tl.liveproto.dev/constructor/inputPrivacyKeySavedMusic/)
 * Telegram docs : [core.telegram.org/constructor/inputPrivacyKeySavedMusic](https://core.telegram.org/constructor/inputPrivacyKeySavedMusic)

@@ -9,7 +9,7 @@ channelAdminLogEvent#1fad68cd id:long date:int user_id:long action:ChannelAdminL
 ```
 
 * ID : `#1fad68cd`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 68](../../layer/68/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/channelAdminLogEvent/](https://tl.liveproto.dev/constructor/channelAdminLogEvent/)
 * Telegram docs : [core.telegram.org/constructor/channelAdminLogEvent](https://core.telegram.org/constructor/channelAdminLogEvent)

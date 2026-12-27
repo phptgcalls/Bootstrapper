@@ -7,7 +7,7 @@ inlineButtonTypeUrlAuth#bfd02da2 flags:# fwd_text:flags.0?string url:string butt
 ```
 
 * ID : `#bfd02da2`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 229](../../layer/229/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inlineButtonTypeUrlAuth/](https://tl.liveproto.dev/constructor/inlineButtonTypeUrlAuth/)
 * Telegram docs : [core.telegram.org/constructor/inlineButtonTypeUrlAuth](https://core.telegram.org/constructor/inlineButtonTypeUrlAuth)

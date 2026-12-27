@@ -9,7 +9,7 @@ speakingInGroupCallAction#d92c2285 = SendMessageAction;
 ```
 
 * ID : `#d92c2285`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 122](../../layer/122/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/speakingInGroupCallAction/](https://tl.liveproto.dev/constructor/speakingInGroupCallAction/)
 * Telegram docs : [core.telegram.org/constructor/speakingInGroupCallAction](https://core.telegram.org/constructor/speakingInGroupCallAction)

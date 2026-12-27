@@ -9,8 +9,9 @@ messages.sendScheduledMessages#bd38850a peer:InputPeer id:Vector<int> = Updates;
 ```
 
 * ID : `#bd38850a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 105](../../layer/105/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.sendScheduledMessages/](https://tl.liveproto.dev/method/messages.sendScheduledMessages/)
 * Telegram docs : [core.telegram.org/method/messages.sendScheduledMessages](https://core.telegram.org/method/messages.sendScheduledMessages)
 
@@ -31,9 +32,9 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `MESSAGE_ID_INVALID` | The provided message id is invalid |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
-| 500 | `RANDOM_ID_DUPLICATE` | You provided a random ID that was already used |
+| 400 | `MESSAGE_ID_INVALID` | The provided message id is invalid. |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
+| 500 | `RANDOM_ID_DUPLICATE` | You provided a random ID that was already used. |
 
 ## Related
 

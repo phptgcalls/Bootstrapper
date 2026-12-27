@@ -9,7 +9,7 @@ auth.codeTypeFragmentSms#6ed998c = auth.CodeType;
 ```
 
 * ID : `#06ed998c`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 150](../../layer/150/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/auth.codeTypeFragmentSms/](https://tl.liveproto.dev/constructor/auth.codeTypeFragmentSms/)
 * Telegram docs : [core.telegram.org/constructor/auth.codeTypeFragmentSms](https://core.telegram.org/constructor/auth.codeTypeFragmentSms)

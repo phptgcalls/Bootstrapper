@@ -9,8 +9,9 @@ help.acceptTermsOfService#ee72f79a id:DataJSON = Bool;
 ```
 
 * ID : `#ee72f79a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 80](../../layer/80/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/help.acceptTermsOfService/](https://tl.liveproto.dev/method/help.acceptTermsOfService/)
 * Telegram docs : [core.telegram.org/method/help.acceptTermsOfService](https://core.telegram.org/method/help.acceptTermsOfService)
 
@@ -30,7 +31,7 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `DATA_JSON_INVALID` | The provided JSON data is invalid |
+| 400 | `DATA_JSON_INVALID` | The provided JSON data is invalid. |
 
 ## Related
 

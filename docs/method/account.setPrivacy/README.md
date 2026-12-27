@@ -9,8 +9,9 @@ account.setPrivacy#c9f81ce8 key:InputPrivacyKey rules:Vector<InputPrivacyRule> =
 ```
 
 * ID : `#c9f81ce8`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 19](../../layer/19/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.setPrivacy/](https://tl.liveproto.dev/method/account.setPrivacy/)
 * Telegram docs : [core.telegram.org/method/account.setPrivacy](https://core.telegram.org/method/account.setPrivacy)
 
@@ -19,7 +20,7 @@ account.setPrivacy#c9f81ce8 key:InputPrivacyKey rules:Vector<InputPrivacyRule> =
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
 | `key` | [`InputPrivacyKey`](../../type/InputPrivacyKey/README.md) | Required | New privacy rule |
-| `rules` | `Vector<`[`InputPrivacyRule`](../../type/InputPrivacyRule/README.md)`>` | Required | Peers to which the privacy rule will apply |
+| `rules` | `Vector<`[`InputPrivacyRule`](../../type/InputPrivacyRule/README.md)`>` | Required | Peers to which the privacy rule will apply. |
 
 ## Result
 
@@ -31,9 +32,9 @@ Constructors that can be returned : [`account.privacyRules`](../../constructor/a
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `PRIVACY_KEY_INVALID` | The privacy key is invalid |
-| 400 | `PRIVACY_TOO_LONG` | Too many privacy rules were specified, the current limit is 1000 |
-| 400 | `PRIVACY_VALUE_INVALID` | The specified privacy rule combination is invalid |
+| 400 | `PRIVACY_KEY_INVALID` | The privacy key is invalid. |
+| 400 | `PRIVACY_TOO_LONG` | Too many privacy rules were specified, the current limit is 1000. |
+| 400 | `PRIVACY_VALUE_INVALID` | The specified privacy rule combination is invalid. |
 
 ## Related
 

@@ -9,7 +9,7 @@ autoSaveSettings#c84834ce flags:# photos:flags.0?true videos:flags.1?true video_
 ```
 
 * ID : `#c84834ce`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 152](../../layer/152/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/autoSaveSettings/](https://tl.liveproto.dev/constructor/autoSaveSettings/)
 * Telegram docs : [core.telegram.org/constructor/autoSaveSettings](https://core.telegram.org/constructor/autoSaveSettings)
@@ -29,7 +29,7 @@ autoSaveSettings#c84834ce flags:# photos:flags.0?true videos:flags.1?true video_
 
 ## Related
 
-[`updateAutoSaveSettings`](../../constructor/updateAutoSaveSettings/README.md) , [`autoDownloadSettings`](../../constructor/autoDownloadSettings/README.md) , [`autoSaveException`](../../constructor/autoSaveException/README.md) , [`codeSettings`](../../constructor/codeSettings/README.md) , [`peerSettings`](../../constructor/peerSettings/README.md) , [`privacyKeyStarGiftsAutoSave`](../../constructor/privacyKeyStarGiftsAutoSave/README.md) , [`themeSettings`](../../constructor/themeSettings/README.md) , [`botAppSettings`](../../constructor/botAppSettings/README.md)
+[`updateAutoSaveSettings`](../../constructor/updateAutoSaveSettings/README.md) , [`autoDownloadSettings`](../../constructor/autoDownloadSettings/README.md) , [`autoSaveException`](../../constructor/autoSaveException/README.md) , [`codeSettings`](../../constructor/codeSettings/README.md) , [`feedSettings`](../../constructor/feedSettings/README.md) , [`peerSettings`](../../constructor/peerSettings/README.md) , [`privacyKeyStarGiftsAutoSave`](../../constructor/privacyKeyStarGiftsAutoSave/README.md) , [`themeSettings`](../../constructor/themeSettings/README.md)
 
 ## Layer history
 

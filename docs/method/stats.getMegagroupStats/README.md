@@ -9,8 +9,9 @@ stats.getMegagroupStats#dcdf8607 flags:# dark:flags.0?true channel:InputChannel 
 ```
 
 * ID : `#dcdf8607`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 116](../../layer/116/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/stats.getMegagroupStats/](https://tl.liveproto.dev/method/stats.getMegagroupStats/)
 * Telegram docs : [core.telegram.org/method/stats.getMegagroupStats](https://core.telegram.org/method/stats.getMegagroupStats)
 
@@ -32,9 +33,9 @@ Constructors that can be returned : [`stats.megagroupStats`](../../constructor/s
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNEL_INVALID` | The provided channel is invalid |
-| 403 | `CHAT_ADMIN_REQUIRED` | You must be an admin in this chat to do this |
-| 400 | `MEGAGROUP_REQUIRED` | You can only use this method on a supergroup |
+| 400 | `CHANNEL_INVALID` | The provided channel is invalid. |
+| 403 | `CHAT_ADMIN_REQUIRED` | You must be an admin in this chat to do this. |
+| 400 | `MEGAGROUP_REQUIRED` | You can only use this method on a supergroup. |
 
 ## Related
 

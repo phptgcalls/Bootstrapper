@@ -9,7 +9,7 @@ photoStrippedSize#e0b0bc2e type:string bytes:bytes = PhotoSize;
 ```
 
 * ID : `#e0b0bc2e`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 92](../../layer/92/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/photoStrippedSize/](https://tl.liveproto.dev/constructor/photoStrippedSize/)
 * Telegram docs : [core.telegram.org/constructor/photoStrippedSize](https://core.telegram.org/constructor/photoStrippedSize)

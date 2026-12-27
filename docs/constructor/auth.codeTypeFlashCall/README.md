@@ -9,7 +9,7 @@ auth.codeTypeFlashCall#226ccefb = auth.CodeType;
 ```
 
 * ID : `#226ccefb`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 50](../../layer/50/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/auth.codeTypeFlashCall/](https://tl.liveproto.dev/constructor/auth.codeTypeFlashCall/)
 * Telegram docs : [core.telegram.org/constructor/auth.codeTypeFlashCall](https://core.telegram.org/constructor/auth.codeTypeFlashCall)

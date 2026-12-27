@@ -2,15 +2,16 @@
 
 # messages.getEmojiGameInfo
 
-Fetch dice game information
+Fetch dice game information.
 
 ```tl
 messages.getEmojiGameInfo#fb7e8ca7 = messages.EmojiGameInfo;
 ```
 
 * ID : `#fb7e8ca7`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 221](../../layer/221/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.getEmojiGameInfo/](https://tl.liveproto.dev/method/messages.getEmojiGameInfo/)
 * Telegram docs : [core.telegram.org/method/messages.getEmojiGameInfo](https://core.telegram.org/method/messages.getEmojiGameInfo)
 

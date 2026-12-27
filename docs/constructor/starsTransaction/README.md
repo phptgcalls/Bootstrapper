@@ -9,7 +9,7 @@ starsTransaction#13659eb0 flags:# refund:flags.3?true pending:flags.4?true faile
 ```
 
 * ID : `#13659eb0`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 181](../../layer/181/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/starsTransaction/](https://tl.liveproto.dev/constructor/starsTransaction/)
 * Telegram docs : [core.telegram.org/constructor/starsTransaction](https://core.telegram.org/constructor/starsTransaction)

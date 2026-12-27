@@ -9,7 +9,7 @@ inputBotInlineMessageMediaAuto#3380c786 flags:# invert_media:flags.3?true messag
 ```
 
 * ID : `#3380c786`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 45](../../layer/45/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputBotInlineMessageMediaAuto/](https://tl.liveproto.dev/constructor/inputBotInlineMessageMediaAuto/)
 * Telegram docs : [core.telegram.org/constructor/inputBotInlineMessageMediaAuto](https://core.telegram.org/constructor/inputBotInlineMessageMediaAuto)

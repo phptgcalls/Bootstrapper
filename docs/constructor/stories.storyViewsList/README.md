@@ -9,7 +9,7 @@ stories.storyViewsList#59d78fc5 flags:# count:int views_count:int forwards_count
 ```
 
 * ID : `#59d78fc5`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 160](../../layer/160/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/stories.storyViewsList/](https://tl.liveproto.dev/constructor/stories.storyViewsList/)
 * Telegram docs : [core.telegram.org/constructor/stories.storyViewsList](https://core.telegram.org/constructor/stories.storyViewsList)

@@ -9,7 +9,7 @@ updates.channelDifferenceEmpty#3e11affb flags:# final:flags.0?true pts:int timeo
 ```
 
 * ID : `#3e11affb`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 38](../../layer/38/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/updates.channelDifferenceEmpty/](https://tl.liveproto.dev/constructor/updates.channelDifferenceEmpty/)
 * Telegram docs : [core.telegram.org/constructor/updates.channelDifferenceEmpty](https://core.telegram.org/constructor/updates.channelDifferenceEmpty)

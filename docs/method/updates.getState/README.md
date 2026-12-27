@@ -2,15 +2,16 @@
 
 # updates.getState
 
-Returns a current state of updates
+Returns a current state of updates.
 
 ```tl
 updates.getState#edd4882a = updates.State;
 ```
 
 * ID : `#edd4882a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
+* Who can use the method : Accounts and bots
 * LiveProto TL : [tl.liveproto.dev/method/updates.getState/](https://tl.liveproto.dev/method/updates.getState/)
 * Telegram docs : [core.telegram.org/method/updates.getState](https://core.telegram.org/method/updates.getState)
 

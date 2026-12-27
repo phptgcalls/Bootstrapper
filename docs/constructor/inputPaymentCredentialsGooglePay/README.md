@@ -9,7 +9,7 @@ inputPaymentCredentialsGooglePay#8ac32801 payment_token:DataJSON = InputPaymentC
 ```
 
 * ID : `#8ac32801`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 123](../../layer/123/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputPaymentCredentialsGooglePay/](https://tl.liveproto.dev/constructor/inputPaymentCredentialsGooglePay/)
 * Telegram docs : [core.telegram.org/constructor/inputPaymentCredentialsGooglePay](https://core.telegram.org/constructor/inputPaymentCredentialsGooglePay)

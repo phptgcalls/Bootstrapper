@@ -2,15 +2,16 @@
 
 # contacts.importContactToken
 
-Obtain user info from a temporary profile link
+Obtain user info from a temporary profile link.
 
 ```tl
 contacts.importContactToken#13005788 token:string = User;
 ```
 
 * ID : `#13005788`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 150](../../layer/150/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/contacts.importContactToken/](https://tl.liveproto.dev/method/contacts.importContactToken/)
 * Telegram docs : [core.telegram.org/method/contacts.importContactToken](https://core.telegram.org/method/contacts.importContactToken)
 
@@ -18,7 +19,7 @@ contacts.importContactToken#13005788 token:string = User;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `token` | `string` | Required | The token extracted from the temporary profile link |
+| `token` | `string` | Required | The token extracted from the temporary profile link. |
 
 ## Result
 
@@ -30,7 +31,7 @@ Constructors that can be returned : [`userEmpty`](../../constructor/userEmpty/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `IMPORT_TOKEN_INVALID` | The specified token is invalid |
+| 400 | `IMPORT_TOKEN_INVALID` | The specified token is invalid. |
 
 ## Related
 

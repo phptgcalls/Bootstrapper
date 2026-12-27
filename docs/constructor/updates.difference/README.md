@@ -5,11 +5,11 @@
 Full list of occurred events
 
 ```tl
-updates.difference#f49ca0 new_messages:Vector<Message> new_encrypted_messages:Vector<EncryptedMessage> other_updates:Vector<Update> chats:Vector<Chat> users:Vector<User> state:updates.State = updates.Difference;
+updates.difference#b78fca40 flags:# topics:flags.0?Vector<ForumTopic> new_messages:Vector<Message> new_encrypted_messages:Vector<EncryptedMessage> other_updates:Vector<Update> chats:Vector<Chat> users:Vector<User> state:updates.State = updates.Difference;
 ```
 
-* ID : `#00f49ca0`
-* Schema : API , Layer 233
+* ID : `#b78fca40`
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/updates.difference/](https://tl.liveproto.dev/constructor/updates.difference/)
 * Telegram docs : [core.telegram.org/constructor/updates.difference](https://core.telegram.org/constructor/updates.difference)
@@ -18,6 +18,8 @@ updates.difference#f49ca0 new_messages:Vector<Message> new_encrypted_messages:Ve
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
+| `flags` | `#` | Bit field |  |
+| `topics` | `Vector<`[`ForumTopic`](../../type/ForumTopic/README.md)`>` | Optional `flags.0` |  |
 | `new_messages` | `Vector<`[`Message`](../../type/Message/README.md)`>` | Required | List of new messages |
 | `new_encrypted_messages` | `Vector<`[`EncryptedMessage`](../../type/EncryptedMessage/README.md)`>` | Required | List of new encrypted secret chat messages |
 | `other_updates` | `Vector<`[`Update`](../../type/Update/README.md)`>` | Required | List of updates |

@@ -9,7 +9,7 @@ premiumSubscriptionOption#5f2d1df2 flags:# current:flags.1?true can_purchase_upg
 ```
 
 * ID : `#5f2d1df2`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 145](../../layer/145/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/premiumSubscriptionOption/](https://tl.liveproto.dev/constructor/premiumSubscriptionOption/)
 * Telegram docs : [core.telegram.org/constructor/premiumSubscriptionOption](https://core.telegram.org/constructor/premiumSubscriptionOption)

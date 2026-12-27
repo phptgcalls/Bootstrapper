@@ -9,7 +9,7 @@ reactionEmoji#1b2286b8 emoticon:string = Reaction;
 ```
 
 * ID : `#1b2286b8`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 145](../../layer/145/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/reactionEmoji/](https://tl.liveproto.dev/constructor/reactionEmoji/)
 * Telegram docs : [core.telegram.org/constructor/reactionEmoji](https://core.telegram.org/constructor/reactionEmoji)

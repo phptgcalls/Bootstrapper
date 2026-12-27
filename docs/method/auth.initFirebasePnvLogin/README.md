@@ -7,7 +7,7 @@ auth.initFirebasePnvLogin#644f15c0 flags:# except_ids:flags.0?Vector<long> api_i
 ```
 
 * ID : `#644f15c0`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 229](../../layer/229/README.md)
 * LiveProto TL : [tl.liveproto.dev/method/auth.initFirebasePnvLogin/](https://tl.liveproto.dev/method/auth.initFirebasePnvLogin/)
 * Telegram docs : [core.telegram.org/method/auth.initFirebasePnvLogin](https://core.telegram.org/method/auth.initFirebasePnvLogin)

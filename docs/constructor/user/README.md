@@ -9,7 +9,7 @@ user#b1b8cc83 flags:# self:flags.10?true contact:flags.11?true mutual_contact:fl
 ```
 
 * ID : `#b1b8cc83`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 31](../../layer/31/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/user/](https://tl.liveproto.dev/constructor/user/)
 * Telegram docs : [core.telegram.org/constructor/user](https://core.telegram.org/constructor/user)

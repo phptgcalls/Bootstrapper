@@ -2,15 +2,16 @@
 
 # smsjobs.getSmsJob
 
-Get info about an SMS job (official clients only)
+Get info about an SMS job (official clients only).
 
 ```tl
 smsjobs.getSmsJob#778d902f job_id:string = SmsJob;
 ```
 
 * ID : `#778d902f`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 175](../../layer/175/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/smsjobs.getSmsJob/](https://tl.liveproto.dev/method/smsjobs.getSmsJob/)
 * Telegram docs : [core.telegram.org/method/smsjobs.getSmsJob](https://core.telegram.org/method/smsjobs.getSmsJob)
 
@@ -30,7 +31,7 @@ Constructors that can be returned : [`smsJob`](../../constructor/smsJob/README.m
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `SMSJOB_ID_INVALID` | The specified job ID is invalid |
+| 400 | `SMSJOB_ID_INVALID` | The specified job ID is invalid. |
 
 ## Related
 

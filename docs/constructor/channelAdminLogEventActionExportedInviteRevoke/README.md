@@ -9,7 +9,7 @@ channelAdminLogEventActionExportedInviteRevoke#410a134e invite:ExportedChatInvit
 ```
 
 * ID : `#410a134e`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 124](../../layer/124/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/channelAdminLogEventActionExportedInviteRevoke/](https://tl.liveproto.dev/constructor/channelAdminLogEventActionExportedInviteRevoke/)
 * Telegram docs : [core.telegram.org/constructor/channelAdminLogEventActionExportedInviteRevoke](https://core.telegram.org/constructor/channelAdminLogEventActionExportedInviteRevoke)

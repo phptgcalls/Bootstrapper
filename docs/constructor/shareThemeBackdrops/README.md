@@ -7,7 +7,7 @@ shareThemeBackdrops#aaeadce0 hash:int backdrops:Vector<ShareThemeBackdropOption>
 ```
 
 * ID : `#aaeadce0`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 232](../../layer/232/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/shareThemeBackdrops/](https://tl.liveproto.dev/constructor/shareThemeBackdrops/)
 * Telegram docs : [core.telegram.org/constructor/shareThemeBackdrops](https://core.telegram.org/constructor/shareThemeBackdrops)

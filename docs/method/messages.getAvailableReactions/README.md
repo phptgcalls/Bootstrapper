@@ -9,8 +9,9 @@ messages.getAvailableReactions#18dea0ac hash:int = messages.AvailableReactions;
 ```
 
 * ID : `#18dea0ac`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 136](../../layer/136/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.getAvailableReactions/](https://tl.liveproto.dev/method/messages.getAvailableReactions/)
 * Telegram docs : [core.telegram.org/method/messages.getAvailableReactions](https://core.telegram.org/method/messages.getAvailableReactions)
 
@@ -18,7 +19,7 @@ messages.getAvailableReactions#18dea0ac hash:int = messages.AvailableReactions;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `hash` | `int` | Required | Hash used for caching, for more info click here |
+| `hash` | `int` | Required | Hash used for caching, for more info click here. |
 
 ## Result
 

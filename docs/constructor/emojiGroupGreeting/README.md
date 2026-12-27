@@ -9,7 +9,7 @@ emojiGroupGreeting#80d26cc7 title:string icon_emoji_id:long emoticons:Vector<str
 ```
 
 * ID : `#80d26cc7`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 179](../../layer/179/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/emojiGroupGreeting/](https://tl.liveproto.dev/constructor/emojiGroupGreeting/)
 * Telegram docs : [core.telegram.org/constructor/emojiGroupGreeting](https://core.telegram.org/constructor/emojiGroupGreeting)

@@ -2,15 +2,16 @@
 
 # stories.getPeerStories
 
-Fetch the full active story list of a specific peer
+Fetch the full active story list of a specific peer.
 
 ```tl
 stories.getPeerStories#2c4ada50 peer:InputPeer = stories.PeerStories;
 ```
 
 * ID : `#2c4ada50`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 164](../../layer/164/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/stories.getPeerStories/](https://tl.liveproto.dev/method/stories.getPeerStories/)
 * Telegram docs : [core.telegram.org/method/stories.getPeerStories](https://core.telegram.org/method/stories.getPeerStories)
 
@@ -30,10 +31,10 @@ Constructors that can be returned : [`stories.peerStories`](../../constructor/st
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNEL_INVALID` | The provided channel is invalid |
-| 400 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup |
-| 400 | `MSG_ID_INVALID` | Invalid message ID provided |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 400 | `CHANNEL_INVALID` | The provided channel is invalid. |
+| 400 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup. |
+| 400 | `MSG_ID_INVALID` | Invalid message ID provided. |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Related
 

@@ -2,15 +2,16 @@
 
 # phone.deleteConferenceCallParticipants
 
-Remove participants from a conference call
+Remove participants from a conference call .
 
 ```tl
 phone.deleteConferenceCallParticipants#8ca60525 flags:# only_left:flags.0?true kick:flags.1?true call:InputGroupCall ids:Vector<long> block:bytes = Updates;
 ```
 
 * ID : `#8ca60525`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 202](../../layer/202/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/phone.deleteConferenceCallParticipants/](https://tl.liveproto.dev/method/phone.deleteConferenceCallParticipants/)
 * Telegram docs : [core.telegram.org/method/phone.deleteConferenceCallParticipants](https://core.telegram.org/method/phone.deleteConferenceCallParticipants)
 
@@ -19,8 +20,8 @@ phone.deleteConferenceCallParticipants#8ca60525 flags:# only_left:flags.0?true k
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
 | `flags` | `#` | Bit field | Flags, see TL conditional fields |
-| `only_left` | `true` | Flag `flags.0` | Whether this is a removal of members that already left the conference call |
-| `kick` | `true` | Flag `flags.1` | Whether this is a forced removal of active members in a conference call |
+| `only_left` | `true` | Flag `flags.0` | Whether this is a removal of members that already left the conference call. |
+| `kick` | `true` | Flag `flags.1` | Whether this is a forced removal of active members in a conference call. |
 | `call` | [`InputGroupCall`](../../type/InputGroupCall/README.md) | Required | Conference from which to remove participants |
 | `ids` | `Vector<long>` | Required | User IDs to remove from the conference and E2E blockchain |
 | `block` | `bytes` | Required | Main-chain block removing the specified users and establishing a new shared key, see removing a participant |
@@ -35,7 +36,7 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `GROUPCALL_INVALID` | The specified group call is invalid |
+| 400 | `GROUPCALL_INVALID` | The specified group call is invalid. |
 
 ## Related
 

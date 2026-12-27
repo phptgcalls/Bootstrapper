@@ -9,7 +9,7 @@ payments.starGifts#2ed82995 hash:int gifts:Vector<StarGift> chats:Vector<Chat> u
 ```
 
 * ID : `#2ed82995`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 189](../../layer/189/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/payments.starGifts/](https://tl.liveproto.dev/constructor/payments.starGifts/)
 * Telegram docs : [core.telegram.org/constructor/payments.starGifts](https://core.telegram.org/constructor/payments.starGifts)

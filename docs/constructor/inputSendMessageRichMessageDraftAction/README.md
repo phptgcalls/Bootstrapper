@@ -7,7 +7,7 @@ inputSendMessageRichMessageDraftAction#a937c7be flags:# can_stop:flags.0?true ke
 ```
 
 * ID : `#a937c7be`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 227](../../layer/227/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputSendMessageRichMessageDraftAction/](https://tl.liveproto.dev/constructor/inputSendMessageRichMessageDraftAction/)
 * Telegram docs : [core.telegram.org/constructor/inputSendMessageRichMessageDraftAction](https://core.telegram.org/constructor/inputSendMessageRichMessageDraftAction)

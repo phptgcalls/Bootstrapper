@@ -9,8 +9,9 @@ messages.getFeaturedStickers#64780b14 hash:long = messages.FeaturedStickers;
 ```
 
 * ID : `#64780b14`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 54](../../layer/54/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.getFeaturedStickers/](https://tl.liveproto.dev/method/messages.getFeaturedStickers/)
 * Telegram docs : [core.telegram.org/method/messages.getFeaturedStickers](https://core.telegram.org/method/messages.getFeaturedStickers)
 
@@ -18,7 +19,7 @@ messages.getFeaturedStickers#64780b14 hash:long = messages.FeaturedStickers;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `hash` | `long` | Required | Hash used for caching, for more info click here |
+| `hash` | `long` | Required | Hash used for caching, for more info click here. |
 
 ## Result
 

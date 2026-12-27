@@ -9,8 +9,9 @@ messages.updateDialogFilter#1ad4a04a flags:# id:int filter:flags.0?DialogFilter 
 ```
 
 * ID : `#1ad4a04a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 111](../../layer/111/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.updateDialogFilter/](https://tl.liveproto.dev/method/messages.updateDialogFilter/)
 * Telegram docs : [core.telegram.org/method/messages.updateDialogFilter](https://core.telegram.org/method/messages.updateDialogFilter)
 
@@ -32,14 +33,14 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHATLIST_EXCLUDE_INVALID` | The specified exclude\_peers are invalid |
-| 400 | `CHAT_ID_INVALID` | The provided chat id is invalid |
-| 400 | `FILTER_ID_INVALID` | The specified filter ID is invalid |
-| 400 | `FILTER_INCLUDE_EMPTY` | The include\_peers vector of the filter is empty |
-| 400 | `FILTER_TITLE_EMPTY` | The title field of the filter is empty |
-| 400 | `MESSAGE_TOO_LONG` | The provided message is too long |
-| 400 | `MSG_ID_INVALID` | Invalid message ID provided |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 400 | `CHATLIST_EXCLUDE_INVALID` | The specified exclude\_peers are invalid. |
+| 400 | `CHAT_ID_INVALID` | The provided chat id is invalid. |
+| 400 | `FILTER_ID_INVALID` | The specified filter ID is invalid. |
+| 400 | `FILTER_INCLUDE_EMPTY` | The include\_peers vector of the filter is empty. |
+| 400 | `FILTER_TITLE_EMPTY` | The title field of the filter is empty. |
+| 400 | `MESSAGE_TOO_LONG` | The provided message is too long. |
+| 400 | `MSG_ID_INVALID` | Invalid message ID provided. |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Related
 

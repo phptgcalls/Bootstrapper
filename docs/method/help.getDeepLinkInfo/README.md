@@ -2,15 +2,16 @@
 
 # help.getDeepLinkInfo
 
-Get info about an unsupported deep link, see here for more info
+Get info about an unsupported deep link, see here for more info .
 
 ```tl
 help.getDeepLinkInfo#3fedc75f path:string = help.DeepLinkInfo;
 ```
 
 * ID : `#3fedc75f`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 80](../../layer/80/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/help.getDeepLinkInfo/](https://tl.liveproto.dev/method/help.getDeepLinkInfo/)
 * Telegram docs : [core.telegram.org/method/help.getDeepLinkInfo](https://core.telegram.org/method/help.getDeepLinkInfo)
 

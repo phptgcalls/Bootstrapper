@@ -2,15 +2,16 @@
 
 # stories.reorderAlbums
 
-Reorder story albums on a profile
+Reorder story albums on a profile .
 
 ```tl
 stories.reorderAlbums#8535fbd9 peer:InputPeer order:Vector<int> = Bool;
 ```
 
 * ID : `#8535fbd9`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 211](../../layer/211/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/stories.reorderAlbums/](https://tl.liveproto.dev/method/stories.reorderAlbums/)
 * Telegram docs : [core.telegram.org/method/stories.reorderAlbums](https://core.telegram.org/method/stories.reorderAlbums)
 
@@ -18,8 +19,8 @@ stories.reorderAlbums#8535fbd9 peer:InputPeer order:Vector<int> = Bool;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | Peer where the albums are located |
-| `order` | `Vector<int>` | Required | New order of the albums |
+| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | Peer where the albums are located. |
+| `order` | `Vector<int>` | Required | New order of the albums. |
 
 ## Result
 
@@ -31,7 +32,7 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Related
 

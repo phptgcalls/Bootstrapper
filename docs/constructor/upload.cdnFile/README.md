@@ -9,7 +9,7 @@ upload.cdnFile#a99fca4f bytes:bytes = upload.CdnFile;
 ```
 
 * ID : `#a99fca4f`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 66](../../layer/66/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/upload.cdnFile/](https://tl.liveproto.dev/constructor/upload.cdnFile/)
 * Telegram docs : [core.telegram.org/constructor/upload.cdnFile](https://core.telegram.org/constructor/upload.cdnFile)

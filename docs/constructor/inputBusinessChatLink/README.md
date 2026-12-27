@@ -9,7 +9,7 @@ inputBusinessChatLink#11679fa7 flags:# message:string entities:flags.0?Vector<Me
 ```
 
 * ID : `#11679fa7`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 177](../../layer/177/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputBusinessChatLink/](https://tl.liveproto.dev/constructor/inputBusinessChatLink/)
 * Telegram docs : [core.telegram.org/constructor/inputBusinessChatLink](https://core.telegram.org/constructor/inputBusinessChatLink)

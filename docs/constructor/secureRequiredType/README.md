@@ -9,7 +9,7 @@ secureRequiredType#829d99da flags:# native_names:flags.0?true selfie_required:fl
 ```
 
 * ID : `#829d99da`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 85](../../layer/85/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/secureRequiredType/](https://tl.liveproto.dev/constructor/secureRequiredType/)
 * Telegram docs : [core.telegram.org/constructor/secureRequiredType](https://core.telegram.org/constructor/secureRequiredType)

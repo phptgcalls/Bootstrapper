@@ -9,8 +9,9 @@ account.sendChangePhoneCode#82574ae5 phone_number:string settings:CodeSettings =
 ```
 
 * ID : `#82574ae5`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 20](../../layer/20/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.sendChangePhoneCode/](https://tl.liveproto.dev/method/account.sendChangePhoneCode/)
 * Telegram docs : [core.telegram.org/method/account.sendChangePhoneCode](https://core.telegram.org/method/account.sendChangePhoneCode)
 
@@ -31,10 +32,10 @@ Constructors that can be returned : [`auth.sentCode`](../../constructor/auth.sen
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 406 | `FRESH_CHANGE_PHONE_FORBIDDEN` | You can't change phone number right after logging in, please wait at least 24 hours |
-| 400 | `PHONE_NUMBER_BANNED` | The provided phone number is banned from telegram |
-| 406 | `PHONE_NUMBER_INVALID` | The phone number is invalid |
-| 400 | `PHONE_NUMBER_OCCUPIED` | The phone number is already in use |
+| 406 | `FRESH_CHANGE_PHONE_FORBIDDEN` | You can't change phone number right after logging in, please wait at least 24 hours. |
+| 400 | `PHONE_NUMBER_BANNED` | The provided phone number is banned from telegram. |
+| 406 | `PHONE_NUMBER_INVALID` | The phone number is invalid. |
+| 400 | `PHONE_NUMBER_OCCUPIED` | The phone number is already in use. |
 
 ## Related
 

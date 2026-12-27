@@ -9,7 +9,7 @@ help.appConfigNotModified#7cde641d = help.AppConfig;
 ```
 
 * ID : `#7cde641d`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 153](../../layer/153/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/help.appConfigNotModified/](https://tl.liveproto.dev/constructor/help.appConfigNotModified/)
 * Telegram docs : [core.telegram.org/constructor/help.appConfigNotModified](https://core.telegram.org/constructor/help.appConfigNotModified)

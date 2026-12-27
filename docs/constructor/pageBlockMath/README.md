@@ -7,7 +7,7 @@ pageBlockMath#59080c20 source:string = PageBlock;
 ```
 
 * ID : `#59080c20`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 227](../../layer/227/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/pageBlockMath/](https://tl.liveproto.dev/constructor/pageBlockMath/)
 * Telegram docs : [core.telegram.org/constructor/pageBlockMath](https://core.telegram.org/constructor/pageBlockMath)

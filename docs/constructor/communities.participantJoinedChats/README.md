@@ -7,7 +7,7 @@ communities.participantJoinedChats#8d78512a creator_chat_ids:Vector<long> joined
 ```
 
 * ID : `#8d78512a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 228](../../layer/228/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/communities.participantJoinedChats/](https://tl.liveproto.dev/constructor/communities.participantJoinedChats/)
 * Telegram docs : [core.telegram.org/constructor/communities.participantJoinedChats](https://core.telegram.org/constructor/communities.participantJoinedChats)

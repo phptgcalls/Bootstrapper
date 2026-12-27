@@ -9,7 +9,7 @@ publicForwardMessage#1f2bf4a message:Message = PublicForward;
 ```
 
 * ID : `#01f2bf4a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 167](../../layer/167/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/publicForwardMessage/](https://tl.liveproto.dev/constructor/publicForwardMessage/)
 * Telegram docs : [core.telegram.org/constructor/publicForwardMessage](https://core.telegram.org/constructor/publicForwardMessage)

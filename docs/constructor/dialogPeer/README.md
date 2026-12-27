@@ -9,7 +9,7 @@ dialogPeer#e56dbf05 peer:Peer = DialogPeer;
 ```
 
 * ID : `#e56dbf05`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 75](../../layer/75/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/dialogPeer/](https://tl.liveproto.dev/constructor/dialogPeer/)
 * Telegram docs : [core.telegram.org/constructor/dialogPeer](https://core.telegram.org/constructor/dialogPeer)

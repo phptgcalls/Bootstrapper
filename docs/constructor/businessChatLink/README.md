@@ -9,7 +9,7 @@ businessChatLink#b4ae666f flags:# link:string message:string entities:flags.0?Ve
 ```
 
 * ID : `#b4ae666f`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 177](../../layer/177/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/businessChatLink/](https://tl.liveproto.dev/constructor/businessChatLink/)
 * Telegram docs : [core.telegram.org/constructor/businessChatLink](https://core.telegram.org/constructor/businessChatLink)

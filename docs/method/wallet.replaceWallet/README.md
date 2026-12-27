@@ -7,7 +7,7 @@ wallet.replaceWallet#d8c72eec flags:# wallet:InputWalletReplacement password:fla
 ```
 
 * ID : `#d8c72eec`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 230](../../layer/230/README.md)
 * LiveProto TL : [tl.liveproto.dev/method/wallet.replaceWallet/](https://tl.liveproto.dev/method/wallet.replaceWallet/)
 * Telegram docs : [core.telegram.org/method/wallet.replaceWallet](https://core.telegram.org/method/wallet.replaceWallet)

@@ -9,7 +9,7 @@ inputInvoiceStarGiftResale#e9b0c658 flags:# ton:flags.0?true show_name:flags.2?t
 ```
 
 * ID : `#e9b0c658`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 203](../../layer/203/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputInvoiceStarGiftResale/](https://tl.liveproto.dev/constructor/inputInvoiceStarGiftResale/)
 * Telegram docs : [core.telegram.org/constructor/inputInvoiceStarGiftResale](https://core.telegram.org/constructor/inputInvoiceStarGiftResale)

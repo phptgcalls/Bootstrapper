@@ -2,15 +2,16 @@
 
 # payments.getCraftStarGifts
 
-Obtain owned collectible gifts of a specific type that can be used for crafting
+Obtain owned collectible gifts of a specific type that can be used for crafting .
 
 ```tl
 payments.getCraftStarGifts#fd05dd00 gift_id:long offset:string limit:int = payments.SavedStarGifts;
 ```
 
 * ID : `#fd05dd00`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 222](../../layer/222/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/payments.getCraftStarGifts/](https://tl.liveproto.dev/method/payments.getCraftStarGifts/)
 * Telegram docs : [core.telegram.org/method/payments.getCraftStarGifts](https://core.telegram.org/method/payments.getCraftStarGifts)
 
@@ -18,8 +19,8 @@ payments.getCraftStarGifts#fd05dd00 gift_id:long offset:string limit:int = payme
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `gift_id` | `long` | Required | Identifier of the base gift type, equal to [starGiftUnique](../../constructor/starGiftUnique/README.md).gift\_id of the first selected gift |
-| `offset` | `string` | Required | Offset for pagination |
+| `gift_id` | `long` | Required | Identifier of the base gift type, equal to [starGiftUnique](../../constructor/starGiftUnique/README.md).gift\_id of the first selected gift. |
+| `offset` | `string` | Required | Offset for pagination. |
 | `limit` | `int` | Required | Maximum number of results to return, see pagination |
 
 ## Result
@@ -32,7 +33,7 @@ Constructors that can be returned : [`payments.savedStarGifts`](../../constructo
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `STARGIFT_INVALID` | The passed gift is invalid |
+| 400 | `STARGIFT_INVALID` | The passed gift is invalid. |
 
 ## Related
 

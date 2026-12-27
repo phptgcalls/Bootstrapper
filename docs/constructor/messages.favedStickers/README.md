@@ -9,7 +9,7 @@ messages.favedStickers#2cb51097 hash:long packs:Vector<StickerPack> stickers:Vec
 ```
 
 * ID : `#2cb51097`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 71](../../layer/71/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messages.favedStickers/](https://tl.liveproto.dev/constructor/messages.favedStickers/)
 * Telegram docs : [core.telegram.org/constructor/messages.favedStickers](https://core.telegram.org/constructor/messages.favedStickers)

@@ -9,7 +9,7 @@ messageReplyStoryHeader#e5af939 peer:Peer story_id:int = MessageReplyHeader;
 ```
 
 * ID : `#0e5af939`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 160](../../layer/160/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messageReplyStoryHeader/](https://tl.liveproto.dev/constructor/messageReplyStoryHeader/)
 * Telegram docs : [core.telegram.org/constructor/messageReplyStoryHeader](https://core.telegram.org/constructor/messageReplyStoryHeader)

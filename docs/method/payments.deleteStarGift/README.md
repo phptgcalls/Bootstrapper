@@ -7,7 +7,7 @@ payments.deleteStarGift#3cdaf8aa stargift:InputSavedStarGift = Bool;
 ```
 
 * ID : `#3cdaf8aa`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 232](../../layer/232/README.md)
 * LiveProto TL : [tl.liveproto.dev/method/payments.deleteStarGift/](https://tl.liveproto.dev/method/payments.deleteStarGift/)
 * Telegram docs : [core.telegram.org/method/payments.deleteStarGift](https://core.telegram.org/method/payments.deleteStarGift)

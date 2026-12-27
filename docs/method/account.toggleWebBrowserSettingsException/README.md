@@ -7,7 +7,7 @@ account.toggleWebBrowserSettingsException#60ed4229 flags:# delete:flags.1?true o
 ```
 
 * ID : `#60ed4229`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 226](../../layer/226/README.md)
 * LiveProto TL : [tl.liveproto.dev/method/account.toggleWebBrowserSettingsException/](https://tl.liveproto.dev/method/account.toggleWebBrowserSettingsException/)
 * Telegram docs : [core.telegram.org/method/account.toggleWebBrowserSettingsException](https://core.telegram.org/method/account.toggleWebBrowserSettingsException)

@@ -9,7 +9,7 @@ groupCall#efb2b617 flags:# join_muted:flags.1?true can_change_join_muted:flags.2
 ```
 
 * ID : `#efb2b617`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 122](../../layer/122/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/groupCall/](https://tl.liveproto.dev/constructor/groupCall/)
 * Telegram docs : [core.telegram.org/constructor/groupCall](https://core.telegram.org/constructor/groupCall)

@@ -7,7 +7,7 @@ buttonTypeSimpleWebView#c01a597a url:string = ButtonType;
 ```
 
 * ID : `#c01a597a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 229](../../layer/229/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/buttonTypeSimpleWebView/](https://tl.liveproto.dev/constructor/buttonTypeSimpleWebView/)
 * Telegram docs : [core.telegram.org/constructor/buttonTypeSimpleWebView](https://core.telegram.org/constructor/buttonTypeSimpleWebView)

@@ -9,7 +9,7 @@ topPeerCategoryForwardChats#fbeec0f0 = TopPeerCategory;
 ```
 
 * ID : `#fbeec0f0`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 100](../../layer/100/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/topPeerCategoryForwardChats/](https://tl.liveproto.dev/constructor/topPeerCategoryForwardChats/)
 * Telegram docs : [core.telegram.org/constructor/topPeerCategoryForwardChats](https://core.telegram.org/constructor/topPeerCategoryForwardChats)

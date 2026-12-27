@@ -9,7 +9,7 @@ chatlists.chatlistInvite#f10ece2f flags:# title_noanimate:flags.1?true title:Tex
 ```
 
 * ID : `#f10ece2f`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 158](../../layer/158/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/chatlists.chatlistInvite/](https://tl.liveproto.dev/constructor/chatlists.chatlistInvite/)
 * Telegram docs : [core.telegram.org/constructor/chatlists.chatlistInvite](https://core.telegram.org/constructor/chatlists.chatlistInvite)

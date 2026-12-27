@@ -9,8 +9,9 @@ contacts.blockFromReplies#29a8962c flags:# delete_message:flags.0?true delete_hi
 ```
 
 * ID : `#29a8962c`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 119](../../layer/119/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/contacts.blockFromReplies/](https://tl.liveproto.dev/method/contacts.blockFromReplies/)
 * Telegram docs : [core.telegram.org/method/contacts.blockFromReplies](https://core.telegram.org/method/contacts.blockFromReplies)
 
@@ -34,7 +35,7 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `MSG_ID_INVALID` | Invalid message ID provided |
+| 400 | `MSG_ID_INVALID` | Invalid message ID provided. |
 
 ## Related
 

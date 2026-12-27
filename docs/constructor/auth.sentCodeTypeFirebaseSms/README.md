@@ -9,7 +9,7 @@ auth.sentCodeTypeFirebaseSms#9fd736 flags:# nonce:flags.0?bytes play_integrity_p
 ```
 
 * ID : `#009fd736`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 152](../../layer/152/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/auth.sentCodeTypeFirebaseSms/](https://tl.liveproto.dev/constructor/auth.sentCodeTypeFirebaseSms/)
 * Telegram docs : [core.telegram.org/constructor/auth.sentCodeTypeFirebaseSms](https://core.telegram.org/constructor/auth.sentCodeTypeFirebaseSms)

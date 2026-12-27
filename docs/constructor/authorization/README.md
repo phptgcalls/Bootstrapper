@@ -9,7 +9,7 @@ authorization#ad01d61d flags:# current:flags.0?true official_app:flags.1?true pa
 ```
 
 * ID : `#ad01d61d`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 26](../../layer/26/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/authorization/](https://tl.liveproto.dev/constructor/authorization/)
 * Telegram docs : [core.telegram.org/constructor/authorization](https://core.telegram.org/constructor/authorization)

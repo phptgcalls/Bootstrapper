@@ -9,7 +9,7 @@ savedReactionTag#cb6ff828 flags:# reaction:Reaction title:flags.0?string count:i
 ```
 
 * ID : `#cb6ff828`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 171](../../layer/171/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/savedReactionTag/](https://tl.liveproto.dev/constructor/savedReactionTag/)
 * Telegram docs : [core.telegram.org/constructor/savedReactionTag](https://core.telegram.org/constructor/savedReactionTag)

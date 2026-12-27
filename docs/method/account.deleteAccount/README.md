@@ -2,15 +2,16 @@
 
 # account.deleteAccount
 
-Delete the user's account from the telegram servers
+Delete the user's account from the telegram servers.
 
 ```tl
 account.deleteAccount#a2c0cf74 flags:# reason:string password:flags.0?InputCheckPasswordSRP = Bool;
 ```
 
 * ID : `#a2c0cf74`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 19](../../layer/19/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.deleteAccount/](https://tl.liveproto.dev/method/account.deleteAccount/)
 * Telegram docs : [core.telegram.org/method/account.deleteAccount](https://core.telegram.org/method/account.deleteAccount)
 
@@ -32,8 +33,8 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 420 | `2FA_CONFIRM_WAIT_%d` | Since this account is active and protected by a 2FA password, we will delete it in 1 week for security purposes. You can cancel this process at any time, you'll be able to reset your account in %d seconds |
-| 400 | `PASSWORD_HASH_INVALID` | The provided password hash is invalid |
+| 420 | `2FA_CONFIRM_WAIT_%d` | Since this account is active and protected by a 2FA password, we will delete it in 1 week for security purposes. You can cancel this process at any time, you'll be able to reset your account in %d seconds. |
+| 400 | `PASSWORD_HASH_INVALID` | The provided password hash is invalid. |
 
 ## Related
 

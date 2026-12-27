@@ -2,15 +2,16 @@
 
 # bots.createBot
 
-Create a managed bot owned by the current user and controlled by the specified manager bot
+Create a managed bot owned by the current user and controlled by the specified manager bot.
 
 ```tl
 bots.createBot#e5b17f2b flags:# via_deeplink:flags.0?true name:string username:string manager_id:InputUser = User;
 ```
 
 * ID : `#e5b17f2b`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 224](../../layer/224/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/bots.createBot/](https://tl.liveproto.dev/method/bots.createBot/)
 * Telegram docs : [core.telegram.org/method/bots.createBot](https://core.telegram.org/method/bots.createBot)
 
@@ -34,13 +35,13 @@ Constructors that can be returned : [`userEmpty`](../../constructor/userEmpty/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `BOT_CREATE_LIMIT_EXCEEDED` | The current user already owns the maximum allowed number of owned bots, as specified by bots\_create\_limit\_default and bots\_create\_limit\_premium ; if the current user doesn't have Telegram Premium, upgrading to Premium will allow them to create more bots |
-| 400 | `MANAGER_INVALID` | The specified manager bot is invalid |
-| 400 | `MANAGER_PERMISSION_MISSING` | The specified manager bot does not have the user.bot\_can\_manage\_bots flag set |
-| 400 | `NAME_INVALID` | The specified bot name is invalid |
-| 400 | `USERNAME_INVALID` | The provided username is not valid |
-| 400 | `USERNAME_OCCUPIED` | The provided username is already occupied |
-| 400 | `USERNAME_SUFFIX_MISSING` | The required bot suffix is missing from the passed username |
+| 400 | `BOT_CREATE_LIMIT_EXCEEDED` | The current user already owns the maximum allowed number of owned bots, as specified by bots\_create\_limit\_default and bots\_create\_limit\_premium ; if the current user doesn't have Telegram Premium, upgrading to Premium will allow them to create more bots. |
+| 400 | `MANAGER_INVALID` | The specified manager bot is invalid. |
+| 400 | `MANAGER_PERMISSION_MISSING` | The specified manager bot does not have the user.bot\_can\_manage\_bots flag set. |
+| 400 | `NAME_INVALID` | The specified bot name is invalid. |
+| 400 | `USERNAME_INVALID` | The provided username is not valid. |
+| 400 | `USERNAME_OCCUPIED` | The provided username is already occupied. |
+| 400 | `USERNAME_SUFFIX_MISSING` | The required bot suffix is missing from the passed username. |
 
 ## Related
 

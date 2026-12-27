@@ -2,15 +2,16 @@
 
 # users.getSavedMusic
 
-Get songs pinned to the user's profile, see here for more info
+Get songs pinned to the user's profile, see here for more info.
 
 ```tl
 users.getSavedMusic#788d7fe3 id:InputUser offset:int limit:int hash:long = users.SavedMusic;
 ```
 
 * ID : `#788d7fe3`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 213](../../layer/213/README.md)
+* Who can use the method : Accounts and bots
 * LiveProto TL : [tl.liveproto.dev/method/users.getSavedMusic/](https://tl.liveproto.dev/method/users.getSavedMusic/)
 * Telegram docs : [core.telegram.org/method/users.getSavedMusic](https://core.telegram.org/method/users.getSavedMusic)
 
@@ -18,10 +19,10 @@ users.getSavedMusic#788d7fe3 id:InputUser offset:int limit:int hash:long = users
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `id` | [`InputUser`](../../type/InputUser/README.md) | Required | The ID of the user |
-| `offset` | `int` | Required | Offset for pagination |
+| `id` | [`InputUser`](../../type/InputUser/README.md) | Required | The ID of the user. |
+| `offset` | `int` | Required | Offset for pagination. |
 | `limit` | `int` | Required | Maximum number of results to return, see pagination |
-| `hash` | `long` | Required | Hash of the IDs of previously added songs, to avoid returning any result if there was no change |
+| `hash` | `long` | Required | Hash of the IDs of previously added songs, to avoid returning any result if there was no change. |
 
 ## Result
 
@@ -33,7 +34,7 @@ Constructors that can be returned : [`users.savedMusicNotModified`](../../constr
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `USER_ID_INVALID` | The provided user ID is invalid |
+| 400 | `USER_ID_INVALID` | The provided user ID is invalid. |
 
 ## Related
 

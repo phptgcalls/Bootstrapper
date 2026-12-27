@@ -9,7 +9,7 @@ paymentSavedCredentialsCard#cdc27a1f id:string title:string = PaymentSavedCreden
 ```
 
 * ID : `#cdc27a1f`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 64](../../layer/64/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/paymentSavedCredentialsCard/](https://tl.liveproto.dev/constructor/paymentSavedCredentialsCard/)
 * Telegram docs : [core.telegram.org/constructor/paymentSavedCredentialsCard](https://core.telegram.org/constructor/paymentSavedCredentialsCard)

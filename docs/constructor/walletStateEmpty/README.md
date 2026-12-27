@@ -7,7 +7,7 @@ walletStateEmpty#9cb9b2ec flags:# creating:flags.0?true = WalletState;
 ```
 
 * ID : `#9cb9b2ec`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 230](../../layer/230/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/walletStateEmpty/](https://tl.liveproto.dev/constructor/walletStateEmpty/)
 * Telegram docs : [core.telegram.org/constructor/walletStateEmpty](https://core.telegram.org/constructor/walletStateEmpty)

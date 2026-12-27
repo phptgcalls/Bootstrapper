@@ -9,7 +9,7 @@ inputStickerSetEmojiGenericAnimations#4c4d4ce = InputStickerSet;
 ```
 
 * ID : `#04c4d4ce`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 145](../../layer/145/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputStickerSetEmojiGenericAnimations/](https://tl.liveproto.dev/constructor/inputStickerSetEmojiGenericAnimations/)
 * Telegram docs : [core.telegram.org/constructor/inputStickerSetEmojiGenericAnimations](https://core.telegram.org/constructor/inputStickerSetEmojiGenericAnimations)

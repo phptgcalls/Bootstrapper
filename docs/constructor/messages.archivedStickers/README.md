@@ -9,7 +9,7 @@ messages.archivedStickers#4fcba9c8 count:int sets:Vector<StickerSetCovered> = me
 ```
 
 * ID : `#4fcba9c8`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 54](../../layer/54/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messages.archivedStickers/](https://tl.liveproto.dev/constructor/messages.archivedStickers/)
 * Telegram docs : [core.telegram.org/constructor/messages.archivedStickers](https://core.telegram.org/constructor/messages.archivedStickers)

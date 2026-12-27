@@ -9,7 +9,7 @@ payments.starsRevenueWithdrawalUrl#1dab80b7 url:string = payments.StarsRevenueWi
 ```
 
 * ID : `#1dab80b7`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 182](../../layer/182/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/payments.starsRevenueWithdrawalUrl/](https://tl.liveproto.dev/constructor/payments.starsRevenueWithdrawalUrl/)
 * Telegram docs : [core.telegram.org/constructor/payments.starsRevenueWithdrawalUrl](https://core.telegram.org/constructor/payments.starsRevenueWithdrawalUrl)

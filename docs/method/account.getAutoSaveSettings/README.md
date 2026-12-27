@@ -9,8 +9,9 @@ account.getAutoSaveSettings#adcbbcda = account.AutoSaveSettings;
 ```
 
 * ID : `#adcbbcda`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 152](../../layer/152/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.getAutoSaveSettings/](https://tl.liveproto.dev/method/account.getAutoSaveSettings/)
 * Telegram docs : [core.telegram.org/method/account.getAutoSaveSettings](https://core.telegram.org/method/account.getAutoSaveSettings)
 

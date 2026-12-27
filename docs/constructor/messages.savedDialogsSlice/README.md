@@ -9,7 +9,7 @@ messages.savedDialogsSlice#44ba9dd9 count:int dialogs:Vector<SavedDialog> messag
 ```
 
 * ID : `#44ba9dd9`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 170](../../layer/170/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messages.savedDialogsSlice/](https://tl.liveproto.dev/constructor/messages.savedDialogsSlice/)
 * Telegram docs : [core.telegram.org/constructor/messages.savedDialogsSlice](https://core.telegram.org/constructor/messages.savedDialogsSlice)

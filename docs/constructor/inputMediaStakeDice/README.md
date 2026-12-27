@@ -9,7 +9,7 @@ inputMediaStakeDice#f3a9244a game_hash:string ton_amount:long client_seed:bytes 
 ```
 
 * ID : `#f3a9244a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 221](../../layer/221/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputMediaStakeDice/](https://tl.liveproto.dev/constructor/inputMediaStakeDice/)
 * Telegram docs : [core.telegram.org/constructor/inputMediaStakeDice](https://core.telegram.org/constructor/inputMediaStakeDice)

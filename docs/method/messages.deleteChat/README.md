@@ -9,8 +9,9 @@ messages.deleteChat#5bd0ee50 chat_id:long = Bool;
 ```
 
 * ID : `#5bd0ee50`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 123](../../layer/123/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.deleteChat/](https://tl.liveproto.dev/method/messages.deleteChat/)
 * Telegram docs : [core.telegram.org/method/messages.deleteChat](https://core.telegram.org/method/messages.deleteChat)
 
@@ -30,9 +31,9 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHAT_ADMIN_REQUIRED` | You must be an admin in this chat to do this |
-| 400 | `CHAT_ID_INVALID` | The provided chat id is invalid |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 400 | `CHAT_ADMIN_REQUIRED` | You must be an admin in this chat to do this. |
+| 400 | `CHAT_ID_INVALID` | The provided chat id is invalid. |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Related
 

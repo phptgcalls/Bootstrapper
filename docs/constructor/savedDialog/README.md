@@ -9,7 +9,7 @@ savedDialog#bd87cb6c flags:# pinned:flags.2?true peer:Peer top_message:int = Sav
 ```
 
 * ID : `#bd87cb6c`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 170](../../layer/170/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/savedDialog/](https://tl.liveproto.dev/constructor/savedDialog/)
 * Telegram docs : [core.telegram.org/constructor/savedDialog](https://core.telegram.org/constructor/savedDialog)

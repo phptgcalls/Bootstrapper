@@ -9,8 +9,9 @@ bots.canSendMessage#1359f4e6 bot:InputUser = Bool;
 ```
 
 * ID : `#1359f4e6`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 162](../../layer/162/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/bots.canSendMessage/](https://tl.liveproto.dev/method/bots.canSendMessage/)
 * Telegram docs : [core.telegram.org/method/bots.canSendMessage](https://core.telegram.org/method/bots.canSendMessage)
 
@@ -30,7 +31,7 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `BOT_INVALID` | This is not a valid bot |
+| 400 | `BOT_INVALID` | This is not a valid bot. |
 
 ## Related
 

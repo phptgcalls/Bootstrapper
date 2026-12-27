@@ -9,8 +9,9 @@ messages.reorderStickerSets#78337739 flags:# masks:flags.0?true emojis:flags.1?t
 ```
 
 * ID : `#78337739`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 43](../../layer/43/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.reorderStickerSets/](https://tl.liveproto.dev/method/messages.reorderStickerSets/)
 * Telegram docs : [core.telegram.org/method/messages.reorderStickerSets](https://core.telegram.org/method/messages.reorderStickerSets)
 

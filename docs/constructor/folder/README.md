@@ -9,7 +9,7 @@ folder#ff544e65 flags:# autofill_new_broadcasts:flags.0?true autofill_public_gro
 ```
 
 * ID : `#ff544e65`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 99](../../layer/99/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/folder/](https://tl.liveproto.dev/constructor/folder/)
 * Telegram docs : [core.telegram.org/constructor/folder](https://core.telegram.org/constructor/folder)

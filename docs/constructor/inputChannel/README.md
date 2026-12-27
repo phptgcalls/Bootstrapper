@@ -9,7 +9,7 @@ inputChannel#f35aec28 channel_id:long access_hash:long = InputChannel;
 ```
 
 * ID : `#f35aec28`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 38](../../layer/38/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputChannel/](https://tl.liveproto.dev/constructor/inputChannel/)
 * Telegram docs : [core.telegram.org/constructor/inputChannel](https://core.telegram.org/constructor/inputChannel)

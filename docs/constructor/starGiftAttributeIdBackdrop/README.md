@@ -9,7 +9,7 @@ starGiftAttributeIdBackdrop#1f01c757 backdrop_id:int = StarGiftAttributeId;
 ```
 
 * ID : `#1f01c757`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 203](../../layer/203/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/starGiftAttributeIdBackdrop/](https://tl.liveproto.dev/constructor/starGiftAttributeIdBackdrop/)
 * Telegram docs : [core.telegram.org/constructor/starGiftAttributeIdBackdrop](https://core.telegram.org/constructor/starGiftAttributeIdBackdrop)

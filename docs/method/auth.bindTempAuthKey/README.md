@@ -2,15 +2,16 @@
 
 # auth.bindTempAuthKey
 
-Binds a temporary authorization key temp\_auth\_key\_id to the permanent authorization key perm\_auth\_key\_id
+Binds a temporary authorization key temp\_auth\_key\_id to the permanent authorization key perm\_auth\_key\_id.
 
 ```tl
 auth.bindTempAuthKey#cdd42a05 perm_auth_key_id:long nonce:long expires_at:int encrypted_message:bytes = Bool;
 ```
 
 * ID : `#cdd42a05`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
+* Who can use the method : Accounts and bots
 * LiveProto TL : [tl.liveproto.dev/method/auth.bindTempAuthKey/](https://tl.liveproto.dev/method/auth.bindTempAuthKey/)
 * Telegram docs : [core.telegram.org/method/auth.bindTempAuthKey](https://core.telegram.org/method/auth.bindTempAuthKey)
 
@@ -33,10 +34,10 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `ENCRYPTED_MESSAGE_INVALID` | Encrypted message invalid |
-| 400 | `EXPIRES_AT_INVALID` | The specified expires\_at timestamp is invalid |
-| 400 | `TEMP_AUTH_KEY_ALREADY_BOUND` | The passed temporary key is already bound to another perm\_auth\_key\_id |
-| 400 | `TEMP_AUTH_KEY_EMPTY` | No temporary auth key provided |
+| 400 | `ENCRYPTED_MESSAGE_INVALID` | Encrypted message invalid. |
+| 400 | `EXPIRES_AT_INVALID` | The specified expires\_at timestamp is invalid. |
+| 400 | `TEMP_AUTH_KEY_ALREADY_BOUND` | The passed temporary key is already bound to another perm\_auth\_key\_id. |
+| 400 | `TEMP_AUTH_KEY_EMPTY` | No temporary auth key provided. |
 
 ## Related
 

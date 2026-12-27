@@ -7,7 +7,7 @@ textSpoiler#4c2a5d62 text:RichText = RichText;
 ```
 
 * ID : `#4c2a5d62`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 227](../../layer/227/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/textSpoiler/](https://tl.liveproto.dev/constructor/textSpoiler/)
 * Telegram docs : [core.telegram.org/constructor/textSpoiler](https://core.telegram.org/constructor/textSpoiler)

@@ -7,7 +7,7 @@ textMath#9d2eac97 source:string = RichText;
 ```
 
 * ID : `#9d2eac97`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 227](../../layer/227/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/textMath/](https://tl.liveproto.dev/constructor/textMath/)
 * Telegram docs : [core.telegram.org/constructor/textMath](https://core.telegram.org/constructor/textMath)

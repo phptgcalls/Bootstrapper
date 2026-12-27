@@ -9,7 +9,7 @@ chatAdminRights#5fb224d5 flags:# change_info:flags.0?true post_messages:flags.1?
 ```
 
 * ID : `#5fb224d5`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 93](../../layer/93/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/chatAdminRights/](https://tl.liveproto.dev/constructor/chatAdminRights/)
 * Telegram docs : [core.telegram.org/constructor/chatAdminRights](https://core.telegram.org/constructor/chatAdminRights)

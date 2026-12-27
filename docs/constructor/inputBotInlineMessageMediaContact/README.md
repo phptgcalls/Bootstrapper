@@ -9,7 +9,7 @@ inputBotInlineMessageMediaContact#a6edbffd flags:# phone_number:string first_nam
 ```
 
 * ID : `#a6edbffd`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 51](../../layer/51/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputBotInlineMessageMediaContact/](https://tl.liveproto.dev/constructor/inputBotInlineMessageMediaContact/)
 * Telegram docs : [core.telegram.org/constructor/inputBotInlineMessageMediaContact](https://core.telegram.org/constructor/inputBotInlineMessageMediaContact)

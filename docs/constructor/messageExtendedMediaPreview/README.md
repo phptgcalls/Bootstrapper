@@ -9,7 +9,7 @@ messageExtendedMediaPreview#ad628cc8 flags:# w:flags.0?int h:flags.0?int thumb:f
 ```
 
 * ID : `#ad628cc8`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 146](../../layer/146/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messageExtendedMediaPreview/](https://tl.liveproto.dev/constructor/messageExtendedMediaPreview/)
 * Telegram docs : [core.telegram.org/constructor/messageExtendedMediaPreview](https://core.telegram.org/constructor/messageExtendedMediaPreview)

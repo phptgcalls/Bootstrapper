@@ -9,7 +9,7 @@ stickerKeyword#fcfeb29c document_id:long keyword:Vector<string> = StickerKeyword
 ```
 
 * ID : `#fcfeb29c`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 147](../../layer/147/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/stickerKeyword/](https://tl.liveproto.dev/constructor/stickerKeyword/)
 * Telegram docs : [core.telegram.org/constructor/stickerKeyword](https://core.telegram.org/constructor/stickerKeyword)

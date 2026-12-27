@@ -2,15 +2,16 @@
 
 # fragment.getCollectibleInfo
 
-Fetch information about a fragment collectible, see here for more info on the full flow
+Fetch information about a fragment collectible, see here for more info on the full flow.
 
 ```tl
 fragment.getCollectibleInfo#be1e85ba collectible:InputCollectible = fragment.CollectibleInfo;
 ```
 
 * ID : `#be1e85ba`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 177](../../layer/177/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/fragment.getCollectibleInfo/](https://tl.liveproto.dev/method/fragment.getCollectibleInfo/)
 * Telegram docs : [core.telegram.org/method/fragment.getCollectibleInfo](https://core.telegram.org/method/fragment.getCollectibleInfo)
 
@@ -18,7 +19,7 @@ fragment.getCollectibleInfo#be1e85ba collectible:InputCollectible = fragment.Col
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `collectible` | [`InputCollectible`](../../type/InputCollectible/README.md) | Required | Collectible to fetch info about |
+| `collectible` | [`InputCollectible`](../../type/InputCollectible/README.md) | Required | Collectible to fetch info about. |
 
 ## Result
 
@@ -30,8 +31,8 @@ Constructors that can be returned : [`fragment.collectibleInfo`](../../construct
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `COLLECTIBLE_INVALID` | The specified collectible is invalid |
-| 400 | `COLLECTIBLE_NOT_FOUND` | The specified collectible could not be found |
+| 400 | `COLLECTIBLE_INVALID` | The specified collectible is invalid. |
+| 400 | `COLLECTIBLE_NOT_FOUND` | The specified collectible could not be found. |
 
 ## Layer history
 

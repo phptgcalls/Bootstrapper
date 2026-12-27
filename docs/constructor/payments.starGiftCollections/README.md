@@ -9,7 +9,7 @@ payments.starGiftCollections#8a2932f3 collections:Vector<StarGiftCollection> = p
 ```
 
 * ID : `#8a2932f3`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 210](../../layer/210/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/payments.starGiftCollections/](https://tl.liveproto.dev/constructor/payments.starGiftCollections/)
 * Telegram docs : [core.telegram.org/constructor/payments.starGiftCollections](https://core.telegram.org/constructor/payments.starGiftCollections)

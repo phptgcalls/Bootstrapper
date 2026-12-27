@@ -9,7 +9,7 @@ channelAdminLogEventActionDeleteTopic#ae168909 topic:ForumTopic = ChannelAdminLo
 ```
 
 * ID : `#ae168909`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 148](../../layer/148/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/channelAdminLogEventActionDeleteTopic/](https://tl.liveproto.dev/constructor/channelAdminLogEventActionDeleteTopic/)
 * Telegram docs : [core.telegram.org/constructor/channelAdminLogEventActionDeleteTopic](https://core.telegram.org/constructor/channelAdminLogEventActionDeleteTopic)

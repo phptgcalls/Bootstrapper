@@ -9,7 +9,7 @@ inputStorePaymentStarsTopup#f9a2a6cb flags:# stars:long currency:string amount:l
 ```
 
 * ID : `#f9a2a6cb`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 185](../../layer/185/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputStorePaymentStarsTopup/](https://tl.liveproto.dev/constructor/inputStorePaymentStarsTopup/)
 * Telegram docs : [core.telegram.org/constructor/inputStorePaymentStarsTopup](https://core.telegram.org/constructor/inputStorePaymentStarsTopup)

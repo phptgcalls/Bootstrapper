@@ -9,7 +9,7 @@ channelParticipantAdmin#34c3bb53 flags:# can_edit:flags.0?true self:flags.1?true
 ```
 
 * ID : `#34c3bb53`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 68](../../layer/68/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/channelParticipantAdmin/](https://tl.liveproto.dev/constructor/channelParticipantAdmin/)
 * Telegram docs : [core.telegram.org/constructor/channelParticipantAdmin](https://core.telegram.org/constructor/channelParticipantAdmin)

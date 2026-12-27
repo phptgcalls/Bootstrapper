@@ -2,15 +2,16 @@
 
 # account.checkUsername
 
-Validates a username and checks availability
+Validates a username and checks availability.
 
 ```tl
 account.checkUsername#2714d86c username:string = Bool;
 ```
 
 * ID : `#2714d86c`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 18](../../layer/18/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.checkUsername/](https://tl.liveproto.dev/method/account.checkUsername/)
 * Telegram docs : [core.telegram.org/method/account.checkUsername](https://core.telegram.org/method/account.checkUsername)
 
@@ -18,7 +19,7 @@ account.checkUsername#2714d86c username:string = Bool;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `username` | `string` | Required | usernameAccepted characters: A-z (case-insensitive), 0-9 and underscores.Length: 5-32 characters |
+| `username` | `string` | Required | usernameAccepted characters: A-z (case-insensitive), 0-9 and underscores.Length: 5-32 characters. |
 
 ## Result
 
@@ -30,9 +31,9 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `USERNAME_INVALID` | The provided username is not valid |
-| 400 | `USERNAME_OCCUPIED` | The provided username is already occupied |
-| 400 | `USERNAME_PURCHASE_AVAILABLE` | The specified username can be purchased on https://fragment.com |
+| 400 | `USERNAME_INVALID` | The provided username is not valid. |
+| 400 | `USERNAME_OCCUPIED` | The provided username is already occupied. |
+| 400 | `USERNAME_PURCHASE_AVAILABLE` | The specified username can be purchased on https://fragment.com. |
 
 ## Related
 

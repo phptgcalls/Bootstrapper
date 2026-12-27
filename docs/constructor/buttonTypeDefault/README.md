@@ -7,7 +7,7 @@ buttonTypeDefault#c9dd90e9 = ButtonType;
 ```
 
 * ID : `#c9dd90e9`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 229](../../layer/229/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/buttonTypeDefault/](https://tl.liveproto.dev/constructor/buttonTypeDefault/)
 * Telegram docs : [core.telegram.org/constructor/buttonTypeDefault](https://core.telegram.org/constructor/buttonTypeDefault)

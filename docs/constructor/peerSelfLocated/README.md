@@ -9,7 +9,7 @@ peerSelfLocated#f8ec284b expires:int = PeerLocated;
 ```
 
 * ID : `#f8ec284b`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 110](../../layer/110/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/peerSelfLocated/](https://tl.liveproto.dev/constructor/peerSelfLocated/)
 * Telegram docs : [core.telegram.org/constructor/peerSelfLocated](https://core.telegram.org/constructor/peerSelfLocated)

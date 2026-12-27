@@ -9,7 +9,7 @@ paymentRequestedInfo#909c3f94 flags:# name:flags.0?string phone:flags.1?string e
 ```
 
 * ID : `#909c3f94`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 64](../../layer/64/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/paymentRequestedInfo/](https://tl.liveproto.dev/constructor/paymentRequestedInfo/)
 * Telegram docs : [core.telegram.org/constructor/paymentRequestedInfo](https://core.telegram.org/constructor/paymentRequestedInfo)
@@ -30,7 +30,7 @@ paymentRequestedInfo#909c3f94 flags:# name:flags.0?string phone:flags.1?string e
 
 ## Related
 
-[`botInfo`](../../constructor/botInfo/README.md) , [`paymentCharge`](../../constructor/paymentCharge/README.md) , [`encryptedChatRequested`](../../constructor/encryptedChatRequested/README.md) , [`inputPaymentCredentials`](../../constructor/inputPaymentCredentials/README.md) , [`onrampProviderInfo`](../../constructor/onrampProviderInfo/README.md) , [`paymentFormMethod`](../../constructor/paymentFormMethod/README.md) , [`phoneCallRequested`](../../constructor/phoneCallRequested/README.md) , [`requestedPeerChannel`](../../constructor/requestedPeerChannel/README.md)
+[`botInfo`](../../constructor/botInfo/README.md) , [`paymentCharge`](../../constructor/paymentCharge/README.md) , [`encryptedChatRequested`](../../constructor/encryptedChatRequested/README.md) , [`inputPaymentCredentials`](../../constructor/inputPaymentCredentials/README.md) , [`inputSimInfo`](../../constructor/inputSimInfo/README.md) , [`onrampProviderInfo`](../../constructor/onrampProviderInfo/README.md) , [`paymentFormMethod`](../../constructor/paymentFormMethod/README.md) , [`phoneCallRequested`](../../constructor/phoneCallRequested/README.md)
 
 ## Layer history
 

@@ -9,7 +9,7 @@ help.peerColorProfileSet#767d61eb palette_colors:Vector<int> bg_colors:Vector<in
 ```
 
 * ID : `#767d61eb`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 167](../../layer/167/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/help.peerColorProfileSet/](https://tl.liveproto.dev/constructor/help.peerColorProfileSet/)
 * Telegram docs : [core.telegram.org/constructor/help.peerColorProfileSet](https://core.telegram.org/constructor/help.peerColorProfileSet)

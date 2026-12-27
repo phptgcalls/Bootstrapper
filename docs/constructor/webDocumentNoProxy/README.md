@@ -9,7 +9,7 @@ webDocumentNoProxy#f9c8bcc6 url:string size:int mime_type:string attributes:Vect
 ```
 
 * ID : `#f9c8bcc6`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 76](../../layer/76/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/webDocumentNoProxy/](https://tl.liveproto.dev/constructor/webDocumentNoProxy/)
 * Telegram docs : [core.telegram.org/constructor/webDocumentNoProxy](https://core.telegram.org/constructor/webDocumentNoProxy)

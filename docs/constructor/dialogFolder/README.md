@@ -9,7 +9,7 @@ dialogFolder#71bd134c flags:# pinned:flags.2?true folder:Folder peer:Peer top_me
 ```
 
 * ID : `#71bd134c`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 99](../../layer/99/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/dialogFolder/](https://tl.liveproto.dev/constructor/dialogFolder/)
 * Telegram docs : [core.telegram.org/constructor/dialogFolder](https://core.telegram.org/constructor/dialogFolder)

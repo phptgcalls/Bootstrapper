@@ -9,7 +9,7 @@ reactionsNotifySettings#71e4ea58 flags:# messages_notify_from:flags.0?ReactionNo
 ```
 
 * ID : `#71e4ea58`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 178](../../layer/178/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/reactionsNotifySettings/](https://tl.liveproto.dev/constructor/reactionsNotifySettings/)
 * Telegram docs : [core.telegram.org/constructor/reactionsNotifySettings](https://core.telegram.org/constructor/reactionsNotifySettings)
@@ -31,7 +31,7 @@ reactionsNotifySettings#71e4ea58 flags:# messages_notify_from:flags.0?ReactionNo
 
 ## Related
 
-[`peerNotifySettings`](../../constructor/peerNotifySettings/README.md) , [`updateNotifySettings`](../../constructor/updateNotifySettings/README.md) , [`inputPeerNotifySettings`](../../constructor/inputPeerNotifySettings/README.md) , [`availableReaction`](../../constructor/availableReaction/README.md) , [`codeSettings`](../../constructor/codeSettings/README.md) , [`messageReactions`](../../constructor/messageReactions/README.md) , [`notifyBroadcasts`](../../constructor/notifyBroadcasts/README.md) , [`notifyChats`](../../constructor/notifyChats/README.md)
+[`peerNotifySettings`](../../constructor/peerNotifySettings/README.md) , [`updateNotifySettings`](../../constructor/updateNotifySettings/README.md) , [`inputPeerNotifySettings`](../../constructor/inputPeerNotifySettings/README.md) , [`availableReaction`](../../constructor/availableReaction/README.md) , [`codeSettings`](../../constructor/codeSettings/README.md) , [`feedSettings`](../../constructor/feedSettings/README.md) , [`messageReactions`](../../constructor/messageReactions/README.md) , [`notifyBroadcasts`](../../constructor/notifyBroadcasts/README.md)
 
 ## Layer history
 

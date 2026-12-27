@@ -9,7 +9,7 @@ inlineQueryPeerTypeBotPM#e3b2d0c = InlineQueryPeerType;
 ```
 
 * ID : `#0e3b2d0c`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 158](../../layer/158/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inlineQueryPeerTypeBotPM/](https://tl.liveproto.dev/constructor/inlineQueryPeerTypeBotPM/)
 * Telegram docs : [core.telegram.org/constructor/inlineQueryPeerTypeBotPM](https://core.telegram.org/constructor/inlineQueryPeerTypeBotPM)

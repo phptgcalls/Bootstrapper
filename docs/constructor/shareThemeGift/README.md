@@ -7,7 +7,7 @@ shareThemeGift#ebece66d stargift:StarGift = ShareTheme;
 ```
 
 * ID : `#ebece66d`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 232](../../layer/232/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/shareThemeGift/](https://tl.liveproto.dev/constructor/shareThemeGift/)
 * Telegram docs : [core.telegram.org/constructor/shareThemeGift](https://core.telegram.org/constructor/shareThemeGift)

@@ -9,7 +9,7 @@ inputMediaPhotoExternal#e5bbfe1a flags:# spoiler:flags.1?true url:string ttl_sec
 ```
 
 * ID : `#e5bbfe1a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 55](../../layer/55/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputMediaPhotoExternal/](https://tl.liveproto.dev/constructor/inputMediaPhotoExternal/)
 * Telegram docs : [core.telegram.org/constructor/inputMediaPhotoExternal](https://core.telegram.org/constructor/inputMediaPhotoExternal)

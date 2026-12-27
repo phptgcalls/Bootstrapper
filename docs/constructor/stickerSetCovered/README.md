@@ -9,7 +9,7 @@ stickerSetCovered#6410a5d2 set:StickerSet cover:Document = StickerSetCovered;
 ```
 
 * ID : `#6410a5d2`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 54](../../layer/54/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/stickerSetCovered/](https://tl.liveproto.dev/constructor/stickerSetCovered/)
 * Telegram docs : [core.telegram.org/constructor/stickerSetCovered](https://core.telegram.org/constructor/stickerSetCovered)

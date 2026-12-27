@@ -9,7 +9,7 @@ secureValueTypeInternalPassport#99a48f23 = SecureValueType;
 ```
 
 * ID : `#99a48f23`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 81](../../layer/81/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/secureValueTypeInternalPassport/](https://tl.liveproto.dev/constructor/secureValueTypeInternalPassport/)
 * Telegram docs : [core.telegram.org/constructor/secureValueTypeInternalPassport](https://core.telegram.org/constructor/secureValueTypeInternalPassport)

@@ -2,15 +2,16 @@
 
 # smsjobs.getStatus
 
-Get SMS jobs status (official clients only)
+Get SMS jobs status (official clients only).
 
 ```tl
 smsjobs.getStatus#10a698e8 = smsjobs.Status;
 ```
 
 * ID : `#10a698e8`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 175](../../layer/175/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/smsjobs.getStatus/](https://tl.liveproto.dev/method/smsjobs.getStatus/)
 * Telegram docs : [core.telegram.org/method/smsjobs.getStatus](https://core.telegram.org/method/smsjobs.getStatus)
 
@@ -24,7 +25,7 @@ Constructors that can be returned : [`smsjobs.status`](../../constructor/smsjobs
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `NOT_JOINED` | The current user hasn't joined the Peer-to-Peer Login Program |
+| 400 | `NOT_JOINED` | The current user hasn't joined the Peer-to-Peer Login Program. |
 
 ## Layer history
 

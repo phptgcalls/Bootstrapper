@@ -9,7 +9,7 @@ messages.emojiGameDiceInfo#44e56023 flags:# game_hash:string prev_stake:long cur
 ```
 
 * ID : `#44e56023`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 221](../../layer/221/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messages.emojiGameDiceInfo/](https://tl.liveproto.dev/constructor/messages.emojiGameDiceInfo/)
 * Telegram docs : [core.telegram.org/constructor/messages.emojiGameDiceInfo](https://core.telegram.org/constructor/messages.emojiGameDiceInfo)

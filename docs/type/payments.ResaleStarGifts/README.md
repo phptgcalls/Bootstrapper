@@ -22,9 +22,9 @@ payments.resaleStarGifts#947a12df flags:# count:int gifts:Vector<StarGift> next_
 
 ## Used by
 
-### Returned by 1
+### Returned by 2
 
-[`payments.getResaleStarGifts`](../../method/payments.getResaleStarGifts/README.md)
+[`payments.getResaleStarGifts`](../../method/payments.getResaleStarGifts/README.md) , [`payments.getResaleStarGiftsMerged`](../../method/payments.getResaleStarGiftsMerged/README.md)
 
 ## Layer history
 

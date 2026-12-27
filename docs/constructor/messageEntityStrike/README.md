@@ -9,7 +9,7 @@ messageEntityStrike#bf0693d4 offset:int length:int = MessageEntity;
 ```
 
 * ID : `#bf0693d4`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 101](../../layer/101/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messageEntityStrike/](https://tl.liveproto.dev/constructor/messageEntityStrike/)
 * Telegram docs : [core.telegram.org/constructor/messageEntityStrike](https://core.telegram.org/constructor/messageEntityStrike)

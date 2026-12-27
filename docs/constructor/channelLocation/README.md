@@ -9,7 +9,7 @@ channelLocation#209b82db geo_point:GeoPoint address:string = ChannelLocation;
 ```
 
 * ID : `#209b82db`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 102](../../layer/102/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/channelLocation/](https://tl.liveproto.dev/constructor/channelLocation/)
 * Telegram docs : [core.telegram.org/constructor/channelLocation](https://core.telegram.org/constructor/channelLocation)

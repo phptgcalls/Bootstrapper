@@ -9,7 +9,7 @@ channelParticipantLeft#1b03f006 peer:Peer = ChannelParticipant;
 ```
 
 * ID : `#1b03f006`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 120](../../layer/120/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/channelParticipantLeft/](https://tl.liveproto.dev/constructor/channelParticipantLeft/)
 * Telegram docs : [core.telegram.org/constructor/channelParticipantLeft](https://core.telegram.org/constructor/channelParticipantLeft)

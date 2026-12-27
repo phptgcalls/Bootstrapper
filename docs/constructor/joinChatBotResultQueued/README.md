@@ -7,7 +7,7 @@ joinChatBotResultQueued#98a3a840 = JoinChatBotResult;
 ```
 
 * ID : `#98a3a840`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 226](../../layer/226/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/joinChatBotResultQueued/](https://tl.liveproto.dev/constructor/joinChatBotResultQueued/)
 * Telegram docs : [core.telegram.org/constructor/joinChatBotResultQueued](https://core.telegram.org/constructor/joinChatBotResultQueued)

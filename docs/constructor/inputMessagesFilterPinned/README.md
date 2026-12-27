@@ -9,7 +9,7 @@ inputMessagesFilterPinned#1bb00451 = MessagesFilter;
 ```
 
 * ID : `#1bb00451`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 120](../../layer/120/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputMessagesFilterPinned/](https://tl.liveproto.dev/constructor/inputMessagesFilterPinned/)
 * Telegram docs : [core.telegram.org/constructor/inputMessagesFilterPinned](https://core.telegram.org/constructor/inputMessagesFilterPinned)

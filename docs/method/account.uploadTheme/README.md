@@ -9,8 +9,9 @@ account.uploadTheme#1c3db333 flags:# file:InputFile thumb:flags.0?InputFile file
 ```
 
 * ID : `#1c3db333`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 105](../../layer/105/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.uploadTheme/](https://tl.liveproto.dev/method/account.uploadTheme/)
 * Telegram docs : [core.telegram.org/method/account.uploadTheme](https://core.telegram.org/method/account.uploadTheme)
 
@@ -19,7 +20,7 @@ account.uploadTheme#1c3db333 flags:# file:InputFile thumb:flags.0?InputFile file
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
 | `flags` | `#` | Bit field | Flags, see TL conditional fields |
-| `file` | [`InputFile`](../../type/InputFile/README.md) | Required | Previously uploaded theme file with platform-specific colors for UI components, can be left unset when creating themes that only modify the wallpaper or accent colors |
+| `file` | [`InputFile`](../../type/InputFile/README.md) | Required | Previously uploaded theme file with platform-specific colors for UI components, can be left unset when creating themes that only modify the wallpaper or accent colors. |
 | `thumb` | [`InputFile`](../../type/InputFile/README.md) | Optional `flags.0` | Thumbnail |
 | `file_name` | `string` | Required | File name |
 | `mime_type` | `string` | Required | MIME type, must be application/x-tgtheme-{format}, where format depends on the client |
@@ -34,8 +35,8 @@ Constructors that can be returned : [`documentEmpty`](../../constructor/document
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `THEME_FILE_INVALID` | Invalid theme file provided |
-| 400 | `THEME_MIME_INVALID` | The theme's MIME type is invalid |
+| 400 | `THEME_FILE_INVALID` | Invalid theme file provided. |
+| 400 | `THEME_MIME_INVALID` | The theme's MIME type is invalid. |
 
 ## Related
 

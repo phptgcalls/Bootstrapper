@@ -9,7 +9,7 @@ bots.botInfo#e8a775b0 name:string about:string description:string = bots.BotInfo
 ```
 
 * ID : `#e8a775b0`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 158](../../layer/158/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/bots.botInfo/](https://tl.liveproto.dev/constructor/bots.botInfo/)
 * Telegram docs : [core.telegram.org/constructor/bots.botInfo](https://core.telegram.org/constructor/bots.botInfo)

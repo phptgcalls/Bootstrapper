@@ -9,7 +9,7 @@ messageMediaDice#8cbec07 flags:# value:int emoticon:string game_outcome:flags.0?
 ```
 
 * ID : `#08cbec07`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 111](../../layer/111/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messageMediaDice/](https://tl.liveproto.dev/constructor/messageMediaDice/)
 * Telegram docs : [core.telegram.org/constructor/messageMediaDice](https://core.telegram.org/constructor/messageMediaDice)

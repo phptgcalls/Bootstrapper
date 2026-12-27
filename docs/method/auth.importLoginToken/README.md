@@ -2,15 +2,16 @@
 
 # auth.importLoginToken
 
-Login using a redirected login token, generated in case of DC mismatch during QR code login
+Login using a redirected login token, generated in case of DC mismatch during QR code login.
 
 ```tl
 auth.importLoginToken#95ac5ce4 token:bytes = auth.LoginToken;
 ```
 
 * ID : `#95ac5ce4`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 107](../../layer/107/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/auth.importLoginToken/](https://tl.liveproto.dev/method/auth.importLoginToken/)
 * Telegram docs : [core.telegram.org/method/auth.importLoginToken](https://core.telegram.org/method/auth.importLoginToken)
 
@@ -30,10 +31,10 @@ Constructors that can be returned : [`auth.loginToken`](../../constructor/auth.l
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `AUTH_TOKEN_ALREADY_ACCEPTED` | The specified auth token was already accepted |
-| 400 | `AUTH_TOKEN_EXPIRED` | The authorization token has expired |
-| 400 | `AUTH_TOKEN_INVALID` | The specified auth token is invalid |
-| 400 | `AUTH_TOKEN_INVALIDX` | The specified auth token is invalid |
+| 400 | `AUTH_TOKEN_ALREADY_ACCEPTED` | The specified auth token was already accepted. |
+| 400 | `AUTH_TOKEN_EXPIRED` | The authorization token has expired. |
+| 400 | `AUTH_TOKEN_INVALID` | The specified auth token is invalid. |
+| 400 | `AUTH_TOKEN_INVALIDX` | The specified auth token is invalid. |
 
 ## Related
 

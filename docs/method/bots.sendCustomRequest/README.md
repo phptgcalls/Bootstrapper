@@ -9,7 +9,8 @@ bots.sendCustomRequest#aa2769ed custom_method:string params:DataJSON = DataJSON;
 ```
 
 * ID : `#aa2769ed`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
+* Who can use the method : Bots only
 * LiveProto TL : [tl.liveproto.dev/method/bots.sendCustomRequest/](https://tl.liveproto.dev/method/bots.sendCustomRequest/)
 * Telegram docs : [core.telegram.org/method/bots.sendCustomRequest](https://core.telegram.org/method/bots.sendCustomRequest)
 
@@ -30,9 +31,9 @@ Constructors that can be returned : [`dataJSON`](../../constructor/dataJSON/READ
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `DATA_JSON_INVALID` | The provided JSON data is invalid |
-| 400 | `METHOD_INVALID` | The specified method is invalid |
-| 400 | `USER_BOT_REQUIRED` | This method can only be called by a bot |
+| 400 | `DATA_JSON_INVALID` | The provided JSON data is invalid. |
+| 400 | `METHOD_INVALID` | The specified method is invalid. |
+| 400 | `USER_BOT_REQUIRED` | This method can only be called by a bot. |
 
 ## Related
 

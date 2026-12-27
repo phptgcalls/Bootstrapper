@@ -2,15 +2,16 @@
 
 # messages.getDialogs
 
-Returns the current user dialog list
+Returns the current user dialog list.
 
 ```tl
 messages.getDialogs#a0f4cb4f flags:# exclude_pinned:flags.0?true folder_id:flags.1?int offset_date:int offset_id:int offset_peer:InputPeer limit:int hash:long = messages.Dialogs;
 ```
 
 * ID : `#a0f4cb4f`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.getDialogs/](https://tl.liveproto.dev/method/messages.getDialogs/)
 * Telegram docs : [core.telegram.org/method/messages.getDialogs](https://core.telegram.org/method/messages.getDialogs)
 
@@ -37,12 +38,12 @@ Constructors that can be returned : [`messages.dialogs`](../../constructor/messa
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHAT_NOT_MODIFIED` | No changes were made to chat information because the new information you passed is identical to the current information |
-| 403 | `CHAT_WRITE_FORBIDDEN` | You can't write in this chat |
-| 400 | `FOLDER_ID_INVALID` | Invalid folder ID |
-| 400 | `OFFSET_PEER_ID_INVALID` | The provided offset peer is invalid |
-| 400 | `PINNED_DIALOGS_TOO_MUCH` | Too many pinned dialogs |
-| 400 | `TAKEOUT_INVALID` | The specified takeout ID is invalid |
+| 400 | `CHAT_NOT_MODIFIED` | No changes were made to chat information because the new information you passed is identical to the current information. |
+| 403 | `CHAT_WRITE_FORBIDDEN` | You can't write in this chat. |
+| 400 | `FOLDER_ID_INVALID` | Invalid folder ID. |
+| 400 | `OFFSET_PEER_ID_INVALID` | The provided offset peer is invalid. |
+| 400 | `PINNED_DIALOGS_TOO_MUCH` | Too many pinned dialogs. |
+| 400 | `TAKEOUT_INVALID` | The specified takeout ID is invalid. |
 
 ## Related
 

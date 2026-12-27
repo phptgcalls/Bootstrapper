@@ -7,7 +7,7 @@ account.webBrowserSettings#79eb8cb3 flags:# open_external_browser:flags.0?true d
 ```
 
 * ID : `#79eb8cb3`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 226](../../layer/226/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/account.webBrowserSettings/](https://tl.liveproto.dev/constructor/account.webBrowserSettings/)
 * Telegram docs : [core.telegram.org/constructor/account.webBrowserSettings](https://core.telegram.org/constructor/account.webBrowserSettings)

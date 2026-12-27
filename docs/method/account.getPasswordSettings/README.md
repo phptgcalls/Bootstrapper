@@ -9,8 +9,9 @@ account.getPasswordSettings#9cd4eaf9 password:InputCheckPasswordSRP = account.Pa
 ```
 
 * ID : `#9cd4eaf9`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 27](../../layer/27/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.getPasswordSettings/](https://tl.liveproto.dev/method/account.getPasswordSettings/)
 * Telegram docs : [core.telegram.org/method/account.getPasswordSettings](https://core.telegram.org/method/account.getPasswordSettings)
 
@@ -30,7 +31,7 @@ Constructors that can be returned : [`account.passwordSettings`](../../construct
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `PASSWORD_HASH_INVALID` | The provided password hash is invalid |
+| 400 | `PASSWORD_HASH_INVALID` | The provided password hash is invalid. |
 
 ## Related
 

@@ -9,7 +9,7 @@ photos.photo#20212ca8 photo:Photo users:Vector<User> = photos.Photo;
 ```
 
 * ID : `#20212ca8`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/photos.photo/](https://tl.liveproto.dev/constructor/photos.photo/)
 * Telegram docs : [core.telegram.org/constructor/photos.photo](https://core.telegram.org/constructor/photos.photo)

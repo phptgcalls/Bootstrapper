@@ -9,7 +9,7 @@ inputPrivacyKeyAddedByPhone#d1219bdd = InputPrivacyKey;
 ```
 
 * ID : `#d1219bdd`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 105](../../layer/105/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputPrivacyKeyAddedByPhone/](https://tl.liveproto.dev/constructor/inputPrivacyKeyAddedByPhone/)
 * Telegram docs : [core.telegram.org/constructor/inputPrivacyKeyAddedByPhone](https://core.telegram.org/constructor/inputPrivacyKeyAddedByPhone)

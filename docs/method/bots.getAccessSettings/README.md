@@ -2,15 +2,16 @@
 
 # bots.getAccessSettings
 
-Get the access restriction settings of a managed bot; can only be called by the manager bot
+Get the access restriction settings of a managed bot; can only be called by the manager bot.
 
 ```tl
 bots.getAccessSettings#213853a3 bot:InputUser = bots.AccessSettings;
 ```
 
 * ID : `#213853a3`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 225](../../layer/225/README.md)
+* Who can use the method : Bots only
 * LiveProto TL : [tl.liveproto.dev/method/bots.getAccessSettings/](https://tl.liveproto.dev/method/bots.getAccessSettings/)
 * Telegram docs : [core.telegram.org/method/bots.getAccessSettings](https://core.telegram.org/method/bots.getAccessSettings)
 
@@ -30,12 +31,12 @@ Constructors that can be returned : [`bots.accessSettings`](../../constructor/bo
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `BOT_INVALID` | This is not a valid bot |
-| 400 | `USER_BOT_REQUIRED` | This method can only be called by a bot |
+| 400 | `BOT_INVALID` | This is not a valid bot. |
+| 400 | `USER_BOT_REQUIRED` | This method can only be called by a bot. |
 
 ## Related
 
-[`bots.editAccessSettings`](../../method/bots.editAccessSettings/README.md)
+[`bots.editAccessSettings`](../../method/bots.editAccessSettings/README.md) , [`bots.setBotSettings`](../../method/bots.setBotSettings/README.md)
 
 ## Layer history
 

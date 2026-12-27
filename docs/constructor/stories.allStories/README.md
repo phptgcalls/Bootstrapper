@@ -9,7 +9,7 @@ stories.allStories#6efc5e81 flags:# has_more:flags.0?true count:int state:string
 ```
 
 * ID : `#6efc5e81`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 160](../../layer/160/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/stories.allStories/](https://tl.liveproto.dev/constructor/stories.allStories/)
 * Telegram docs : [core.telegram.org/constructor/stories.allStories](https://core.telegram.org/constructor/stories.allStories)

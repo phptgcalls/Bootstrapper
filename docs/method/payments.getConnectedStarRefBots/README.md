@@ -9,8 +9,9 @@ payments.getConnectedStarRefBots#5869a553 flags:# peer:InputPeer offset_date:fla
 ```
 
 * ID : `#5869a553`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 195](../../layer/195/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/payments.getConnectedStarRefBots/](https://tl.liveproto.dev/method/payments.getConnectedStarRefBots/)
 * Telegram docs : [core.telegram.org/method/payments.getConnectedStarRefBots](https://core.telegram.org/method/payments.getConnectedStarRefBots)
 

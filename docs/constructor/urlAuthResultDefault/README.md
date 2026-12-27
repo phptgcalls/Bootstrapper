@@ -9,7 +9,7 @@ urlAuthResultDefault#a9d6db1f = UrlAuthResult;
 ```
 
 * ID : `#a9d6db1f`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 100](../../layer/100/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/urlAuthResultDefault/](https://tl.liveproto.dev/constructor/urlAuthResultDefault/)
 * Telegram docs : [core.telegram.org/constructor/urlAuthResultDefault](https://core.telegram.org/constructor/urlAuthResultDefault)

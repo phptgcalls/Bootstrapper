@@ -9,8 +9,9 @@ channels.deleteHistory#9baa9647 flags:# for_everyone:flags.0?true channel:InputC
 ```
 
 * ID : `#9baa9647`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 72](../../layer/72/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/channels.deleteHistory/](https://tl.liveproto.dev/method/channels.deleteHistory/)
 * Telegram docs : [core.telegram.org/method/channels.deleteHistory](https://core.telegram.org/method/channels.deleteHistory)
 
@@ -33,11 +34,11 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNEL_INVALID` | The provided channel is invalid |
-| 400 | `CHANNEL_PARICIPANT_MISSING` | The current user is not in the channel |
-| 400 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup |
-| 400 | `CHANNEL_TOO_BIG` | This channel has too many participants (\>1000) to be deleted |
-| 400 | `CHAT_ADMIN_REQUIRED` | You must be an admin in this chat to do this |
+| 400 | `CHANNEL_INVALID` | The provided channel is invalid. |
+| 400 | `CHANNEL_PARICIPANT_MISSING` | The current user is not in the channel. |
+| 400 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup. |
+| 400 | `CHANNEL_TOO_BIG` | This channel has too many participants (\>1000) to be deleted. |
+| 400 | `CHAT_ADMIN_REQUIRED` | You must be an admin in this chat to do this. |
 
 ## Related
 

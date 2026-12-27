@@ -7,7 +7,7 @@ wallet.nftItems#794d486f flags:# items:Vector<wallet.NftItem> next_offset:flags.
 ```
 
 * ID : `#794d486f`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 230](../../layer/230/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/wallet.nftItems/](https://tl.liveproto.dev/constructor/wallet.nftItems/)
 * Telegram docs : [core.telegram.org/constructor/wallet.nftItems](https://core.telegram.org/constructor/wallet.nftItems)

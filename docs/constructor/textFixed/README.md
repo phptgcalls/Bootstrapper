@@ -9,7 +9,7 @@ textFixed#6c3f19b9 text:RichText = RichText;
 ```
 
 * ID : `#6c3f19b9`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 59](../../layer/59/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/textFixed/](https://tl.liveproto.dev/constructor/textFixed/)
 * Telegram docs : [core.telegram.org/constructor/textFixed](https://core.telegram.org/constructor/textFixed)

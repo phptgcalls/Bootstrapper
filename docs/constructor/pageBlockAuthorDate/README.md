@@ -9,7 +9,7 @@ pageBlockAuthorDate#baafe5e0 author:RichText published_date:int = PageBlock;
 ```
 
 * ID : `#baafe5e0`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 59](../../layer/59/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/pageBlockAuthorDate/](https://tl.liveproto.dev/constructor/pageBlockAuthorDate/)
 * Telegram docs : [core.telegram.org/constructor/pageBlockAuthorDate](https://core.telegram.org/constructor/pageBlockAuthorDate)

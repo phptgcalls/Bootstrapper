@@ -9,8 +9,9 @@ messages.setBotCallbackAnswer#d58f130a flags:# alert:flags.1?true query_id:long 
 ```
 
 * ID : `#d58f130a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 51](../../layer/51/README.md)
+* Who can use the method : Bots only
 * LiveProto TL : [tl.liveproto.dev/method/messages.setBotCallbackAnswer/](https://tl.liveproto.dev/method/messages.setBotCallbackAnswer/)
 * Telegram docs : [core.telegram.org/method/messages.setBotCallbackAnswer](https://core.telegram.org/method/messages.setBotCallbackAnswer)
 
@@ -35,10 +36,10 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `MESSAGE_TOO_LONG` | The provided message is too long |
-| 400 | `QUERY_ID_INVALID` | The query ID is invalid |
-| 400 | `URL_INVALID` | Invalid URL provided |
-| 400 | `USER_BOT_REQUIRED` | This method can only be called by a bot |
+| 400 | `MESSAGE_TOO_LONG` | The provided message is too long. |
+| 400 | `QUERY_ID_INVALID` | The query ID is invalid. |
+| 400 | `URL_INVALID` | Invalid URL provided. |
+| 400 | `USER_BOT_REQUIRED` | This method can only be called by a bot. |
 
 ## Related
 

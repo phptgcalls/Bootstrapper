@@ -7,7 +7,7 @@ messages.editInlineBotMessageWidgetData#6396ce2b flags:# id:InputBotInlineMessag
 ```
 
 * ID : `#6396ce2b`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 233](../../layer/233/README.md)
 * LiveProto TL : [tl.liveproto.dev/method/messages.editInlineBotMessageWidgetData/](https://tl.liveproto.dev/method/messages.editInlineBotMessageWidgetData/)
 * Telegram docs : [core.telegram.org/method/messages.editInlineBotMessageWidgetData](https://core.telegram.org/method/messages.editInlineBotMessageWidgetData)

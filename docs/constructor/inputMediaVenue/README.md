@@ -9,7 +9,7 @@ inputMediaVenue#c13d1c11 geo_point:InputGeoPoint title:string address:string pro
 ```
 
 * ID : `#c13d1c11`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 28](../../layer/28/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputMediaVenue/](https://tl.liveproto.dev/constructor/inputMediaVenue/)
 * Telegram docs : [core.telegram.org/constructor/inputMediaVenue](https://core.telegram.org/constructor/inputMediaVenue)

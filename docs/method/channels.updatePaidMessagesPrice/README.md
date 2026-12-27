@@ -2,15 +2,16 @@
 
 # channels.updatePaidMessagesPrice
 
-Enable or disable paid messages in this supergroup or monoforum
+Enable or disable paid messages in this supergroup or monoforum.
 
 ```tl
 channels.updatePaidMessagesPrice#4b12327b flags:# broadcast_messages_allowed:flags.0?true channel:InputChannel send_paid_messages_stars:long = Updates;
 ```
 
 * ID : `#4b12327b`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 200](../../layer/200/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/channels.updatePaidMessagesPrice/](https://tl.liveproto.dev/method/channels.updatePaidMessagesPrice/)
 * Telegram docs : [core.telegram.org/method/channels.updatePaidMessagesPrice](https://core.telegram.org/method/channels.updatePaidMessagesPrice)
 
@@ -19,9 +20,9 @@ channels.updatePaidMessagesPrice#4b12327b flags:# broadcast_messages_allowed:fla
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
 | `flags` | `#` | Bit field | Flags, see TL conditional fields |
-| `broadcast_messages_allowed` | `true` | Flag `flags.0` | Only usable for channels, enables or disables the associated monoforum aka direct messages |
-| `channel` | [`InputChannel`](../../type/InputChannel/README.md) | Required | Pass the supergroup ID for supergroups and the ID of the channel to modify the setting in the associated monoforum |
-| `send_paid_messages_stars` | `long` | Required | Specifies the required amount of Telegram Stars users must pay to send messages to the supergroup or monoforum |
+| `broadcast_messages_allowed` | `true` | Flag `flags.0` | Only usable for channels, enables or disables the associated monoforum aka direct messages. |
+| `channel` | [`InputChannel`](../../type/InputChannel/README.md) | Required | Pass the supergroup ID for supergroups and the ID of the channel to modify the setting in the associated monoforum. |
+| `send_paid_messages_stars` | `long` | Required | Specifies the required amount of Telegram Stars users must pay to send messages to the supergroup or monoforum. |
 
 ## Result
 
@@ -33,10 +34,10 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNEL_INVALID` | The provided channel is invalid |
-| 400 | `CHANNEL_MONOFORUM_UNSUPPORTED` | Monoforums do not support this feature |
-| 400 | `CHAT_NOT_MODIFIED` | No changes were made to chat information because the new information you passed is identical to the current information |
-| 400 | `STARS_AMOUNT_INVALID` | The specified amount in stars is invalid |
+| 400 | `CHANNEL_INVALID` | The provided channel is invalid. |
+| 400 | `CHANNEL_MONOFORUM_UNSUPPORTED` | Monoforums do not support this feature. |
+| 400 | `CHAT_NOT_MODIFIED` | No changes were made to chat information because the new information you passed is identical to the current information. |
+| 400 | `STARS_AMOUNT_INVALID` | The specified amount in stars is invalid. |
 
 ## Related
 

@@ -9,7 +9,7 @@ messages.quickRepliesNotModified#5f91eb5b = messages.QuickReplies;
 ```
 
 * ID : `#5f91eb5b`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 176](../../layer/176/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messages.quickRepliesNotModified/](https://tl.liveproto.dev/constructor/messages.quickRepliesNotModified/)
 * Telegram docs : [core.telegram.org/constructor/messages.quickRepliesNotModified](https://core.telegram.org/constructor/messages.quickRepliesNotModified)

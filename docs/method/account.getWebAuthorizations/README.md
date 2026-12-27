@@ -9,8 +9,9 @@ account.getWebAuthorizations#182e6d6f = account.WebAuthorizations;
 ```
 
 * ID : `#182e6d6f`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 76](../../layer/76/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.getWebAuthorizations/](https://tl.liveproto.dev/method/account.getWebAuthorizations/)
 * Telegram docs : [core.telegram.org/method/account.getWebAuthorizations](https://core.telegram.org/method/account.getWebAuthorizations)
 

@@ -9,7 +9,7 @@ secureFile#7d09c27e id:long access_hash:long size:long dc_id:int date:int file_h
 ```
 
 * ID : `#7d09c27e`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 80](../../layer/80/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/secureFile/](https://tl.liveproto.dev/constructor/secureFile/)
 * Telegram docs : [core.telegram.org/constructor/secureFile](https://core.telegram.org/constructor/secureFile)

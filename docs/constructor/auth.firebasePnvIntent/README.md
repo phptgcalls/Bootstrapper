@@ -7,7 +7,7 @@ auth.firebasePnvIntent#df5ac00c nonce:string digital_credential_payload:string =
 ```
 
 * ID : `#df5ac00c`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 229](../../layer/229/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/auth.firebasePnvIntent/](https://tl.liveproto.dev/constructor/auth.firebasePnvIntent/)
 * Telegram docs : [core.telegram.org/constructor/auth.firebasePnvIntent](https://core.telegram.org/constructor/auth.firebasePnvIntent)

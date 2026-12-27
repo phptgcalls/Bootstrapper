@@ -9,8 +9,9 @@ messages.readDiscussion#f731a9f4 peer:InputPeer msg_id:int read_max_id:int = Boo
 ```
 
 * ID : `#f731a9f4`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 119](../../layer/119/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.readDiscussion/](https://tl.liveproto.dev/method/messages.readDiscussion/)
 * Telegram docs : [core.telegram.org/method/messages.readDiscussion](https://core.telegram.org/method/messages.readDiscussion)
 
@@ -32,9 +33,9 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHAT_ID_INVALID` | The provided chat id is invalid |
-| 400 | `MSG_ID_INVALID` | Invalid message ID provided |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 400 | `CHAT_ID_INVALID` | The provided chat id is invalid. |
+| 400 | `MSG_ID_INVALID` | Invalid message ID provided. |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Related
 

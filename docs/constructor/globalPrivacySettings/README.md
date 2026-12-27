@@ -9,7 +9,7 @@ globalPrivacySettings#fe41b34f flags:# archive_and_mute_new_noncontact_peers:fla
 ```
 
 * ID : `#fe41b34f`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 116](../../layer/116/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/globalPrivacySettings/](https://tl.liveproto.dev/constructor/globalPrivacySettings/)
 * Telegram docs : [core.telegram.org/constructor/globalPrivacySettings](https://core.telegram.org/constructor/globalPrivacySettings)
@@ -34,7 +34,7 @@ globalPrivacySettings#fe41b34f flags:# archive_and_mute_new_noncontact_peers:fla
 
 ## Related
 
-[`codeSettings`](../../constructor/codeSettings/README.md) , [`peerSettings`](../../constructor/peerSettings/README.md) , [`themeSettings`](../../constructor/themeSettings/README.md) , [`updatePrivacy`](../../constructor/updatePrivacy/README.md) , [`autoDownloadSettings`](../../constructor/autoDownloadSettings/README.md) , [`autoSaveSettings`](../../constructor/autoSaveSettings/README.md) , [`botAppSettings`](../../constructor/botAppSettings/README.md) , [`botVerifierSettings`](../../constructor/botVerifierSettings/README.md)
+[`codeSettings`](../../constructor/codeSettings/README.md) , [`feedSettings`](../../constructor/feedSettings/README.md) , [`peerSettings`](../../constructor/peerSettings/README.md) , [`themeSettings`](../../constructor/themeSettings/README.md) , [`updatePrivacy`](../../constructor/updatePrivacy/README.md) , [`autoDownloadSettings`](../../constructor/autoDownloadSettings/README.md) , [`autoSaveSettings`](../../constructor/autoSaveSettings/README.md) , [`botAppSettings`](../../constructor/botAppSettings/README.md)
 
 ## Layer history
 

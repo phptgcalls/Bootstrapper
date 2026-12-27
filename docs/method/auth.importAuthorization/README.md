@@ -2,15 +2,16 @@
 
 # auth.importAuthorization
 
-Logs in a user using a key transmitted from his native data-center
+Logs in a user using a key transmitted from his native data-center.
 
 ```tl
 auth.importAuthorization#a57a7dad id:long bytes:bytes = auth.Authorization;
 ```
 
 * ID : `#a57a7dad`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
+* Who can use the method : Accounts and bots
 * LiveProto TL : [tl.liveproto.dev/method/auth.importAuthorization/](https://tl.liveproto.dev/method/auth.importAuthorization/)
 * Telegram docs : [core.telegram.org/method/auth.importAuthorization](https://core.telegram.org/method/auth.importAuthorization)
 
@@ -31,8 +32,8 @@ Constructors that can be returned : [`auth.authorization`](../../constructor/aut
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `AUTH_BYTES_INVALID` | The provided authorization is invalid |
-| 400 | `USER_ID_INVALID` | The provided user ID is invalid |
+| 400 | `AUTH_BYTES_INVALID` | The provided authorization is invalid. |
+| 400 | `USER_ID_INVALID` | The provided user ID is invalid. |
 
 ## Related
 

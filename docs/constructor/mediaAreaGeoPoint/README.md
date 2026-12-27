@@ -9,7 +9,7 @@ mediaAreaGeoPoint#cad5452d flags:# coordinates:MediaAreaCoordinates geo:GeoPoint
 ```
 
 * ID : `#cad5452d`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 161](../../layer/161/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/mediaAreaGeoPoint/](https://tl.liveproto.dev/constructor/mediaAreaGeoPoint/)
 * Telegram docs : [core.telegram.org/constructor/mediaAreaGeoPoint](https://core.telegram.org/constructor/mediaAreaGeoPoint)

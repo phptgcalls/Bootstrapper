@@ -7,7 +7,7 @@ textAutoEmail#c556a45d text:RichText = RichText;
 ```
 
 * ID : `#c556a45d`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 227](../../layer/227/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/textAutoEmail/](https://tl.liveproto.dev/constructor/textAutoEmail/)
 * Telegram docs : [core.telegram.org/constructor/textAutoEmail](https://core.telegram.org/constructor/textAutoEmail)

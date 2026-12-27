@@ -9,8 +9,9 @@ account.getAuthorizations#e320c158 = account.Authorizations;
 ```
 
 * ID : `#e320c158`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 26](../../layer/26/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.getAuthorizations/](https://tl.liveproto.dev/method/account.getAuthorizations/)
 * Telegram docs : [core.telegram.org/method/account.getAuthorizations](https://core.telegram.org/method/account.getAuthorizations)
 

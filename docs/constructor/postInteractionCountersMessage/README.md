@@ -9,7 +9,7 @@ postInteractionCountersMessage#e7058e7f msg_id:int views:int forwards:int reacti
 ```
 
 * ID : `#e7058e7f`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 167](../../layer/167/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/postInteractionCountersMessage/](https://tl.liveproto.dev/constructor/postInteractionCountersMessage/)
 * Telegram docs : [core.telegram.org/constructor/postInteractionCountersMessage](https://core.telegram.org/constructor/postInteractionCountersMessage)

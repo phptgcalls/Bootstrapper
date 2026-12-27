@@ -9,8 +9,9 @@ messages.rateTranscribedAudio#7f1d072f peer:InputPeer msg_id:int transcription_i
 ```
 
 * ID : `#7f1d072f`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 143](../../layer/143/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.rateTranscribedAudio/](https://tl.liveproto.dev/method/messages.rateTranscribedAudio/)
 * Telegram docs : [core.telegram.org/method/messages.rateTranscribedAudio](https://core.telegram.org/method/messages.rateTranscribedAudio)
 

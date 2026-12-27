@@ -9,7 +9,7 @@ chatReactionsNone#eafc32bc = ChatReactions;
 ```
 
 * ID : `#eafc32bc`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 145](../../layer/145/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/chatReactionsNone/](https://tl.liveproto.dev/constructor/chatReactionsNone/)
 * Telegram docs : [core.telegram.org/constructor/chatReactionsNone](https://core.telegram.org/constructor/chatReactionsNone)

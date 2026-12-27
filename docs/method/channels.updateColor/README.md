@@ -2,15 +2,16 @@
 
 # channels.updateColor
 
-Update the accent color and background custom emoji of a channel
+Update the accent color and background custom emoji of a channel.
 
 ```tl
 channels.updateColor#d8aa3671 flags:# for_profile:flags.1?true channel:InputChannel color:flags.2?int background_emoji_id:flags.0?long = Updates;
 ```
 
 * ID : `#d8aa3671`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 166](../../layer/166/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/channels.updateColor/](https://tl.liveproto.dev/method/channels.updateColor/)
 * Telegram docs : [core.telegram.org/method/channels.updateColor](https://core.telegram.org/method/channels.updateColor)
 
@@ -19,10 +20,10 @@ channels.updateColor#d8aa3671 flags:# for_profile:flags.1?true channel:InputChan
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
 | `flags` | `#` | Bit field | Flags, see TL conditional fields |
-| `for_profile` | `true` | Flag `flags.1` | Whether to change the accent color emoji pattern of the profile page; otherwise, the accent color and emoji pattern of messages will be changed. Channels can change both message and profile palettes; supergroups can only change the profile palette, of course after reaching the appropriate boost level |
-| `channel` | [`InputChannel`](../../type/InputChannel/README.md) | Required | Channel whose accent color should be changed |
-| `color` | `int` | Optional `flags.2` | ID of the accent color palette to use (not RGB24, see here for more info); if not set, the default palette is used |
-| `background_emoji_id` | `long` | Optional `flags.0` | Custom emoji ID used in the accent color pattern |
+| `for_profile` | `true` | Flag `flags.1` | Whether to change the accent color emoji pattern of the profile page; otherwise, the accent color and emoji pattern of messages will be changed. Channels can change both message and profile palettes; supergroups can only change the profile palette, of course after reaching the appropriate boost level. |
+| `channel` | [`InputChannel`](../../type/InputChannel/README.md) | Required | Channel whose accent color should be changed. |
+| `color` | `int` | Optional `flags.2` | ID of the accent color palette to use (not RGB24, see here for more info); if not set, the default palette is used. |
+| `background_emoji_id` | `long` | Optional `flags.0` | Custom emoji ID used in the accent color pattern. |
 
 ## Result
 
@@ -34,8 +35,8 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `BOOSTS_REQUIRED` | The specified channel must first be boosted by its users in order to perform this action |
-| 400 | `CHANNEL_INVALID` | The provided channel is invalid |
+| 400 | `BOOSTS_REQUIRED` | The specified channel must first be boosted by its users in order to perform this action. |
+| 400 | `CHANNEL_INVALID` | The provided channel is invalid. |
 
 ## Layer history
 

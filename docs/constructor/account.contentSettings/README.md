@@ -9,7 +9,7 @@ account.contentSettings#57e28221 flags:# sensitive_enabled:flags.0?true sensitiv
 ```
 
 * ID : `#57e28221`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 107](../../layer/107/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/account.contentSettings/](https://tl.liveproto.dev/constructor/account.contentSettings/)
 * Telegram docs : [core.telegram.org/constructor/account.contentSettings](https://core.telegram.org/constructor/account.contentSettings)

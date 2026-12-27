@@ -9,7 +9,7 @@ inputStorePaymentPremiumGiftCode#fb790393 flags:# users:Vector<InputUser> boost_
 ```
 
 * ID : `#fb790393`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 166](../../layer/166/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputStorePaymentPremiumGiftCode/](https://tl.liveproto.dev/constructor/inputStorePaymentPremiumGiftCode/)
 * Telegram docs : [core.telegram.org/constructor/inputStorePaymentPremiumGiftCode](https://core.telegram.org/constructor/inputStorePaymentPremiumGiftCode)

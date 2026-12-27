@@ -9,7 +9,7 @@ inputFileStoryDocument#62dc8b48 id:InputDocument = InputFile;
 ```
 
 * ID : `#62dc8b48`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 186](../../layer/186/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputFileStoryDocument/](https://tl.liveproto.dev/constructor/inputFileStoryDocument/)
 * Telegram docs : [core.telegram.org/constructor/inputFileStoryDocument](https://core.telegram.org/constructor/inputFileStoryDocument)

@@ -9,7 +9,7 @@ userStatusRecently#7b197dc8 flags:# by_me:flags.0?true = UserStatus;
 ```
 
 * ID : `#7b197dc8`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 19](../../layer/19/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/userStatusRecently/](https://tl.liveproto.dev/constructor/userStatusRecently/)
 * Telegram docs : [core.telegram.org/constructor/userStatusRecently](https://core.telegram.org/constructor/userStatusRecently)

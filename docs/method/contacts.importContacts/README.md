@@ -2,15 +2,16 @@
 
 # contacts.importContacts
 
-Imports contacts: saves a full list on the server, adds already registered contacts to the contact list, returns added contacts and their info
+Imports contacts: saves a full list on the server, adds already registered contacts to the contact list, returns added contacts and their info.
 
 ```tl
 contacts.importContacts#2c800be5 contacts:Vector<InputContact> = contacts.ImportedContacts;
 ```
 
 * ID : `#2c800be5`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/contacts.importContacts/](https://tl.liveproto.dev/method/contacts.importContacts/)
 * Telegram docs : [core.telegram.org/method/contacts.importContacts](https://core.telegram.org/method/contacts.importContacts)
 

@@ -2,15 +2,16 @@
 
 # phone.getCallConfig
 
-DEPRECATED: Get phone call configuration to be passed to the libtgvoip (deprecated) shared config
+DEPRECATED: Get phone call configuration to be passed to the libtgvoip (deprecated) shared config.
 
 ```tl
 phone.getCallConfig#55451fa9 = DataJSON;
 ```
 
 * ID : `#55451fa9`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 65](../../layer/65/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/phone.getCallConfig/](https://tl.liveproto.dev/method/phone.getCallConfig/)
 * Telegram docs : [core.telegram.org/method/phone.getCallConfig](https://core.telegram.org/method/phone.getCallConfig)
 

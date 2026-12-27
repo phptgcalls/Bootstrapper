@@ -9,7 +9,7 @@ mediaAreaChannelPost#770416af coordinates:MediaAreaCoordinates channel_id:long m
 ```
 
 * ID : `#770416af`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 168](../../layer/168/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/mediaAreaChannelPost/](https://tl.liveproto.dev/constructor/mediaAreaChannelPost/)
 * Telegram docs : [core.telegram.org/constructor/mediaAreaChannelPost](https://core.telegram.org/constructor/mediaAreaChannelPost)

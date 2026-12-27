@@ -7,7 +7,7 @@ messages.widgetPublicDataNotModified#b9196e57 period:int = messages.WidgetPublic
 ```
 
 * ID : `#b9196e57`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 233](../../layer/233/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messages.widgetPublicDataNotModified/](https://tl.liveproto.dev/constructor/messages.widgetPublicDataNotModified/)
 * Telegram docs : [core.telegram.org/constructor/messages.widgetPublicDataNotModified](https://core.telegram.org/constructor/messages.widgetPublicDataNotModified)

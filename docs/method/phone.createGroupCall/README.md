@@ -2,15 +2,16 @@
 
 # phone.createGroupCall
 
-Create a video chat or livestream, see here for the full flow
+Create a video chat or livestream, see here for the full flow.
 
 ```tl
 phone.createGroupCall#48cdc6d8 flags:# rtmp_stream:flags.2?true peer:InputPeer random_id:int title:flags.0?string schedule_date:flags.1?int = Updates;
 ```
 
 * ID : `#48cdc6d8`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 122](../../layer/122/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/phone.createGroupCall/](https://tl.liveproto.dev/method/phone.createGroupCall/)
 * Telegram docs : [core.telegram.org/method/phone.createGroupCall](https://core.telegram.org/method/phone.createGroupCall)
 
@@ -21,8 +22,8 @@ phone.createGroupCall#48cdc6d8 flags:# rtmp_stream:flags.2?true peer:InputPeer r
 | `flags` | `#` | Bit field | Flags, see TL conditional fields |
 | `rtmp_stream` | `true` | Flag `flags.2` | Create the call in RTMP livestream mode , where one external streamer publishes all audio and video |
 | `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | Associate the group call or livestream to the provided group/supergroup/channel |
-| `random_id` | `int` | Required | Unique client message ID required to prevent creation of duplicate group calls. See here for more info on random ID deduplication and [updateMessageID](../../constructor/updateMessageID/README.md) mapping |
-| `title` | `string` | Optional `flags.0` | Call title, if not set defaults to the group/channel's name |
+| `random_id` | `int` | Required | Unique client message ID required to prevent creation of duplicate group calls. See here for more info on random ID deduplication and [updateMessageID](../../constructor/updateMessageID/README.md) mapping. |
+| `title` | `string` | Optional `flags.0` | Call title, if not set defaults to the group/channel's name. |
 | `schedule_date` | `int` | Optional `flags.1` | Schedule date, at least 10 seconds and at most 8 days in the future; the call must still be manually started using [phone.startScheduledGroupCall](../../method/phone.startScheduledGroupCall/README.md) |
 
 ## Result
@@ -35,12 +36,12 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup |
-| 400 | `CHAT_ADMIN_REQUIRED` | You must be an admin in this chat to do this |
-| 400 | `CREATE_CALL_FAILED` | An error occurred while creating the call |
-| 400 | `GROUPCALL_ALREADY_DISCARDED` | The group call was already discarded |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
-| 400 | `SCHEDULE_DATE_INVALID` | Invalid schedule date provided |
+| 400 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup. |
+| 400 | `CHAT_ADMIN_REQUIRED` | You must be an admin in this chat to do this. |
+| 400 | `CREATE_CALL_FAILED` | An error occurred while creating the call. |
+| 400 | `GROUPCALL_ALREADY_DISCARDED` | The group call was already discarded. |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
+| 400 | `SCHEDULE_DATE_INVALID` | Invalid schedule date provided. |
 
 ## Related
 

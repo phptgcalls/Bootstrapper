@@ -9,7 +9,7 @@ auth.loginToken#629f1980 expires:int token:bytes = auth.LoginToken;
 ```
 
 * ID : `#629f1980`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 107](../../layer/107/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/auth.loginToken/](https://tl.liveproto.dev/constructor/auth.loginToken/)
 * Telegram docs : [core.telegram.org/constructor/auth.loginToken](https://core.telegram.org/constructor/auth.loginToken)

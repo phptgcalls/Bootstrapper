@@ -2,13 +2,16 @@
 
 # contacts.getContactIDs
 
+Get the telegram IDs of all contacts. Returns an array of Telegram user IDs for all contacts (0 if a contact does not have an associated Telegram account or have hidden their account using privacy settings).
+
 ```tl
 contacts.getContactIDs#7adc669d hash:long = Vector<int>;
 ```
 
 * ID : `#7adc669d`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 87](../../layer/87/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/contacts.getContactIDs/](https://tl.liveproto.dev/method/contacts.getContactIDs/)
 * Telegram docs : [core.telegram.org/method/contacts.getContactIDs](https://core.telegram.org/method/contacts.getContactIDs)
 

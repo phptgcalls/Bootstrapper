@@ -9,7 +9,7 @@ pageBlockVideo#7c8fe7b6 flags:# autoplay:flags.0?true loop:flags.1?true spoiler:
 ```
 
 * ID : `#7c8fe7b6`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 59](../../layer/59/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/pageBlockVideo/](https://tl.liveproto.dev/constructor/pageBlockVideo/)
 * Telegram docs : [core.telegram.org/constructor/pageBlockVideo](https://core.telegram.org/constructor/pageBlockVideo)

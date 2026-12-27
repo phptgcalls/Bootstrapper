@@ -9,7 +9,7 @@ inputStarGiftAuctionSlug#7ab58308 slug:string = InputStarGiftAuction;
 ```
 
 * ID : `#7ab58308`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 218](../../layer/218/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputStarGiftAuctionSlug/](https://tl.liveproto.dev/constructor/inputStarGiftAuctionSlug/)
 * Telegram docs : [core.telegram.org/constructor/inputStarGiftAuctionSlug](https://core.telegram.org/constructor/inputStarGiftAuctionSlug)

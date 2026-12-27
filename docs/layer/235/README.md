@@ -35,6 +35,8 @@ Compared with layer 234
 + payments.getResaleStarGiftsMerged#6d2df2ad flags:# sort_by_price:flags.1?true sort_by_num:flags.2?true sort_desc:flags.4?true stars_only:flags.5?true ton_only:flags.6?true attributes_hash:flags.0?long gift_ids:Vector<long> attributes:flags.3?Vector<StarGiftAttributeId> query:flags.7?string offset:string limit:int = payments.ResaleStarGifts;
 ```
 
+[`bots.editProfileWidgetChatData`](../../method/bots.editProfileWidgetChatData/README.md) , [`bots.editProfileWidgetData`](../../method/bots.editProfileWidgetData/README.md) , [`bots.getProfileWidgetPublicData`](../../method/bots.getProfileWidgetPublicData/README.md) , [`bots.getProfileWidgetQueryAnswer`](../../method/bots.getProfileWidgetQueryAnswer/README.md) , [`bots.setBotSettings`](../../method/bots.setBotSettings/README.md) , [`channels.editChannelNews`](../../method/channels.editChannelNews/README.md) , [`feed.dislikePost`](../../method/feed.dislikePost/README.md) , [`feed.getFeed`](../../method/feed.getFeed/README.md) , [`feed.getForYou`](../../method/feed.getForYou/README.md) , [`feed.getInterestCategories`](../../method/feed.getInterestCategories/README.md) , [`feed.likePost`](../../method/feed.likePost/README.md) , [`feed.readFeed`](../../method/feed.readFeed/README.md) , [`feed.setInterestCategories`](../../method/feed.setInterestCategories/README.md) , [`messages.getVoipModels`](../../method/messages.getVoipModels/README.md) , [`messages.reportFeedEvents`](../../method/messages.reportFeedEvents/README.md) , [`messages.reportNotSpam`](../../method/messages.reportNotSpam/README.md) , [`payments.getResaleStarGiftsMerged`](../../method/payments.getResaleStarGiftsMerged/README.md)
+
 ### Changed 1
 
 ```diff
@@ -68,6 +70,8 @@ Compared with layer 234
 + voipModel#1736aece document:Document version:int = VoipModel;
 ```
 
+[`botProfileWidget`](../../constructor/botProfileWidget/README.md) , [`feed.feedMessages`](../../constructor/feed.feedMessages/README.md) , [`feed.feedMessagesNotModified`](../../constructor/feed.feedMessagesNotModified/README.md) , [`feed.forYouFeed`](../../constructor/feed.forYouFeed/README.md) , [`feed.interestCategories`](../../constructor/feed.interestCategories/README.md) , [`feed.interestCategoriesNotModified`](../../constructor/feed.interestCategoriesNotModified/README.md) , [`feed.interestCategory`](../../constructor/feed.interestCategory/README.md) , [`feedItemInterestCategories`](../../constructor/feedItemInterestCategories/README.md) , [`feedItemMessage`](../../constructor/feedItemMessage/README.md) , [`feedItemMessageGroup`](../../constructor/feedItemMessageGroup/README.md) , [`feedPosition`](../../constructor/feedPosition/README.md) , [`inputFeedEvent`](../../constructor/inputFeedEvent/README.md) , [`updateBotProfileWidget`](../../constructor/updateBotProfileWidget/README.md) , [`updateBotProfileWidgetData`](../../constructor/updateBotProfileWidgetData/README.md) , [`updateBotProfileWidgetQuery`](../../constructor/updateBotProfileWidgetQuery/README.md) , [`updateReadFeed`](../../constructor/updateReadFeed/README.md) , [`voipModel`](../../constructor/voipModel/README.md)
+
 ### Changed 5
 
 ```diff
@@ -89,4 +93,4 @@ Compared with layer 234
 
 ### Added 9
 
-`BotProfileWidget` , `feed.FeedMessages` , `feed.ForYouFeed` , `feed.InterestCategories` , `feed.InterestCategory` , `FeedItem` , `FeedPosition` , `InputFeedEvent` , `VoipModel`
+[`BotProfileWidget`](../../type/BotProfileWidget/README.md) , [`feed.FeedMessages`](../../type/feed.FeedMessages/README.md) , [`feed.ForYouFeed`](../../type/feed.ForYouFeed/README.md) , [`feed.InterestCategories`](../../type/feed.InterestCategories/README.md) , [`feed.InterestCategory`](../../type/feed.InterestCategory/README.md) , [`FeedItem`](../../type/FeedItem/README.md) , [`FeedPosition`](../../type/FeedPosition/README.md) , [`InputFeedEvent`](../../type/InputFeedEvent/README.md) , [`VoipModel`](../../type/VoipModel/README.md)

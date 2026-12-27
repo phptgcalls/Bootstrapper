@@ -9,8 +9,9 @@ bots.setBotCommands#517165a scope:BotCommandScope lang_code:string commands:Vect
 ```
 
 * ID : `#0517165a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 112](../../layer/112/README.md)
+* Who can use the method : Bots only
 * LiveProto TL : [tl.liveproto.dev/method/bots.setBotCommands/](https://tl.liveproto.dev/method/bots.setBotCommands/)
 * Telegram docs : [core.telegram.org/method/bots.setBotCommands](https://core.telegram.org/method/bots.setBotCommands)
 
@@ -32,16 +33,16 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `BOT_COMMAND_DESCRIPTION_INVALID` | The specified command description is invalid |
-| 400 | `BOT_COMMAND_INVALID` | The specified command is invalid |
-| 400 | `LANG_CODE_INVALID` | The specified language code is invalid |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
-| 400 | `USER_BOT_REQUIRED` | This method can only be called by a bot |
-| 400 | `USER_ID_INVALID` | The provided user ID is invalid |
+| 400 | `BOT_COMMAND_DESCRIPTION_INVALID` | The specified command description is invalid. |
+| 400 | `BOT_COMMAND_INVALID` | The specified command is invalid. |
+| 400 | `LANG_CODE_INVALID` | The specified language code is invalid. |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
+| 400 | `USER_BOT_REQUIRED` | This method can only be called by a bot. |
+| 400 | `USER_ID_INVALID` | The provided user ID is invalid. |
 
 ## Related
 
-[`bots.getBotCommands`](../../method/bots.getBotCommands/README.md) , [`bots.resetBotCommands`](../../method/bots.resetBotCommands/README.md) , [`bots.setBotInfo`](../../method/bots.setBotInfo/README.md) , [`bots.setBotMenuButton`](../../method/bots.setBotMenuButton/README.md) , [`bots.createBot`](../../method/bots.createBot/README.md) , [`bots.setBotBroadcastDefaultAdminRights`](../../method/bots.setBotBroadcastDefaultAdminRights/README.md) , [`bots.setBotGroupDefaultAdminRights`](../../method/bots.setBotGroupDefaultAdminRights/README.md) , [`bots.exportBotToken`](../../method/bots.exportBotToken/README.md)
+[`bots.getBotCommands`](../../method/bots.getBotCommands/README.md) , [`bots.resetBotCommands`](../../method/bots.resetBotCommands/README.md) , [`bots.setBotInfo`](../../method/bots.setBotInfo/README.md) , [`bots.setBotSettings`](../../method/bots.setBotSettings/README.md) , [`bots.setBotMenuButton`](../../method/bots.setBotMenuButton/README.md) , [`bots.createBot`](../../method/bots.createBot/README.md) , [`bots.setBotBroadcastDefaultAdminRights`](../../method/bots.setBotBroadcastDefaultAdminRights/README.md) , [`bots.setBotGroupDefaultAdminRights`](../../method/bots.setBotGroupDefaultAdminRights/README.md)
 
 ## Layer history
 

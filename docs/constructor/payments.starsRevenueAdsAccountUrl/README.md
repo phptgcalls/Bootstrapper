@@ -9,7 +9,7 @@ payments.starsRevenueAdsAccountUrl#394e7f21 url:string = payments.StarsRevenueAd
 ```
 
 * ID : `#394e7f21`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 183](../../layer/183/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/payments.starsRevenueAdsAccountUrl/](https://tl.liveproto.dev/constructor/payments.starsRevenueAdsAccountUrl/)
 * Telegram docs : [core.telegram.org/constructor/payments.starsRevenueAdsAccountUrl](https://core.telegram.org/constructor/payments.starsRevenueAdsAccountUrl)

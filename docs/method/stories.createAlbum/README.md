@@ -2,15 +2,16 @@
 
 # stories.createAlbum
 
-Creates a story album
+Creates a story album.
 
 ```tl
 stories.createAlbum#a36396e5 peer:InputPeer title:string stories:Vector<int> = StoryAlbum;
 ```
 
 * ID : `#a36396e5`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 211](../../layer/211/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/stories.createAlbum/](https://tl.liveproto.dev/method/stories.createAlbum/)
 * Telegram docs : [core.telegram.org/method/stories.createAlbum](https://core.telegram.org/method/stories.createAlbum)
 
@@ -18,9 +19,9 @@ stories.createAlbum#a36396e5 peer:InputPeer title:string stories:Vector<int> = S
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | The owned peer where to create the album |
-| `title` | `string` | Required | Album name |
-| `stories` | `Vector<int>` | Required | Stories to add to the album |
+| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | The owned peer where to create the album. |
+| `title` | `string` | Required | Album name. |
+| `stories` | `Vector<int>` | Required | Stories to add to the album. |
 
 ## Result
 
@@ -32,7 +33,7 @@ Constructors that can be returned : [`storyAlbum`](../../constructor/storyAlbum/
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Related
 

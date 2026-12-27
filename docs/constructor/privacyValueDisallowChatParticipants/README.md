@@ -9,7 +9,7 @@ privacyValueDisallowChatParticipants#41c87565 chats:Vector<long> = PrivacyRule;
 ```
 
 * ID : `#41c87565`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 100](../../layer/100/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/privacyValueDisallowChatParticipants/](https://tl.liveproto.dev/constructor/privacyValueDisallowChatParticipants/)
 * Telegram docs : [core.telegram.org/constructor/privacyValueDisallowChatParticipants](https://core.telegram.org/constructor/privacyValueDisallowChatParticipants)

@@ -9,7 +9,7 @@ stats.storyStats#50cd067c views_graph:StatsGraph reactions_by_emotion_graph:Stat
 ```
 
 * ID : `#50cd067c`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 167](../../layer/167/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/stats.storyStats/](https://tl.liveproto.dev/constructor/stats.storyStats/)
 * Telegram docs : [core.telegram.org/constructor/stats.storyStats](https://core.telegram.org/constructor/stats.storyStats)

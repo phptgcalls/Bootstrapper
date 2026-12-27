@@ -5,11 +5,11 @@
 A set of sponsored messages associated to a channel
 
 ```tl
-messages.sponsoredMessages#ffda656d flags:# posts_between:flags.0?int start_delay:flags.1?int between_delay:flags.2?int messages:Vector<SponsoredMessage> chats:Vector<Chat> users:Vector<User> = messages.SponsoredMessages;
+messages.sponsoredMessages#9aa4ce9f flags:# posts_between:flags.0?int start_delay:flags.1?int between_delay:flags.2?int first_after_posts:flags.3?int messages:Vector<SponsoredMessage> chats:Vector<Chat> users:Vector<User> = messages.SponsoredMessages;
 ```
 
-* ID : `#ffda656d`
-* Schema : API , Layer 233
+* ID : `#9aa4ce9f`
+* Schema : API , Layer 238
 * Added : [Layer 132](../../layer/132/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messages.sponsoredMessages/](https://tl.liveproto.dev/constructor/messages.sponsoredMessages/)
 * Telegram docs : [core.telegram.org/constructor/messages.sponsoredMessages](https://core.telegram.org/constructor/messages.sponsoredMessages)
@@ -22,6 +22,7 @@ messages.sponsoredMessages#ffda656d flags:# posts_between:flags.0?int start_dela
 | `posts_between` | `int` | Optional `flags.0` | If set, specifies the minimum number of messages between shown sponsored messages; otherwise, only one sponsored message must be shown after all ordinary messages |
 | `start_delay` | `int` | Optional `flags.1` | For sponsored messages to show on channel videos , the number of seconds to wait before showing the first ad |
 | `between_delay` | `int` | Optional `flags.2` | For sponsored messages to show on channel videos , the number of seconds to wait after the previous ad is hidden, before showing the next ad |
+| `first_after_posts` | `int` | Optional `flags.3` |  |
 | `messages` | `Vector<`[`SponsoredMessage`](../../type/SponsoredMessage/README.md)`>` | Required | Sponsored messages |
 | `chats` | `Vector<`[`Chat`](../../type/Chat/README.md)`>` | Required | Chats mentioned in the sponsored messages |
 | `users` | `Vector<`[`User`](../../type/User/README.md)`>` | Required | Users mentioned in the sponsored messages |

@@ -9,7 +9,7 @@ account.paidMessagesRevenue#1e109708 stars_amount:long = account.PaidMessagesRev
 ```
 
 * ID : `#1e109708`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 200](../../layer/200/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/account.paidMessagesRevenue/](https://tl.liveproto.dev/constructor/account.paidMessagesRevenue/)
 * Telegram docs : [core.telegram.org/constructor/account.paidMessagesRevenue](https://core.telegram.org/constructor/account.paidMessagesRevenue)

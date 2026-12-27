@@ -2,15 +2,16 @@
 
 # messages.getFactCheck
 
-Fetch one or more factchecks, see here for the full flow
+Fetch one or more factchecks, see here for the full flow.
 
 ```tl
 messages.getFactCheck#b9cdc5ee peer:InputPeer msg_id:Vector<int> = Vector<FactCheck>;
 ```
 
 * ID : `#b9cdc5ee`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 181](../../layer/181/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.getFactCheck/](https://tl.liveproto.dev/method/messages.getFactCheck/)
 * Telegram docs : [core.telegram.org/method/messages.getFactCheck](https://core.telegram.org/method/messages.getFactCheck)
 
@@ -18,8 +19,8 @@ messages.getFactCheck#b9cdc5ee peer:InputPeer msg_id:Vector<int> = Vector<FactCh
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | Peer where the messages were sent |
-| `msg_id` | `Vector<int>` | Required | Messages that have associated [factCheck](../../constructor/factCheck/README.md) constructors with the need\_check flag set |
+| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | Peer where the messages were sent. |
+| `msg_id` | `Vector<int>` | Required | Messages that have associated [factCheck](../../constructor/factCheck/README.md) constructors with the need\_check flag set. |
 
 ## Result
 
@@ -31,7 +32,7 @@ Constructors that can be returned : [`factCheck`](../../constructor/factCheck/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Related
 

@@ -9,8 +9,9 @@ payments.getConnectedStarRefBot#b7d998f0 peer:InputPeer bot:InputUser = payments
 ```
 
 * ID : `#b7d998f0`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 195](../../layer/195/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/payments.getConnectedStarRefBot/](https://tl.liveproto.dev/method/payments.getConnectedStarRefBot/)
 * Telegram docs : [core.telegram.org/method/payments.getConnectedStarRefBot](https://core.telegram.org/method/payments.getConnectedStarRefBot)
 
@@ -31,7 +32,7 @@ Constructors that can be returned : [`payments.connectedStarRefBots`](../../cons
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Related
 

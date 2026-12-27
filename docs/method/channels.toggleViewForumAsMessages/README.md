@@ -2,15 +2,16 @@
 
 # channels.toggleViewForumAsMessages
 
-Users may also choose to display messages from all topics of a forum as if they were sent to a normal group, using a "View as messages" setting in the local client: this setting only affects the current account, and is synced to other logged in sessions using this method
+Users may also choose to display messages from all topics of a forum as if they were sent to a normal group, using a "View as messages" setting in the local client: this setting only affects the current account, and is synced to other logged in sessions using this method.
 
 ```tl
 channels.toggleViewForumAsMessages#9738bb15 channel:InputChannel enabled:Bool = Updates;
 ```
 
 * ID : `#9738bb15`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 167](../../layer/167/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/channels.toggleViewForumAsMessages/](https://tl.liveproto.dev/method/channels.toggleViewForumAsMessages/)
 * Telegram docs : [core.telegram.org/method/channels.toggleViewForumAsMessages](https://core.telegram.org/method/channels.toggleViewForumAsMessages)
 
@@ -19,7 +20,7 @@ channels.toggleViewForumAsMessages#9738bb15 channel:InputChannel enabled:Bool = 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
 | `channel` | [`InputChannel`](../../type/InputChannel/README.md) | Required | The forum |
-| `enabled` | [`Bool`](../../type/Bool/README.md) | Required | The new value of the view\_forum\_as\_messages flag |
+| `enabled` | [`Bool`](../../type/Bool/README.md) | Required | The new value of the view\_forum\_as\_messages flag. |
 
 ## Result
 
@@ -31,7 +32,7 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNEL_INVALID` | The provided channel is invalid |
+| 400 | `CHANNEL_INVALID` | The provided channel is invalid. |
 
 ## Related
 

@@ -9,7 +9,7 @@ attachMenuPeerTypeSameBotPM#7d6be90e = AttachMenuPeerType;
 ```
 
 * ID : `#7d6be90e`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * LiveProto TL : [tl.liveproto.dev/constructor/attachMenuPeerTypeSameBotPM/](https://tl.liveproto.dev/constructor/attachMenuPeerTypeSameBotPM/)
 * Telegram docs : [core.telegram.org/constructor/attachMenuPeerTypeSameBotPM](https://core.telegram.org/constructor/attachMenuPeerTypeSameBotPM)
 

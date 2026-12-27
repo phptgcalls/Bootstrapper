@@ -2,15 +2,16 @@
 
 # phone.getGroupCallChainBlocks
 
-Fetch blocks from a conference call subchain ; handle the returned [updateGroupCallChainBlocks](../../constructor/updateGroupCallChainBlocks/README.md) as specified here
+Fetch blocks from a conference call subchain ; handle the returned [updateGroupCallChainBlocks](../../constructor/updateGroupCallChainBlocks/README.md) as specified here .
 
 ```tl
 phone.getGroupCallChainBlocks#ee9f88a6 call:InputGroupCall sub_chain_id:int offset:int limit:int = Updates;
 ```
 
 * ID : `#ee9f88a6`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 202](../../layer/202/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/phone.getGroupCallChainBlocks/](https://tl.liveproto.dev/method/phone.getGroupCallChainBlocks/)
 * Telegram docs : [core.telegram.org/method/phone.getGroupCallChainBlocks](https://core.telegram.org/method/phone.getGroupCallChainBlocks)
 
@@ -21,7 +22,7 @@ phone.getGroupCallChainBlocks#ee9f88a6 call:InputGroupCall sub_chain_id:int offs
 | `call` | [`InputGroupCall`](../../type/InputGroupCall/README.md) | Required | Conference whose subchain blocks should be fetched |
 | `sub_chain_id` | `int` | Required | 0 for the main state blockchain, 1 for the call verification subchain |
 | `offset` | `int` | Required | Fetch blocks starting from this height; pass -1 to fetch the latest block |
-| `limit` | `int` | Required | Maximum number of blocks to return in this call, see pagination, max 100 |
+| `limit` | `int` | Required | Maximum number of blocks to return in this call, see pagination, max 100. |
 
 ## Result
 
@@ -33,7 +34,7 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `GROUPCALL_INVALID` | The specified group call is invalid |
+| 400 | `GROUPCALL_INVALID` | The specified group call is invalid. |
 
 ## Related
 

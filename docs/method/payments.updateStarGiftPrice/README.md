@@ -2,15 +2,16 @@
 
 # payments.updateStarGiftPrice
 
-A collectible gift we own can be put up for sale on the gift marketplace with this method, see here for more info
+A collectible gift we own can be put up for sale on the gift marketplace with this method, see here for more info.
 
 ```tl
 payments.updateStarGiftPrice#edbe6ccb stargift:InputSavedStarGift resell_amount:StarsAmount = Updates;
 ```
 
 * ID : `#edbe6ccb`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 203](../../layer/203/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/payments.updateStarGiftPrice/](https://tl.liveproto.dev/method/payments.updateStarGiftPrice/)
 * Telegram docs : [core.telegram.org/method/payments.updateStarGiftPrice](https://core.telegram.org/method/payments.updateStarGiftPrice)
 
@@ -18,8 +19,8 @@ payments.updateStarGiftPrice#edbe6ccb stargift:InputSavedStarGift resell_amount:
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `stargift` | [`InputSavedStarGift`](../../type/InputSavedStarGift/README.md) | Required | The gift to resell |
-| `resell_amount` | [`StarsAmount`](../../type/StarsAmount/README.md) | Required | Resale price of the gift |
+| `stargift` | [`InputSavedStarGift`](../../type/InputSavedStarGift/README.md) | Required | The gift to resell. |
+| `resell_amount` | [`StarsAmount`](../../type/StarsAmount/README.md) | Required | Resale price of the gift. |
 
 ## Result
 
@@ -31,12 +32,12 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `SAVED_ID_EMPTY` | The passed [inputSavedStarGiftChat](../../constructor/inputSavedStarGiftChat/README.md).saved\_id is empty |
-| 400 | `STARGIFT_NOT_FOUND` | The specified gift was not found |
+| 400 | `SAVED_ID_EMPTY` | The passed [inputSavedStarGiftChat](../../constructor/inputSavedStarGiftChat/README.md).saved\_id is empty. |
+| 400 | `STARGIFT_NOT_FOUND` | The specified gift was not found. |
 
 ## Related
 
-[`payments.updateStarGiftCollection`](../../method/payments.updateStarGiftCollection/README.md) , [`payments.convertStarGift`](../../method/payments.convertStarGift/README.md) , [`payments.craftStarGift`](../../method/payments.craftStarGift/README.md) , [`payments.deleteStarGift`](../../method/payments.deleteStarGift/README.md) , [`payments.depositStarGift`](../../method/payments.depositStarGift/README.md) , [`payments.displayStarGift`](../../method/payments.displayStarGift/README.md) , [`payments.getStarGifts`](../../method/payments.getStarGifts/README.md) , [`payments.saveStarGift`](../../method/payments.saveStarGift/README.md)
+[`payments.updateStarGiftOnchainPrice`](../../method/payments.updateStarGiftOnchainPrice/README.md) , [`payments.updateStarGiftCollection`](../../method/payments.updateStarGiftCollection/README.md) , [`payments.convertStarGift`](../../method/payments.convertStarGift/README.md) , [`payments.craftStarGift`](../../method/payments.craftStarGift/README.md) , [`payments.deleteStarGift`](../../method/payments.deleteStarGift/README.md) , [`payments.depositStarGift`](../../method/payments.depositStarGift/README.md) , [`payments.displayStarGift`](../../method/payments.displayStarGift/README.md) , [`payments.getStarGifts`](../../method/payments.getStarGifts/README.md)
 
 ## Layer history
 

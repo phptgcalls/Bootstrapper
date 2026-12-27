@@ -9,7 +9,7 @@ messageEntityItalic#826f8b60 offset:int length:int = MessageEntity;
 ```
 
 * ID : `#826f8b60`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 34](../../layer/34/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messageEntityItalic/](https://tl.liveproto.dev/constructor/messageEntityItalic/)
 * Telegram docs : [core.telegram.org/constructor/messageEntityItalic](https://core.telegram.org/constructor/messageEntityItalic)

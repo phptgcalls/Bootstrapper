@@ -9,8 +9,9 @@ messages.searchEmojiStickerSets#92b4494c flags:# exclude_featured:flags.0?true q
 ```
 
 * ID : `#92b4494c`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 167](../../layer/167/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.searchEmojiStickerSets/](https://tl.liveproto.dev/method/messages.searchEmojiStickerSets/)
 * Telegram docs : [core.telegram.org/method/messages.searchEmojiStickerSets](https://core.telegram.org/method/messages.searchEmojiStickerSets)
 
@@ -21,7 +22,7 @@ messages.searchEmojiStickerSets#92b4494c flags:# exclude_featured:flags.0?true q
 | `flags` | `#` | Bit field | Flags, see TL conditional fields |
 | `exclude_featured` | `true` | Flag `flags.0` | Exclude featured stickersets from results |
 | `q` | `string` | Required | Query string |
-| `hash` | `long` | Required | Hash used for caching, for more info click here |
+| `hash` | `long` | Required | Hash used for caching, for more info click here. |
 
 ## Result
 

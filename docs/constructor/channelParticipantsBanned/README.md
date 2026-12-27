@@ -9,7 +9,7 @@ channelParticipantsBanned#1427a5e1 q:string = ChannelParticipantsFilter;
 ```
 
 * ID : `#1427a5e1`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 68](../../layer/68/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/channelParticipantsBanned/](https://tl.liveproto.dev/constructor/channelParticipantsBanned/)
 * Telegram docs : [core.telegram.org/constructor/channelParticipantsBanned](https://core.telegram.org/constructor/channelParticipantsBanned)

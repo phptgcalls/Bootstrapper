@@ -9,7 +9,7 @@ topPeerCategoryChannels#161d9628 = TopPeerCategory;
 ```
 
 * ID : `#161d9628`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 52](../../layer/52/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/topPeerCategoryChannels/](https://tl.liveproto.dev/constructor/topPeerCategoryChannels/)
 * Telegram docs : [core.telegram.org/constructor/topPeerCategoryChannels](https://core.telegram.org/constructor/topPeerCategoryChannels)

@@ -7,7 +7,7 @@ messages.translatedRichMessage#4203998f result:Vector<RichMessage> = messages.Tr
 ```
 
 * ID : `#4203998f`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 228](../../layer/228/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messages.translatedRichMessage/](https://tl.liveproto.dev/constructor/messages.translatedRichMessage/)
 * Telegram docs : [core.telegram.org/constructor/messages.translatedRichMessage](https://core.telegram.org/constructor/messages.translatedRichMessage)

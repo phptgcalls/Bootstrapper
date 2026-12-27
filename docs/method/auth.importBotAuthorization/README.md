@@ -9,8 +9,9 @@ auth.importBotAuthorization#67a3ff2c flags:int api_id:int api_hash:string bot_au
 ```
 
 * ID : `#67a3ff2c`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 24](../../layer/24/README.md)
+* Who can use the method : Accounts and bots
 * LiveProto TL : [tl.liveproto.dev/method/auth.importBotAuthorization/](https://tl.liveproto.dev/method/auth.importBotAuthorization/)
 * Telegram docs : [core.telegram.org/method/auth.importBotAuthorization](https://core.telegram.org/method/auth.importBotAuthorization)
 
@@ -33,10 +34,10 @@ Constructors that can be returned : [`auth.authorization`](../../constructor/aut
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `ACCESS_TOKEN_EXPIRED` | Access token expired |
-| 400 | `ACCESS_TOKEN_INVALID` | Access token invalid |
-| 400 | `API_ID_INVALID` | API ID invalid |
-| 400 | `API_ID_PUBLISHED_FLOOD` | This API id was published somewhere, you can't use it now |
+| 400 | `ACCESS_TOKEN_EXPIRED` | Access token expired. |
+| 400 | `ACCESS_TOKEN_INVALID` | Access token invalid. |
+| 400 | `API_ID_INVALID` | API ID invalid. |
+| 400 | `API_ID_PUBLISHED_FLOOD` | This API id was published somewhere, you can't use it now. |
 
 ## Related
 

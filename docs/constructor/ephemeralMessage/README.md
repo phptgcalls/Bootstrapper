@@ -7,7 +7,7 @@ ephemeralMessage#dd27bee9 flags:# out:flags.0?true welcome_template:flags.5?true
 ```
 
 * ID : `#dd27bee9`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 228](../../layer/228/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/ephemeralMessage/](https://tl.liveproto.dev/constructor/ephemeralMessage/)
 * Telegram docs : [core.telegram.org/constructor/ephemeralMessage](https://core.telegram.org/constructor/ephemeralMessage)

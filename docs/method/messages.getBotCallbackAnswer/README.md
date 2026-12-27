@@ -9,8 +9,9 @@ messages.getBotCallbackAnswer#9342ca07 flags:# game:flags.1?true peer:InputPeer 
 ```
 
 * ID : `#9342ca07`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 51](../../layer/51/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.getBotCallbackAnswer/](https://tl.liveproto.dev/method/messages.getBotCallbackAnswer/)
 * Telegram docs : [core.telegram.org/method/messages.getBotCallbackAnswer](https://core.telegram.org/method/messages.getBotCallbackAnswer)
 
@@ -23,7 +24,7 @@ messages.getBotCallbackAnswer#9342ca07 flags:# game:flags.1?true peer:InputPeer 
 | `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | Where was the inline keyboard sent |
 | `msg_id` | `int` | Required | ID of the Message with the inline keyboard |
 | `data` | `bytes` | Optional `flags.0` | Callback data |
-| `password` | [`InputCheckPasswordSRP`](../../type/InputCheckPasswordSRP/README.md) | Optional `flags.2` | For buttons requiring you to verify your identity with your 2FA password, the SRP payload generated using SRP |
+| `password` | [`InputCheckPasswordSRP`](../../type/InputCheckPasswordSRP/README.md) | Optional `flags.2` | For buttons requiring you to verify your identity with your 2FA password, the SRP payload generated using SRP. |
 
 ## Result
 
@@ -35,15 +36,15 @@ Constructors that can be returned : [`messages.botCallbackAnswer`](../../constru
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `BOT_RESPONSE_TIMEOUT` | A timeout occurred while fetching data from the bot |
-| 400 | `CHANNEL_INVALID` | The provided channel is invalid |
-| 400 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup |
-| 400 | `DATA_INVALID` | Encrypted data invalid |
-| 400 | `MESSAGE_ID_INVALID` | The provided message id is invalid |
-| 400 | `MSG_ID_INVALID` | Invalid message ID provided |
-| 400 | `PASSWORD_MISSING` | You must enable 2FA before executing this operation |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
-| -503 | `Timeout` | Timeout while fetching data |
+| 400 | `BOT_RESPONSE_TIMEOUT` | A timeout occurred while fetching data from the bot. |
+| 400 | `CHANNEL_INVALID` | The provided channel is invalid. |
+| 400 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup. |
+| 400 | `DATA_INVALID` | Encrypted data invalid. |
+| 400 | `MESSAGE_ID_INVALID` | The provided message id is invalid. |
+| 400 | `MSG_ID_INVALID` | Invalid message ID provided. |
+| 400 | `PASSWORD_MISSING` | You must enable 2FA before executing this operation. |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
+| -503 | `Timeout` | Timeout while fetching data. |
 
 ## Related
 

@@ -9,7 +9,7 @@ birthday#6c8e1e06 flags:# day:int month:int year:flags.0?int = Birthday;
 ```
 
 * ID : `#6c8e1e06`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 177](../../layer/177/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/birthday/](https://tl.liveproto.dev/constructor/birthday/)
 * Telegram docs : [core.telegram.org/constructor/birthday](https://core.telegram.org/constructor/birthday)

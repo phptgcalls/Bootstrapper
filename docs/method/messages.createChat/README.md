@@ -2,15 +2,16 @@
 
 # messages.createChat
 
-Creates a new chat
+Creates a new chat.
 
 ```tl
 messages.createChat#92ceddd4 flags:# users:Vector<InputUser> title:string ttl_period:flags.0?int = messages.InvitedUsers;
 ```
 
 * ID : `#92ceddd4`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.createChat/](https://tl.liveproto.dev/method/messages.createChat/)
 * Telegram docs : [core.telegram.org/method/messages.createChat](https://core.telegram.org/method/messages.createChat)
 
@@ -21,7 +22,7 @@ messages.createChat#92ceddd4 flags:# users:Vector<InputUser> title:string ttl_pe
 | `flags` | `#` | Bit field | Flags, see TL conditional fields |
 | `users` | `Vector<`[`InputUser`](../../type/InputUser/README.md)`>` | Required | List of user IDs to be invited |
 | `title` | `string` | Required | Chat name |
-| `ttl_period` | `int` | Optional `flags.0` | Time-to-live of all messages that will be sent in the chat: once message.date+message.ttl\_period === time(), the message will be deleted on the server, and must be deleted locally as well. You can use [messages.setDefaultHistoryTTL](../../method/messages.setDefaultHistoryTTL/README.md) to edit this value later |
+| `ttl_period` | `int` | Optional `flags.0` | Time-to-live of all messages that will be sent in the chat: once message.date+message.ttl\_period === time(), the message will be deleted on the server, and must be deleted locally as well. You can use [messages.setDefaultHistoryTTL](../../method/messages.setDefaultHistoryTTL/README.md) to edit this value later. |
 
 ## Result
 
@@ -33,14 +34,14 @@ Constructors that can be returned : [`messages.invitedUsers`](../../constructor/
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 500 | `CHAT_ID_GENERATE_FAILED` | Failure while generating the chat ID |
-| 400 | `CHAT_INVALID` | Invalid chat |
-| 400 | `CHAT_MEMBER_ADD_FAILED` | Could not add participants |
-| 400 | `CHAT_TITLE_EMPTY` | No chat title provided |
-| 400 | `INPUT_USER_DEACTIVATED` | The specified user was deleted |
-| 400 | `TTL_PERIOD_INVALID` | The specified TTL period is invalid |
-| 400 | `USERS_TOO_FEW` | Not enough users (to create a chat, for example) |
-| 406 | `USER_RESTRICTED` | You're spamreported, you can't create channels or chats |
+| 500 | `CHAT_ID_GENERATE_FAILED` | Failure while generating the chat ID. |
+| 400 | `CHAT_INVALID` | Invalid chat. |
+| 400 | `CHAT_MEMBER_ADD_FAILED` | Could not add participants. |
+| 400 | `CHAT_TITLE_EMPTY` | No chat title provided. |
+| 400 | `INPUT_USER_DEACTIVATED` | The specified user was deleted. |
+| 400 | `TTL_PERIOD_INVALID` | The specified TTL period is invalid. |
+| 400 | `USERS_TOO_FEW` | Not enough users (to create a chat, for example). |
+| 406 | `USER_RESTRICTED` | You're spamreported, you can't create channels or chats. |
 
 ## Related
 

@@ -7,7 +7,7 @@ payments.withdrawStarGift#ec2030ae flags:# keep_on_profile:flags.0?true stargift
 ```
 
 * ID : `#ec2030ae`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 232](../../layer/232/README.md)
 * LiveProto TL : [tl.liveproto.dev/method/payments.withdrawStarGift/](https://tl.liveproto.dev/method/payments.withdrawStarGift/)
 * Telegram docs : [core.telegram.org/method/payments.withdrawStarGift](https://core.telegram.org/method/payments.withdrawStarGift)

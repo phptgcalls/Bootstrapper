@@ -2,15 +2,16 @@
 
 # account.invalidateSignInCodes
 
-Invalidate the specified login codes, see here for more info
+Invalidate the specified login codes, see here for more info.
 
 ```tl
 account.invalidateSignInCodes#ca8ae8ba codes:Vector<string> = Bool;
 ```
 
 * ID : `#ca8ae8ba`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 159](../../layer/159/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.invalidateSignInCodes/](https://tl.liveproto.dev/method/account.invalidateSignInCodes/)
 * Telegram docs : [core.telegram.org/method/account.invalidateSignInCodes](https://core.telegram.org/method/account.invalidateSignInCodes)
 
@@ -18,7 +19,7 @@ account.invalidateSignInCodes#ca8ae8ba codes:Vector<string> = Bool;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `codes` | `Vector<string>` | Required | The login codes to invalidate |
+| `codes` | `Vector<string>` | Required | The login codes to invalidate. |
 
 ## Result
 

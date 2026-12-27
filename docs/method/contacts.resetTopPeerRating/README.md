@@ -9,8 +9,9 @@ contacts.resetTopPeerRating#1ae373ac category:TopPeerCategory peer:InputPeer = B
 ```
 
 * ID : `#1ae373ac`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 52](../../layer/52/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/contacts.resetTopPeerRating/](https://tl.liveproto.dev/method/contacts.resetTopPeerRating/)
 * Telegram docs : [core.telegram.org/method/contacts.resetTopPeerRating](https://core.telegram.org/method/contacts.resetTopPeerRating)
 
@@ -31,7 +32,7 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Related
 

@@ -2,15 +2,16 @@
 
 # account.disablePeerConnectedBot
 
-Permanently disconnect a specific chat from all business bots (equivalent to specifying it in recipients.exclude\_users during initial configuration with [account.updateConnectedBot](../../method/account.updateConnectedBot/README.md) ); to reconnect of a chat disconnected using this method the user must reconnect the entire bot by invoking [account.updateConnectedBot](../../method/account.updateConnectedBot/README.md)
+Permanently disconnect a specific chat from all business bots (equivalent to specifying it in recipients.exclude\_users during initial configuration with [account.updateConnectedBot](../../method/account.updateConnectedBot/README.md) ); to reconnect of a chat disconnected using this method the user must reconnect the entire bot by invoking [account.updateConnectedBot](../../method/account.updateConnectedBot/README.md) .
 
 ```tl
 account.disablePeerConnectedBot#5e437ed9 peer:InputPeer = Bool;
 ```
 
 * ID : `#5e437ed9`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 177](../../layer/177/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.disablePeerConnectedBot/](https://tl.liveproto.dev/method/account.disablePeerConnectedBot/)
 * Telegram docs : [core.telegram.org/method/account.disablePeerConnectedBot](https://core.telegram.org/method/account.disablePeerConnectedBot)
 
@@ -30,9 +31,9 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `BOT_ALREADY_DISABLED` | The connected business bot was already disabled for the specified peer |
-| 400 | `BOT_NOT_CONNECTED_YET` | No business bot is connected to the currently logged in user |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 400 | `BOT_ALREADY_DISABLED` | The connected business bot was already disabled for the specified peer. |
+| 400 | `BOT_NOT_CONNECTED_YET` | No business bot is connected to the currently logged in user. |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Related
 

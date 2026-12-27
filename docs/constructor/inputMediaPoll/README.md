@@ -9,7 +9,7 @@ inputMediaPoll#883a4108 flags:# poll:Poll correct_answers:flags.0?Vector<int> at
 ```
 
 * ID : `#883a4108`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 91](../../layer/91/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputMediaPoll/](https://tl.liveproto.dev/constructor/inputMediaPoll/)
 * Telegram docs : [core.telegram.org/constructor/inputMediaPoll](https://core.telegram.org/constructor/inputMediaPoll)

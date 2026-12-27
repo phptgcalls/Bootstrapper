@@ -9,7 +9,7 @@ documentAttributeHasStickers#9801d2f7 = DocumentAttribute;
 ```
 
 * ID : `#9801d2f7`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 56](../../layer/56/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/documentAttributeHasStickers/](https://tl.liveproto.dev/constructor/documentAttributeHasStickers/)
 * Telegram docs : [core.telegram.org/constructor/documentAttributeHasStickers](https://core.telegram.org/constructor/documentAttributeHasStickers)

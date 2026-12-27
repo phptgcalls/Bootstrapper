@@ -9,7 +9,7 @@ searchResultPosition#7f648b67 msg_id:int date:int offset:int = SearchResultsPosi
 ```
 
 * ID : `#7f648b67`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 134](../../layer/134/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/searchResultPosition/](https://tl.liveproto.dev/constructor/searchResultPosition/)
 * Telegram docs : [core.telegram.org/constructor/searchResultPosition](https://core.telegram.org/constructor/searchResultPosition)
@@ -28,7 +28,7 @@ searchResultPosition#7f648b67 msg_id:int date:int offset:int = SearchResultsPosi
 
 ## Related
 
-[`searchResultsCalendarPeriod`](../../constructor/searchResultsCalendarPeriod/README.md) , [`pollResults`](../../constructor/pollResults/README.md) , [`botInlineResult`](../../constructor/botInlineResult/README.md) , [`reportResultReported`](../../constructor/reportResultReported/README.md) , [`botInlineMediaResult`](../../constructor/botInlineMediaResult/README.md) , [`inputBotInlineResult`](../../constructor/inputBotInlineResult/README.md) , [`messageActionGiveawayResults`](../../constructor/messageActionGiveawayResults/README.md) , [`messageMediaGiveawayResults`](../../constructor/messageMediaGiveawayResults/README.md)
+[`searchResultsCalendarPeriod`](../../constructor/searchResultsCalendarPeriod/README.md) , [`feedPosition`](../../constructor/feedPosition/README.md) , [`pollResults`](../../constructor/pollResults/README.md) , [`botInlineResult`](../../constructor/botInlineResult/README.md) , [`reportResultReported`](../../constructor/reportResultReported/README.md) , [`botInlineMediaResult`](../../constructor/botInlineMediaResult/README.md) , [`inputBotInlineResult`](../../constructor/inputBotInlineResult/README.md) , [`messageActionGiveawayResults`](../../constructor/messageActionGiveawayResults/README.md)
 
 ## Layer history
 

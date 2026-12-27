@@ -9,7 +9,7 @@ secureRequiredTypeOneOf#27477b4 types:Vector<SecureRequiredType> = SecureRequire
 ```
 
 * ID : `#027477b4`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 85](../../layer/85/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/secureRequiredTypeOneOf/](https://tl.liveproto.dev/constructor/secureRequiredTypeOneOf/)
 * Telegram docs : [core.telegram.org/constructor/secureRequiredTypeOneOf](https://core.telegram.org/constructor/secureRequiredTypeOneOf)

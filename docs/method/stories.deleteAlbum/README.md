@@ -2,15 +2,16 @@
 
 # stories.deleteAlbum
 
-Delete a story album
+Delete a story album.
 
 ```tl
 stories.deleteAlbum#8d3456d0 peer:InputPeer album_id:int = Bool;
 ```
 
 * ID : `#8d3456d0`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 211](../../layer/211/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/stories.deleteAlbum/](https://tl.liveproto.dev/method/stories.deleteAlbum/)
 * Telegram docs : [core.telegram.org/method/stories.deleteAlbum](https://core.telegram.org/method/stories.deleteAlbum)
 
@@ -18,8 +19,8 @@ stories.deleteAlbum#8d3456d0 peer:InputPeer album_id:int = Bool;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | Owned peer where the album is located |
-| `album_id` | `int` | Required | ID of the album to delete |
+| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | Owned peer where the album is located. |
+| `album_id` | `int` | Required | ID of the album to delete. |
 
 ## Result
 
@@ -31,7 +32,7 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Related
 

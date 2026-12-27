@@ -7,7 +7,7 @@ wallet.disableBackup#b0bf0da flags:# password:flags.0?InputCheckPasswordSRP new_
 ```
 
 * ID : `#0b0bf0da`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 230](../../layer/230/README.md)
 * LiveProto TL : [tl.liveproto.dev/method/wallet.disableBackup/](https://tl.liveproto.dev/method/wallet.disableBackup/)
 * Telegram docs : [core.telegram.org/method/wallet.disableBackup](https://core.telegram.org/method/wallet.disableBackup)

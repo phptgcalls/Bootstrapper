@@ -9,7 +9,7 @@ channelParticipant#1bd54456 flags:# user_id:long date:int subscription_until_dat
 ```
 
 * ID : `#1bd54456`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 38](../../layer/38/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/channelParticipant/](https://tl.liveproto.dev/constructor/channelParticipant/)
 * Telegram docs : [core.telegram.org/constructor/channelParticipant](https://core.telegram.org/constructor/channelParticipant)

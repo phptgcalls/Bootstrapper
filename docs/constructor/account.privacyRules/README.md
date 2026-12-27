@@ -9,7 +9,7 @@ account.privacyRules#50a04e45 rules:Vector<PrivacyRule> chats:Vector<Chat> users
 ```
 
 * ID : `#50a04e45`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 19](../../layer/19/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/account.privacyRules/](https://tl.liveproto.dev/constructor/account.privacyRules/)
 * Telegram docs : [core.telegram.org/constructor/account.privacyRules](https://core.telegram.org/constructor/account.privacyRules)

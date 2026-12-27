@@ -9,7 +9,7 @@ botInlineResult#11965f3a flags:# id:string type:string title:flags.1?string desc
 ```
 
 * ID : `#11965f3a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 45](../../layer/45/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/botInlineResult/](https://tl.liveproto.dev/constructor/botInlineResult/)
 * Telegram docs : [core.telegram.org/constructor/botInlineResult](https://core.telegram.org/constructor/botInlineResult)

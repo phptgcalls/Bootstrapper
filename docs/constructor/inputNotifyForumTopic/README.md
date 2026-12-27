@@ -9,7 +9,7 @@ inputNotifyForumTopic#5c467992 peer:InputPeer top_msg_id:int = InputNotifyPeer;
 ```
 
 * ID : `#5c467992`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 148](../../layer/148/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputNotifyForumTopic/](https://tl.liveproto.dev/constructor/inputNotifyForumTopic/)
 * Telegram docs : [core.telegram.org/constructor/inputNotifyForumTopic](https://core.telegram.org/constructor/inputNotifyForumTopic)

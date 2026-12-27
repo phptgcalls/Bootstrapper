@@ -9,8 +9,9 @@ premium.getUserBoosts#39854d1f peer:InputPeer user_id:InputUser = premium.Boosts
 ```
 
 * ID : `#39854d1f`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 167](../../layer/167/README.md)
+* Who can use the method : Accounts and bots
 * LiveProto TL : [tl.liveproto.dev/method/premium.getUserBoosts/](https://tl.liveproto.dev/method/premium.getUserBoosts/)
 * Telegram docs : [core.telegram.org/method/premium.getUserBoosts](https://core.telegram.org/method/premium.getUserBoosts)
 
@@ -31,7 +32,7 @@ Constructors that can be returned : [`premium.boostsList`](../../constructor/pre
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Related
 

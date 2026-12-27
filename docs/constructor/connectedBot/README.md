@@ -9,7 +9,7 @@ connectedBot#33ed001 flags:# bot_id:long recipients:BusinessBotRecipients rights
 ```
 
 * ID : `#033ed001`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 176](../../layer/176/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/connectedBot/](https://tl.liveproto.dev/constructor/connectedBot/)
 * Telegram docs : [core.telegram.org/constructor/connectedBot](https://core.telegram.org/constructor/connectedBot)

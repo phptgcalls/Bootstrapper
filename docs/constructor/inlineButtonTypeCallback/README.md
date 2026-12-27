@@ -7,7 +7,7 @@ inlineButtonTypeCallback#2955bc38 flags:# requires_password:flags.0?true data:by
 ```
 
 * ID : `#2955bc38`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 229](../../layer/229/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inlineButtonTypeCallback/](https://tl.liveproto.dev/constructor/inlineButtonTypeCallback/)
 * Telegram docs : [core.telegram.org/constructor/inlineButtonTypeCallback](https://core.telegram.org/constructor/inlineButtonTypeCallback)

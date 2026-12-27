@@ -7,7 +7,7 @@ contacts.importNoPaidMessagesToken#35a7c6ca user_id:InputUser token:string = Use
 ```
 
 * ID : `#35a7c6ca`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 232](../../layer/232/README.md)
 * LiveProto TL : [tl.liveproto.dev/method/contacts.importNoPaidMessagesToken/](https://tl.liveproto.dev/method/contacts.importNoPaidMessagesToken/)
 * Telegram docs : [core.telegram.org/method/contacts.importNoPaidMessagesToken](https://core.telegram.org/method/contacts.importNoPaidMessagesToken)

@@ -22,6 +22,8 @@ Compared with layer 235
 + wallet.unstake#f46f432c flags:# withdraw_all:flags.0?true amount:long = wallet.StakingPrepared;
 ```
 
+[`feed.getSponsoredMessages`](../../method/feed.getSponsoredMessages/README.md) , [`wallet.getStakingInfo`](../../method/wallet.getStakingInfo/README.md) , [`wallet.stake`](../../method/wallet.stake/README.md) , [`wallet.unstake`](../../method/wallet.unstake/README.md)
+
 ## Constructors `+6 ~1`
 
 ### Added 6
@@ -34,6 +36,8 @@ Compared with layer 235
 + walletStakingPrepared#3ea23faf destination:string value:long body:bytes = wallet.StakingPrepared;
 + walletTransactionPeerStaking#9f7783f7 action:WalletStakingAction = WalletTransactionPeer;
 ```
+
+[`walletStakingActionDeposit`](../../constructor/walletStakingActionDeposit/README.md) , [`walletStakingActionWithdraw`](../../constructor/walletStakingActionWithdraw/README.md) , [`walletStakingActionWithdrawPending`](../../constructor/walletStakingActionWithdrawPending/README.md) , [`walletStakingInfo`](../../constructor/walletStakingInfo/README.md) , [`walletStakingPrepared`](../../constructor/walletStakingPrepared/README.md) , [`walletTransactionPeerStaking`](../../constructor/walletTransactionPeerStaking/README.md)
 
 ### Changed 1
 
@@ -48,4 +52,4 @@ Compared with layer 235
 
 ### Added 3
 
-`wallet.StakingInfo` , `wallet.StakingPrepared` , `WalletStakingAction`
+[`wallet.StakingInfo`](../../type/wallet.StakingInfo/README.md) , [`wallet.StakingPrepared`](../../type/wallet.StakingPrepared/README.md) , [`WalletStakingAction`](../../type/WalletStakingAction/README.md)

@@ -7,7 +7,7 @@ wallet.card#8ed043b1 flags:# stickers:flags.0?Vector<wallet.CardSticker> bg_nft_
 ```
 
 * ID : `#8ed043b1`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 232](../../layer/232/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/wallet.card/](https://tl.liveproto.dev/constructor/wallet.card/)
 * Telegram docs : [core.telegram.org/constructor/wallet.card](https://core.telegram.org/constructor/wallet.card)

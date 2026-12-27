@@ -9,8 +9,9 @@ account.setContentSettings#b574b16b flags:# sensitive_enabled:flags.0?true = Boo
 ```
 
 * ID : `#b574b16b`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 107](../../layer/107/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.setContentSettings/](https://tl.liveproto.dev/method/account.setContentSettings/)
 * Telegram docs : [core.telegram.org/method/account.setContentSettings](https://core.telegram.org/method/account.setContentSettings)
 
@@ -31,7 +32,7 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 403 | `SENSITIVE_CHANGE_FORBIDDEN` | You can't change your sensitive content settings |
+| 403 | `SENSITIVE_CHANGE_FORBIDDEN` | You can't change your sensitive content settings. |
 
 ## Related
 

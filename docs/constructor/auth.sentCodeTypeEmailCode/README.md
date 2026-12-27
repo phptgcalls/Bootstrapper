@@ -9,7 +9,7 @@ auth.sentCodeTypeEmailCode#f450f59b flags:# apple_signin_allowed:flags.0?true go
 ```
 
 * ID : `#f450f59b`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 145](../../layer/145/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/auth.sentCodeTypeEmailCode/](https://tl.liveproto.dev/constructor/auth.sentCodeTypeEmailCode/)
 * Telegram docs : [core.telegram.org/constructor/auth.sentCodeTypeEmailCode](https://core.telegram.org/constructor/auth.sentCodeTypeEmailCode)

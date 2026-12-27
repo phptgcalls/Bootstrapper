@@ -9,7 +9,7 @@ inputStarGiftAuction#2e16c98 gift_id:long = InputStarGiftAuction;
 ```
 
 * ID : `#02e16c98`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 218](../../layer/218/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputStarGiftAuction/](https://tl.liveproto.dev/constructor/inputStarGiftAuction/)
 * Telegram docs : [core.telegram.org/constructor/inputStarGiftAuction](https://core.telegram.org/constructor/inputStarGiftAuction)

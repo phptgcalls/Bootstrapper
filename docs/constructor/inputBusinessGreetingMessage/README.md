@@ -9,7 +9,7 @@ inputBusinessGreetingMessage#194cb3b shortcut_id:int recipients:InputBusinessRec
 ```
 
 * ID : `#0194cb3b`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 176](../../layer/176/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputBusinessGreetingMessage/](https://tl.liveproto.dev/constructor/inputBusinessGreetingMessage/)
 * Telegram docs : [core.telegram.org/constructor/inputBusinessGreetingMessage](https://core.telegram.org/constructor/inputBusinessGreetingMessage)

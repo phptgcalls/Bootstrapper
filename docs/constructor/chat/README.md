@@ -9,7 +9,7 @@ chat#41cbf256 flags:# creator:flags.0?true left:flags.2?true deactivated:flags.5
 ```
 
 * ID : `#41cbf256`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/chat/](https://tl.liveproto.dev/constructor/chat/)
 * Telegram docs : [core.telegram.org/constructor/chat](https://core.telegram.org/constructor/chat)

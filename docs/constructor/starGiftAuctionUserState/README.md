@@ -9,7 +9,7 @@ starGiftAuctionUserState#2eeed1c4 flags:# returned:flags.1?true bid_amount:flags
 ```
 
 * ID : `#2eeed1c4`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 218](../../layer/218/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/starGiftAuctionUserState/](https://tl.liveproto.dev/constructor/starGiftAuctionUserState/)
 * Telegram docs : [core.telegram.org/constructor/starGiftAuctionUserState](https://core.telegram.org/constructor/starGiftAuctionUserState)

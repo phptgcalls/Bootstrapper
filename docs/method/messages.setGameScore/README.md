@@ -2,15 +2,16 @@
 
 # messages.setGameScore
 
-Use this method to set the score of the specified user in a game sent as a normal message (bots only)
+Use this method to set the score of the specified user in a game sent as a normal message (bots only).
 
 ```tl
 messages.setGameScore#8ef8ecc0 flags:# edit_message:flags.0?true force:flags.1?true peer:InputPeer id:int user_id:InputUser score:int = Updates;
 ```
 
 * ID : `#8ef8ecc0`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 56](../../layer/56/README.md)
+* Who can use the method : Bots only
 * LiveProto TL : [tl.liveproto.dev/method/messages.setGameScore/](https://tl.liveproto.dev/method/messages.setGameScore/)
 * Telegram docs : [core.telegram.org/method/messages.setGameScore](https://core.telegram.org/method/messages.setGameScore)
 
@@ -36,11 +37,11 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `BOT_SCORE_NOT_MODIFIED` | The score wasn't modified |
-| 400 | `MESSAGE_ID_INVALID` | The provided message id is invalid |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
-| 400 | `SCORE_INVALID` | The specified game score is invalid |
-| 400 | `USER_BOT_REQUIRED` | This method can only be called by a bot |
+| 400 | `BOT_SCORE_NOT_MODIFIED` | The score wasn't modified. |
+| 400 | `MESSAGE_ID_INVALID` | The provided message id is invalid. |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
+| 400 | `SCORE_INVALID` | The specified game score is invalid. |
+| 400 | `USER_BOT_REQUIRED` | This method can only be called by a bot. |
 
 ## Related
 

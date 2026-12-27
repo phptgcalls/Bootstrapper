@@ -9,7 +9,7 @@ phoneCallDiscardReasonDisconnect#e095c1a0 = PhoneCallDiscardReason;
 ```
 
 * ID : `#e095c1a0`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 61](../../layer/61/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/phoneCallDiscardReasonDisconnect/](https://tl.liveproto.dev/constructor/phoneCallDiscardReasonDisconnect/)
 * Telegram docs : [core.telegram.org/constructor/phoneCallDiscardReasonDisconnect](https://core.telegram.org/constructor/phoneCallDiscardReasonDisconnect)

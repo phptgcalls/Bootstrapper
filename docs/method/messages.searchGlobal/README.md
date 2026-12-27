@@ -9,8 +9,9 @@ messages.searchGlobal#6126a43c flags:# broadcasts_only:flags.1?true groups_only:
 ```
 
 * ID : `#6126a43c`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 41](../../layer/41/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.searchGlobal/](https://tl.liveproto.dev/method/messages.searchGlobal/)
 * Telegram docs : [core.telegram.org/method/messages.searchGlobal](https://core.telegram.org/method/messages.searchGlobal)
 
@@ -19,7 +20,7 @@ messages.searchGlobal#6126a43c flags:# broadcasts_only:flags.1?true groups_only:
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
 | `flags` | `#` | Bit field | Flags, see TL conditional fields |
-| `broadcasts_only` | `true` | Flag `flags.1` | If set, only returns results from channels (used in the global channel search tab ) |
+| `broadcasts_only` | `true` | Flag `flags.1` | If set, only returns results from channels (used in the global channel search tab ). |
 | `groups_only` | `true` | Flag `flags.2` | Whether to search only in groups |
 | `users_only` | `true` | Flag `flags.3` | Whether to search only in private chats |
 | `folder_id` | `int` | Optional `flags.0` | Peer folder ID, for more info click here |
@@ -28,7 +29,7 @@ messages.searchGlobal#6126a43c flags:# broadcasts_only:flags.1?true groups_only:
 | `filter` | [`MessagesFilter`](../../type/MessagesFilter/README.md) | Required | Global search filter |
 | `min_date` | `int` | Required | If a positive value was specified, the method will return only messages with date bigger than min\_date |
 | `max_date` | `int` | Required | If a positive value was transferred, the method will return only messages with date smaller than max\_date |
-| `offset_rate` | `int` | Required | Initially 0, then set to the next\_rate parameter of [messages.messagesSlice](../../constructor/messages.messagesSlice/README.md), or if that is absent, the date of the last returned message |
+| `offset_rate` | `int` | Required | Initially 0, then set to the next\_rate parameter of [messages.messagesSlice](../../constructor/messages.messagesSlice/README.md), or if that is absent, the date of the last returned message. |
 | `offset_peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | Offsets for pagination, for more info click here |
 | `offset_id` | `int` | Required | Offsets for pagination, for more info click here |
 | `limit` | `int` | Required | Offsets for pagination, for more info click here |
@@ -43,9 +44,9 @@ Constructors that can be returned : [`messages.messages`](../../constructor/mess
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `FOLDER_ID_INVALID` | Invalid folder ID |
-| 400 | `INPUT_FILTER_INVALID` | The specified filter is invalid |
-| 400 | `SEARCH_QUERY_EMPTY` | The search query is empty |
+| 400 | `FOLDER_ID_INVALID` | Invalid folder ID. |
+| 400 | `INPUT_FILTER_INVALID` | The specified filter is invalid. |
+| 400 | `SEARCH_QUERY_EMPTY` | The search query is empty. |
 
 ## Layer history
 

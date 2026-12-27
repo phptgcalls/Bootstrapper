@@ -2,15 +2,16 @@
 
 # auth.requestPasswordRecovery
 
-Request recovery code of a 2FA password, only for accounts with a recovery email configured
+Request recovery code of a 2FA password, only for accounts with a recovery email configured.
 
 ```tl
 auth.requestPasswordRecovery#d897bc66 = auth.PasswordRecovery;
 ```
 
 * ID : `#d897bc66`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 27](../../layer/27/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/auth.requestPasswordRecovery/](https://tl.liveproto.dev/method/auth.requestPasswordRecovery/)
 * Telegram docs : [core.telegram.org/method/auth.requestPasswordRecovery](https://core.telegram.org/method/auth.requestPasswordRecovery)
 
@@ -24,8 +25,8 @@ Constructors that can be returned : [`auth.passwordRecovery`](../../constructor/
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `PASSWORD_EMPTY` | The provided password is empty |
-| 400 | `PASSWORD_RECOVERY_NA` | No email was set, can't recover password via email |
+| 400 | `PASSWORD_EMPTY` | The provided password is empty. |
+| 400 | `PASSWORD_RECOVERY_NA` | No email was set, can't recover password via email. |
 
 ## Related
 

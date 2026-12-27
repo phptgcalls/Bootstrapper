@@ -2,15 +2,16 @@
 
 # chatlists.joinChatlistInvite
 
-Import a chat folder deep link , joining some or all the chats in the folder
+Import a chat folder deep link , joining some or all the chats in the folder.
 
 ```tl
 chatlists.joinChatlistInvite#a6b1e39a slug:string peers:Vector<InputPeer> = Updates;
 ```
 
 * ID : `#a6b1e39a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 158](../../layer/158/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/chatlists.joinChatlistInvite/](https://tl.liveproto.dev/method/chatlists.joinChatlistInvite/)
 * Telegram docs : [core.telegram.org/method/chatlists.joinChatlistInvite](https://core.telegram.org/method/chatlists.joinChatlistInvite)
 
@@ -18,8 +19,8 @@ chatlists.joinChatlistInvite#a6b1e39a slug:string peers:Vector<InputPeer> = Upda
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `slug` | `string` | Required | slug obtained from a chat folder deep link |
-| `peers` | `Vector<`[`InputPeer`](../../type/InputPeer/README.md)`>` | Required | List of new chats to join, fetched using [chatlists.checkChatlistInvite](../../method/chatlists.checkChatlistInvite/README.md) and filtered as specified in the documentation |
+| `slug` | `string` | Required | slug obtained from a chat folder deep link . |
+| `peers` | `Vector<`[`InputPeer`](../../type/InputPeer/README.md)`>` | Required | List of new chats to join, fetched using [chatlists.checkChatlistInvite](../../method/chatlists.checkChatlistInvite/README.md) and filtered as specified in the documentation . |
 
 ## Result
 
@@ -31,11 +32,11 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNELS_TOO_MUCH` | You have joined too many channels/supergroups |
-| 400 | `CHATLISTS_TOO_MUCH` | You have created too many folder links, hitting the chatlist\_invites\_limit\_default/chatlist\_invites\_limit\_premium limits |
-| 400 | `FILTER_INCLUDE_EMPTY` | The include\_peers vector of the filter is empty |
-| 400 | `INVITE_SLUG_EMPTY` | The specified invite slug is empty |
-| 400 | `INVITE_SLUG_EXPIRED` | The specified chat folder link has expired |
+| 400 | `CHANNELS_TOO_MUCH` | You have joined too many channels/supergroups. |
+| 400 | `CHATLISTS_TOO_MUCH` | You have created too many folder links, hitting the chatlist\_invites\_limit\_default/chatlist\_invites\_limit\_premium limits . |
+| 400 | `FILTER_INCLUDE_EMPTY` | The include\_peers vector of the filter is empty. |
+| 400 | `INVITE_SLUG_EMPTY` | The specified invite slug is empty. |
+| 400 | `INVITE_SLUG_EXPIRED` | The specified chat folder link has expired. |
 
 ## Related
 

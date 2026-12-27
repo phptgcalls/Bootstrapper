@@ -9,7 +9,7 @@ pageBlockTitle#70abc3fd text:RichText = PageBlock;
 ```
 
 * ID : `#70abc3fd`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 59](../../layer/59/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/pageBlockTitle/](https://tl.liveproto.dev/constructor/pageBlockTitle/)
 * Telegram docs : [core.telegram.org/constructor/pageBlockTitle](https://core.telegram.org/constructor/pageBlockTitle)

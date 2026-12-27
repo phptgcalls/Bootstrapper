@@ -9,8 +9,9 @@ contacts.getTopPeers#973478b6 flags:# correspondents:flags.0?true bots_pm:flags.
 ```
 
 * ID : `#973478b6`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 52](../../layer/52/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/contacts.getTopPeers/](https://tl.liveproto.dev/method/contacts.getTopPeers/)
 * Telegram docs : [core.telegram.org/method/contacts.getTopPeers](https://core.telegram.org/method/contacts.getTopPeers)
 
@@ -27,7 +28,7 @@ contacts.getTopPeers#973478b6 flags:# correspondents:flags.0?true bots_pm:flags.
 | `forward_chats` | `true` | Flag `flags.5` | Chats to which the users often forwards messages to |
 | `groups` | `true` | Flag `flags.10` | Often-opened groups and supergroups |
 | `channels` | `true` | Flag `flags.15` | Most frequently visited channels |
-| `bots_app` | `true` | Flag `flags.16` | Most frequently used Main Mini Bot Apps |
+| `bots_app` | `true` | Flag `flags.16` | Most frequently used Main Mini Bot Apps. |
 | `bots_guestchat` | `true` | Flag `flags.17` | Most frequently used guest bots |
 | `offset` | `int` | Required | Offset for pagination |
 | `limit` | `int` | Required | Maximum number of results to return, see pagination |
@@ -43,7 +44,7 @@ Constructors that can be returned : [`contacts.topPeersNotModified`](../../const
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `TYPES_EMPTY` | No top peer type was provided |
+| 400 | `TYPES_EMPTY` | No top peer type was provided. |
 
 ## Related
 

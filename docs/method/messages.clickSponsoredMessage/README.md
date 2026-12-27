@@ -2,15 +2,16 @@
 
 # messages.clickSponsoredMessage
 
-Informs the server that the user has interacted with a sponsored message in one of the ways listed here
+Informs the server that the user has interacted with a sponsored message in one of the ways listed here .
 
 ```tl
 messages.clickSponsoredMessage#8235057e flags:# media:flags.0?true fullscreen:flags.1?true random_id:bytes = Bool;
 ```
 
 * ID : `#8235057e`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 192](../../layer/192/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.clickSponsoredMessage/](https://tl.liveproto.dev/method/messages.clickSponsoredMessage/)
 * Telegram docs : [core.telegram.org/method/messages.clickSponsoredMessage](https://core.telegram.org/method/messages.clickSponsoredMessage)
 
@@ -20,8 +21,8 @@ messages.clickSponsoredMessage#8235057e flags:# media:flags.0?true fullscreen:fl
 | --- | --- | --- | --- |
 | `flags` | `#` | Bit field | Flags, see TL conditional fields |
 | `media` | `true` | Flag `flags.0` | The user clicked on the media |
-| `fullscreen` | `true` | Flag `flags.1` | The user expanded the video to full screen, and then clicked on it |
-| `random_id` | `bytes` | Required | The ad's unique ID. See here for more info on random ID deduplication and [updateMessageID](../../constructor/updateMessageID/README.md) mapping |
+| `fullscreen` | `true` | Flag `flags.1` | The user expanded the video to full screen, and then clicked on it. |
+| `random_id` | `bytes` | Required | The ad's unique ID. See here for more info on random ID deduplication and [updateMessageID](../../constructor/updateMessageID/README.md) mapping. |
 
 ## Result
 

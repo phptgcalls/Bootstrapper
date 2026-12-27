@@ -9,7 +9,7 @@ businessGreetingMessage#e519abab shortcut_id:int recipients:BusinessRecipients n
 ```
 
 * ID : `#e519abab`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 176](../../layer/176/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/businessGreetingMessage/](https://tl.liveproto.dev/constructor/businessGreetingMessage/)
 * Telegram docs : [core.telegram.org/constructor/businessGreetingMessage](https://core.telegram.org/constructor/businessGreetingMessage)

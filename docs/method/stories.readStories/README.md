@@ -2,15 +2,16 @@
 
 # stories.readStories
 
-Mark all stories up to a certain ID as read, for a given peer; will emit an [updateReadStories](../../constructor/updateReadStories/README.md) update to all logged-in sessions
+Mark all stories up to a certain ID as read, for a given peer; will emit an [updateReadStories](../../constructor/updateReadStories/README.md) update to all logged-in sessions.
 
 ```tl
 stories.readStories#a556dac8 peer:InputPeer max_id:int = Vector<int>;
 ```
 
 * ID : `#a556dac8`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 160](../../layer/160/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/stories.readStories/](https://tl.liveproto.dev/method/stories.readStories/)
 * Telegram docs : [core.telegram.org/method/stories.readStories](https://core.telegram.org/method/stories.readStories)
 
@@ -18,7 +19,7 @@ stories.readStories#a556dac8 peer:InputPeer max_id:int = Vector<int>;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | The peer whose stories should be marked as read |
+| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | The peer whose stories should be marked as read. |
 | `max_id` | `int` | Required | Mark all stories up to and including this ID as read |
 
 ## Result
@@ -29,9 +30,9 @@ stories.readStories#a556dac8 peer:InputPeer max_id:int = Vector<int>;
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `MAX_ID_INVALID` | The provided max ID is invalid |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
-| 400 | `STORIES_NEVER_CREATED` | This peer hasn't ever posted any stories |
+| 400 | `MAX_ID_INVALID` | The provided max ID is invalid. |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
+| 400 | `STORIES_NEVER_CREATED` | This peer hasn't ever posted any stories. |
 
 ## Related
 

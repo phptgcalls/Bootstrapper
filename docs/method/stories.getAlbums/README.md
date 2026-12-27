@@ -2,15 +2,16 @@
 
 # stories.getAlbums
 
-Get story albums created by a peer
+Get story albums created by a peer.
 
 ```tl
 stories.getAlbums#25b3eac7 peer:InputPeer hash:long = stories.Albums;
 ```
 
 * ID : `#25b3eac7`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 211](../../layer/211/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/stories.getAlbums/](https://tl.liveproto.dev/method/stories.getAlbums/)
 * Telegram docs : [core.telegram.org/method/stories.getAlbums](https://core.telegram.org/method/stories.getAlbums)
 
@@ -18,8 +19,8 @@ stories.getAlbums#25b3eac7 peer:InputPeer hash:long = stories.Albums;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | The peer |
-| `hash` | `long` | Required | The hash from a previously returned [stories.albums](../../constructor/stories.albums/README.md), to avoid returning any results if they haven't changed |
+| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | The peer. |
+| `hash` | `long` | Required | The hash from a previously returned [stories.albums](../../constructor/stories.albums/README.md), to avoid returning any results if they haven't changed. |
 
 ## Result
 
@@ -31,7 +32,7 @@ Constructors that can be returned : [`stories.albumsNotModified`](../../construc
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Related
 

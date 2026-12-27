@@ -2,15 +2,16 @@
 
 # stats.getStoryPublicForwards
 
-Obtain forwards of a story as a message to public chats and reposts by public channels
+Obtain forwards of a story as a message to public chats and reposts by public channels.
 
 ```tl
 stats.getStoryPublicForwards#a6437ef6 peer:InputPeer id:int offset:string limit:int = stats.PublicForwards;
 ```
 
 * ID : `#a6437ef6`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 167](../../layer/167/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/stats.getStoryPublicForwards/](https://tl.liveproto.dev/method/stats.getStoryPublicForwards/)
 * Telegram docs : [core.telegram.org/method/stats.getStoryPublicForwards](https://core.telegram.org/method/stats.getStoryPublicForwards)
 
@@ -20,7 +21,7 @@ stats.getStoryPublicForwards#a6437ef6 peer:InputPeer id:int offset:string limit:
 | --- | --- | --- | --- |
 | `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | Peer where the story was originally posted |
 | `id` | `int` | Required | Story ID |
-| `offset` | `string` | Required | Offset for pagination, from [stats.PublicForwards](../../type/stats.PublicForwards/README.md).next\_offset |
+| `offset` | `string` | Required | Offset for pagination, from [stats.PublicForwards](../../type/stats.PublicForwards/README.md).next\_offset. |
 | `limit` | `int` | Required | Maximum number of results to return, see pagination |
 
 ## Result
@@ -33,7 +34,7 @@ Constructors that can be returned : [`stats.publicForwards`](../../constructor/s
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Related
 

@@ -151,6 +151,8 @@ Compared with layer 75
 - updateReadFeed#994852a9 feed_id:int max_position:FeedPosition = Update;
 ```
 
+[`feedPosition`](../../constructor/feedPosition/README.md) , [`updateReadFeed`](../../constructor/updateReadFeed/README.md)
+
 ## Types `+5 -6`
 
 ### Added 5
@@ -159,4 +161,6 @@ Compared with layer 75
 
 ### Removed 6
 
-`CdnFileHash` , `channels.FeedSources` , `DisabledFeature` , `FeedBroadcasts` , `FeedPosition` , `messages.FeedMessages`
+`CdnFileHash` , `channels.FeedSources` , `DisabledFeature` , `FeedBroadcasts` , `messages.FeedMessages`
+
+[`FeedPosition`](../../type/FeedPosition/README.md)

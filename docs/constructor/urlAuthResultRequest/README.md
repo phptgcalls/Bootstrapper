@@ -9,7 +9,7 @@ urlAuthResultRequest#bdca6167 flags:# request_write_access:flags.0?true request_
 ```
 
 * ID : `#bdca6167`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 100](../../layer/100/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/urlAuthResultRequest/](https://tl.liveproto.dev/constructor/urlAuthResultRequest/)
 * Telegram docs : [core.telegram.org/constructor/urlAuthResultRequest](https://core.telegram.org/constructor/urlAuthResultRequest)

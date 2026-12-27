@@ -9,7 +9,7 @@ textPlain#744694e0 text:string = RichText;
 ```
 
 * ID : `#744694e0`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 59](../../layer/59/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/textPlain/](https://tl.liveproto.dev/constructor/textPlain/)
 * Telegram docs : [core.telegram.org/constructor/textPlain](https://core.telegram.org/constructor/textPlain)

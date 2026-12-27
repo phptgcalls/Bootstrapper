@@ -9,7 +9,7 @@ inputReportReasonPornography#2e59d922 = ReportReason;
 ```
 
 * ID : `#2e59d922`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 43](../../layer/43/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputReportReasonPornography/](https://tl.liveproto.dev/constructor/inputReportReasonPornography/)
 * Telegram docs : [core.telegram.org/constructor/inputReportReasonPornography](https://core.telegram.org/constructor/inputReportReasonPornography)

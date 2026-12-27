@@ -9,7 +9,7 @@ messages.savedGifsNotModified#e8025ca2 = messages.SavedGifs;
 ```
 
 * ID : `#e8025ca2`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 44](../../layer/44/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messages.savedGifsNotModified/](https://tl.liveproto.dev/constructor/messages.savedGifsNotModified/)
 * Telegram docs : [core.telegram.org/constructor/messages.savedGifsNotModified](https://core.telegram.org/constructor/messages.savedGifsNotModified)

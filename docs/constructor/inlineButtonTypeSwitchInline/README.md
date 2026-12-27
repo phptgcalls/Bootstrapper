@@ -7,7 +7,7 @@ inlineButtonTypeSwitchInline#93773ff5 flags:# same_peer:flags.0?true query:strin
 ```
 
 * ID : `#93773ff5`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 229](../../layer/229/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inlineButtonTypeSwitchInline/](https://tl.liveproto.dev/constructor/inlineButtonTypeSwitchInline/)
 * Telegram docs : [core.telegram.org/constructor/inlineButtonTypeSwitchInline](https://core.telegram.org/constructor/inlineButtonTypeSwitchInline)

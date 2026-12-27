@@ -9,7 +9,7 @@ premium.myBoosts#9ae228e2 my_boosts:Vector<MyBoost> chats:Vector<Chat> users:Vec
 ```
 
 * ID : `#9ae228e2`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 166](../../layer/166/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/premium.myBoosts/](https://tl.liveproto.dev/constructor/premium.myBoosts/)
 * Telegram docs : [core.telegram.org/constructor/premium.myBoosts](https://core.telegram.org/constructor/premium.myBoosts)

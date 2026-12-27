@@ -9,8 +9,9 @@ messages.searchCustomEmoji#2c11c0d7 emoticon:string hash:long = EmojiList;
 ```
 
 * ID : `#2c11c0d7`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 152](../../layer/152/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.searchCustomEmoji/](https://tl.liveproto.dev/method/messages.searchCustomEmoji/)
 * Telegram docs : [core.telegram.org/method/messages.searchCustomEmoji](https://core.telegram.org/method/messages.searchCustomEmoji)
 
@@ -19,7 +20,7 @@ messages.searchCustomEmoji#2c11c0d7 emoticon:string hash:long = EmojiList;
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
 | `emoticon` | `string` | Required | The emoji |
-| `hash` | `long` | Required | Hash used for caching, for more info click here |
+| `hash` | `long` | Required | Hash used for caching, for more info click here. |
 
 ## Result
 
@@ -31,7 +32,7 @@ Constructors that can be returned : [`emojiListNotModified`](../../constructor/e
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `EMOTICON_EMPTY` | The emoji is empty |
+| 400 | `EMOTICON_EMPTY` | The emoji is empty. |
 
 ## Related
 

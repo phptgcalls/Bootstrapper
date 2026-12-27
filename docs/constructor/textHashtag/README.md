@@ -7,7 +7,7 @@ textHashtag#519524ea text:RichText = RichText;
 ```
 
 * ID : `#519524ea`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 227](../../layer/227/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/textHashtag/](https://tl.liveproto.dev/constructor/textHashtag/)
 * Telegram docs : [core.telegram.org/constructor/textHashtag](https://core.telegram.org/constructor/textHashtag)

@@ -9,7 +9,7 @@ secureCredentialsEncrypted#33f0ea47 data:bytes hash:bytes secret:bytes = SecureC
 ```
 
 * ID : `#33f0ea47`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 80](../../layer/80/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/secureCredentialsEncrypted/](https://tl.liveproto.dev/constructor/secureCredentialsEncrypted/)
 * Telegram docs : [core.telegram.org/constructor/secureCredentialsEncrypted](https://core.telegram.org/constructor/secureCredentialsEncrypted)

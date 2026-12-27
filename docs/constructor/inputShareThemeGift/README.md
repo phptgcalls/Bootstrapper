@@ -7,7 +7,7 @@ inputShareThemeGift#3fb92b5b stargift:InputSavedStarGift = ShareTheme;
 ```
 
 * ID : `#3fb92b5b`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 232](../../layer/232/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputShareThemeGift/](https://tl.liveproto.dev/constructor/inputShareThemeGift/)
 * Telegram docs : [core.telegram.org/constructor/inputShareThemeGift](https://core.telegram.org/constructor/inputShareThemeGift)

@@ -9,7 +9,7 @@ channelAdminLogEventActionStopPoll#8f079643 message:Message = ChannelAdminLogEve
 ```
 
 * ID : `#8f079643`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 93](../../layer/93/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/channelAdminLogEventActionStopPoll/](https://tl.liveproto.dev/constructor/channelAdminLogEventActionStopPoll/)
 * Telegram docs : [core.telegram.org/constructor/channelAdminLogEventActionStopPoll](https://core.telegram.org/constructor/channelAdminLogEventActionStopPoll)

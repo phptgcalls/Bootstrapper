@@ -2,12 +2,14 @@
 
 # stickerPack
 
+A stickerpack is a group of stickers associated to the same emoji. It is not a sticker pack the way it is usually intended, you may be looking for a [StickerSet](../../type/StickerSet/README.md).
+
 ```tl
 stickerPack#12b299d4 emoticon:string documents:Vector<long> = StickerPack;
 ```
 
 * ID : `#12b299d4`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 22](../../layer/22/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/stickerPack/](https://tl.liveproto.dev/constructor/stickerPack/)
 * Telegram docs : [core.telegram.org/constructor/stickerPack](https://core.telegram.org/constructor/stickerPack)

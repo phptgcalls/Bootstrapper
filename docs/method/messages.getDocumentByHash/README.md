@@ -9,8 +9,9 @@ messages.getDocumentByHash#b1f2061f sha256:bytes size:long mime_type:string = Do
 ```
 
 * ID : `#b1f2061f`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 44](../../layer/44/README.md)
+* Who can use the method : Accounts and bots
 * LiveProto TL : [tl.liveproto.dev/method/messages.getDocumentByHash/](https://tl.liveproto.dev/method/messages.getDocumentByHash/)
 * Telegram docs : [core.telegram.org/method/messages.getDocumentByHash](https://core.telegram.org/method/messages.getDocumentByHash)
 
@@ -32,7 +33,7 @@ Constructors that can be returned : [`documentEmpty`](../../constructor/document
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `SHA256_HASH_INVALID` | The provided SHA256 hash is invalid |
+| 400 | `SHA256_HASH_INVALID` | The provided SHA256 hash is invalid. |
 
 ## Related
 

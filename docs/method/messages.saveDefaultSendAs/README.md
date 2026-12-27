@@ -9,8 +9,9 @@ messages.saveDefaultSendAs#ccfddf96 peer:InputPeer send_as:InputPeer = Bool;
 ```
 
 * ID : `#ccfddf96`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 135](../../layer/135/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.saveDefaultSendAs/](https://tl.liveproto.dev/method/messages.saveDefaultSendAs/)
 * Telegram docs : [core.telegram.org/method/messages.saveDefaultSendAs](https://core.telegram.org/method/messages.saveDefaultSendAs)
 
@@ -31,9 +32,9 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNEL_INVALID` | The provided channel is invalid |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
-| 400 | `SEND_AS_PEER_INVALID` | You can't send messages as the specified peer |
+| 400 | `CHANNEL_INVALID` | The provided channel is invalid. |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
+| 400 | `SEND_AS_PEER_INVALID` | You can't send messages as the specified peer. |
 
 ## Related
 

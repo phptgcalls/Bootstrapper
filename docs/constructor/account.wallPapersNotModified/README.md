@@ -9,7 +9,7 @@ account.wallPapersNotModified#1c199183 = account.WallPapers;
 ```
 
 * ID : `#1c199183`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 93](../../layer/93/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/account.wallPapersNotModified/](https://tl.liveproto.dev/constructor/account.wallPapersNotModified/)
 * Telegram docs : [core.telegram.org/constructor/account.wallPapersNotModified](https://core.telegram.org/constructor/account.wallPapersNotModified)

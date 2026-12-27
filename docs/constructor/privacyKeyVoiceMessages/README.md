@@ -9,7 +9,7 @@ privacyKeyVoiceMessages#697f414 = PrivacyKey;
 ```
 
 * ID : `#0697f414`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 144](../../layer/144/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/privacyKeyVoiceMessages/](https://tl.liveproto.dev/constructor/privacyKeyVoiceMessages/)
 * Telegram docs : [core.telegram.org/constructor/privacyKeyVoiceMessages](https://core.telegram.org/constructor/privacyKeyVoiceMessages)

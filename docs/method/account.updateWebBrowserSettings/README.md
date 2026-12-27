@@ -7,7 +7,7 @@ account.updateWebBrowserSettings#9adf82fe flags:# open_external_browser:flags.0?
 ```
 
 * ID : `#9adf82fe`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 226](../../layer/226/README.md)
 * LiveProto TL : [tl.liveproto.dev/method/account.updateWebBrowserSettings/](https://tl.liveproto.dev/method/account.updateWebBrowserSettings/)
 * Telegram docs : [core.telegram.org/method/account.updateWebBrowserSettings](https://core.telegram.org/method/account.updateWebBrowserSettings)

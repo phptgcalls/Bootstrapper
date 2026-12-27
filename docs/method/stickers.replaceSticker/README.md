@@ -2,15 +2,16 @@
 
 # stickers.replaceSticker
 
-Replace a sticker in a stickerset
+Replace a sticker in a stickerset .
 
 ```tl
 stickers.replaceSticker#4696459a sticker:InputDocument new_sticker:InputStickerSetItem = messages.StickerSet;
 ```
 
 * ID : `#4696459a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 177](../../layer/177/README.md)
+* Who can use the method : Accounts and bots
 * LiveProto TL : [tl.liveproto.dev/method/stickers.replaceSticker/](https://tl.liveproto.dev/method/stickers.replaceSticker/)
 * Telegram docs : [core.telegram.org/method/stickers.replaceSticker](https://core.telegram.org/method/stickers.replaceSticker)
 
@@ -18,8 +19,8 @@ stickers.replaceSticker#4696459a sticker:InputDocument new_sticker:InputStickerS
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `sticker` | [`InputDocument`](../../type/InputDocument/README.md) | Required | Old sticker document |
-| `new_sticker` | [`InputStickerSetItem`](../../type/InputStickerSetItem/README.md) | Required | New sticker |
+| `sticker` | [`InputDocument`](../../type/InputDocument/README.md) | Required | Old sticker document. |
+| `new_sticker` | [`InputStickerSetItem`](../../type/InputStickerSetItem/README.md) | Required | New sticker. |
 
 ## Result
 
@@ -31,7 +32,7 @@ Constructors that can be returned : [`messages.stickerSet`](../../constructor/me
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `STICKER_INVALID` | The provided sticker is invalid |
+| 400 | `STICKER_INVALID` | The provided sticker is invalid. |
 
 ## Related
 

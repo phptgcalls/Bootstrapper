@@ -9,7 +9,7 @@ privacyKeyPhoneP2P#39491cc8 = PrivacyKey;
 ```
 
 * ID : `#39491cc8`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 88](../../layer/88/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/privacyKeyPhoneP2P/](https://tl.liveproto.dev/constructor/privacyKeyPhoneP2P/)
 * Telegram docs : [core.telegram.org/constructor/privacyKeyPhoneP2P](https://core.telegram.org/constructor/privacyKeyPhoneP2P)

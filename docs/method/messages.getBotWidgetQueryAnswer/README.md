@@ -7,7 +7,7 @@ messages.getBotWidgetQueryAnswer#5c550579 peer:InputPeer msg_id:int query_type:W
 ```
 
 * ID : `#5c550579`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 233](../../layer/233/README.md)
 * LiveProto TL : [tl.liveproto.dev/method/messages.getBotWidgetQueryAnswer/](https://tl.liveproto.dev/method/messages.getBotWidgetQueryAnswer/)
 * Telegram docs : [core.telegram.org/method/messages.getBotWidgetQueryAnswer](https://core.telegram.org/method/messages.getBotWidgetQueryAnswer)

@@ -2,15 +2,16 @@
 
 # messages.readMessageContents
 
-Notifies the sender about the recipient having listened a voice message or watched a video, emitting an [updateReadMessagesContents](../../constructor/updateReadMessagesContents/README.md)
+Notifies the sender about the recipient having listened a voice message or watched a video, emitting an [updateReadMessagesContents](../../constructor/updateReadMessagesContents/README.md).
 
 ```tl
 messages.readMessageContents#36a73f77 id:Vector<int> = messages.AffectedMessages;
 ```
 
 * ID : `#36a73f77`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 17](../../layer/17/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.readMessageContents/](https://tl.liveproto.dev/method/messages.readMessageContents/)
 * Telegram docs : [core.telegram.org/method/messages.readMessageContents](https://core.telegram.org/method/messages.readMessageContents)
 

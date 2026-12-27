@@ -9,7 +9,7 @@ encryptedFileEmpty#c21f497e = EncryptedFile;
 ```
 
 * ID : `#c21f497e`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 8](../../layer/8/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/encryptedFileEmpty/](https://tl.liveproto.dev/constructor/encryptedFileEmpty/)
 * Telegram docs : [core.telegram.org/constructor/encryptedFileEmpty](https://core.telegram.org/constructor/encryptedFileEmpty)

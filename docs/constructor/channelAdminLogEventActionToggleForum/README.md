@@ -9,7 +9,7 @@ channelAdminLogEventActionToggleForum#2cc6383 new_value:Bool = ChannelAdminLogEv
 ```
 
 * ID : `#02cc6383`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 148](../../layer/148/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/channelAdminLogEventActionToggleForum/](https://tl.liveproto.dev/constructor/channelAdminLogEventActionToggleForum/)
 * Telegram docs : [core.telegram.org/constructor/channelAdminLogEventActionToggleForum](https://core.telegram.org/constructor/channelAdminLogEventActionToggleForum)

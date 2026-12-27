@@ -2,15 +2,16 @@
 
 # stats.getPollStats
 
-Get statistics for a poll sent in a message
+Get statistics for a poll sent in a message.
 
 ```tl
 stats.getPollStats#c27dfa68 flags:# dark:flags.0?true peer:InputPeer msg_id:int = stats.PollStats;
 ```
 
 * ID : `#c27dfa68`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 225](../../layer/225/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/stats.getPollStats/](https://tl.liveproto.dev/method/stats.getPollStats/)
 * Telegram docs : [core.telegram.org/method/stats.getPollStats](https://core.telegram.org/method/stats.getPollStats)
 
@@ -33,7 +34,7 @@ Constructors that can be returned : [`stats.pollStats`](../../constructor/stats.
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Related
 

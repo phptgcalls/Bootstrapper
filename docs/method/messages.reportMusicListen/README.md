@@ -2,15 +2,16 @@
 
 # messages.reportMusicListen
 
-Report the listening duration of a music track (audio document without the voice flag), see here for more info on the full flow
+Report the listening duration of a music track (audio document without the voice flag), see here for more info on the full flow.
 
 ```tl
 messages.reportMusicListen#ddbcd819 id:InputDocument listened_duration:int = Bool;
 ```
 
 * ID : `#ddbcd819`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 224](../../layer/224/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.reportMusicListen/](https://tl.liveproto.dev/method/messages.reportMusicListen/)
 * Telegram docs : [core.telegram.org/method/messages.reportMusicListen](https://core.telegram.org/method/messages.reportMusicListen)
 

@@ -9,7 +9,7 @@ inputStickeredMediaDocument#438865b id:InputDocument = InputStickeredMedia;
 ```
 
 * ID : `#0438865b`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 56](../../layer/56/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputStickeredMediaDocument/](https://tl.liveproto.dev/constructor/inputStickeredMediaDocument/)
 * Telegram docs : [core.telegram.org/constructor/inputStickeredMediaDocument](https://core.telegram.org/constructor/inputStickeredMediaDocument)

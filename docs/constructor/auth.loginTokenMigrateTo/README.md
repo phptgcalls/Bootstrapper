@@ -9,7 +9,7 @@ auth.loginTokenMigrateTo#68e9916 dc_id:int token:bytes = auth.LoginToken;
 ```
 
 * ID : `#068e9916`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 107](../../layer/107/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/auth.loginTokenMigrateTo/](https://tl.liveproto.dev/constructor/auth.loginTokenMigrateTo/)
 * Telegram docs : [core.telegram.org/constructor/auth.loginTokenMigrateTo](https://core.telegram.org/constructor/auth.loginTokenMigrateTo)

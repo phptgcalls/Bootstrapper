@@ -9,7 +9,7 @@ inputPrivacyValueDisallowBots#c4e57915 = InputPrivacyRule;
 ```
 
 * ID : `#c4e57915`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 193](../../layer/193/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputPrivacyValueDisallowBots/](https://tl.liveproto.dev/constructor/inputPrivacyValueDisallowBots/)
 * Telegram docs : [core.telegram.org/constructor/inputPrivacyValueDisallowBots](https://core.telegram.org/constructor/inputPrivacyValueDisallowBots)

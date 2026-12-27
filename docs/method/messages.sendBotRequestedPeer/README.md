@@ -2,15 +2,16 @@
 
 # messages.sendBotRequestedPeer
 
-Send one or more chosen peers, as requested by a keyboardButtonRequestPeer button
+Send one or more chosen peers, as requested by a keyboardButtonRequestPeer button.
 
 ```tl
 messages.sendBotRequestedPeer#6c5cf2a7 flags:# peer:InputPeer msg_id:flags.0?int webapp_req_id:flags.1?string button_id:int requested_peers:Vector<InputPeer> = Updates;
 ```
 
 * ID : `#6c5cf2a7`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 152](../../layer/152/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.sendBotRequestedPeer/](https://tl.liveproto.dev/method/messages.sendBotRequestedPeer/)
 * Telegram docs : [core.telegram.org/method/messages.sendBotRequestedPeer](https://core.telegram.org/method/messages.sendBotRequestedPeer)
 
@@ -19,11 +20,11 @@ messages.sendBotRequestedPeer#6c5cf2a7 flags:# peer:InputPeer msg_id:flags.0?int
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
 | `flags` | `#` | Bit field | Flags, see TL conditional fields |
-| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | The bot that sent the keyboardButtonRequestPeer button |
-| `msg_id` | `int` | Optional `flags.0` | ID of the message that contained the reply keyboard with the keyboardButtonRequestPeer button |
-| `webapp_req_id` | `string` | Optional `flags.1` | If the button was prepared for a Mini App , the Mini App request ID returned by [bots.requestWebViewButton](../../method/bots.requestWebViewButton/README.md) |
-| `button_id` | `int` | Required | The button\_id field from the keyboardButtonRequestPeer constructor |
-| `requested_peers` | `Vector<`[`InputPeer`](../../type/InputPeer/README.md)`>` | Required | The chosen peers |
+| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | The bot that sent the keyboardButtonRequestPeer button. |
+| `msg_id` | `int` | Optional `flags.0` | ID of the message that contained the reply keyboard with the keyboardButtonRequestPeer button. |
+| `webapp_req_id` | `string` | Optional `flags.1` | If the button was prepared for a Mini App , the Mini App request ID returned by [bots.requestWebViewButton](../../method/bots.requestWebViewButton/README.md). |
+| `button_id` | `int` | Required | The button\_id field from the keyboardButtonRequestPeer constructor. |
+| `requested_peers` | `Vector<`[`InputPeer`](../../type/InputPeer/README.md)`>` | Required | The chosen peers. |
 
 ## Result
 
@@ -35,8 +36,8 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `MESSAGE_ID_INVALID` | The provided message id is invalid |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 400 | `MESSAGE_ID_INVALID` | The provided message id is invalid. |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Related
 

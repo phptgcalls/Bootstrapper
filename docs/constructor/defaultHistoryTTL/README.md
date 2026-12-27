@@ -9,7 +9,7 @@ defaultHistoryTTL#43b46b20 period:int = DefaultHistoryTTL;
 ```
 
 * ID : `#43b46b20`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 150](../../layer/150/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/defaultHistoryTTL/](https://tl.liveproto.dev/constructor/defaultHistoryTTL/)
 * Telegram docs : [core.telegram.org/constructor/defaultHistoryTTL](https://core.telegram.org/constructor/defaultHistoryTTL)

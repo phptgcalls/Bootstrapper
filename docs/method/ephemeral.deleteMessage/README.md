@@ -7,7 +7,7 @@ ephemeral.deleteMessage#92f6e797 flags:# peer:flags.0?InputPeer receiver_id:Inpu
 ```
 
 * ID : `#92f6e797`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 228](../../layer/228/README.md)
 * LiveProto TL : [tl.liveproto.dev/method/ephemeral.deleteMessage/](https://tl.liveproto.dev/method/ephemeral.deleteMessage/)
 * Telegram docs : [core.telegram.org/method/ephemeral.deleteMessage](https://core.telegram.org/method/ephemeral.deleteMessage)

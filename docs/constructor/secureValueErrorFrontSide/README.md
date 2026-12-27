@@ -9,7 +9,7 @@ secureValueErrorFrontSide#be3dfa type:SecureValueType file_hash:bytes text:strin
 ```
 
 * ID : `#00be3dfa`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 81](../../layer/81/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/secureValueErrorFrontSide/](https://tl.liveproto.dev/constructor/secureValueErrorFrontSide/)
 * Telegram docs : [core.telegram.org/constructor/secureValueErrorFrontSide](https://core.telegram.org/constructor/secureValueErrorFrontSide)

@@ -9,7 +9,7 @@ inputPrivacyValueDisallowContacts#ba52007 = InputPrivacyRule;
 ```
 
 * ID : `#0ba52007`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 19](../../layer/19/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputPrivacyValueDisallowContacts/](https://tl.liveproto.dev/constructor/inputPrivacyValueDisallowContacts/)
 * Telegram docs : [core.telegram.org/constructor/inputPrivacyValueDisallowContacts](https://core.telegram.org/constructor/inputPrivacyValueDisallowContacts)

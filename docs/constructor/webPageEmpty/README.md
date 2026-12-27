@@ -9,7 +9,7 @@ webPageEmpty#211a1788 flags:# id:long url:flags.0?string = WebPage;
 ```
 
 * ID : `#211a1788`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 26](../../layer/26/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/webPageEmpty/](https://tl.liveproto.dev/constructor/webPageEmpty/)
 * Telegram docs : [core.telegram.org/constructor/webPageEmpty](https://core.telegram.org/constructor/webPageEmpty)

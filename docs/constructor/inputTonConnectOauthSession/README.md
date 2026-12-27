@@ -7,7 +7,7 @@ inputTonConnectOauthSession#629f66ce session_id:long challenge_answer:bytes body
 ```
 
 * ID : `#629f66ce`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 231](../../layer/231/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputTonConnectOauthSession/](https://tl.liveproto.dev/constructor/inputTonConnectOauthSession/)
 * Telegram docs : [core.telegram.org/constructor/inputTonConnectOauthSession](https://core.telegram.org/constructor/inputTonConnectOauthSession)

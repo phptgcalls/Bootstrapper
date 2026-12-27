@@ -2,15 +2,16 @@
 
 # bots.getBotInfo
 
-Get localized name, about text and description of a bot (or of the current account, if called by a bot)
+Get localized name, about text and description of a bot (or of the current account, if called by a bot).
 
 ```tl
 bots.getBotInfo#dcd914fd flags:# bot:flags.0?InputUser lang_code:string = bots.BotInfo;
 ```
 
 * ID : `#dcd914fd`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 154](../../layer/154/README.md)
+* Who can use the method : Accounts and bots
 * LiveProto TL : [tl.liveproto.dev/method/bots.getBotInfo/](https://tl.liveproto.dev/method/bots.getBotInfo/)
 * Telegram docs : [core.telegram.org/method/bots.getBotInfo](https://core.telegram.org/method/bots.getBotInfo)
 
@@ -19,8 +20,8 @@ bots.getBotInfo#dcd914fd flags:# bot:flags.0?InputUser lang_code:string = bots.B
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
 | `flags` | `#` | Bit field | Flags, see TL conditional fields |
-| `bot` | [`InputUser`](../../type/InputUser/README.md) | Optional `flags.0` | If called by a user, must contain the peer of a bot we own |
-| `lang_code` | `string` | Required | Language code, if left empty this method will return the fallback about text and description |
+| `bot` | [`InputUser`](../../type/InputUser/README.md) | Optional `flags.0` | If called by a user, must contain the peer of a bot we own. |
+| `lang_code` | `string` | Required | Language code, if left empty this method will return the fallback about text and description. |
 
 ## Result
 
@@ -32,9 +33,9 @@ Constructors that can be returned : [`bots.botInfo`](../../constructor/bots.botI
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `BOT_INVALID` | This is not a valid bot |
-| 400 | `LANG_CODE_INVALID` | The specified language code is invalid |
-| 400 | `USER_BOT_INVALID` | User accounts must provide the bot method parameter when calling this method. If there is no such method parameter, this method can only be invoked by bot accounts |
+| 400 | `BOT_INVALID` | This is not a valid bot. |
+| 400 | `LANG_CODE_INVALID` | The specified language code is invalid. |
+| 400 | `USER_BOT_INVALID` | User accounts must provide the bot method parameter when calling this method. If there is no such method parameter, this method can only be invoked by bot accounts. |
 
 ## Related
 

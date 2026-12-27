@@ -9,7 +9,7 @@ statsDateRangeDays#b637edaf min_date:int max_date:int = StatsDateRangeDays;
 ```
 
 * ID : `#b637edaf`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 111](../../layer/111/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/statsDateRangeDays/](https://tl.liveproto.dev/constructor/statsDateRangeDays/)
 * Telegram docs : [core.telegram.org/constructor/statsDateRangeDays](https://core.telegram.org/constructor/statsDateRangeDays)

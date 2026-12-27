@@ -9,8 +9,9 @@ messages.requestUrlAuth#894cc99c flags:# peer:flags.1?InputPeer msg_id:flags.1?i
 ```
 
 * ID : `#894cc99c`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 100](../../layer/100/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.requestUrlAuth/](https://tl.liveproto.dev/method/messages.requestUrlAuth/)
 * Telegram docs : [core.telegram.org/method/messages.requestUrlAuth](https://core.telegram.org/method/messages.requestUrlAuth)
 
@@ -35,9 +36,9 @@ Constructors that can be returned : [`urlAuthResultRequest`](../../constructor/u
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 500 | `OAUTH_REQUEST_INVALID` | The specified OAuth request is invalid |
-| 400 | `URL_EXPIRED` | The specified OAuth request has expired |
-| 400 | `URL_INVALID` | Invalid URL provided |
+| 500 | `OAUTH_REQUEST_INVALID` | The specified OAuth request is invalid. |
+| 400 | `URL_EXPIRED` | The specified OAuth request has expired. |
+| 400 | `URL_INVALID` | Invalid URL provided. |
 
 ## Related
 

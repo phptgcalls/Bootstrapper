@@ -9,7 +9,7 @@ inputBusinessBotRecipients#c4e5921e flags:# existing_chats:flags.0?true new_chat
 ```
 
 * ID : `#c4e5921e`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 177](../../layer/177/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputBusinessBotRecipients/](https://tl.liveproto.dev/constructor/inputBusinessBotRecipients/)
 * Telegram docs : [core.telegram.org/constructor/inputBusinessBotRecipients](https://core.telegram.org/constructor/inputBusinessBotRecipients)

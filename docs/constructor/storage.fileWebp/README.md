@@ -9,7 +9,7 @@ storage.fileWebp#1081464c = storage.FileType;
 ```
 
 * ID : `#1081464c`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/storage.fileWebp/](https://tl.liveproto.dev/constructor/storage.fileWebp/)
 * Telegram docs : [core.telegram.org/constructor/storage.fileWebp](https://core.telegram.org/constructor/storage.fileWebp)

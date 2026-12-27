@@ -9,7 +9,7 @@ inputGroupCallInviteMessage#8c10603f msg_id:int = InputGroupCall;
 ```
 
 * ID : `#8c10603f`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 202](../../layer/202/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputGroupCallInviteMessage/](https://tl.liveproto.dev/constructor/inputGroupCallInviteMessage/)
 * Telegram docs : [core.telegram.org/constructor/inputGroupCallInviteMessage](https://core.telegram.org/constructor/inputGroupCallInviteMessage)

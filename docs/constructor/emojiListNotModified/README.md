@@ -9,7 +9,7 @@ emojiListNotModified#481eadfa = EmojiList;
 ```
 
 * ID : `#481eadfa`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 152](../../layer/152/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/emojiListNotModified/](https://tl.liveproto.dev/constructor/emojiListNotModified/)
 * Telegram docs : [core.telegram.org/constructor/emojiListNotModified](https://core.telegram.org/constructor/emojiListNotModified)

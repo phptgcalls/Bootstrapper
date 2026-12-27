@@ -9,8 +9,9 @@ channels.setStickers#ea8ca4f9 channel:InputChannel stickerset:InputStickerSet = 
 ```
 
 * ID : `#ea8ca4f9`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 71](../../layer/71/README.md)
+* Who can use the method : Accounts and bots
 * LiveProto TL : [tl.liveproto.dev/method/channels.setStickers/](https://tl.liveproto.dev/method/channels.setStickers/)
 * Telegram docs : [core.telegram.org/method/channels.setStickers](https://core.telegram.org/method/channels.setStickers)
 
@@ -31,10 +32,10 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNEL_INVALID` | The provided channel is invalid |
-| 400 | `CHAT_ID_INVALID` | The provided chat id is invalid |
-| 400 | `PARTICIPANTS_TOO_FEW` | Not enough participants |
-| 406 | `STICKERSET_OWNER_ANONYMOUS` | Provided stickerset can't be installed as group stickerset to prevent admin deanonymization |
+| 400 | `CHANNEL_INVALID` | The provided channel is invalid. |
+| 400 | `CHAT_ID_INVALID` | The provided chat id is invalid. |
+| 400 | `PARTICIPANTS_TOO_FEW` | Not enough participants. |
+| 406 | `STICKERSET_OWNER_ANONYMOUS` | Provided stickerset can't be installed as group stickerset to prevent admin deanonymization. |
 
 ## Related
 

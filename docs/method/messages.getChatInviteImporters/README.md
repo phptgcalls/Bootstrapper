@@ -9,8 +9,9 @@ messages.getChatInviteImporters#df04dd4e flags:# requested:flags.0?true subscrip
 ```
 
 * ID : `#df04dd4e`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 124](../../layer/124/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.getChatInviteImporters/](https://tl.liveproto.dev/method/messages.getChatInviteImporters/)
 * Telegram docs : [core.telegram.org/method/messages.getChatInviteImporters](https://core.telegram.org/method/messages.getChatInviteImporters)
 
@@ -20,12 +21,12 @@ messages.getChatInviteImporters#df04dd4e flags:# requested:flags.0?true subscrip
 | --- | --- | --- | --- |
 | `flags` | `#` | Bit field | Flags, see TL conditional fields |
 | `requested` | `true` | Flag `flags.0` | If set, only returns info about users with pending join requests |
-| `subscription_expired` | `true` | Flag `flags.3` | Set this flag if the link is a Telegram Star subscription link and only members with already expired subscription must be returned |
+| `subscription_expired` | `true` | Flag `flags.3` | Set this flag if the link is a Telegram Star subscription link and only members with already expired subscription must be returned. |
 | `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | Chat |
 | `link` | `string` | Optional `flags.1` | Invite link |
-| `q` | `string` | Optional `flags.2` | Search for a user in the pending join requests list: only available when the requested flag is set, cannot be used together with a specific link |
+| `q` | `string` | Optional `flags.2` | Search for a user in the pending join requests list: only available when the requested flag is set, cannot be used together with a specific link. |
 | `offset_date` | `int` | Required | Offsets for pagination, for more info click here |
-| `offset_user` | [`InputUser`](../../type/InputUser/README.md) | Required | User ID for pagination: if set, offset\_date must also be set |
+| `offset_user` | [`InputUser`](../../type/InputUser/README.md) | Required | User ID for pagination: if set, offset\_date must also be set. |
 | `limit` | `int` | Required | Maximum number of results to return, see pagination |
 
 ## Result
@@ -38,13 +39,13 @@ Constructors that can be returned : [`messages.chatInviteImporters`](../../const
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNEL_INVALID` | The provided channel is invalid |
-| 400 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup |
-| 400 | `CHAT_ADMIN_REQUIRED` | You must be an admin in this chat to do this |
-| 403 | `CHAT_WRITE_FORBIDDEN` | You can't write in this chat |
-| 400 | `INVITE_HASH_EXPIRED` | The invite link has expired |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
-| 400 | `SEARCH_WITH_LINK_NOT_SUPPORTED` | You cannot provide a search query and an invite link at the same time |
+| 400 | `CHANNEL_INVALID` | The provided channel is invalid. |
+| 400 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup. |
+| 400 | `CHAT_ADMIN_REQUIRED` | You must be an admin in this chat to do this. |
+| 403 | `CHAT_WRITE_FORBIDDEN` | You can't write in this chat. |
+| 400 | `INVITE_HASH_EXPIRED` | The invite link has expired. |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
+| 400 | `SEARCH_WITH_LINK_NOT_SUPPORTED` | You cannot provide a search query and an invite link at the same time. |
 
 ## Related
 

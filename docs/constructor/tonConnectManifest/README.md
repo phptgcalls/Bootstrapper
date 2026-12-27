@@ -7,7 +7,7 @@ tonConnectManifest#12229264 flags:# url:string name:string icon:flags.0?WebDocum
 ```
 
 * ID : `#12229264`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 230](../../layer/230/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/tonConnectManifest/](https://tl.liveproto.dev/constructor/tonConnectManifest/)
 * Telegram docs : [core.telegram.org/constructor/tonConnectManifest](https://core.telegram.org/constructor/tonConnectManifest)

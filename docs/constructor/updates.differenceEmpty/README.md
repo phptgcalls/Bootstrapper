@@ -9,7 +9,7 @@ updates.differenceEmpty#5d75a138 date:int seq:int = updates.Difference;
 ```
 
 * ID : `#5d75a138`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/updates.differenceEmpty/](https://tl.liveproto.dev/constructor/updates.differenceEmpty/)
 * Telegram docs : [core.telegram.org/constructor/updates.differenceEmpty](https://core.telegram.org/constructor/updates.differenceEmpty)

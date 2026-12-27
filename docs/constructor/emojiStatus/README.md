@@ -9,7 +9,7 @@ emojiStatus#e7ff068a flags:# document_id:long until:flags.0?int = EmojiStatus;
 ```
 
 * ID : `#e7ff068a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 145](../../layer/145/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/emojiStatus/](https://tl.liveproto.dev/constructor/emojiStatus/)
 * Telegram docs : [core.telegram.org/constructor/emojiStatus](https://core.telegram.org/constructor/emojiStatus)

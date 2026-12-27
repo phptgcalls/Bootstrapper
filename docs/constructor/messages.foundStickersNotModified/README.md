@@ -9,7 +9,7 @@ messages.foundStickersNotModified#6010c534 flags:# next_offset:flags.0?int = mes
 ```
 
 * ID : `#6010c534`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 195](../../layer/195/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messages.foundStickersNotModified/](https://tl.liveproto.dev/constructor/messages.foundStickersNotModified/)
 * Telegram docs : [core.telegram.org/constructor/messages.foundStickersNotModified](https://core.telegram.org/constructor/messages.foundStickersNotModified)

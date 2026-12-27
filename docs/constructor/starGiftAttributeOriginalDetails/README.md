@@ -9,7 +9,7 @@ starGiftAttributeOriginalDetails#e0bff26c flags:# sender_id:flags.0?Peer recipie
 ```
 
 * ID : `#e0bff26c`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 196](../../layer/196/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/starGiftAttributeOriginalDetails/](https://tl.liveproto.dev/constructor/starGiftAttributeOriginalDetails/)
 * Telegram docs : [core.telegram.org/constructor/starGiftAttributeOriginalDetails](https://core.telegram.org/constructor/starGiftAttributeOriginalDetails)

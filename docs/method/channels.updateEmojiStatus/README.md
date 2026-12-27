@@ -2,15 +2,16 @@
 
 # channels.updateEmojiStatus
 
-Set an emoji status for a channel or supergroup
+Set an emoji status for a channel or supergroup.
 
 ```tl
 channels.updateEmojiStatus#f0d3e6a8 channel:InputChannel emoji_status:EmojiStatus = Updates;
 ```
 
 * ID : `#f0d3e6a8`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 168](../../layer/168/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/channels.updateEmojiStatus/](https://tl.liveproto.dev/method/channels.updateEmojiStatus/)
 * Telegram docs : [core.telegram.org/method/channels.updateEmojiStatus](https://core.telegram.org/method/channels.updateEmojiStatus)
 
@@ -18,7 +19,7 @@ channels.updateEmojiStatus#f0d3e6a8 channel:InputChannel emoji_status:EmojiStatu
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `channel` | [`InputChannel`](../../type/InputChannel/README.md) | Required | The channel/supergroup, must have at least channel\_emoji\_status\_level\_min/group\_emoji\_status\_level\_min boosts |
+| `channel` | [`InputChannel`](../../type/InputChannel/README.md) | Required | The channel/supergroup, must have at least channel\_emoji\_status\_level\_min/group\_emoji\_status\_level\_min boosts. |
 | `emoji_status` | [`EmojiStatus`](../../type/EmojiStatus/README.md) | Required | Emoji status to set |
 
 ## Result
@@ -31,7 +32,7 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNEL_INVALID` | The provided channel is invalid |
+| 400 | `CHANNEL_INVALID` | The provided channel is invalid. |
 
 ## Related
 

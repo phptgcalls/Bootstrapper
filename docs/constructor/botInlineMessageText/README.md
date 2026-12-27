@@ -9,7 +9,7 @@ botInlineMessageText#8c7f65e2 flags:# no_webpage:flags.0?true invert_media:flags
 ```
 
 * ID : `#8c7f65e2`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 45](../../layer/45/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/botInlineMessageText/](https://tl.liveproto.dev/constructor/botInlineMessageText/)
 * Telegram docs : [core.telegram.org/constructor/botInlineMessageText](https://core.telegram.org/constructor/botInlineMessageText)

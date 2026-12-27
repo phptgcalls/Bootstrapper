@@ -9,8 +9,9 @@ account.updateTheme#2bf40ccc flags:# format:string theme:InputTheme slug:flags.0
 ```
 
 * ID : `#2bf40ccc`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 105](../../layer/105/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.updateTheme/](https://tl.liveproto.dev/method/account.updateTheme/)
 * Telegram docs : [core.telegram.org/method/account.updateTheme](https://core.telegram.org/method/account.updateTheme)
 
@@ -36,7 +37,7 @@ Constructors that can be returned : [`theme`](../../constructor/theme/README.md)
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `THEME_INVALID` | Invalid theme provided |
+| 400 | `THEME_INVALID` | Invalid theme provided. |
 
 ## Related
 

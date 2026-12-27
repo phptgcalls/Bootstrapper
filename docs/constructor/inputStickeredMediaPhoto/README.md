@@ -9,7 +9,7 @@ inputStickeredMediaPhoto#4a992157 id:InputPhoto = InputStickeredMedia;
 ```
 
 * ID : `#4a992157`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 56](../../layer/56/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputStickeredMediaPhoto/](https://tl.liveproto.dev/constructor/inputStickeredMediaPhoto/)
 * Telegram docs : [core.telegram.org/constructor/inputStickeredMediaPhoto](https://core.telegram.org/constructor/inputStickeredMediaPhoto)

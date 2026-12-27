@@ -7,7 +7,7 @@ wallet.secretPhraseParts#e6d0ef01 token:string dcs:Vector<int> = wallet.SecretPh
 ```
 
 * ID : `#e6d0ef01`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 230](../../layer/230/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/wallet.secretPhraseParts/](https://tl.liveproto.dev/constructor/wallet.secretPhraseParts/)
 * Telegram docs : [core.telegram.org/constructor/wallet.secretPhraseParts](https://core.telegram.org/constructor/wallet.secretPhraseParts)

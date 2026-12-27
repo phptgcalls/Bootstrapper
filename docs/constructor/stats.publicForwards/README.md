@@ -9,7 +9,7 @@ stats.publicForwards#93037e20 flags:# count:int forwards:Vector<PublicForward> n
 ```
 
 * ID : `#93037e20`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 167](../../layer/167/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/stats.publicForwards/](https://tl.liveproto.dev/constructor/stats.publicForwards/)
 * Telegram docs : [core.telegram.org/constructor/stats.publicForwards](https://core.telegram.org/constructor/stats.publicForwards)

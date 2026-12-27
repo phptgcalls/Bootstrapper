@@ -9,7 +9,7 @@ starsTransactionPeerFragment#e92fd902 = StarsTransactionPeer;
 ```
 
 * ID : `#e92fd902`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 181](../../layer/181/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/starsTransactionPeerFragment/](https://tl.liveproto.dev/constructor/starsTransactionPeerFragment/)
 * Telegram docs : [core.telegram.org/constructor/starsTransactionPeerFragment](https://core.telegram.org/constructor/starsTransactionPeerFragment)

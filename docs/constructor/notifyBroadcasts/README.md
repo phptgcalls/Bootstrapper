@@ -9,7 +9,7 @@ notifyBroadcasts#d612e8ef = NotifyPeer;
 ```
 
 * ID : `#d612e8ef`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 87](../../layer/87/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/notifyBroadcasts/](https://tl.liveproto.dev/constructor/notifyBroadcasts/)
 * Telegram docs : [core.telegram.org/constructor/notifyBroadcasts](https://core.telegram.org/constructor/notifyBroadcasts)

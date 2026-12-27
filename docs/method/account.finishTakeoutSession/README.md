@@ -2,15 +2,16 @@
 
 # account.finishTakeoutSession
 
-Terminate a takeout session, see here for more info
+Terminate a takeout session, see here for more info.
 
 ```tl
 account.finishTakeoutSession#1d2652ee flags:# success:flags.0?true = Bool;
 ```
 
 * ID : `#1d2652ee`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 81](../../layer/81/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.finishTakeoutSession/](https://tl.liveproto.dev/method/account.finishTakeoutSession/)
 * Telegram docs : [core.telegram.org/method/account.finishTakeoutSession](https://core.telegram.org/method/account.finishTakeoutSession)
 
@@ -31,7 +32,7 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 403 | `TAKEOUT_REQUIRED` | A takeout session needs to be initialized first, see here for more info |
+| 403 | `TAKEOUT_REQUIRED` | A takeout session needs to be initialized first, see here for more info. |
 
 ## Related
 

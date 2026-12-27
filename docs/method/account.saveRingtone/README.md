@@ -2,15 +2,16 @@
 
 # account.saveRingtone
 
-Save or remove saved notification sound
+Save or remove saved notification sound.
 
 ```tl
 account.saveRingtone#3dea5b03 id:InputDocument unsave:Bool = account.SavedRingtone;
 ```
 
 * ID : `#3dea5b03`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 140](../../layer/140/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.saveRingtone/](https://tl.liveproto.dev/method/account.saveRingtone/)
 * Telegram docs : [core.telegram.org/method/account.saveRingtone](https://core.telegram.org/method/account.saveRingtone)
 
@@ -31,7 +32,7 @@ Constructors that can be returned : [`account.savedRingtone`](../../constructor/
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `RINGTONE_INVALID` | The specified ringtone is invalid |
+| 400 | `RINGTONE_INVALID` | The specified ringtone is invalid. |
 
 ## Related
 

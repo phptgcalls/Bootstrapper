@@ -2,15 +2,16 @@
 
 # channels.toggleAutotranslation
 
-Toggle autotranslation in a channel, for all users: see here for more info
+Toggle autotranslation in a channel, for all users: see here for more info.
 
 ```tl
 channels.toggleAutotranslation#167fc0a1 channel:InputChannel enabled:Bool = Updates;
 ```
 
 * ID : `#167fc0a1`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 203](../../layer/203/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/channels.toggleAutotranslation/](https://tl.liveproto.dev/method/channels.toggleAutotranslation/)
 * Telegram docs : [core.telegram.org/method/channels.toggleAutotranslation](https://core.telegram.org/method/channels.toggleAutotranslation)
 
@@ -18,8 +19,8 @@ channels.toggleAutotranslation#167fc0a1 channel:InputChannel enabled:Bool = Upda
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `channel` | [`InputChannel`](../../type/InputChannel/README.md) | Required | The channel where to toggle autotranslation |
-| `enabled` | [`Bool`](../../type/Bool/README.md) | Required | Whether to enable or disable autotranslation |
+| `channel` | [`InputChannel`](../../type/InputChannel/README.md) | Required | The channel where to toggle autotranslation. |
+| `enabled` | [`Bool`](../../type/Bool/README.md) | Required | Whether to enable or disable autotranslation. |
 
 ## Result
 
@@ -31,7 +32,7 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNEL_INVALID` | The provided channel is invalid |
+| 400 | `CHANNEL_INVALID` | The provided channel is invalid. |
 
 ## Layer history
 

@@ -9,8 +9,9 @@ messages.getPollResults#eda3e33b peer:InputPeer msg_id:int poll_hash:long = Upda
 ```
 
 * ID : `#eda3e33b`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 91](../../layer/91/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.getPollResults/](https://tl.liveproto.dev/method/messages.getPollResults/)
 * Telegram docs : [core.telegram.org/method/messages.getPollResults](https://core.telegram.org/method/messages.getPollResults)
 
@@ -32,8 +33,8 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `MESSAGE_ID_INVALID` | The provided message id is invalid |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 400 | `MESSAGE_ID_INVALID` | The provided message id is invalid. |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Related
 

@@ -9,7 +9,7 @@ phoneCallDiscarded#50ca4de1 flags:# need_rating:flags.2?true need_debug:flags.3?
 ```
 
 * ID : `#50ca4de1`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 65](../../layer/65/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/phoneCallDiscarded/](https://tl.liveproto.dev/constructor/phoneCallDiscarded/)
 * Telegram docs : [core.telegram.org/constructor/phoneCallDiscarded](https://core.telegram.org/constructor/phoneCallDiscarded)

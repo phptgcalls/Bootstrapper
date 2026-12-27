@@ -7,7 +7,7 @@ walletTransactionPeerChannel#54e70c31 flags:# channel_id:long address:string dom
 ```
 
 * ID : `#54e70c31`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 232](../../layer/232/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/walletTransactionPeerChannel/](https://tl.liveproto.dev/constructor/walletTransactionPeerChannel/)
 * Telegram docs : [core.telegram.org/constructor/walletTransactionPeerChannel](https://core.telegram.org/constructor/walletTransactionPeerChannel)
@@ -25,11 +25,11 @@ walletTransactionPeerChannel#54e70c31 flags:# channel_id:long address:string dom
 
 [`WalletTransactionPeer`](../../type/WalletTransactionPeer/README.md)
 
-Other constructors of this type : [`walletTransactionPeerUser`](../../constructor/walletTransactionPeerUser/README.md) , [`walletTransactionPeerAddress`](../../constructor/walletTransactionPeerAddress/README.md) , [`walletTransactionPeerOnramp`](../../constructor/walletTransactionPeerOnramp/README.md) , [`walletTransactionPeerUnsupported`](../../constructor/walletTransactionPeerUnsupported/README.md) , [`walletTransactionPeerTelegramGift`](../../constructor/walletTransactionPeerTelegramGift/README.md)
+Other constructors of this type : [`walletTransactionPeerUser`](../../constructor/walletTransactionPeerUser/README.md) , [`walletTransactionPeerAddress`](../../constructor/walletTransactionPeerAddress/README.md) , [`walletTransactionPeerOnramp`](../../constructor/walletTransactionPeerOnramp/README.md) , [`walletTransactionPeerUnsupported`](../../constructor/walletTransactionPeerUnsupported/README.md) , [`walletTransactionPeerTelegramGift`](../../constructor/walletTransactionPeerTelegramGift/README.md) , [`walletTransactionPeerOnchainGift`](../../constructor/walletTransactionPeerOnchainGift/README.md) , [`walletTransactionPeerStaking`](../../constructor/walletTransactionPeerStaking/README.md)
 
 ## Related
 
-[`walletTransactionPeerAddress`](../../constructor/walletTransactionPeerAddress/README.md) , [`walletTransactionPeerOnramp`](../../constructor/walletTransactionPeerOnramp/README.md) , [`walletTransactionPeerUnsupported`](../../constructor/walletTransactionPeerUnsupported/README.md) , [`walletTransactionPeerUser`](../../constructor/walletTransactionPeerUser/README.md) , [`walletTransactionPeerTelegramGift`](../../constructor/walletTransactionPeerTelegramGift/README.md) , [`peerChannel`](../../constructor/peerChannel/README.md) , [`walletTransaction`](../../constructor/walletTransaction/README.md) , [`inputPeerChannel`](../../constructor/inputPeerChannel/README.md)
+[`walletTransactionPeerAddress`](../../constructor/walletTransactionPeerAddress/README.md) , [`walletTransactionPeerOnramp`](../../constructor/walletTransactionPeerOnramp/README.md) , [`walletTransactionPeerStaking`](../../constructor/walletTransactionPeerStaking/README.md) , [`walletTransactionPeerUnsupported`](../../constructor/walletTransactionPeerUnsupported/README.md) , [`walletTransactionPeerUser`](../../constructor/walletTransactionPeerUser/README.md) , [`walletTransactionPeerOnchainGift`](../../constructor/walletTransactionPeerOnchainGift/README.md) , [`walletTransactionPeerTelegramGift`](../../constructor/walletTransactionPeerTelegramGift/README.md) , [`peerChannel`](../../constructor/peerChannel/README.md)
 
 ## Layer history
 

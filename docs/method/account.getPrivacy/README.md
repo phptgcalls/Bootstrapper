@@ -9,8 +9,9 @@ account.getPrivacy#dadbc950 key:InputPrivacyKey = account.PrivacyRules;
 ```
 
 * ID : `#dadbc950`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 19](../../layer/19/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.getPrivacy/](https://tl.liveproto.dev/method/account.getPrivacy/)
 * Telegram docs : [core.telegram.org/method/account.getPrivacy](https://core.telegram.org/method/account.getPrivacy)
 
@@ -30,7 +31,7 @@ Constructors that can be returned : [`account.privacyRules`](../../constructor/a
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `PRIVACY_KEY_INVALID` | The privacy key is invalid |
+| 400 | `PRIVACY_KEY_INVALID` | The privacy key is invalid. |
 
 ## Related
 

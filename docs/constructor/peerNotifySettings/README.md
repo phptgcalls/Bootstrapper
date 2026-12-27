@@ -9,7 +9,7 @@ peerNotifySettings#99622c0c flags:# show_previews:flags.0?Bool silent:flags.1?Bo
 ```
 
 * ID : `#99622c0c`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/peerNotifySettings/](https://tl.liveproto.dev/constructor/peerNotifySettings/)
 * Telegram docs : [core.telegram.org/constructor/peerNotifySettings](https://core.telegram.org/constructor/peerNotifySettings)

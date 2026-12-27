@@ -9,8 +9,9 @@ messages.getScheduledHistory#f516760b peer:InputPeer hash:long = messages.Messag
 ```
 
 * ID : `#f516760b`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 105](../../layer/105/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.getScheduledHistory/](https://tl.liveproto.dev/method/messages.getScheduledHistory/)
 * Telegram docs : [core.telegram.org/method/messages.getScheduledHistory](https://core.telegram.org/method/messages.getScheduledHistory)
 
@@ -19,7 +20,7 @@ messages.getScheduledHistory#f516760b peer:InputPeer hash:long = messages.Messag
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
 | `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | Peer |
-| `hash` | `long` | Required | Hash used for caching, for more info click here. To generate the hash, populate the ids array with the id, edit\_date (0 if unedited) and date (in this order) of the previously returned messages (in order, i.e. ids = \[id1, (edit\_date1 ?? 0), date1, id2, (edit\_date2 ?? 0), date2, ...\]) |
+| `hash` | `long` | Required | Hash used for caching, for more info click here. To generate the hash, populate the ids array with the id, edit\_date (0 if unedited) and date (in this order) of the previously returned messages (in order, i.e. ids = \[id1, (edit\_date1 ?? 0), date1, id2, (edit\_date2 ?? 0), date2, ...\]). |
 
 ## Result
 
@@ -31,8 +32,8 @@ Constructors that can be returned : [`messages.messages`](../../constructor/mess
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHAT_ADMIN_REQUIRED` | You must be an admin in this chat to do this |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 400 | `CHAT_ADMIN_REQUIRED` | You must be an admin in this chat to do this. |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Related
 

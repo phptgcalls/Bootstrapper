@@ -7,7 +7,7 @@ inputMediaWidgetId#7c855cb5 flags:# widget_id:long chat_data:flags.0?string = In
 ```
 
 * ID : `#7c855cb5`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 233](../../layer/233/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputMediaWidgetId/](https://tl.liveproto.dev/constructor/inputMediaWidgetId/)
 * Telegram docs : [core.telegram.org/constructor/inputMediaWidgetId](https://core.telegram.org/constructor/inputMediaWidgetId)

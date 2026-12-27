@@ -9,7 +9,7 @@ upload.fileCdnRedirect#f18cda44 dc_id:int file_token:bytes encryption_key:bytes 
 ```
 
 * ID : `#f18cda44`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 66](../../layer/66/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/upload.fileCdnRedirect/](https://tl.liveproto.dev/constructor/upload.fileCdnRedirect/)
 * Telegram docs : [core.telegram.org/constructor/upload.fileCdnRedirect](https://core.telegram.org/constructor/upload.fileCdnRedirect)

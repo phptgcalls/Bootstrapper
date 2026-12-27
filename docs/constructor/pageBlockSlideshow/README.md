@@ -9,7 +9,7 @@ pageBlockSlideshow#31f9590 items:Vector<PageBlock> caption:PageCaption = PageBlo
 ```
 
 * ID : `#031f9590`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 59](../../layer/59/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/pageBlockSlideshow/](https://tl.liveproto.dev/constructor/pageBlockSlideshow/)
 * Telegram docs : [core.telegram.org/constructor/pageBlockSlideshow](https://core.telegram.org/constructor/pageBlockSlideshow)

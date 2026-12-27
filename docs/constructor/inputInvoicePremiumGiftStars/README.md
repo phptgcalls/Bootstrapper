@@ -9,7 +9,7 @@ inputInvoicePremiumGiftStars#dabab2ef flags:# user_id:InputUser months:int messa
 ```
 
 * ID : `#dabab2ef`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 200](../../layer/200/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputInvoicePremiumGiftStars/](https://tl.liveproto.dev/constructor/inputInvoicePremiumGiftStars/)
 * Telegram docs : [core.telegram.org/constructor/inputInvoicePremiumGiftStars](https://core.telegram.org/constructor/inputInvoicePremiumGiftStars)

@@ -2,15 +2,16 @@
 
 # aicompose.getToneExample
 
-Fetch an example showing how an AI composer tone rephrases a sample message, used as a preview in the tone picker
+Fetch an example showing how an AI composer tone rephrases a sample message, used as a preview in the tone picker.
 
 ```tl
 aicompose.getToneExample#d1b4ab14 tone:InputAiComposeTone num:int = AiComposeToneExample;
 ```
 
 * ID : `#d1b4ab14`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 225](../../layer/225/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/aicompose.getToneExample/](https://tl.liveproto.dev/method/aicompose.getToneExample/)
 * Telegram docs : [core.telegram.org/method/aicompose.getToneExample](https://core.telegram.org/method/aicompose.getToneExample)
 
@@ -31,7 +32,7 @@ Constructors that can be returned : [`aiComposeToneExample`](../../constructor/a
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `AICOMPOSE_TONE_INVALID` | The specified tone is invalid |
+| 400 | `AICOMPOSE_TONE_INVALID` | The specified tone is invalid. |
 
 ## Related
 

@@ -7,7 +7,7 @@ wallet.getTransactionsByIDs#811ceab6 id:Vector<string> = wallet.Transactions;
 ```
 
 * ID : `#811ceab6`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 230](../../layer/230/README.md)
 * LiveProto TL : [tl.liveproto.dev/method/wallet.getTransactionsByIDs/](https://tl.liveproto.dev/method/wallet.getTransactionsByIDs/)
 * Telegram docs : [core.telegram.org/method/wallet.getTransactionsByIDs](https://core.telegram.org/method/wallet.getTransactionsByIDs)

@@ -9,7 +9,7 @@ chatlists.exportedInvites#10ab6dc7 invites:Vector<ExportedChatlistInvite> chats:
 ```
 
 * ID : `#10ab6dc7`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 158](../../layer/158/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/chatlists.exportedInvites/](https://tl.liveproto.dev/constructor/chatlists.exportedInvites/)
 * Telegram docs : [core.telegram.org/constructor/chatlists.exportedInvites](https://core.telegram.org/constructor/chatlists.exportedInvites)

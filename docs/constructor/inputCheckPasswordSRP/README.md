@@ -9,7 +9,7 @@ inputCheckPasswordSRP#d27ff082 srp_id:long A:bytes M1:bytes = InputCheckPassword
 ```
 
 * ID : `#d27ff082`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 84](../../layer/84/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputCheckPasswordSRP/](https://tl.liveproto.dev/constructor/inputCheckPasswordSRP/)
 * Telegram docs : [core.telegram.org/constructor/inputCheckPasswordSRP](https://core.telegram.org/constructor/inputCheckPasswordSRP)

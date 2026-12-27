@@ -9,7 +9,7 @@ emojiLanguage#b3fb5361 lang_code:string = EmojiLanguage;
 ```
 
 * ID : `#b3fb5361`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 98](../../layer/98/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/emojiLanguage/](https://tl.liveproto.dev/constructor/emojiLanguage/)
 * Telegram docs : [core.telegram.org/constructor/emojiLanguage](https://core.telegram.org/constructor/emojiLanguage)

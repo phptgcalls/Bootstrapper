@@ -9,7 +9,7 @@ secureValueErrorData#e8a40bd9 type:SecureValueType data_hash:bytes field:string 
 ```
 
 * ID : `#e8a40bd9`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 80](../../layer/80/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/secureValueErrorData/](https://tl.liveproto.dev/constructor/secureValueErrorData/)
 * Telegram docs : [core.telegram.org/constructor/secureValueErrorData](https://core.telegram.org/constructor/secureValueErrorData)

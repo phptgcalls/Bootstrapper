@@ -2,15 +2,16 @@
 
 # chatlists.getChatlistUpdates
 
-Fetch new chats associated with an imported chat folder deep link . Must be invoked at most every chatlist\_update\_period seconds (as per the related client configuration parameter )
+Fetch new chats associated with an imported chat folder deep link . Must be invoked at most every chatlist\_update\_period seconds (as per the related client configuration parameter ).
 
 ```tl
 chatlists.getChatlistUpdates#89419521 chatlist:InputChatlist = chatlists.ChatlistUpdates;
 ```
 
 * ID : `#89419521`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 158](../../layer/158/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/chatlists.getChatlistUpdates/](https://tl.liveproto.dev/method/chatlists.getChatlistUpdates/)
 * Telegram docs : [core.telegram.org/method/chatlists.getChatlistUpdates](https://core.telegram.org/method/chatlists.getChatlistUpdates)
 
@@ -30,9 +31,9 @@ Constructors that can be returned : [`chatlists.chatlistUpdates`](../../construc
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `FILTER_ID_INVALID` | The specified filter ID is invalid |
-| 400 | `FILTER_NOT_SUPPORTED` | The specified filter cannot be used in this context |
-| 400 | `INPUT_CHATLIST_INVALID` | The specified folder is invalid |
+| 400 | `FILTER_ID_INVALID` | The specified filter ID is invalid. |
+| 400 | `FILTER_NOT_SUPPORTED` | The specified filter cannot be used in this context. |
+| 400 | `INPUT_CHATLIST_INVALID` | The specified folder is invalid. |
 
 ## Related
 

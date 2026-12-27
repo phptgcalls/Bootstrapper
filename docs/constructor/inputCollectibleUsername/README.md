@@ -9,7 +9,7 @@ inputCollectibleUsername#e39460a9 username:string = InputCollectible;
 ```
 
 * ID : `#e39460a9`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 177](../../layer/177/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputCollectibleUsername/](https://tl.liveproto.dev/constructor/inputCollectibleUsername/)
 * Telegram docs : [core.telegram.org/constructor/inputCollectibleUsername](https://core.telegram.org/constructor/inputCollectibleUsername)

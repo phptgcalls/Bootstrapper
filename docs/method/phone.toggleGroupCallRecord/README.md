@@ -2,15 +2,16 @@
 
 # phone.toggleGroupCallRecord
 
-Start or stop recording a video chat/livestream, see here for more info. The recorded audio and video streams will be automatically sent to Saved Messages (the chat with ourselves)
+Start or stop recording a video chat/livestream, see here for more info. The recorded audio and video streams will be automatically sent to Saved Messages (the chat with ourselves).
 
 ```tl
 phone.toggleGroupCallRecord#f128c708 flags:# start:flags.0?true video:flags.2?true call:InputGroupCall title:flags.1?string video_portrait:flags.2?Bool = Updates;
 ```
 
 * ID : `#f128c708`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 125](../../layer/125/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/phone.toggleGroupCallRecord/](https://tl.liveproto.dev/method/phone.toggleGroupCallRecord/)
 * Telegram docs : [core.telegram.org/method/phone.toggleGroupCallRecord](https://core.telegram.org/method/phone.toggleGroupCallRecord)
 
@@ -35,9 +36,9 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 403 | `GROUPCALL_FORBIDDEN` | The specified group call cannot be used in this context |
-| 400 | `GROUPCALL_INVALID` | The specified group call is invalid |
-| 400 | `GROUPCALL_NOT_MODIFIED` | Group call settings weren't modified |
+| 403 | `GROUPCALL_FORBIDDEN` | The specified group call cannot be used in this context. |
+| 400 | `GROUPCALL_INVALID` | The specified group call is invalid. |
+| 400 | `GROUPCALL_NOT_MODIFIED` | Group call settings weren't modified. |
 
 ## Related
 

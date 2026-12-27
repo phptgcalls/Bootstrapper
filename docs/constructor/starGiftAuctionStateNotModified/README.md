@@ -9,7 +9,7 @@ starGiftAuctionStateNotModified#fe333952 = StarGiftAuctionState;
 ```
 
 * ID : `#fe333952`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 218](../../layer/218/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/starGiftAuctionStateNotModified/](https://tl.liveproto.dev/constructor/starGiftAuctionStateNotModified/)
 * Telegram docs : [core.telegram.org/constructor/starGiftAuctionStateNotModified](https://core.telegram.org/constructor/starGiftAuctionStateNotModified)

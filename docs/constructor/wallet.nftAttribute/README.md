@@ -7,7 +7,7 @@ wallet.nftAttribute#4c1ef10e trait_type:string value:string = wallet.NftAttribut
 ```
 
 * ID : `#4c1ef10e`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 230](../../layer/230/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/wallet.nftAttribute/](https://tl.liveproto.dev/constructor/wallet.nftAttribute/)
 * Telegram docs : [core.telegram.org/constructor/wallet.nftAttribute](https://core.telegram.org/constructor/wallet.nftAttribute)

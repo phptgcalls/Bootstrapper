@@ -2,15 +2,16 @@
 
 # messages.requestSimpleWebView
 
-Open a bot mini app
+Open a bot mini app.
 
 ```tl
 messages.requestSimpleWebView#413a3e73 flags:# from_switch_webview:flags.1?true from_side_menu:flags.2?true compact:flags.7?true fullscreen:flags.8?true bot:InputUser url:flags.3?string start_param:flags.4?string theme_params:flags.0?DataJSON platform:string = WebViewResult;
 ```
 
 * ID : `#413a3e73`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 140](../../layer/140/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.requestSimpleWebView/](https://tl.liveproto.dev/method/messages.requestSimpleWebView/)
 * Telegram docs : [core.telegram.org/method/messages.requestSimpleWebView](https://core.telegram.org/method/messages.requestSimpleWebView)
 
@@ -19,13 +20,13 @@ messages.requestSimpleWebView#413a3e73 flags:# from_switch_webview:flags.1?true 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
 | `flags` | `#` | Bit field | Flags, see TL conditional fields |
-| `from_switch_webview` | `true` | Flag `flags.1` | Whether the webapp was opened by clicking on the switch\_webview button shown on top of the inline results list returned by [messages.getInlineBotResults](../../method/messages.getInlineBotResults/README.md) |
-| `from_side_menu` | `true` | Flag `flags.2` | Set this flag if opening the Mini App from the installed side menu entry |
-| `compact` | `true` | Flag `flags.7` | Deprecated |
-| `fullscreen` | `true` | Flag `flags.8` | Requests to open the app in fullscreen mode |
+| `from_switch_webview` | `true` | Flag `flags.1` | Whether the webapp was opened by clicking on the switch\_webview button shown on top of the inline results list returned by [messages.getInlineBotResults](../../method/messages.getInlineBotResults/README.md). |
+| `from_side_menu` | `true` | Flag `flags.2` | Set this flag if opening the Mini App from the installed side menu entry . |
+| `compact` | `true` | Flag `flags.7` | Deprecated. |
+| `fullscreen` | `true` | Flag `flags.8` | Requests to open the app in fullscreen mode. |
 | `bot` | [`InputUser`](../../type/InputUser/README.md) | Required | Bot that owns the mini app |
 | `url` | `string` | Optional `flags.3` | Web app URL, if opening from a keyboard button or inline result |
-| `start_param` | `string` | Optional `flags.4` | Deprecated |
+| `start_param` | `string` | Optional `flags.4` | Deprecated. |
 | `theme_params` | [`DataJSON`](../../type/DataJSON/README.md) | Optional `flags.0` | Theme parameters |
 | `platform` | `string` | Required | Short name of the application; 0-64 English letters, digits, and underscores |
 
@@ -39,8 +40,8 @@ Constructors that can be returned : [`webViewResultUrl`](../../constructor/webVi
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `BOT_INVALID` | This is not a valid bot |
-| 400 | `URL_INVALID` | Invalid URL provided |
+| 400 | `BOT_INVALID` | This is not a valid bot. |
+| 400 | `URL_INVALID` | Invalid URL provided. |
 
 ## Related
 

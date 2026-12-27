@@ -9,7 +9,7 @@ game#bdf9653b flags:# id:long access_hash:long short_name:string title:string de
 ```
 
 * ID : `#bdf9653b`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 57](../../layer/57/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/game/](https://tl.liveproto.dev/constructor/game/)
 * Telegram docs : [core.telegram.org/constructor/game](https://core.telegram.org/constructor/game)

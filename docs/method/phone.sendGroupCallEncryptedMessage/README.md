@@ -2,15 +2,16 @@
 
 # phone.sendGroupCallEncryptedMessage
 
-Send an E2E-encrypted message or emoji reaction to all participants of a conference call. This method can only be used with conferences; see here for the serialization and encryption process
+Send an E2E-encrypted message or emoji reaction to all participants of a conference call. This method can only be used with conferences; see here for the serialization and encryption process.
 
 ```tl
 phone.sendGroupCallEncryptedMessage#e5afa56d call:InputGroupCall encrypted_message:bytes = Bool;
 ```
 
 * ID : `#e5afa56d`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 216](../../layer/216/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/phone.sendGroupCallEncryptedMessage/](https://tl.liveproto.dev/method/phone.sendGroupCallEncryptedMessage/)
 * Telegram docs : [core.telegram.org/method/phone.sendGroupCallEncryptedMessage](https://core.telegram.org/method/phone.sendGroupCallEncryptedMessage)
 
@@ -31,7 +32,7 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `GROUPCALL_INVALID` | The specified group call is invalid |
+| 400 | `GROUPCALL_INVALID` | The specified group call is invalid. |
 
 ## Related
 

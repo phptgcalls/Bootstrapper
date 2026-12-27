@@ -9,7 +9,7 @@ messageMediaDocument#52d8ccd9 flags:# nopremium:flags.3?true spoiler:flags.4?tru
 ```
 
 * ID : `#52d8ccd9`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 10](../../layer/10/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messageMediaDocument/](https://tl.liveproto.dev/constructor/messageMediaDocument/)
 * Telegram docs : [core.telegram.org/constructor/messageMediaDocument](https://core.telegram.org/constructor/messageMediaDocument)

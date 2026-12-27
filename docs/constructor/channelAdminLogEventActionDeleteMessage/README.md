@@ -9,7 +9,7 @@ channelAdminLogEventActionDeleteMessage#42e047bb message:Message = ChannelAdminL
 ```
 
 * ID : `#42e047bb`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 68](../../layer/68/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/channelAdminLogEventActionDeleteMessage/](https://tl.liveproto.dev/constructor/channelAdminLogEventActionDeleteMessage/)
 * Telegram docs : [core.telegram.org/constructor/channelAdminLogEventActionDeleteMessage](https://core.telegram.org/constructor/channelAdminLogEventActionDeleteMessage)

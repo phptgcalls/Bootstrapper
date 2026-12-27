@@ -9,7 +9,7 @@ botVerification#f72e0ed9 bot_id:long icon:long description:TextWithEntities = Bo
 ```
 
 * ID : `#f72e0ed9`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 196](../../layer/196/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/botVerification/](https://tl.liveproto.dev/constructor/botVerification/)
 * Telegram docs : [core.telegram.org/constructor/botVerification](https://core.telegram.org/constructor/botVerification)

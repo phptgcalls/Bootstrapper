@@ -9,7 +9,7 @@ privacyValueDisallowUsers#e4621141 users:Vector<long> = PrivacyRule;
 ```
 
 * ID : `#e4621141`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 19](../../layer/19/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/privacyValueDisallowUsers/](https://tl.liveproto.dev/constructor/privacyValueDisallowUsers/)
 * Telegram docs : [core.telegram.org/constructor/privacyValueDisallowUsers](https://core.telegram.org/constructor/privacyValueDisallowUsers)

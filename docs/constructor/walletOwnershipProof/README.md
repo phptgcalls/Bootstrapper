@@ -7,7 +7,7 @@ walletOwnershipProof#60bccb0d timestamp:int signature:bytes = WalletOwnershipPro
 ```
 
 * ID : `#60bccb0d`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 230](../../layer/230/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/walletOwnershipProof/](https://tl.liveproto.dev/constructor/walletOwnershipProof/)
 * Telegram docs : [core.telegram.org/constructor/walletOwnershipProof](https://core.telegram.org/constructor/walletOwnershipProof)
@@ -25,7 +25,7 @@ walletOwnershipProof#60bccb0d timestamp:int signature:bytes = WalletOwnershipPro
 
 ## Related
 
-[`userWallet`](../../constructor/userWallet/README.md) , [`walletState`](../../constructor/walletState/README.md) , [`walletTransaction`](../../constructor/walletTransaction/README.md) , [`inputWalletImported`](../../constructor/inputWalletImported/README.md) , [`inputWalletNew`](../../constructor/inputWalletNew/README.md) , [`updateWalletState`](../../constructor/updateWalletState/README.md) , [`walletStateEmpty`](../../constructor/walletStateEmpty/README.md) , [`walletUserAddress`](../../constructor/walletUserAddress/README.md)
+[`userWallet`](../../constructor/userWallet/README.md) , [`walletState`](../../constructor/walletState/README.md) , [`walletTransaction`](../../constructor/walletTransaction/README.md) , [`inputWalletImported`](../../constructor/inputWalletImported/README.md) , [`inputWalletNew`](../../constructor/inputWalletNew/README.md) , [`updateWalletState`](../../constructor/updateWalletState/README.md) , [`walletStakingInfo`](../../constructor/walletStakingInfo/README.md) , [`walletStakingPrepared`](../../constructor/walletStakingPrepared/README.md)
 
 ## Layer history
 

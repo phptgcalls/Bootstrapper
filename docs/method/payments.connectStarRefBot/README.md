@@ -9,8 +9,9 @@ payments.connectStarRefBot#7ed5348a peer:InputPeer bot:InputUser = payments.Conn
 ```
 
 * ID : `#7ed5348a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 195](../../layer/195/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/payments.connectStarRefBot/](https://tl.liveproto.dev/method/payments.connectStarRefBot/)
 * Telegram docs : [core.telegram.org/method/payments.connectStarRefBot](https://core.telegram.org/method/payments.connectStarRefBot)
 
@@ -18,7 +19,7 @@ payments.connectStarRefBot#7ed5348a peer:InputPeer bot:InputUser = payments.Conn
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | The peer that will become the affiliate: star commissions will be transferred to this peer's star balance |
+| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | The peer that will become the affiliate: star commissions will be transferred to this peer's star balance. |
 | `bot` | [`InputUser`](../../type/InputUser/README.md) | Required | The bot that offers the affiliate program |
 
 ## Result

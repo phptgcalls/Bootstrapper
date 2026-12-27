@@ -9,7 +9,7 @@ businessWorkHours#8c92b098 flags:# open_now:flags.0?true timezone_id:string week
 ```
 
 * ID : `#8c92b098`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 176](../../layer/176/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/businessWorkHours/](https://tl.liveproto.dev/constructor/businessWorkHours/)
 * Telegram docs : [core.telegram.org/constructor/businessWorkHours](https://core.telegram.org/constructor/businessWorkHours)

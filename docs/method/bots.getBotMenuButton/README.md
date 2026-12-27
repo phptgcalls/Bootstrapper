@@ -2,15 +2,16 @@
 
 # bots.getBotMenuButton
 
-Gets the menu button action for a given user or for all users, previously set using [bots.setBotMenuButton](../../method/bots.setBotMenuButton/README.md); users can see this information in the [botInfo](../../constructor/botInfo/README.md) constructor
+Gets the menu button action for a given user or for all users, previously set using [bots.setBotMenuButton](../../method/bots.setBotMenuButton/README.md); users can see this information in the [botInfo](../../constructor/botInfo/README.md) constructor.
 
 ```tl
 bots.getBotMenuButton#9c60eb28 user_id:InputUser = BotMenuButton;
 ```
 
 * ID : `#9c60eb28`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 140](../../layer/140/README.md)
+* Who can use the method : Bots only
 * LiveProto TL : [tl.liveproto.dev/method/bots.getBotMenuButton/](https://tl.liveproto.dev/method/bots.getBotMenuButton/)
 * Telegram docs : [core.telegram.org/method/bots.getBotMenuButton](https://core.telegram.org/method/bots.getBotMenuButton)
 
@@ -18,7 +19,7 @@ bots.getBotMenuButton#9c60eb28 user_id:InputUser = BotMenuButton;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `user_id` | [`InputUser`](../../type/InputUser/README.md) | Required | User ID or empty for the default menu button |
+| `user_id` | [`InputUser`](../../type/InputUser/README.md) | Required | User ID or empty for the default menu button. |
 
 ## Result
 
@@ -30,7 +31,7 @@ Constructors that can be returned : [`botMenuButtonDefault`](../../constructor/b
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `USER_BOT_REQUIRED` | This method can only be called by a bot |
+| 400 | `USER_BOT_REQUIRED` | This method can only be called by a bot. |
 
 ## Related
 

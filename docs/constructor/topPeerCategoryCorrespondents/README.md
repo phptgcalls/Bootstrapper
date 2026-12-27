@@ -9,7 +9,7 @@ topPeerCategoryCorrespondents#637b7ed = TopPeerCategory;
 ```
 
 * ID : `#0637b7ed`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 52](../../layer/52/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/topPeerCategoryCorrespondents/](https://tl.liveproto.dev/constructor/topPeerCategoryCorrespondents/)
 * Telegram docs : [core.telegram.org/constructor/topPeerCategoryCorrespondents](https://core.telegram.org/constructor/topPeerCategoryCorrespondents)

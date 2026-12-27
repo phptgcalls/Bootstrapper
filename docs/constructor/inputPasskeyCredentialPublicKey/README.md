@@ -9,7 +9,7 @@ inputPasskeyCredentialPublicKey#3c27b78f id:string raw_id:string response:InputP
 ```
 
 * ID : `#3c27b78f`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 219](../../layer/219/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputPasskeyCredentialPublicKey/](https://tl.liveproto.dev/constructor/inputPasskeyCredentialPublicKey/)
 * Telegram docs : [core.telegram.org/constructor/inputPasskeyCredentialPublicKey](https://core.telegram.org/constructor/inputPasskeyCredentialPublicKey)

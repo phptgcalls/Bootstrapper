@@ -7,7 +7,7 @@ pageBlockHeading6#682a41a9 text:RichText = PageBlock;
 ```
 
 * ID : `#682a41a9`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 227](../../layer/227/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/pageBlockHeading6/](https://tl.liveproto.dev/constructor/pageBlockHeading6/)
 * Telegram docs : [core.telegram.org/constructor/pageBlockHeading6](https://core.telegram.org/constructor/pageBlockHeading6)

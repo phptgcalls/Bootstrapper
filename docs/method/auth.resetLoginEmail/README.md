@@ -2,15 +2,16 @@
 
 # auth.resetLoginEmail
 
-Reset the login email
+Reset the login email .
 
 ```tl
 auth.resetLoginEmail#7e960193 phone_number:string phone_code_hash:string = auth.SentCode;
 ```
 
 * ID : `#7e960193`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 156](../../layer/156/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/auth.resetLoginEmail/](https://tl.liveproto.dev/method/auth.resetLoginEmail/)
 * Telegram docs : [core.telegram.org/method/auth.resetLoginEmail](https://core.telegram.org/method/auth.resetLoginEmail)
 
@@ -31,9 +32,9 @@ Constructors that can be returned : [`auth.sentCode`](../../constructor/auth.sen
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `EMAIL_INSTALL_MISSING` | Attempting to send a code to the recovery email, but no email is configured |
-| 400 | `PHONE_NUMBER_INVALID` | The phone number is invalid |
-| 400 | `TASK_ALREADY_EXISTS` | An email reset was already requested |
+| 400 | `EMAIL_INSTALL_MISSING` | Attempting to send a code to the recovery email, but no email is configured. |
+| 400 | `PHONE_NUMBER_INVALID` | The phone number is invalid. |
+| 400 | `TASK_ALREADY_EXISTS` | An email reset was already requested. |
 
 ## Related
 

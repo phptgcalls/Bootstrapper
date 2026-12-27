@@ -9,7 +9,7 @@ inputSecureFileUploaded#3334b0f0 id:long parts:int md5_checksum:string file_hash
 ```
 
 * ID : `#3334b0f0`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 80](../../layer/80/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputSecureFileUploaded/](https://tl.liveproto.dev/constructor/inputSecureFileUploaded/)
 * Telegram docs : [core.telegram.org/constructor/inputSecureFileUploaded](https://core.telegram.org/constructor/inputSecureFileUploaded)

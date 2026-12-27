@@ -9,7 +9,7 @@ channelAdminLogEventActionChangePhoto#434bd2af prev_photo:Photo new_photo:Photo 
 ```
 
 * ID : `#434bd2af`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 68](../../layer/68/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/channelAdminLogEventActionChangePhoto/](https://tl.liveproto.dev/constructor/channelAdminLogEventActionChangePhoto/)
 * Telegram docs : [core.telegram.org/constructor/channelAdminLogEventActionChangePhoto](https://core.telegram.org/constructor/channelAdminLogEventActionChangePhoto)

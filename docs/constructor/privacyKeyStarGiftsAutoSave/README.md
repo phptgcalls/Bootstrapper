@@ -9,7 +9,7 @@ privacyKeyStarGiftsAutoSave#2ca4fdf8 = PrivacyKey;
 ```
 
 * ID : `#2ca4fdf8`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 193](../../layer/193/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/privacyKeyStarGiftsAutoSave/](https://tl.liveproto.dev/constructor/privacyKeyStarGiftsAutoSave/)
 * Telegram docs : [core.telegram.org/constructor/privacyKeyStarGiftsAutoSave](https://core.telegram.org/constructor/privacyKeyStarGiftsAutoSave)

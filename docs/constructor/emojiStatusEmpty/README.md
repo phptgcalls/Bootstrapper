@@ -9,7 +9,7 @@ emojiStatusEmpty#2de11aae = EmojiStatus;
 ```
 
 * ID : `#2de11aae`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 145](../../layer/145/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/emojiStatusEmpty/](https://tl.liveproto.dev/constructor/emojiStatusEmpty/)
 * Telegram docs : [core.telegram.org/constructor/emojiStatusEmpty](https://core.telegram.org/constructor/emojiStatusEmpty)

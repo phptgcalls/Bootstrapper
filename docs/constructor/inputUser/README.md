@@ -9,7 +9,7 @@ inputUser#f21158c6 user_id:long access_hash:long = InputUser;
 ```
 
 * ID : `#f21158c6`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 33](../../layer/33/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputUser/](https://tl.liveproto.dev/constructor/inputUser/)
 * Telegram docs : [core.telegram.org/constructor/inputUser](https://core.telegram.org/constructor/inputUser)

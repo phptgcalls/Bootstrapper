@@ -9,7 +9,7 @@ channelAdminLogEventsFilter#ea107ae4 flags:# join:flags.0?true leave:flags.1?tru
 ```
 
 * ID : `#ea107ae4`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 68](../../layer/68/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/channelAdminLogEventsFilter/](https://tl.liveproto.dev/constructor/channelAdminLogEventsFilter/)
 * Telegram docs : [core.telegram.org/constructor/channelAdminLogEventsFilter](https://core.telegram.org/constructor/channelAdminLogEventsFilter)

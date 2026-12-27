@@ -2,15 +2,16 @@
 
 # messages.editFactCheck
 
-Edit/create a fact-check on a message
+Edit/create a fact-check on a message.
 
 ```tl
 messages.editFactCheck#589ee75 peer:InputPeer msg_id:int text:TextWithEntities = Updates;
 ```
 
 * ID : `#0589ee75`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 181](../../layer/181/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.editFactCheck/](https://tl.liveproto.dev/method/messages.editFactCheck/)
 * Telegram docs : [core.telegram.org/method/messages.editFactCheck](https://core.telegram.org/method/messages.editFactCheck)
 
@@ -20,7 +21,7 @@ messages.editFactCheck#589ee75 peer:InputPeer msg_id:int text:TextWithEntities =
 | --- | --- | --- | --- |
 | `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | Peer where the message was sent |
 | `msg_id` | `int` | Required | Message ID |
-| `text` | [`TextWithEntities`](../../type/TextWithEntities/README.md) | Required | Fact-check (maximum UTF-8 length specified in appConfig.factcheck\_length\_limit) |
+| `text` | [`TextWithEntities`](../../type/TextWithEntities/README.md) | Required | Fact-check (maximum UTF-8 length specified in appConfig.factcheck\_length\_limit). |
 
 ## Result
 
@@ -32,8 +33,8 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 403 | `CHAT_ACTION_FORBIDDEN` | You cannot execute this action |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 403 | `CHAT_ACTION_FORBIDDEN` | You cannot execute this action. |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Related
 

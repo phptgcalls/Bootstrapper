@@ -2,15 +2,16 @@
 
 # payments.createStarGiftCollection
 
-Create a star gift collection
+Create a star gift collection .
 
 ```tl
 payments.createStarGiftCollection#1f4a0e87 peer:InputPeer title:string stargift:Vector<InputSavedStarGift> = StarGiftCollection;
 ```
 
 * ID : `#1f4a0e87`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 210](../../layer/210/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/payments.createStarGiftCollection/](https://tl.liveproto.dev/method/payments.createStarGiftCollection/)
 * Telegram docs : [core.telegram.org/method/payments.createStarGiftCollection](https://core.telegram.org/method/payments.createStarGiftCollection)
 
@@ -18,9 +19,9 @@ payments.createStarGiftCollection#1f4a0e87 peer:InputPeer title:string stargift:
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | Peer where to create the collection |
-| `title` | `string` | Required | Title of the collection |
-| `stargift` | `Vector<`[`InputSavedStarGift`](../../type/InputSavedStarGift/README.md)`>` | Required | Gifts added to the collection |
+| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | Peer where to create the collection. |
+| `title` | `string` | Required | Title of the collection. |
+| `stargift` | `Vector<`[`InputSavedStarGift`](../../type/InputSavedStarGift/README.md)`>` | Required | Gifts added to the collection. |
 
 ## Result
 
@@ -32,7 +33,7 @@ Constructors that can be returned : [`starGiftCollection`](../../constructor/sta
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Related
 

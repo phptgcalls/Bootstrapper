@@ -9,7 +9,7 @@ sponsoredMessage#7dbf8673 flags:# recommended:flags.5?true can_report:flags.12?t
 ```
 
 * ID : `#7dbf8673`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 132](../../layer/132/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/sponsoredMessage/](https://tl.liveproto.dev/constructor/sponsoredMessage/)
 * Telegram docs : [core.telegram.org/constructor/sponsoredMessage](https://core.telegram.org/constructor/sponsoredMessage)

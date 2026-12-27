@@ -9,7 +9,7 @@ messages.savedGifs#84a02a0d hash:long gifs:Vector<Document> = messages.SavedGifs
 ```
 
 * ID : `#84a02a0d`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 44](../../layer/44/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messages.savedGifs/](https://tl.liveproto.dev/constructor/messages.savedGifs/)
 * Telegram docs : [core.telegram.org/constructor/messages.savedGifs](https://core.telegram.org/constructor/messages.savedGifs)

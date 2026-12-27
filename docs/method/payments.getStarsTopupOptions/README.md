@@ -2,15 +2,16 @@
 
 # payments.getStarsTopupOptions
 
-Obtain a list of Telegram Stars topup options as [starsTopupOption](../../constructor/starsTopupOption/README.md) constructors
+Obtain a list of Telegram Stars topup options as [starsTopupOption](../../constructor/starsTopupOption/README.md) constructors.
 
 ```tl
 payments.getStarsTopupOptions#c00ec7d3 = Vector<StarsTopupOption>;
 ```
 
 * ID : `#c00ec7d3`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 181](../../layer/181/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/payments.getStarsTopupOptions/](https://tl.liveproto.dev/method/payments.getStarsTopupOptions/)
 * Telegram docs : [core.telegram.org/method/payments.getStarsTopupOptions](https://core.telegram.org/method/payments.getStarsTopupOptions)
 

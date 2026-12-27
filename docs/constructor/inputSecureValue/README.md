@@ -9,7 +9,7 @@ inputSecureValue#db21d0a7 flags:# type:SecureValueType data:flags.0?SecureData f
 ```
 
 * ID : `#db21d0a7`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 80](../../layer/80/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputSecureValue/](https://tl.liveproto.dev/constructor/inputSecureValue/)
 * Telegram docs : [core.telegram.org/constructor/inputSecureValue](https://core.telegram.org/constructor/inputSecureValue)

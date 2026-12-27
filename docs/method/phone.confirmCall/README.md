@@ -2,15 +2,16 @@
 
 # phone.confirmCall
 
-Complete phone call E2E encryption key exchange , see here for more info on the full flow
+Complete phone call E2E encryption key exchange , see here for more info on the full flow.
 
 ```tl
 phone.confirmCall#2efe1722 peer:InputPhoneCall g_a:bytes key_fingerprint:long protocol:PhoneCallProtocol = phone.PhoneCall;
 ```
 
 * ID : `#2efe1722`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 65](../../layer/65/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/phone.confirmCall/](https://tl.liveproto.dev/method/phone.confirmCall/)
 * Telegram docs : [core.telegram.org/method/phone.confirmCall](https://core.telegram.org/method/phone.confirmCall)
 
@@ -33,8 +34,8 @@ Constructors that can be returned : [`phone.phoneCall`](../../constructor/phone.
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CALL_ALREADY_DECLINED` | The call was already declined |
-| 400 | `CALL_PEER_INVALID` | The provided call peer object is invalid |
+| 400 | `CALL_ALREADY_DECLINED` | The call was already declined. |
+| 400 | `CALL_PEER_INVALID` | The provided call peer object is invalid. |
 
 ## Related
 

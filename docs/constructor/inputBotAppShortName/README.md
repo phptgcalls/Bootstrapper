@@ -9,7 +9,7 @@ inputBotAppShortName#908c0407 bot_id:InputUser short_name:string = InputBotApp;
 ```
 
 * ID : `#908c0407`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 154](../../layer/154/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputBotAppShortName/](https://tl.liveproto.dev/constructor/inputBotAppShortName/)
 * Telegram docs : [core.telegram.org/constructor/inputBotAppShortName](https://core.telegram.org/constructor/inputBotAppShortName)

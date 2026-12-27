@@ -9,7 +9,7 @@ chatInviteImporter#8c5adfd9 flags:# requested:flags.0?true via_chatlist:flags.3?
 ```
 
 * ID : `#8c5adfd9`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 124](../../layer/124/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/chatInviteImporter/](https://tl.liveproto.dev/constructor/chatInviteImporter/)
 * Telegram docs : [core.telegram.org/constructor/chatInviteImporter](https://core.telegram.org/constructor/chatInviteImporter)

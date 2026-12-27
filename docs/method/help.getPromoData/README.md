@@ -2,15 +2,16 @@
 
 # help.getPromoData
 
-Returns a set of useful suggestions and PSA/MTProxy sponsored peers, see here for more info
+Returns a set of useful suggestions and PSA/MTProxy sponsored peers, see here for more info.
 
 ```tl
 help.getPromoData#c0977421 = help.PromoData;
 ```
 
 * ID : `#c0977421`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 113](../../layer/113/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/help.getPromoData/](https://tl.liveproto.dev/method/help.getPromoData/)
 * Telegram docs : [core.telegram.org/method/help.getPromoData](https://core.telegram.org/method/help.getPromoData)
 

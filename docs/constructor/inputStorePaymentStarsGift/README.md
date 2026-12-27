@@ -9,7 +9,7 @@ inputStorePaymentStarsGift#1d741ef7 user_id:InputUser stars:long currency:string
 ```
 
 * ID : `#1d741ef7`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 185](../../layer/185/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputStorePaymentStarsGift/](https://tl.liveproto.dev/constructor/inputStorePaymentStarsGift/)
 * Telegram docs : [core.telegram.org/constructor/inputStorePaymentStarsGift](https://core.telegram.org/constructor/inputStorePaymentStarsGift)

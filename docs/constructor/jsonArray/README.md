@@ -9,7 +9,7 @@ jsonArray#f7444763 value:Vector<JSONValue> = JSONValue;
 ```
 
 * ID : `#f7444763`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 90](../../layer/90/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/jsonArray/](https://tl.liveproto.dev/constructor/jsonArray/)
 * Telegram docs : [core.telegram.org/constructor/jsonArray](https://core.telegram.org/constructor/jsonArray)

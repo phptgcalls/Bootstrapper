@@ -9,7 +9,7 @@ keyboardButton#2f67a72f flags:# style:flags.10?KeyboardButtonStyle text:string t
 ```
 
 * ID : `#2f67a72f`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 31](../../layer/31/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/keyboardButton/](https://tl.liveproto.dev/constructor/keyboardButton/)
 * Telegram docs : [core.telegram.org/constructor/keyboardButton](https://core.telegram.org/constructor/keyboardButton)

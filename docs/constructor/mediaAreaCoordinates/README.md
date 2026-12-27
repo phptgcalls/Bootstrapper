@@ -9,7 +9,7 @@ mediaAreaCoordinates#cfc9e002 flags:# x:double y:double w:double h:double rotati
 ```
 
 * ID : `#cfc9e002`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 161](../../layer/161/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/mediaAreaCoordinates/](https://tl.liveproto.dev/constructor/mediaAreaCoordinates/)
 * Telegram docs : [core.telegram.org/constructor/mediaAreaCoordinates](https://core.telegram.org/constructor/mediaAreaCoordinates)

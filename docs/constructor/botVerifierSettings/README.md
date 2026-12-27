@@ -9,7 +9,7 @@ botVerifierSettings#a12aefff flags:# can_modify_custom_description:flags.1?true 
 ```
 
 * ID : `#a12aefff`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 196](../../layer/196/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/botVerifierSettings/](https://tl.liveproto.dev/constructor/botVerifierSettings/)
 * Telegram docs : [core.telegram.org/constructor/botVerifierSettings](https://core.telegram.org/constructor/botVerifierSettings)
@@ -30,7 +30,7 @@ botVerifierSettings#a12aefff flags:# can_modify_custom_description:flags.1?true 
 
 ## Related
 
-[`botAppSettings`](../../constructor/botAppSettings/README.md) , [`botApp`](../../constructor/botApp/README.md) , [`botCommand`](../../constructor/botCommand/README.md) , [`botInfo`](../../constructor/botInfo/README.md) , [`botVerification`](../../constructor/botVerification/README.md) , [`codeSettings`](../../constructor/codeSettings/README.md) , [`connectedBot`](../../constructor/connectedBot/README.md) , [`peerSettings`](../../constructor/peerSettings/README.md)
+[`botAppSettings`](../../constructor/botAppSettings/README.md) , [`botApp`](../../constructor/botApp/README.md) , [`botCommand`](../../constructor/botCommand/README.md) , [`botInfo`](../../constructor/botInfo/README.md) , [`botVerification`](../../constructor/botVerification/README.md) , [`codeSettings`](../../constructor/codeSettings/README.md) , [`connectedBot`](../../constructor/connectedBot/README.md) , [`feedSettings`](../../constructor/feedSettings/README.md)
 
 ## Layer history
 

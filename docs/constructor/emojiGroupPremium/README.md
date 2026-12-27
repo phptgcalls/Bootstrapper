@@ -9,7 +9,7 @@ emojiGroupPremium#93bcf34 title:string icon_emoji_id:long = EmojiGroup;
 ```
 
 * ID : `#093bcf34`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 179](../../layer/179/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/emojiGroupPremium/](https://tl.liveproto.dev/constructor/emojiGroupPremium/)
 * Telegram docs : [core.telegram.org/constructor/emojiGroupPremium](https://core.telegram.org/constructor/emojiGroupPremium)

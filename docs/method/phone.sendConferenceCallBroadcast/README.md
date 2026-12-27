@@ -2,15 +2,16 @@
 
 # phone.sendConferenceCallBroadcast
 
-Submit a verification message to conference call subchain 1, see subchains
+Submit a verification message to conference call subchain 1, see subchains .
 
 ```tl
 phone.sendConferenceCallBroadcast#c6701900 call:InputGroupCall block:bytes = Updates;
 ```
 
 * ID : `#c6701900`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 202](../../layer/202/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/phone.sendConferenceCallBroadcast/](https://tl.liveproto.dev/method/phone.sendConferenceCallBroadcast/)
 * Telegram docs : [core.telegram.org/method/phone.sendConferenceCallBroadcast](https://core.telegram.org/method/phone.sendConferenceCallBroadcast)
 
@@ -19,7 +20,7 @@ phone.sendConferenceCallBroadcast#c6701900 call:InputGroupCall block:bytes = Upd
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
 | `call` | [`InputGroupCall`](../../type/InputGroupCall/README.md) | Required | Conference whose verification subchain should receive the message |
-| `block` | `bytes` | Required | Serialized e2e.chain.GroupBroadcast verification message |
+| `block` | `bytes` | Required | Serialized e2e.chain.GroupBroadcast verification message. |
 
 ## Result
 
@@ -31,7 +32,7 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `GROUPCALL_INVALID` | The specified group call is invalid |
+| 400 | `GROUPCALL_INVALID` | The specified group call is invalid. |
 
 ## Related
 

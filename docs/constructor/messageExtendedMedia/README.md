@@ -9,7 +9,7 @@ messageExtendedMedia#ee479c64 media:MessageMedia = MessageExtendedMedia;
 ```
 
 * ID : `#ee479c64`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 146](../../layer/146/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messageExtendedMedia/](https://tl.liveproto.dev/constructor/messageExtendedMedia/)
 * Telegram docs : [core.telegram.org/constructor/messageExtendedMedia](https://core.telegram.org/constructor/messageExtendedMedia)

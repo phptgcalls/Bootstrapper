@@ -9,8 +9,9 @@ messages.getMaskStickers#640f82b8 hash:long = messages.AllStickers;
 ```
 
 * ID : `#640f82b8`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 56](../../layer/56/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.getMaskStickers/](https://tl.liveproto.dev/method/messages.getMaskStickers/)
 * Telegram docs : [core.telegram.org/method/messages.getMaskStickers](https://core.telegram.org/method/messages.getMaskStickers)
 
@@ -18,7 +19,7 @@ messages.getMaskStickers#640f82b8 hash:long = messages.AllStickers;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `hash` | `long` | Required | Hash used for caching, for more info click here |
+| `hash` | `long` | Required | Hash used for caching, for more info click here. |
 
 ## Result
 

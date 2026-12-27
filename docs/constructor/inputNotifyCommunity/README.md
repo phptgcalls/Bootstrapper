@@ -7,7 +7,7 @@ inputNotifyCommunity#27bb1adc community:InputChannel = InputNotifyPeer;
 ```
 
 * ID : `#27bb1adc`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 228](../../layer/228/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputNotifyCommunity/](https://tl.liveproto.dev/constructor/inputNotifyCommunity/)
 * Telegram docs : [core.telegram.org/constructor/inputNotifyCommunity](https://core.telegram.org/constructor/inputNotifyCommunity)

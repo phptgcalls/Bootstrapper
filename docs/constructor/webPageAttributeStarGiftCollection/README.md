@@ -9,7 +9,7 @@ webPageAttributeStarGiftCollection#31cad303 icons:Vector<Document> = WebPageAttr
 ```
 
 * ID : `#31cad303`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 211](../../layer/211/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/webPageAttributeStarGiftCollection/](https://tl.liveproto.dev/constructor/webPageAttributeStarGiftCollection/)
 * Telegram docs : [core.telegram.org/constructor/webPageAttributeStarGiftCollection](https://core.telegram.org/constructor/webPageAttributeStarGiftCollection)

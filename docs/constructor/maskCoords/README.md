@@ -9,7 +9,7 @@ maskCoords#aed6dbb2 n:int x:double y:double zoom:double = MaskCoords;
 ```
 
 * ID : `#aed6dbb2`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 56](../../layer/56/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/maskCoords/](https://tl.liveproto.dev/constructor/maskCoords/)
 * Telegram docs : [core.telegram.org/constructor/maskCoords](https://core.telegram.org/constructor/maskCoords)

@@ -7,7 +7,7 @@ messages.getWidgetPublicData#6fc53181 peer:InputPeer msg_id:int hash:long = mess
 ```
 
 * ID : `#6fc53181`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 233](../../layer/233/README.md)
 * LiveProto TL : [tl.liveproto.dev/method/messages.getWidgetPublicData/](https://tl.liveproto.dev/method/messages.getWidgetPublicData/)
 * Telegram docs : [core.telegram.org/method/messages.getWidgetPublicData](https://core.telegram.org/method/messages.getWidgetPublicData)

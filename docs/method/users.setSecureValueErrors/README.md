@@ -2,15 +2,16 @@
 
 # users.setSecureValueErrors
 
-Notify the user that the sent passport data contains some errors The user will not be able to re-submit their Passport data to you until the errors are fixed (the contents of the field for which you returned the error must change)
+Notify the user that the sent passport data contains some errors The user will not be able to re-submit their Passport data to you until the errors are fixed (the contents of the field for which you returned the error must change).
 
 ```tl
 users.setSecureValueErrors#90c894b5 id:InputUser errors:Vector<SecureValueError> = Bool;
 ```
 
 * ID : `#90c894b5`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 80](../../layer/80/README.md)
+* Who can use the method : Bots only
 * LiveProto TL : [tl.liveproto.dev/method/users.setSecureValueErrors/](https://tl.liveproto.dev/method/users.setSecureValueErrors/)
 * Telegram docs : [core.telegram.org/method/users.setSecureValueErrors](https://core.telegram.org/method/users.setSecureValueErrors)
 
@@ -31,10 +32,10 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `DATA_HASH_SIZE_INVALID` | The size of the specified [secureValueErrorData](../../constructor/secureValueErrorData/README.md).data\_hash is invalid |
-| 400 | `HASH_SIZE_INVALID` | The size of the specified [secureValueError](../../constructor/secureValueError/README.md).hash is invalid |
-| 400 | `USER_BOT_REQUIRED` | This method can only be called by a bot |
-| 400 | `USER_ID_INVALID` | The provided user ID is invalid |
+| 400 | `DATA_HASH_SIZE_INVALID` | The size of the specified [secureValueErrorData](../../constructor/secureValueErrorData/README.md).data\_hash is invalid. |
+| 400 | `HASH_SIZE_INVALID` | The size of the specified [secureValueError](../../constructor/secureValueError/README.md).hash is invalid. |
+| 400 | `USER_BOT_REQUIRED` | This method can only be called by a bot. |
+| 400 | `USER_ID_INVALID` | The provided user ID is invalid. |
 
 ## Layer history
 

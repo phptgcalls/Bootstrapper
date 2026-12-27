@@ -9,7 +9,7 @@ starGiftUpgradePrice#99ea331d date:int upgrade_stars:long = StarGiftUpgradePrice
 ```
 
 * ID : `#99ea331d`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 215](../../layer/215/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/starGiftUpgradePrice/](https://tl.liveproto.dev/constructor/starGiftUpgradePrice/)
 * Telegram docs : [core.telegram.org/constructor/starGiftUpgradePrice](https://core.telegram.org/constructor/starGiftUpgradePrice)

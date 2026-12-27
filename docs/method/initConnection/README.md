@@ -9,8 +9,9 @@ initConnection#c1cd5ea9 {X:Type} flags:# api_id:int device_model:string system_v
 ```
 
 * ID : `#c1cd5ea9`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 9](../../layer/9/README.md)
+* Who can use the method : Accounts and bots
 * LiveProto TL : [tl.liveproto.dev/method/initConnection/](https://tl.liveproto.dev/method/initConnection/)
 * Telegram docs : [core.telegram.org/method/initConnection](https://core.telegram.org/method/initConnection)
 
@@ -24,10 +25,10 @@ initConnection#c1cd5ea9 {X:Type} flags:# api_id:int device_model:string system_v
 | `system_version` | `string` | Required | Operation system version |
 | `app_version` | `string` | Required | Application version |
 | `system_lang_code` | `string` | Required | Code for the language used on the device's OS, ISO 639-1 standard |
-| `lang_pack` | `string` | Required | Platform identifier (i.e. android, tdesktop, etc) |
-| `lang_code` | `string` | Required | Either an ISO 639-1 language code or a language pack name obtained from a language pack link |
+| `lang_pack` | `string` | Required | Platform identifier (i.e. android, tdesktop, etc). |
+| `lang_code` | `string` | Required | Either an ISO 639-1 language code or a language pack name obtained from a language pack link. |
 | `proxy` | [`InputClientProxy`](../../type/InputClientProxy/README.md) | Optional `flags.0` | Info about an MTProto proxy |
-| `params` | [`JSONValue`](../../type/JSONValue/README.md) | Optional `flags.1` | Additional initConnection parameters. For now, only the tz\_offset field is supported, for specifying the timezone offset in seconds |
+| `params` | [`JSONValue`](../../type/JSONValue/README.md) | Optional `flags.1` | Additional initConnection parameters. For now, only the tz\_offset field is supported, for specifying the timezone offset in seconds. |
 | `query` | `!X` | Required | The query itself |
 
 ## Result
@@ -38,7 +39,7 @@ initConnection#c1cd5ea9 {X:Type} flags:# api_id:int device_model:string system_v
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CONNECTION_LAYER_INVALID` | Layer invalid |
+| 400 | `CONNECTION_LAYER_INVALID` | Layer invalid. |
 
 ## Related
 

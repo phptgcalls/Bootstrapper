@@ -9,8 +9,9 @@ account.setAuthorizationTTL#bf899aa0 authorization_ttl_days:int = Bool;
 ```
 
 * ID : `#bf899aa0`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 135](../../layer/135/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.setAuthorizationTTL/](https://tl.liveproto.dev/method/account.setAuthorizationTTL/)
 * Telegram docs : [core.telegram.org/method/account.setAuthorizationTTL](https://core.telegram.org/method/account.setAuthorizationTTL)
 
@@ -30,8 +31,8 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 406 | `FRESH_RESET_AUTHORISATION_FORBIDDEN` | You can't logout other sessions if less than 24 hours have passed since you logged on the current session |
-| 400 | `TTL_DAYS_INVALID` | The provided TTL is invalid |
+| 406 | `FRESH_RESET_AUTHORISATION_FORBIDDEN` | You can't logout other sessions if less than 24 hours have passed since you logged on the current session. |
+| 400 | `TTL_DAYS_INVALID` | The provided TTL is invalid. |
 
 ## Related
 

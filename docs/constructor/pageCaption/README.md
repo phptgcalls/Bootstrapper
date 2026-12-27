@@ -9,7 +9,7 @@ pageCaption#6f747657 text:RichText credit:RichText = PageCaption;
 ```
 
 * ID : `#6f747657`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 88](../../layer/88/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/pageCaption/](https://tl.liveproto.dev/constructor/pageCaption/)
 * Telegram docs : [core.telegram.org/constructor/pageCaption](https://core.telegram.org/constructor/pageCaption)

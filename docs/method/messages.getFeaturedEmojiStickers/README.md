@@ -2,15 +2,16 @@
 
 # messages.getFeaturedEmojiStickers
 
-Gets featured custom emoji stickersets
+Gets featured custom emoji stickersets.
 
 ```tl
 messages.getFeaturedEmojiStickers#ecf6736 hash:long = messages.FeaturedStickers;
 ```
 
 * ID : `#0ecf6736`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 144](../../layer/144/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.getFeaturedEmojiStickers/](https://tl.liveproto.dev/method/messages.getFeaturedEmojiStickers/)
 * Telegram docs : [core.telegram.org/method/messages.getFeaturedEmojiStickers](https://core.telegram.org/method/messages.getFeaturedEmojiStickers)
 
@@ -18,7 +19,7 @@ messages.getFeaturedEmojiStickers#ecf6736 hash:long = messages.FeaturedStickers;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `hash` | `long` | Required | Hash used for caching, for more info click here |
+| `hash` | `long` | Required | Hash used for caching, for more info click here. |
 
 ## Result
 

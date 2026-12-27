@@ -9,7 +9,7 @@ payments.savedStarGifts#95f389b1 flags:# count:int chat_notifications_enabled:fl
 ```
 
 * ID : `#95f389b1`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 198](../../layer/198/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/payments.savedStarGifts/](https://tl.liveproto.dev/constructor/payments.savedStarGifts/)
 * Telegram docs : [core.telegram.org/constructor/payments.savedStarGifts](https://core.telegram.org/constructor/payments.savedStarGifts)

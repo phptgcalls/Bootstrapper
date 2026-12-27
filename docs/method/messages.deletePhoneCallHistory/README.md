@@ -2,15 +2,16 @@
 
 # messages.deletePhoneCallHistory
 
-Delete the entire phone call history
+Delete the entire phone call history.
 
 ```tl
 messages.deletePhoneCallHistory#f9cbe409 flags:# revoke:flags.0?true = messages.AffectedFoundMessages;
 ```
 
 * ID : `#f9cbe409`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 123](../../layer/123/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.deletePhoneCallHistory/](https://tl.liveproto.dev/method/messages.deletePhoneCallHistory/)
 * Telegram docs : [core.telegram.org/method/messages.deletePhoneCallHistory](https://core.telegram.org/method/messages.deletePhoneCallHistory)
 

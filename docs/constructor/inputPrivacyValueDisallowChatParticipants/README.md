@@ -9,7 +9,7 @@ inputPrivacyValueDisallowChatParticipants#e94f0f86 chats:Vector<long> = InputPri
 ```
 
 * ID : `#e94f0f86`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 100](../../layer/100/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputPrivacyValueDisallowChatParticipants/](https://tl.liveproto.dev/constructor/inputPrivacyValueDisallowChatParticipants/)
 * Telegram docs : [core.telegram.org/constructor/inputPrivacyValueDisallowChatParticipants](https://core.telegram.org/constructor/inputPrivacyValueDisallowChatParticipants)

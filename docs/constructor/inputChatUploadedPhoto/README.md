@@ -9,7 +9,7 @@ inputChatUploadedPhoto#bdcdaec0 flags:# file:flags.0?InputFile video:flags.1?Inp
 ```
 
 * ID : `#bdcdaec0`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputChatUploadedPhoto/](https://tl.liveproto.dev/constructor/inputChatUploadedPhoto/)
 * Telegram docs : [core.telegram.org/constructor/inputChatUploadedPhoto](https://core.telegram.org/constructor/inputChatUploadedPhoto)

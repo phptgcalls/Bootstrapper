@@ -7,7 +7,7 @@ bots.addUsername#3501c08a bot:InputUser username:string = Bool;
 ```
 
 * ID : `#3501c08a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 230](../../layer/230/README.md)
 * LiveProto TL : [tl.liveproto.dev/method/bots.addUsername/](https://tl.liveproto.dev/method/bots.addUsername/)
 * Telegram docs : [core.telegram.org/method/bots.addUsername](https://core.telegram.org/method/bots.addUsername)

@@ -9,7 +9,7 @@ channelParticipantsContacts#bb6ae88d q:string = ChannelParticipantsFilter;
 ```
 
 * ID : `#bb6ae88d`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 93](../../layer/93/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/channelParticipantsContacts/](https://tl.liveproto.dev/constructor/channelParticipantsContacts/)
 * Telegram docs : [core.telegram.org/constructor/channelParticipantsContacts](https://core.telegram.org/constructor/channelParticipantsContacts)

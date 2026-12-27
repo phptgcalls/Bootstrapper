@@ -9,7 +9,7 @@ inputThemeSettings#8fde504f flags:# message_colors_animated:flags.2?true base_th
 ```
 
 * ID : `#8fde504f`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 107](../../layer/107/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputThemeSettings/](https://tl.liveproto.dev/constructor/inputThemeSettings/)
 * Telegram docs : [core.telegram.org/constructor/inputThemeSettings](https://core.telegram.org/constructor/inputThemeSettings)

@@ -9,8 +9,9 @@ payments.getSavedInfo#227d824b = payments.SavedInfo;
 ```
 
 * ID : `#227d824b`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 64](../../layer/64/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/payments.getSavedInfo/](https://tl.liveproto.dev/method/payments.getSavedInfo/)
 * Telegram docs : [core.telegram.org/method/payments.getSavedInfo](https://core.telegram.org/method/payments.getSavedInfo)
 

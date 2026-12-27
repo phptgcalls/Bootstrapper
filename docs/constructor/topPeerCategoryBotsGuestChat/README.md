@@ -9,7 +9,7 @@ topPeerCategoryBotsGuestChat#6c24f3dd = TopPeerCategory;
 ```
 
 * ID : `#6c24f3dd`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 225](../../layer/225/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/topPeerCategoryBotsGuestChat/](https://tl.liveproto.dev/constructor/topPeerCategoryBotsGuestChat/)
 * Telegram docs : [core.telegram.org/constructor/topPeerCategoryBotsGuestChat](https://core.telegram.org/constructor/topPeerCategoryBotsGuestChat)

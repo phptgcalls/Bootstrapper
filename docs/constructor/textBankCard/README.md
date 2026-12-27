@@ -7,7 +7,7 @@ textBankCard#b956812d text:RichText = RichText;
 ```
 
 * ID : `#b956812d`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 227](../../layer/227/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/textBankCard/](https://tl.liveproto.dev/constructor/textBankCard/)
 * Telegram docs : [core.telegram.org/constructor/textBankCard](https://core.telegram.org/constructor/textBankCard)

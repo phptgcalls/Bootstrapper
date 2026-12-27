@@ -2,15 +2,16 @@
 
 # account.updateProfile
 
-Updates user profile
+Updates user profile.
 
 ```tl
 account.updateProfile#78515775 flags:# first_name:flags.0?string last_name:flags.1?string about:flags.2?string = User;
 ```
 
 * ID : `#78515775`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
+* Who can use the method : Accounts only , Business connection
 * LiveProto TL : [tl.liveproto.dev/method/account.updateProfile/](https://tl.liveproto.dev/method/account.updateProfile/)
 * Telegram docs : [core.telegram.org/method/account.updateProfile](https://core.telegram.org/method/account.updateProfile)
 
@@ -33,9 +34,9 @@ Constructors that can be returned : [`userEmpty`](../../constructor/userEmpty/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `ABOUT_TOO_LONG` | About string too long |
-| 400 | `BUSINESS_CONNECTION_INVALID` | The connection\_id passed to the wrapping [invokeWithBusinessConnection](../../method/invokeWithBusinessConnection/README.md) call is invalid |
-| 400 | `FIRSTNAME_INVALID` | The first name is invalid |
+| 400 | `ABOUT_TOO_LONG` | About string too long. |
+| 400 | `BUSINESS_CONNECTION_INVALID` | The connection\_id passed to the wrapping [invokeWithBusinessConnection](../../method/invokeWithBusinessConnection/README.md) call is invalid. |
+| 400 | `FIRSTNAME_INVALID` | The first name is invalid. |
 
 ## Related
 

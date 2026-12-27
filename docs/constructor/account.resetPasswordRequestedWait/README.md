@@ -9,7 +9,7 @@ account.resetPasswordRequestedWait#e9effc7d until_date:int = account.ResetPasswo
 ```
 
 * ID : `#e9effc7d`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 131](../../layer/131/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/account.resetPasswordRequestedWait/](https://tl.liveproto.dev/constructor/account.resetPasswordRequestedWait/)
 * Telegram docs : [core.telegram.org/constructor/account.resetPasswordRequestedWait](https://core.telegram.org/constructor/account.resetPasswordRequestedWait)

@@ -9,7 +9,7 @@ channelLocationEmpty#bfb5ad8b = ChannelLocation;
 ```
 
 * ID : `#bfb5ad8b`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 102](../../layer/102/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/channelLocationEmpty/](https://tl.liveproto.dev/constructor/channelLocationEmpty/)
 * Telegram docs : [core.telegram.org/constructor/channelLocationEmpty](https://core.telegram.org/constructor/channelLocationEmpty)

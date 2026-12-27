@@ -9,7 +9,7 @@ payments.paymentFormStarGift#b425cfe1 form_id:long invoice:Invoice = payments.Pa
 ```
 
 * ID : `#b425cfe1`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 189](../../layer/189/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/payments.paymentFormStarGift/](https://tl.liveproto.dev/constructor/payments.paymentFormStarGift/)
 * Telegram docs : [core.telegram.org/constructor/payments.paymentFormStarGift](https://core.telegram.org/constructor/payments.paymentFormStarGift)

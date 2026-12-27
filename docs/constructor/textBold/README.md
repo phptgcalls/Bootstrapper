@@ -9,7 +9,7 @@ textBold#6724abc4 text:RichText = RichText;
 ```
 
 * ID : `#6724abc4`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 59](../../layer/59/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/textBold/](https://tl.liveproto.dev/constructor/textBold/)
 * Telegram docs : [core.telegram.org/constructor/textBold](https://core.telegram.org/constructor/textBold)

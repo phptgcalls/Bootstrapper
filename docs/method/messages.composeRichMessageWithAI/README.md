@@ -7,7 +7,7 @@ messages.composeRichMessageWithAI#8d7ae6af flags:# proofread:flags.0?true emojif
 ```
 
 * ID : `#8d7ae6af`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 228](../../layer/228/README.md)
 * LiveProto TL : [tl.liveproto.dev/method/messages.composeRichMessageWithAI/](https://tl.liveproto.dev/method/messages.composeRichMessageWithAI/)
 * Telegram docs : [core.telegram.org/method/messages.composeRichMessageWithAI](https://core.telegram.org/method/messages.composeRichMessageWithAI)

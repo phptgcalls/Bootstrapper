@@ -9,8 +9,9 @@ account.getMultiWallPapers#65ad71dc wallpapers:Vector<InputWallPaper> = Vector<W
 ```
 
 * ID : `#65ad71dc`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 107](../../layer/107/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.getMultiWallPapers/](https://tl.liveproto.dev/method/account.getMultiWallPapers/)
 * Telegram docs : [core.telegram.org/method/account.getMultiWallPapers](https://core.telegram.org/method/account.getMultiWallPapers)
 
@@ -30,7 +31,7 @@ Constructors that can be returned : [`wallPaper`](../../constructor/wallPaper/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `WALLPAPER_INVALID` | The specified wallpaper is invalid |
+| 400 | `WALLPAPER_INVALID` | The specified wallpaper is invalid. |
 
 ## Related
 

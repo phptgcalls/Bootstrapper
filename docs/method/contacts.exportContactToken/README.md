@@ -2,15 +2,16 @@
 
 # contacts.exportContactToken
 
-Generates a temporary profile link for the currently logged-in user
+Generates a temporary profile link for the currently logged-in user.
 
 ```tl
 contacts.exportContactToken#f8654027 = ExportedContactToken;
 ```
 
 * ID : `#f8654027`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 150](../../layer/150/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/contacts.exportContactToken/](https://tl.liveproto.dev/method/contacts.exportContactToken/)
 * Telegram docs : [core.telegram.org/method/contacts.exportContactToken](https://core.telegram.org/method/contacts.exportContactToken)
 

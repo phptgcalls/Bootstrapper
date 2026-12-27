@@ -2,15 +2,16 @@
 
 # messages.getPaidReactionPrivacy
 
-Fetches an [updatePaidReactionPrivacy](../../constructor/updatePaidReactionPrivacy/README.md) update with the current default paid reaction privacy, see here for more info
+Fetches an [updatePaidReactionPrivacy](../../constructor/updatePaidReactionPrivacy/README.md) update with the current default paid reaction privacy, see here for more info.
 
 ```tl
 messages.getPaidReactionPrivacy#472455aa = Updates;
 ```
 
 * ID : `#472455aa`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 187](../../layer/187/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.getPaidReactionPrivacy/](https://tl.liveproto.dev/method/messages.getPaidReactionPrivacy/)
 * Telegram docs : [core.telegram.org/method/messages.getPaidReactionPrivacy](https://core.telegram.org/method/messages.getPaidReactionPrivacy)
 

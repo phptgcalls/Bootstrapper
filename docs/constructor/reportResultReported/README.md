@@ -9,7 +9,7 @@ reportResultReported#8db33c4b = ReportResult;
 ```
 
 * ID : `#8db33c4b`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 189](../../layer/189/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/reportResultReported/](https://tl.liveproto.dev/constructor/reportResultReported/)
 * Telegram docs : [core.telegram.org/constructor/reportResultReported](https://core.telegram.org/constructor/reportResultReported)

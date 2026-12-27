@@ -9,7 +9,7 @@ postInteractionCountersStory#8a480e27 story_id:int views:int forwards:int reacti
 ```
 
 * ID : `#8a480e27`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 167](../../layer/167/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/postInteractionCountersStory/](https://tl.liveproto.dev/constructor/postInteractionCountersStory/)
 * Telegram docs : [core.telegram.org/constructor/postInteractionCountersStory](https://core.telegram.org/constructor/postInteractionCountersStory)

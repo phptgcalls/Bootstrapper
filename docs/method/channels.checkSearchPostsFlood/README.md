@@ -2,15 +2,16 @@
 
 # channels.checkSearchPostsFlood
 
-Check if the specified global post search requires payment
+Check if the specified global post search requires payment.
 
 ```tl
 channels.checkSearchPostsFlood#22567115 flags:# query:flags.0?string = SearchPostsFlood;
 ```
 
 * ID : `#22567115`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 211](../../layer/211/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/channels.checkSearchPostsFlood/](https://tl.liveproto.dev/method/channels.checkSearchPostsFlood/)
 * Telegram docs : [core.telegram.org/method/channels.checkSearchPostsFlood](https://core.telegram.org/method/channels.checkSearchPostsFlood)
 
@@ -19,7 +20,7 @@ channels.checkSearchPostsFlood#22567115 flags:# query:flags.0?string = SearchPos
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
 | `flags` | `#` | Bit field | Flags, see TL conditional fields |
-| `query` | `string` | Optional `flags.0` | The query |
+| `query` | `string` | Optional `flags.0` | The query. |
 
 ## Result
 

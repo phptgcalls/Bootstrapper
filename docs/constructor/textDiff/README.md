@@ -7,7 +7,7 @@ textDiff#9686cb50 text:RichText old_text:RichText = RichText;
 ```
 
 * ID : `#9686cb50`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 228](../../layer/228/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/textDiff/](https://tl.liveproto.dev/constructor/textDiff/)
 * Telegram docs : [core.telegram.org/constructor/textDiff](https://core.telegram.org/constructor/textDiff)

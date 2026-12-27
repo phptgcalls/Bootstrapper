@@ -9,7 +9,7 @@ messages.dialogsNotModified#f0e3e596 count:int = messages.Dialogs;
 ```
 
 * ID : `#f0e3e596`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 82](../../layer/82/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messages.dialogsNotModified/](https://tl.liveproto.dev/constructor/messages.dialogsNotModified/)
 * Telegram docs : [core.telegram.org/constructor/messages.dialogsNotModified](https://core.telegram.org/constructor/messages.dialogsNotModified)

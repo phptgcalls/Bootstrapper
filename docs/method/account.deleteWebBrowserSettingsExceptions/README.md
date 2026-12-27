@@ -7,7 +7,7 @@ account.deleteWebBrowserSettingsExceptions#86a0765d = account.WebBrowserSettings
 ```
 
 * ID : `#86a0765d`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 226](../../layer/226/README.md)
 * LiveProto TL : [tl.liveproto.dev/method/account.deleteWebBrowserSettingsExceptions/](https://tl.liveproto.dev/method/account.deleteWebBrowserSettingsExceptions/)
 * Telegram docs : [core.telegram.org/method/account.deleteWebBrowserSettingsExceptions](https://core.telegram.org/method/account.deleteWebBrowserSettingsExceptions)

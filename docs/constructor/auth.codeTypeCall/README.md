@@ -9,7 +9,7 @@ auth.codeTypeCall#741cd3e3 = auth.CodeType;
 ```
 
 * ID : `#741cd3e3`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 50](../../layer/50/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/auth.codeTypeCall/](https://tl.liveproto.dev/constructor/auth.codeTypeCall/)
 * Telegram docs : [core.telegram.org/constructor/auth.codeTypeCall](https://core.telegram.org/constructor/auth.codeTypeCall)

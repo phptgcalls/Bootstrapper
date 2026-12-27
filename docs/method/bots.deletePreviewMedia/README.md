@@ -2,15 +2,16 @@
 
 # bots.deletePreviewMedia
 
-Delete a main mini app preview, see here for more info
+Delete a main mini app preview, see here for more info.
 
 ```tl
 bots.deletePreviewMedia#2d0135b3 bot:InputUser lang_code:string media:Vector<InputMedia> = Bool;
 ```
 
 * ID : `#2d0135b3`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 185](../../layer/185/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/bots.deletePreviewMedia/](https://tl.liveproto.dev/method/bots.deletePreviewMedia/)
 * Telegram docs : [core.telegram.org/method/bots.deletePreviewMedia](https://core.telegram.org/method/bots.deletePreviewMedia)
 
@@ -18,9 +19,9 @@ bots.deletePreviewMedia#2d0135b3 bot:InputUser lang_code:string media:Vector<Inp
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `bot` | [`InputUser`](../../type/InputUser/README.md) | Required | The bot that owns the Main Mini App |
-| `lang_code` | `string` | Required | ISO 639-1 language code, indicating the localization of the preview to delete |
-| `media` | `Vector<`[`InputMedia`](../../type/InputMedia/README.md)`>` | Required | The photo/video preview to delete, previously fetched as specified here |
+| `bot` | [`InputUser`](../../type/InputUser/README.md) | Required | The bot that owns the Main Mini App. |
+| `lang_code` | `string` | Required | ISO 639-1 language code, indicating the localization of the preview to delete. |
+| `media` | `Vector<`[`InputMedia`](../../type/InputMedia/README.md)`>` | Required | The photo/video preview to delete, previously fetched as specified here . |
 
 ## Result
 
@@ -32,7 +33,7 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `BOT_INVALID` | This is not a valid bot |
+| 400 | `BOT_INVALID` | This is not a valid bot. |
 
 ## Related
 

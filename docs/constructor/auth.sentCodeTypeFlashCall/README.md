@@ -9,7 +9,7 @@ auth.sentCodeTypeFlashCall#ab03c6d9 pattern:string = auth.SentCodeType;
 ```
 
 * ID : `#ab03c6d9`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 50](../../layer/50/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/auth.sentCodeTypeFlashCall/](https://tl.liveproto.dev/constructor/auth.sentCodeTypeFlashCall/)
 * Telegram docs : [core.telegram.org/constructor/auth.sentCodeTypeFlashCall](https://core.telegram.org/constructor/auth.sentCodeTypeFlashCall)

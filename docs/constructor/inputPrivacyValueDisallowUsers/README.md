@@ -9,7 +9,7 @@ inputPrivacyValueDisallowUsers#90110467 users:Vector<InputUser> = InputPrivacyRu
 ```
 
 * ID : `#90110467`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 19](../../layer/19/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputPrivacyValueDisallowUsers/](https://tl.liveproto.dev/constructor/inputPrivacyValueDisallowUsers/)
 * Telegram docs : [core.telegram.org/constructor/inputPrivacyValueDisallowUsers](https://core.telegram.org/constructor/inputPrivacyValueDisallowUsers)

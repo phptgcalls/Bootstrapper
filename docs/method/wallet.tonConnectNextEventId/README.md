@@ -7,7 +7,7 @@ wallet.tonConnectNextEventId#775d7244 session_id:long = TonConnectNextEventId;
 ```
 
 * ID : `#775d7244`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 230](../../layer/230/README.md)
 * LiveProto TL : [tl.liveproto.dev/method/wallet.tonConnectNextEventId/](https://tl.liveproto.dev/method/wallet.tonConnectNextEventId/)
 * Telegram docs : [core.telegram.org/method/wallet.tonConnectNextEventId](https://core.telegram.org/method/wallet.tonConnectNextEventId)

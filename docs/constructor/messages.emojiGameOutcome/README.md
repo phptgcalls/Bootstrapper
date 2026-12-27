@@ -9,7 +9,7 @@ messages.emojiGameOutcome#da2ad647 seed:bytes stake_ton_amount:long ton_amount:l
 ```
 
 * ID : `#da2ad647`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 221](../../layer/221/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messages.emojiGameOutcome/](https://tl.liveproto.dev/constructor/messages.emojiGameOutcome/)
 * Telegram docs : [core.telegram.org/constructor/messages.emojiGameOutcome](https://core.telegram.org/constructor/messages.emojiGameOutcome)

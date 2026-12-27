@@ -2,15 +2,16 @@
 
 # stories.report
 
-Report a story
+Report a story.
 
 ```tl
 stories.report#19d8eb45 peer:InputPeer id:Vector<int> option:bytes message:string = ReportResult;
 ```
 
 * ID : `#19d8eb45`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 160](../../layer/160/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/stories.report/](https://tl.liveproto.dev/method/stories.report/)
 * Telegram docs : [core.telegram.org/method/stories.report](https://core.telegram.org/method/stories.report)
 
@@ -18,8 +19,8 @@ stories.report#19d8eb45 peer:InputPeer id:Vector<int> option:bytes message:strin
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | The peer that uploaded the story |
-| `id` | `Vector<int>` | Required | IDs of the stories to report |
+| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | The peer that uploaded the story. |
+| `id` | `Vector<int>` | Required | IDs of the stories to report. |
 | `option` | `bytes` | Required | Menu option, intially empty |
 | `message` | `string` | Required | Comment for report moderation |
 
@@ -33,7 +34,7 @@ Constructors that can be returned : [`reportResultChooseOption`](../../construct
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Layer history
 

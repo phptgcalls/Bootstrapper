@@ -24,9 +24,9 @@ forumTopic#fcdad815 flags:# my:flags.1?true closed:flags.2?true pinned:flags.3?t
 
 ## Used by
 
-### Contained in 8
+### Contained in 15
 
-[`channelAdminLogEventActionCreateTopic`](../../constructor/channelAdminLogEventActionCreateTopic/README.md) , [`channelAdminLogEventActionDeleteTopic`](../../constructor/channelAdminLogEventActionDeleteTopic/README.md) , [`channelAdminLogEventActionEditTopic`](../../constructor/channelAdminLogEventActionEditTopic/README.md) , [`channelAdminLogEventActionPinTopic`](../../constructor/channelAdminLogEventActionPinTopic/README.md) , [`messages.channelMessages`](../../constructor/messages.channelMessages/README.md) , [`messages.forumTopics`](../../constructor/messages.forumTopics/README.md) , [`messages.messages`](../../constructor/messages.messages/README.md) , [`messages.messagesSlice`](../../constructor/messages.messagesSlice/README.md)
+[`channelAdminLogEventActionCreateTopic`](../../constructor/channelAdminLogEventActionCreateTopic/README.md) , [`channelAdminLogEventActionDeleteTopic`](../../constructor/channelAdminLogEventActionDeleteTopic/README.md) , [`channelAdminLogEventActionEditTopic`](../../constructor/channelAdminLogEventActionEditTopic/README.md) , [`channelAdminLogEventActionPinTopic`](../../constructor/channelAdminLogEventActionPinTopic/README.md) , [`messages.channelMessages`](../../constructor/messages.channelMessages/README.md) , [`messages.dialogs`](../../constructor/messages.dialogs/README.md) , [`messages.dialogsSlice`](../../constructor/messages.dialogsSlice/README.md) , [`messages.forumTopics`](../../constructor/messages.forumTopics/README.md) , [`messages.messages`](../../constructor/messages.messages/README.md) , [`messages.messagesSlice`](../../constructor/messages.messagesSlice/README.md) , [`messages.peerDialogs`](../../constructor/messages.peerDialogs/README.md) , [`updates.channelDifference`](../../constructor/updates.channelDifference/README.md) , [`updates.channelDifferenceTooLong`](../../constructor/updates.channelDifferenceTooLong/README.md) , [`updates.difference`](../../constructor/updates.difference/README.md) , [`updates.differenceSlice`](../../constructor/updates.differenceSlice/README.md)
 
 ## Layer history
 

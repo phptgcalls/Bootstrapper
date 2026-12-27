@@ -9,8 +9,9 @@ help.getSupportName#d360e72c = help.SupportName;
 ```
 
 * ID : `#d360e72c`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 89](../../layer/89/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/help.getSupportName/](https://tl.liveproto.dev/method/help.getSupportName/)
 * Telegram docs : [core.telegram.org/method/help.getSupportName](https://core.telegram.org/method/help.getSupportName)
 
@@ -24,7 +25,7 @@ Constructors that can be returned : [`help.supportName`](../../constructor/help.
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 403 | `USER_INVALID` | Invalid user provided |
+| 403 | `USER_INVALID` | Invalid user provided. |
 
 ## Related
 

@@ -7,7 +7,7 @@ contacts.exportNoPaidMessagesToken#83c586ae flags:# revoke:flags.0?true temporar
 ```
 
 * ID : `#83c586ae`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 232](../../layer/232/README.md)
 * LiveProto TL : [tl.liveproto.dev/method/contacts.exportNoPaidMessagesToken/](https://tl.liveproto.dev/method/contacts.exportNoPaidMessagesToken/)
 * Telegram docs : [core.telegram.org/method/contacts.exportNoPaidMessagesToken](https://core.telegram.org/method/contacts.exportNoPaidMessagesToken)

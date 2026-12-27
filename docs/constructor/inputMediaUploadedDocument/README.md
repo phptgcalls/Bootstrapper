@@ -9,7 +9,7 @@ inputMediaUploadedDocument#37c9330 flags:# nosound_video:flags.3?true force_file
 ```
 
 * ID : `#037c9330`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 10](../../layer/10/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputMediaUploadedDocument/](https://tl.liveproto.dev/constructor/inputMediaUploadedDocument/)
 * Telegram docs : [core.telegram.org/constructor/inputMediaUploadedDocument](https://core.telegram.org/constructor/inputMediaUploadedDocument)

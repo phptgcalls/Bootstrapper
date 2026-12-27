@@ -9,7 +9,7 @@ channelParticipantSelf#a9478a1a flags:# via_request:flags.0?true user_id:long in
 ```
 
 * ID : `#a9478a1a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 38](../../layer/38/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/channelParticipantSelf/](https://tl.liveproto.dev/constructor/channelParticipantSelf/)
 * Telegram docs : [core.telegram.org/constructor/channelParticipantSelf](https://core.telegram.org/constructor/channelParticipantSelf)

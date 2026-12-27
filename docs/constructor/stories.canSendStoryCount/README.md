@@ -9,7 +9,7 @@ stories.canSendStoryCount#c387c04e count_remains:int = stories.CanSendStoryCount
 ```
 
 * ID : `#c387c04e`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 203](../../layer/203/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/stories.canSendStoryCount/](https://tl.liveproto.dev/constructor/stories.canSendStoryCount/)
 * Telegram docs : [core.telegram.org/constructor/stories.canSendStoryCount](https://core.telegram.org/constructor/stories.canSendStoryCount)

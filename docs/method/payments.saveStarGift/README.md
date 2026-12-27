@@ -2,15 +2,16 @@
 
 # payments.saveStarGift
 
-Display or remove a received or hosted gift from our profile
+Display or remove a received or hosted gift from our profile.
 
 ```tl
 payments.saveStarGift#2a2a697c flags:# unsave:flags.0?true stargift:InputSavedStarGift = Bool;
 ```
 
 * ID : `#2a2a697c`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 189](../../layer/189/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/payments.saveStarGift/](https://tl.liveproto.dev/method/payments.saveStarGift/)
 * Telegram docs : [core.telegram.org/method/payments.saveStarGift](https://core.telegram.org/method/payments.saveStarGift)
 
@@ -19,8 +20,8 @@ payments.saveStarGift#2a2a697c flags:# unsave:flags.0?true stargift:InputSavedSt
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
 | `flags` | `#` | Bit field | Flags, see TL conditional fields |
-| `unsave` | `true` | Flag `flags.0` | If set, hides the gift from our profile |
-| `stargift` | [`InputSavedStarGift`](../../type/InputSavedStarGift/README.md) | Required | The gift to display or remove. A hosted collectible gift may be used by its host or owner |
+| `unsave` | `true` | Flag `flags.0` | If set, hides the gift from our profile. |
+| `stargift` | [`InputSavedStarGift`](../../type/InputSavedStarGift/README.md) | Required | The gift to display or remove. A hosted collectible gift may be used by its host or owner. |
 
 ## Result
 
@@ -32,11 +33,11 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `MESSAGE_ID_INVALID` | The provided message id is invalid |
-| 400 | `SAVED_ID_EMPTY` | The passed [inputSavedStarGiftChat](../../constructor/inputSavedStarGiftChat/README.md).saved\_id is empty |
-| 400 | `STARGIFT_OBJECT_INVALID` | The specified star gift object is invalid |
-| 400 | `STARGIFT_OWNER_INVALID` | You cannot transfer or sell a gift owned by another user |
-| 400 | `USER_ID_INVALID` | The provided user ID is invalid |
+| 400 | `MESSAGE_ID_INVALID` | The provided message id is invalid. |
+| 400 | `SAVED_ID_EMPTY` | The passed [inputSavedStarGiftChat](../../constructor/inputSavedStarGiftChat/README.md).saved\_id is empty. |
+| 400 | `STARGIFT_OBJECT_INVALID` | The specified star gift object is invalid. |
+| 400 | `STARGIFT_OWNER_INVALID` | You cannot transfer or sell a gift owned by another user. |
+| 400 | `USER_ID_INVALID` | The provided user ID is invalid. |
 
 ## Related
 

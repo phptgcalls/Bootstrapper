@@ -9,7 +9,7 @@ users.userFull#3b6d152e full_user:UserFull chats:Vector<Chat> users:Vector<User>
 ```
 
 * ID : `#3b6d152e`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 135](../../layer/135/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/users.userFull/](https://tl.liveproto.dev/constructor/users.userFull/)
 * Telegram docs : [core.telegram.org/constructor/users.userFull](https://core.telegram.org/constructor/users.userFull)

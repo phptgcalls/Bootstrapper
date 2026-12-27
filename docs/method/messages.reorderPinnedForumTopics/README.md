@@ -9,8 +9,9 @@ messages.reorderPinnedForumTopics#e7841f0 flags:# force:flags.0?true peer:InputP
 ```
 
 * ID : `#0e7841f0`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 216](../../layer/216/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.reorderPinnedForumTopics/](https://tl.liveproto.dev/method/messages.reorderPinnedForumTopics/)
 * Telegram docs : [core.telegram.org/method/messages.reorderPinnedForumTopics](https://core.telegram.org/method/messages.reorderPinnedForumTopics)
 
@@ -20,7 +21,7 @@ messages.reorderPinnedForumTopics#e7841f0 flags:# force:flags.0?true peer:InputP
 | --- | --- | --- | --- |
 | `flags` | `#` | Bit field | Flags, see TL conditional fields |
 | `force` | `true` | Flag `flags.0` | If not set, the order of only the topics present both server-side and in order will be changed (i.e. mentioning topics not pinned server-side in order will not pin them, and not mentioning topics pinned server-side will not unpin them). If set, the entire server-side pinned topic list will be replaced with order (i.e. mentioning topics not pinned server-side in order will pin them, and not mentioning topics pinned server-side will unpin them) |
-| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | The supergroup forum, private chat (for forum-enabled bots) or bot forum (for users) where the topic is located |
+| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | The supergroup forum, private chat (for forum-enabled bots) or bot forum (for users) where the topic is located. |
 | `order` | `Vector<int>` | Required | Topic IDs |
 
 ## Result
@@ -33,7 +34,7 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNEL_INVALID` | The provided channel is invalid |
+| 400 | `CHANNEL_INVALID` | The provided channel is invalid. |
 
 ## Related
 

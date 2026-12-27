@@ -9,7 +9,7 @@ inputInvoicePremiumAuthCode#3e77f614 purpose:InputStorePaymentPurpose = InputInv
 ```
 
 * ID : `#3e77f614`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 215](../../layer/215/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputInvoicePremiumAuthCode/](https://tl.liveproto.dev/constructor/inputInvoicePremiumAuthCode/)
 * Telegram docs : [core.telegram.org/constructor/inputInvoicePremiumAuthCode](https://core.telegram.org/constructor/inputInvoicePremiumAuthCode)

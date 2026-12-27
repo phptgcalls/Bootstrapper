@@ -9,7 +9,7 @@ urlAuthResultAccepted#623a8fa0 flags:# url:flags.0?string = UrlAuthResult;
 ```
 
 * ID : `#623a8fa0`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 100](../../layer/100/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/urlAuthResultAccepted/](https://tl.liveproto.dev/constructor/urlAuthResultAccepted/)
 * Telegram docs : [core.telegram.org/constructor/urlAuthResultAccepted](https://core.telegram.org/constructor/urlAuthResultAccepted)

@@ -2,15 +2,16 @@
 
 # stories.getStoriesViews
 
-Obtain info about the view count, forward count, reactions and recent viewers of one or more stories
+Obtain info about the view count, forward count, reactions and recent viewers of one or more stories.
 
 ```tl
 stories.getStoriesViews#28e16cc8 peer:InputPeer id:Vector<int> = stories.StoryViews;
 ```
 
 * ID : `#28e16cc8`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 160](../../layer/160/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/stories.getStoriesViews/](https://tl.liveproto.dev/method/stories.getStoriesViews/)
 * Telegram docs : [core.telegram.org/method/stories.getStoriesViews](https://core.telegram.org/method/stories.getStoriesViews)
 
@@ -31,10 +32,10 @@ Constructors that can be returned : [`stories.storyViews`](../../constructor/sto
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNEL_INVALID` | The provided channel is invalid |
-| 400 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
-| 400 | `STORY_ID_EMPTY` | You specified no story IDs |
+| 400 | `CHANNEL_INVALID` | The provided channel is invalid. |
+| 400 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup. |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
+| 400 | `STORY_ID_EMPTY` | You specified no story IDs. |
 
 ## Related
 

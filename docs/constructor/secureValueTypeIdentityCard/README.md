@@ -9,7 +9,7 @@ secureValueTypeIdentityCard#a0d0744b = SecureValueType;
 ```
 
 * ID : `#a0d0744b`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 80](../../layer/80/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/secureValueTypeIdentityCard/](https://tl.liveproto.dev/constructor/secureValueTypeIdentityCard/)
 * Telegram docs : [core.telegram.org/constructor/secureValueTypeIdentityCard](https://core.telegram.org/constructor/secureValueTypeIdentityCard)

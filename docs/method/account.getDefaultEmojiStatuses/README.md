@@ -9,8 +9,9 @@ account.getDefaultEmojiStatuses#d6753386 hash:long = account.EmojiStatuses;
 ```
 
 * ID : `#d6753386`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 145](../../layer/145/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.getDefaultEmojiStatuses/](https://tl.liveproto.dev/method/account.getDefaultEmojiStatuses/)
 * Telegram docs : [core.telegram.org/method/account.getDefaultEmojiStatuses](https://core.telegram.org/method/account.getDefaultEmojiStatuses)
 
@@ -18,7 +19,7 @@ account.getDefaultEmojiStatuses#d6753386 hash:long = account.EmojiStatuses;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `hash` | `long` | Required | Hash used for caching, for more info click here |
+| `hash` | `long` | Required | Hash used for caching, for more info click here. |
 
 ## Result
 

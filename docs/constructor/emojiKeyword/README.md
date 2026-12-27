@@ -9,7 +9,7 @@ emojiKeyword#d5b3b9f9 keyword:string emoticons:Vector<string> = EmojiKeyword;
 ```
 
 * ID : `#d5b3b9f9`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 97](../../layer/97/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/emojiKeyword/](https://tl.liveproto.dev/constructor/emojiKeyword/)
 * Telegram docs : [core.telegram.org/constructor/emojiKeyword](https://core.telegram.org/constructor/emojiKeyword)

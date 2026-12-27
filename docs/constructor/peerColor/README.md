@@ -9,7 +9,7 @@ peerColor#b54b5acf flags:# color:flags.0?int background_emoji_id:flags.1?long = 
 ```
 
 * ID : `#b54b5acf`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 167](../../layer/167/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/peerColor/](https://tl.liveproto.dev/constructor/peerColor/)
 * Telegram docs : [core.telegram.org/constructor/peerColor](https://core.telegram.org/constructor/peerColor)

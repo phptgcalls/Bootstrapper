@@ -7,7 +7,7 @@ communityForbidden#fd3cdab8 flags:# id:long access_hash:flags.13?long title:stri
 ```
 
 * ID : `#fd3cdab8`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 228](../../layer/228/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/communityForbidden/](https://tl.liveproto.dev/constructor/communityForbidden/)
 * Telegram docs : [core.telegram.org/constructor/communityForbidden](https://core.telegram.org/constructor/communityForbidden)

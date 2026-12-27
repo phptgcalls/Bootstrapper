@@ -9,7 +9,7 @@ inputNotifyPeer#b8bc5b0c peer:InputPeer = InputNotifyPeer;
 ```
 
 * ID : `#b8bc5b0c`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputNotifyPeer/](https://tl.liveproto.dev/constructor/inputNotifyPeer/)
 * Telegram docs : [core.telegram.org/constructor/inputNotifyPeer](https://core.telegram.org/constructor/inputNotifyPeer)

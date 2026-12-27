@@ -9,7 +9,7 @@ auth.sentCode#5e002502 flags:# type:auth.SentCodeType phone_code_hash:string nex
 ```
 
 * ID : `#5e002502`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/auth.sentCode/](https://tl.liveproto.dev/constructor/auth.sentCode/)
 * Telegram docs : [core.telegram.org/constructor/auth.sentCode](https://core.telegram.org/constructor/auth.sentCode)

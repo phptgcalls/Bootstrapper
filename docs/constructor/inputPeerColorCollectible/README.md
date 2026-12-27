@@ -9,7 +9,7 @@ inputPeerColorCollectible#b8ea86a9 collectible_id:long = PeerColor;
 ```
 
 * ID : `#b8ea86a9`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 216](../../layer/216/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputPeerColorCollectible/](https://tl.liveproto.dev/constructor/inputPeerColorCollectible/)
 * Telegram docs : [core.telegram.org/constructor/inputPeerColorCollectible](https://core.telegram.org/constructor/inputPeerColorCollectible)

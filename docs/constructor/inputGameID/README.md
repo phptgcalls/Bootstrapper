@@ -9,7 +9,7 @@ inputGameID#32c3e77 id:long access_hash:long = InputGame;
 ```
 
 * ID : `#032c3e77`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 57](../../layer/57/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputGameID/](https://tl.liveproto.dev/constructor/inputGameID/)
 * Telegram docs : [core.telegram.org/constructor/inputGameID](https://core.telegram.org/constructor/inputGameID)

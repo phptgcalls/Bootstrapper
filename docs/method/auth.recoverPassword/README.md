@@ -2,15 +2,16 @@
 
 # auth.recoverPassword
 
-Reset the 2FA password using the recovery code sent using [auth.requestPasswordRecovery](../../method/auth.requestPasswordRecovery/README.md)
+Reset the 2FA password using the recovery code sent using [auth.requestPasswordRecovery](../../method/auth.requestPasswordRecovery/README.md).
 
 ```tl
 auth.recoverPassword#37096c70 flags:# code:string new_settings:flags.0?account.PasswordInputSettings = auth.Authorization;
 ```
 
 * ID : `#37096c70`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 27](../../layer/27/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/auth.recoverPassword/](https://tl.liveproto.dev/method/auth.recoverPassword/)
 * Telegram docs : [core.telegram.org/method/auth.recoverPassword](https://core.telegram.org/method/auth.recoverPassword)
 
@@ -32,8 +33,8 @@ Constructors that can be returned : [`auth.authorization`](../../constructor/aut
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CODE_EMPTY` | The provided code is empty |
-| 400 | `NEW_SETTINGS_INVALID` | The new password settings are invalid |
+| 400 | `CODE_EMPTY` | The provided code is empty. |
+| 400 | `NEW_SETTINGS_INVALID` | The new password settings are invalid. |
 
 ## Related
 

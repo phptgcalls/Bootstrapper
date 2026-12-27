@@ -9,7 +9,7 @@ reportResultAddComment#6f09ac31 flags:# optional:flags.0?true option:bytes = Rep
 ```
 
 * ID : `#6f09ac31`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 189](../../layer/189/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/reportResultAddComment/](https://tl.liveproto.dev/constructor/reportResultAddComment/)
 * Telegram docs : [core.telegram.org/constructor/reportResultAddComment](https://core.telegram.org/constructor/reportResultAddComment)

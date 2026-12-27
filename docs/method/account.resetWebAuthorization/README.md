@@ -9,8 +9,9 @@ account.resetWebAuthorization#2d01b9ef hash:long = Bool;
 ```
 
 * ID : `#2d01b9ef`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 76](../../layer/76/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.resetWebAuthorization/](https://tl.liveproto.dev/method/account.resetWebAuthorization/)
 * Telegram docs : [core.telegram.org/method/account.resetWebAuthorization](https://core.telegram.org/method/account.resetWebAuthorization)
 
@@ -30,7 +31,7 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `HASH_INVALID` | The provided hash is invalid |
+| 400 | `HASH_INVALID` | The provided hash is invalid. |
 
 ## Related
 

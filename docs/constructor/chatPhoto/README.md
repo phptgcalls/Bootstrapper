@@ -9,7 +9,7 @@ chatPhoto#1c6e1c11 flags:# has_video:flags.0?true photo_id:long stripped_thumb:f
 ```
 
 * ID : `#1c6e1c11`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/chatPhoto/](https://tl.liveproto.dev/constructor/chatPhoto/)
 * Telegram docs : [core.telegram.org/constructor/chatPhoto](https://core.telegram.org/constructor/chatPhoto)

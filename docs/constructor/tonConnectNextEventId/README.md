@@ -7,7 +7,7 @@ tonConnectNextEventId#582464e3 event_id:long = TonConnectNextEventId;
 ```
 
 * ID : `#582464e3`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 230](../../layer/230/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/tonConnectNextEventId/](https://tl.liveproto.dev/constructor/tonConnectNextEventId/)
 * Telegram docs : [core.telegram.org/constructor/tonConnectNextEventId](https://core.telegram.org/constructor/tonConnectNextEventId)

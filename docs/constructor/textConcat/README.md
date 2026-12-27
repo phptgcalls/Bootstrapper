@@ -9,7 +9,7 @@ textConcat#7e6260d7 texts:Vector<RichText> = RichText;
 ```
 
 * ID : `#7e6260d7`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 59](../../layer/59/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/textConcat/](https://tl.liveproto.dev/constructor/textConcat/)
 * Telegram docs : [core.telegram.org/constructor/textConcat](https://core.telegram.org/constructor/textConcat)

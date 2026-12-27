@@ -9,7 +9,7 @@ starGiftCollection#9d6b13b0 flags:# collection_id:int title:string icon:flags.0?
 ```
 
 * ID : `#9d6b13b0`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 210](../../layer/210/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/starGiftCollection/](https://tl.liveproto.dev/constructor/starGiftCollection/)
 * Telegram docs : [core.telegram.org/constructor/starGiftCollection](https://core.telegram.org/constructor/starGiftCollection)

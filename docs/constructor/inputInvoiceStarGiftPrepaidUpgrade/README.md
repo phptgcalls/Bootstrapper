@@ -9,7 +9,7 @@ inputInvoiceStarGiftPrepaidUpgrade#9a0b48b8 peer:InputPeer hash:string = InputIn
 ```
 
 * ID : `#9a0b48b8`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 212](../../layer/212/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputInvoiceStarGiftPrepaidUpgrade/](https://tl.liveproto.dev/constructor/inputInvoiceStarGiftPrepaidUpgrade/)
 * Telegram docs : [core.telegram.org/constructor/inputInvoiceStarGiftPrepaidUpgrade](https://core.telegram.org/constructor/inputInvoiceStarGiftPrepaidUpgrade)

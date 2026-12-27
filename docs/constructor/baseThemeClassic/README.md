@@ -9,7 +9,7 @@ baseThemeClassic#c3a12462 = BaseTheme;
 ```
 
 * ID : `#c3a12462`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 107](../../layer/107/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/baseThemeClassic/](https://tl.liveproto.dev/constructor/baseThemeClassic/)
 * Telegram docs : [core.telegram.org/constructor/baseThemeClassic](https://core.telegram.org/constructor/baseThemeClassic)

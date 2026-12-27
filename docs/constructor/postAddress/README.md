@@ -9,7 +9,7 @@ postAddress#1e8caaeb street_line1:string street_line2:string city:string state:s
 ```
 
 * ID : `#1e8caaeb`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 64](../../layer/64/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/postAddress/](https://tl.liveproto.dev/constructor/postAddress/)
 * Telegram docs : [core.telegram.org/constructor/postAddress](https://core.telegram.org/constructor/postAddress)
@@ -31,7 +31,7 @@ postAddress#1e8caaeb street_line1:string street_line2:string city:string state:s
 
 ## Related
 
-[`suggestedPost`](../../constructor/suggestedPost/README.md) , [`geoPointAddress`](../../constructor/geoPointAddress/README.md) , [`profileTabPosts`](../../constructor/profileTabPosts/README.md) , [`searchPostsFlood`](../../constructor/searchPostsFlood/README.md) , [`textTonAddress`](../../constructor/textTonAddress/README.md) , [`walletUserAddress`](../../constructor/walletUserAddress/README.md) , [`mediaAreaChannelPost`](../../constructor/mediaAreaChannelPost/README.md) , [`messageEntityTonAddress`](../../constructor/messageEntityTonAddress/README.md)
+[`suggestedPost`](../../constructor/suggestedPost/README.md) , [`geoPointAddress`](../../constructor/geoPointAddress/README.md) , [`inputFeedPost`](../../constructor/inputFeedPost/README.md) , [`profileTabPosts`](../../constructor/profileTabPosts/README.md) , [`searchPostsFlood`](../../constructor/searchPostsFlood/README.md) , [`textTonAddress`](../../constructor/textTonAddress/README.md) , [`walletUserAddress`](../../constructor/walletUserAddress/README.md) , [`inputFeedPostText`](../../constructor/inputFeedPostText/README.md)
 
 ## Layer history
 

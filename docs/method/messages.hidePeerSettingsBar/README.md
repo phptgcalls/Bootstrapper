@@ -2,15 +2,16 @@
 
 # messages.hidePeerSettingsBar
 
-Should be called after the user hides the report spam/add as contact bar of a new chat, effectively prevents the user from executing the actions specified in the action bar
+Should be called after the user hides the report spam/add as contact bar of a new chat, effectively prevents the user from executing the actions specified in the action bar .
 
 ```tl
 messages.hidePeerSettingsBar#4facb138 peer:InputPeer = Bool;
 ```
 
 * ID : `#4facb138`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 102](../../layer/102/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.hidePeerSettingsBar/](https://tl.liveproto.dev/method/messages.hidePeerSettingsBar/)
 * Telegram docs : [core.telegram.org/method/messages.hidePeerSettingsBar](https://core.telegram.org/method/messages.hidePeerSettingsBar)
 
@@ -30,7 +31,7 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Related
 

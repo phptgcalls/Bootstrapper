@@ -9,8 +9,9 @@ messages.getFavedStickers#4f1aaa9 hash:long = messages.FavedStickers;
 ```
 
 * ID : `#04f1aaa9`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 71](../../layer/71/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.getFavedStickers/](https://tl.liveproto.dev/method/messages.getFavedStickers/)
 * Telegram docs : [core.telegram.org/method/messages.getFavedStickers](https://core.telegram.org/method/messages.getFavedStickers)
 
@@ -18,7 +19,7 @@ messages.getFavedStickers#4f1aaa9 hash:long = messages.FavedStickers;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `hash` | `long` | Required | Hash used for caching, for more info click here |
+| `hash` | `long` | Required | Hash used for caching, for more info click here. |
 
 ## Result
 

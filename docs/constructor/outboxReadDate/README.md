@@ -9,7 +9,7 @@ outboxReadDate#3bb842ac date:int = OutboxReadDate;
 ```
 
 * ID : `#3bb842ac`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 172](../../layer/172/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/outboxReadDate/](https://tl.liveproto.dev/constructor/outboxReadDate/)
 * Telegram docs : [core.telegram.org/constructor/outboxReadDate](https://core.telegram.org/constructor/outboxReadDate)

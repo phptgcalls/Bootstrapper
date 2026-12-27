@@ -2,15 +2,16 @@
 
 # account.editBusinessChatLink
 
-Edit a created business chat deep link
+Edit a created business chat deep link .
 
 ```tl
 account.editBusinessChatLink#8c3410af slug:string link:InputBusinessChatLink = BusinessChatLink;
 ```
 
 * ID : `#8c3410af`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 177](../../layer/177/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.editBusinessChatLink/](https://tl.liveproto.dev/method/account.editBusinessChatLink/)
 * Telegram docs : [core.telegram.org/method/account.editBusinessChatLink](https://core.telegram.org/method/account.editBusinessChatLink)
 
@@ -18,8 +19,8 @@ account.editBusinessChatLink#8c3410af slug:string link:InputBusinessChatLink = B
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `slug` | `string` | Required | Slug of the link, obtained as specified here |
-| `link` | [`InputBusinessChatLink`](../../type/InputBusinessChatLink/README.md) | Required | New link information |
+| `slug` | `string` | Required | Slug of the link, obtained as specified here . |
+| `link` | [`InputBusinessChatLink`](../../type/InputBusinessChatLink/README.md) | Required | New link information. |
 
 ## Result
 
@@ -31,8 +32,8 @@ Constructors that can be returned : [`businessChatLink`](../../constructor/busin
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHATLINK_SLUG_EMPTY` | The specified slug is empty |
-| 403 | `PREMIUM_ACCOUNT_REQUIRED` | A premium account is required to execute this action |
+| 400 | `CHATLINK_SLUG_EMPTY` | The specified slug is empty. |
+| 403 | `PREMIUM_ACCOUNT_REQUIRED` | A premium account is required to execute this action. |
 
 ## Related
 

@@ -9,7 +9,7 @@ messages.reactionsNotModified#b06fdbdf = messages.Reactions;
 ```
 
 * ID : `#b06fdbdf`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 145](../../layer/145/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messages.reactionsNotModified/](https://tl.liveproto.dev/constructor/messages.reactionsNotModified/)
 * Telegram docs : [core.telegram.org/constructor/messages.reactionsNotModified](https://core.telegram.org/constructor/messages.reactionsNotModified)

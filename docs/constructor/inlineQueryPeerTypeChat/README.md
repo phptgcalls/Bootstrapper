@@ -9,7 +9,7 @@ inlineQueryPeerTypeChat#d766c50a = InlineQueryPeerType;
 ```
 
 * ID : `#d766c50a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 122](../../layer/122/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inlineQueryPeerTypeChat/](https://tl.liveproto.dev/constructor/inlineQueryPeerTypeChat/)
 * Telegram docs : [core.telegram.org/constructor/inlineQueryPeerTypeChat](https://core.telegram.org/constructor/inlineQueryPeerTypeChat)

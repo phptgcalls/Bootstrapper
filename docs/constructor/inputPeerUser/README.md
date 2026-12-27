@@ -9,7 +9,7 @@ inputPeerUser#dde8a54c user_id:long access_hash:long = InputPeer;
 ```
 
 * ID : `#dde8a54c`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 33](../../layer/33/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputPeerUser/](https://tl.liveproto.dev/constructor/inputPeerUser/)
 * Telegram docs : [core.telegram.org/constructor/inputPeerUser](https://core.telegram.org/constructor/inputPeerUser)

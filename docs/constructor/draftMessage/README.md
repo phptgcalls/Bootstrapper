@@ -5,11 +5,11 @@
 Represents a message draft
 
 ```tl
-draftMessage#60fe3294 flags:# no_webpage:flags.1?true invert_media:flags.6?true reply_to:flags.4?InputReplyTo message:string entities:flags.3?Vector<MessageEntity> media:flags.5?InputMedia date:int effect:flags.7?long suggested_post:flags.8?SuggestedPost rich_message:flags.9?RichMessage = DraftMessage;
+draftMessage#9cb1d4fa flags:# no_webpage:flags.1?true invert_media:flags.6?true reply_to:flags.4?InputReplyTo message:string entities:flags.3?Vector<MessageEntity> media:flags.5?InputMedia date:int effect:flags.7?long suggested_post:flags.8?SuggestedPost rich_message:flags.9?RichMessage ai_style:flags.10?InputAiComposeStyle = DraftMessage;
 ```
 
-* ID : `#60fe3294`
-* Schema : API , Layer 233
+* ID : `#9cb1d4fa`
+* Schema : API , Layer 238
 * Added : [Layer 53](../../layer/53/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/draftMessage/](https://tl.liveproto.dev/constructor/draftMessage/)
 * Telegram docs : [core.telegram.org/constructor/draftMessage](https://core.telegram.org/constructor/draftMessage)
@@ -29,6 +29,7 @@ draftMessage#60fe3294 flags:# no_webpage:flags.1?true invert_media:flags.6?true 
 | `effect` | `long` | Optional `flags.7` | A message effect that should be played as specified here |
 | `suggested_post` | [`SuggestedPost`](../../type/SuggestedPost/README.md) | Optional `flags.8` | Used to suggest a post to a channel, see here for more info on the full flow |
 | `rich_message` | [`RichMessage`](../../type/RichMessage/README.md) | Optional `flags.9` |  |
+| `ai_style` | [`InputAiComposeStyle`](../../type/InputAiComposeStyle/README.md) | Optional `flags.10` |  |
 
 ## Type
 

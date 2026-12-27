@@ -9,8 +9,9 @@ channels.setDiscussionGroup#40582bb2 broadcast:InputChannel group:InputChannel =
 ```
 
 * ID : `#40582bb2`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 100](../../layer/100/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/channels.setDiscussionGroup/](https://tl.liveproto.dev/method/channels.setDiscussionGroup/)
 * Telegram docs : [core.telegram.org/method/channels.setDiscussionGroup](https://core.telegram.org/method/channels.setDiscussionGroup)
 
@@ -31,13 +32,13 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `BROADCAST_ID_INVALID` | Broadcast ID invalid |
-| 400 | `CHANNEL_INVALID` | The provided channel is invalid |
-| 400 | `CHAT_ADMIN_REQUIRED` | You must be an admin in this chat to do this |
-| 403 | `CHAT_WRITE_FORBIDDEN` | You can't write in this chat |
-| 400 | `LINK_NOT_MODIFIED` | Discussion link not modified |
-| 400 | `MEGAGROUP_ID_INVALID` | Invalid supergroup ID |
-| 400 | `MEGAGROUP_PREHISTORY_HIDDEN` | Group with hidden history for new members can't be set as discussion groups |
+| 400 | `BROADCAST_ID_INVALID` | Broadcast ID invalid. |
+| 400 | `CHANNEL_INVALID` | The provided channel is invalid. |
+| 400 | `CHAT_ADMIN_REQUIRED` | You must be an admin in this chat to do this. |
+| 403 | `CHAT_WRITE_FORBIDDEN` | You can't write in this chat. |
+| 400 | `LINK_NOT_MODIFIED` | Discussion link not modified. |
+| 400 | `MEGAGROUP_ID_INVALID` | Invalid supergroup ID. |
+| 400 | `MEGAGROUP_PREHISTORY_HIDDEN` | Group with hidden history for new members can't be set as discussion groups. |
 
 ## Related
 

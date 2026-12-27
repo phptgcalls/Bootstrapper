@@ -2,15 +2,16 @@
 
 # auth.initPasskeyLogin
 
-Initialize login with a passkey over an unauthenticated connection, see here for more info
+Initialize login with a passkey over an unauthenticated connection, see here for more info.
 
 ```tl
 auth.initPasskeyLogin#518ad0b7 api_id:int api_hash:string = auth.PasskeyLoginOptions;
 ```
 
 * ID : `#518ad0b7`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 219](../../layer/219/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/auth.initPasskeyLogin/](https://tl.liveproto.dev/method/auth.initPasskeyLogin/)
 * Telegram docs : [core.telegram.org/method/auth.initPasskeyLogin](https://core.telegram.org/method/auth.initPasskeyLogin)
 
@@ -31,8 +32,8 @@ Constructors that can be returned : [`auth.passkeyLoginOptions`](../../construct
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `API_ID_INVALID` | API ID invalid |
-| 500 | `AUTH_RESTART` | Restart the authorization process |
+| 400 | `API_ID_INVALID` | API ID invalid. |
+| 500 | `AUTH_RESTART` | Restart the authorization process. |
 
 ## Related
 

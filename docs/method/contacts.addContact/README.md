@@ -2,15 +2,16 @@
 
 # contacts.addContact
 
-Add an existing telegram user as contact
+Add an existing telegram user as contact.
 
 ```tl
 contacts.addContact#d9ba2e54 flags:# add_phone_privacy_exception:flags.0?true id:InputUser first_name:string last_name:string phone:string note:flags.1?TextWithEntities = Updates;
 ```
 
 * ID : `#d9ba2e54`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 102](../../layer/102/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/contacts.addContact/](https://tl.liveproto.dev/method/contacts.addContact/)
 * Telegram docs : [core.telegram.org/method/contacts.addContact](https://core.telegram.org/method/contacts.addContact)
 
@@ -23,8 +24,8 @@ contacts.addContact#d9ba2e54 flags:# add_phone_privacy_exception:flags.0?true id
 | `id` | [`InputUser`](../../type/InputUser/README.md) | Required | Telegram ID of the other user |
 | `first_name` | `string` | Required | First name |
 | `last_name` | `string` | Required | Last name |
-| `phone` | `string` | Required | User's phone number, may be omitted to simply add the user to the contact list, without a phone number |
-| `note` | [`TextWithEntities`](../../type/TextWithEntities/README.md) | Optional `flags.1` | A private note for this contact, only visible to us; see here for more info on contact notes |
+| `phone` | `string` | Required | User's phone number, may be omitted to simply add the user to the contact list, without a phone number. |
+| `note` | [`TextWithEntities`](../../type/TextWithEntities/README.md) | Optional `flags.1` | A private note for this contact, only visible to us; see here for more info on contact notes. |
 
 ## Result
 
@@ -36,10 +37,10 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup |
-| 400 | `CONTACT_ID_INVALID` | The provided contact ID is invalid |
-| 400 | `CONTACT_NAME_EMPTY` | Contact name empty |
-| 400 | `MSG_ID_INVALID` | Invalid message ID provided |
+| 400 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup. |
+| 400 | `CONTACT_ID_INVALID` | The provided contact ID is invalid. |
+| 400 | `CONTACT_NAME_EMPTY` | Contact name empty. |
+| 400 | `MSG_ID_INVALID` | Invalid message ID provided. |
 
 ## Related
 

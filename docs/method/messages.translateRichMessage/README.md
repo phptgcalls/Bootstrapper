@@ -7,7 +7,7 @@ messages.translateRichMessage#1a542004 flags:# peer:flags.0?InputPeer id:flags.0
 ```
 
 * ID : `#1a542004`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 228](../../layer/228/README.md)
 * LiveProto TL : [tl.liveproto.dev/method/messages.translateRichMessage/](https://tl.liveproto.dev/method/messages.translateRichMessage/)
 * Telegram docs : [core.telegram.org/method/messages.translateRichMessage](https://core.telegram.org/method/messages.translateRichMessage)

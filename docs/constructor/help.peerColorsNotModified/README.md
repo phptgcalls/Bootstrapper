@@ -9,7 +9,7 @@ help.peerColorsNotModified#2ba1f5ce = help.PeerColors;
 ```
 
 * ID : `#2ba1f5ce`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 167](../../layer/167/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/help.peerColorsNotModified/](https://tl.liveproto.dev/constructor/help.peerColorsNotModified/)
 * Telegram docs : [core.telegram.org/constructor/help.peerColorsNotModified](https://core.telegram.org/constructor/help.peerColorsNotModified)

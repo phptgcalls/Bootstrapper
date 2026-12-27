@@ -9,7 +9,7 @@ pageBlockDivider#db20b188 = PageBlock;
 ```
 
 * ID : `#db20b188`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 59](../../layer/59/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/pageBlockDivider/](https://tl.liveproto.dev/constructor/pageBlockDivider/)
 * Telegram docs : [core.telegram.org/constructor/pageBlockDivider](https://core.telegram.org/constructor/pageBlockDivider)

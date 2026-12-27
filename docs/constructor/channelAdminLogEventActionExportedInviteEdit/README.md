@@ -9,7 +9,7 @@ channelAdminLogEventActionExportedInviteEdit#e90ebb59 prev_invite:ExportedChatIn
 ```
 
 * ID : `#e90ebb59`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 124](../../layer/124/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/channelAdminLogEventActionExportedInviteEdit/](https://tl.liveproto.dev/constructor/channelAdminLogEventActionExportedInviteEdit/)
 * Telegram docs : [core.telegram.org/constructor/channelAdminLogEventActionExportedInviteEdit](https://core.telegram.org/constructor/channelAdminLogEventActionExportedInviteEdit)

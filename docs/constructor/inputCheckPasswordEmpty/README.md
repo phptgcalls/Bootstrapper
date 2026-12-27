@@ -9,7 +9,7 @@ inputCheckPasswordEmpty#9880f658 = InputCheckPasswordSRP;
 ```
 
 * ID : `#9880f658`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 84](../../layer/84/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputCheckPasswordEmpty/](https://tl.liveproto.dev/constructor/inputCheckPasswordEmpty/)
 * Telegram docs : [core.telegram.org/constructor/inputCheckPasswordEmpty](https://core.telegram.org/constructor/inputCheckPasswordEmpty)

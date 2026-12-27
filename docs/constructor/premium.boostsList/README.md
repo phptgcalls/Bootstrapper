@@ -9,7 +9,7 @@ premium.boostsList#86f8613c flags:# count:int boosts:Vector<Boost> next_offset:f
 ```
 
 * ID : `#86f8613c`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 166](../../layer/166/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/premium.boostsList/](https://tl.liveproto.dev/constructor/premium.boostsList/)
 * Telegram docs : [core.telegram.org/constructor/premium.boostsList](https://core.telegram.org/constructor/premium.boostsList)

@@ -9,7 +9,7 @@ sendMessageTypingAction#16bf744e = SendMessageAction;
 ```
 
 * ID : `#16bf744e`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 17](../../layer/17/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/sendMessageTypingAction/](https://tl.liveproto.dev/constructor/sendMessageTypingAction/)
 * Telegram docs : [core.telegram.org/constructor/sendMessageTypingAction](https://core.telegram.org/constructor/sendMessageTypingAction)

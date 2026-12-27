@@ -7,7 +7,7 @@ buttonTypeRequestGeoLocation#9beee140 = ButtonType;
 ```
 
 * ID : `#9beee140`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 229](../../layer/229/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/buttonTypeRequestGeoLocation/](https://tl.liveproto.dev/constructor/buttonTypeRequestGeoLocation/)
 * Telegram docs : [core.telegram.org/constructor/buttonTypeRequestGeoLocation](https://core.telegram.org/constructor/buttonTypeRequestGeoLocation)

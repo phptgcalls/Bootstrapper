@@ -12,12 +12,12 @@ Contains information about multiple forum topics
 
 | Constructor | ID | Description |
 | --- | --- | --- |
-| [`messages.forumTopics`](../../constructor/messages.forumTopics/README.md) | `#367617d3` | Contains information about multiple forum topics |
+| [`messages.forumTopics`](../../constructor/messages.forumTopics/README.md) | `#a9ce6e95` | Contains information about multiple forum topics |
 
 ## Signature
 
 ```tl
-messages.forumTopics#367617d3 flags:# order_by_create_date:flags.0?true count:int topics:Vector<ForumTopic> messages:Vector<Message> chats:Vector<Chat> users:Vector<User> pts:int = messages.ForumTopics;
+messages.forumTopics#a9ce6e95 flags:# order_by_create_date:flags.0?true top_icons:flags.1?Vector<long> count:int topics:Vector<ForumTopic> messages:Vector<Message> chats:Vector<Chat> users:Vector<User> pts:int = messages.ForumTopics;
 ```
 
 ## Used by

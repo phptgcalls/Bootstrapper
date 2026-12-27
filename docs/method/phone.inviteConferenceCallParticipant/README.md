@@ -2,15 +2,16 @@
 
 # phone.inviteConferenceCallParticipant
 
-Invite a user to a conference call
+Invite a user to a conference call.
 
 ```tl
 phone.inviteConferenceCallParticipant#bcf22685 flags:# video:flags.0?true call:InputGroupCall user_id:InputUser = Updates;
 ```
 
 * ID : `#bcf22685`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 202](../../layer/202/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/phone.inviteConferenceCallParticipant/](https://tl.liveproto.dev/method/phone.inviteConferenceCallParticipant/)
 * Telegram docs : [core.telegram.org/method/phone.inviteConferenceCallParticipant](https://core.telegram.org/method/phone.inviteConferenceCallParticipant)
 
@@ -20,8 +21,8 @@ phone.inviteConferenceCallParticipant#bcf22685 flags:# video:flags.0?true call:I
 | --- | --- | --- | --- |
 | `flags` | `#` | Bit field | Flags, see TL conditional fields |
 | `video` | `true` | Flag `flags.0` | Whether this is a video conference invitation |
-| `call` | [`InputGroupCall`](../../type/InputGroupCall/README.md) | Required | The conference call |
-| `user_id` | [`InputUser`](../../type/InputUser/README.md) | Required | The user to invite |
+| `call` | [`InputGroupCall`](../../type/InputGroupCall/README.md) | Required | The conference call. |
+| `user_id` | [`InputUser`](../../type/InputUser/README.md) | Required | The user to invite. |
 
 ## Result
 
@@ -33,7 +34,7 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `GROUPCALL_INVALID` | The specified group call is invalid |
+| 400 | `GROUPCALL_INVALID` | The specified group call is invalid. |
 
 ## Related
 

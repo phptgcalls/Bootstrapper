@@ -9,7 +9,7 @@ channelAdminLogEventActionParticipantJoinByRequest#afb6144a invite:ExportedChatI
 ```
 
 * ID : `#afb6144a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 134](../../layer/134/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/channelAdminLogEventActionParticipantJoinByRequest/](https://tl.liveproto.dev/constructor/channelAdminLogEventActionParticipantJoinByRequest/)
 * Telegram docs : [core.telegram.org/constructor/channelAdminLogEventActionParticipantJoinByRequest](https://core.telegram.org/constructor/channelAdminLogEventActionParticipantJoinByRequest)

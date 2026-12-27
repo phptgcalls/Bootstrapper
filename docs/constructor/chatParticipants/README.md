@@ -9,7 +9,7 @@ chatParticipants#3cbc93f8 chat_id:long participants:Vector<ChatParticipant> vers
 ```
 
 * ID : `#3cbc93f8`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/chatParticipants/](https://tl.liveproto.dev/constructor/chatParticipants/)
 * Telegram docs : [core.telegram.org/constructor/chatParticipants](https://core.telegram.org/constructor/chatParticipants)

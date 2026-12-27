@@ -2,15 +2,16 @@
 
 # messages.hideAllChatJoinRequests
 
-Dismiss or approve all join requests related to a specific chat or channel
+Dismiss or approve all join requests related to a specific chat or channel.
 
 ```tl
 messages.hideAllChatJoinRequests#e085f4ea flags:# approved:flags.0?true peer:InputPeer link:flags.1?string = Updates;
 ```
 
 * ID : `#e085f4ea`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 135](../../layer/135/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.hideAllChatJoinRequests/](https://tl.liveproto.dev/method/messages.hideAllChatJoinRequests/)
 * Telegram docs : [core.telegram.org/method/messages.hideAllChatJoinRequests](https://core.telegram.org/method/messages.hideAllChatJoinRequests)
 
@@ -33,15 +34,15 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNELS_TOO_MUCH` | You have joined too many channels/supergroups |
-| 400 | `CHANNEL_INVALID` | The provided channel is invalid |
-| 400 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup |
-| 400 | `CHAT_ADMIN_REQUIRED` | You must be an admin in this chat to do this |
-| 403 | `CHAT_WRITE_FORBIDDEN` | You can't write in this chat |
-| 400 | `HIDE_REQUESTER_MISSING` | The join request was missing or was already handled |
-| 400 | `INVITE_HASH_EXPIRED` | The invite link has expired |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
-| 400 | `USER_CHANNELS_TOO_MUCH` | One of the users you tried to add is already in too many channels/supergroups |
+| 400 | `CHANNELS_TOO_MUCH` | You have joined too many channels/supergroups. |
+| 400 | `CHANNEL_INVALID` | The provided channel is invalid. |
+| 400 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup. |
+| 400 | `CHAT_ADMIN_REQUIRED` | You must be an admin in this chat to do this. |
+| 403 | `CHAT_WRITE_FORBIDDEN` | You can't write in this chat. |
+| 400 | `HIDE_REQUESTER_MISSING` | The join request was missing or was already handled. |
+| 400 | `INVITE_HASH_EXPIRED` | The invite link has expired. |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
+| 400 | `USER_CHANNELS_TOO_MUCH` | One of the users you tried to add is already in too many channels/supergroups. |
 
 ## Related
 

@@ -9,7 +9,7 @@ secureSecretSettings#1527bcac secure_algo:SecurePasswordKdfAlgo secure_secret:by
 ```
 
 * ID : `#1527bcac`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 83](../../layer/83/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/secureSecretSettings/](https://tl.liveproto.dev/constructor/secureSecretSettings/)
 * Telegram docs : [core.telegram.org/constructor/secureSecretSettings](https://core.telegram.org/constructor/secureSecretSettings)
@@ -28,7 +28,7 @@ secureSecretSettings#1527bcac secure_algo:SecurePasswordKdfAlgo secure_secret:by
 
 ## Related
 
-[`codeSettings`](../../constructor/codeSettings/README.md) , [`peerSettings`](../../constructor/peerSettings/README.md) , [`secureData`](../../constructor/secureData/README.md) , [`secureFile`](../../constructor/secureFile/README.md) , [`secureValue`](../../constructor/secureValue/README.md) , [`themeSettings`](../../constructor/themeSettings/README.md) , [`autoDownloadSettings`](../../constructor/autoDownloadSettings/README.md) , [`autoSaveSettings`](../../constructor/autoSaveSettings/README.md)
+[`codeSettings`](../../constructor/codeSettings/README.md) , [`feedSettings`](../../constructor/feedSettings/README.md) , [`peerSettings`](../../constructor/peerSettings/README.md) , [`secureData`](../../constructor/secureData/README.md) , [`secureFile`](../../constructor/secureFile/README.md) , [`secureValue`](../../constructor/secureValue/README.md) , [`themeSettings`](../../constructor/themeSettings/README.md) , [`autoDownloadSettings`](../../constructor/autoDownloadSettings/README.md)
 
 ## Layer history
 

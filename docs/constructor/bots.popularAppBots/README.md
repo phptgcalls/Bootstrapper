@@ -9,7 +9,7 @@ bots.popularAppBots#1991b13b flags:# next_offset:flags.0?string users:Vector<Use
 ```
 
 * ID : `#1991b13b`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 185](../../layer/185/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/bots.popularAppBots/](https://tl.liveproto.dev/constructor/bots.popularAppBots/)
 * Telegram docs : [core.telegram.org/constructor/bots.popularAppBots](https://core.telegram.org/constructor/bots.popularAppBots)

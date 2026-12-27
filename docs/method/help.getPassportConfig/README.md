@@ -9,8 +9,9 @@ help.getPassportConfig#c661ad08 hash:int = help.PassportConfig;
 ```
 
 * ID : `#c661ad08`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 85](../../layer/85/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/help.getPassportConfig/](https://tl.liveproto.dev/method/help.getPassportConfig/)
 * Telegram docs : [core.telegram.org/method/help.getPassportConfig](https://core.telegram.org/method/help.getPassportConfig)
 
@@ -18,7 +19,7 @@ help.getPassportConfig#c661ad08 hash:int = help.PassportConfig;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `hash` | `int` | Required | Hash used for caching, for more info click here |
+| `hash` | `int` | Required | Hash used for caching, for more info click here. |
 
 ## Result
 

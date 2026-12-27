@@ -9,7 +9,7 @@ inputBotInlineResultGame#4fa417f2 id:string short_name:string send_message:Input
 ```
 
 * ID : `#4fa417f2`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 57](../../layer/57/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputBotInlineResultGame/](https://tl.liveproto.dev/constructor/inputBotInlineResultGame/)
 * Telegram docs : [core.telegram.org/constructor/inputBotInlineResultGame](https://core.telegram.org/constructor/inputBotInlineResultGame)

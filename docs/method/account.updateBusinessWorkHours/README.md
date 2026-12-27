@@ -2,13 +2,16 @@
 
 # account.updateBusinessWorkHours
 
+Specify a set of Telegram Business opening hours. This info will be contained in [userFull](../../constructor/userFull/README.md).business\_work\_hours.
+
 ```tl
 account.updateBusinessWorkHours#4b00e066 flags:# business_work_hours:flags.0?BusinessWorkHours = Bool;
 ```
 
 * ID : `#4b00e066`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 176](../../layer/176/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.updateBusinessWorkHours/](https://tl.liveproto.dev/method/account.updateBusinessWorkHours/)
 * Telegram docs : [core.telegram.org/method/account.updateBusinessWorkHours](https://core.telegram.org/method/account.updateBusinessWorkHours)
 
@@ -17,7 +20,7 @@ account.updateBusinessWorkHours#4b00e066 flags:# business_work_hours:flags.0?Bus
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
 | `flags` | `#` | Bit field | Flags, see TL conditional fields |
-| `business_work_hours` | [`BusinessWorkHours`](../../type/BusinessWorkHours/README.md) | Optional `flags.0` | Opening hours (optional, if not set removes all opening hours) |
+| `business_work_hours` | [`BusinessWorkHours`](../../type/BusinessWorkHours/README.md) | Optional `flags.0` | Opening hours (optional, if not set removes all opening hours). |
 
 ## Result
 
@@ -29,9 +32,9 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `BUSINESS_WORK_HOURS_EMPTY` | No work hours were specified |
-| 400 | `BUSINESS_WORK_HOURS_PERIOD_INVALID` | The specified work hours are invalid, see here for the exact requirements |
-| 400 | `TIMEZONE_INVALID` | The specified timezone does not exist |
+| 400 | `BUSINESS_WORK_HOURS_EMPTY` | No work hours were specified. |
+| 400 | `BUSINESS_WORK_HOURS_PERIOD_INVALID` | The specified work hours are invalid, see here for the exact requirements. |
+| 400 | `TIMEZONE_INVALID` | The specified timezone does not exist. |
 
 ## Related
 

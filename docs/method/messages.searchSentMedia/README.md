@@ -2,13 +2,16 @@
 
 # messages.searchSentMedia
 
+View and search recently sent media. This method does not support pagination.
+
 ```tl
 messages.searchSentMedia#107e31a0 q:string filter:MessagesFilter limit:int = messages.Messages;
 ```
 
 * ID : `#107e31a0`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 139](../../layer/139/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.searchSentMedia/](https://tl.liveproto.dev/method/messages.searchSentMedia/)
 * Telegram docs : [core.telegram.org/method/messages.searchSentMedia](https://core.telegram.org/method/messages.searchSentMedia)
 
@@ -18,7 +21,7 @@ messages.searchSentMedia#107e31a0 q:string filter:MessagesFilter limit:int = mes
 | --- | --- | --- | --- |
 | `q` | `string` | Required | Optional search query |
 | `filter` | [`MessagesFilter`](../../type/MessagesFilter/README.md) | Required | Message filter |
-| `limit` | `int` | Required | Maximum number of results to return (max 100) |
+| `limit` | `int` | Required | Maximum number of results to return (max 100). |
 
 ## Result
 
@@ -30,7 +33,7 @@ Constructors that can be returned : [`messages.messages`](../../constructor/mess
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `FILTER_NOT_SUPPORTED` | The specified filter cannot be used in this context |
+| 400 | `FILTER_NOT_SUPPORTED` | The specified filter cannot be used in this context. |
 
 ## Related
 

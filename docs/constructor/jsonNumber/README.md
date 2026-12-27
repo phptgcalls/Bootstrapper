@@ -9,7 +9,7 @@ jsonNumber#2be0dfa4 value:double = JSONValue;
 ```
 
 * ID : `#2be0dfa4`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 90](../../layer/90/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/jsonNumber/](https://tl.liveproto.dev/constructor/jsonNumber/)
 * Telegram docs : [core.telegram.org/constructor/jsonNumber](https://core.telegram.org/constructor/jsonNumber)

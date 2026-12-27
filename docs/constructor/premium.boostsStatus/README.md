@@ -9,7 +9,7 @@ premium.boostsStatus#4959427a flags:# my_boost:flags.2?true level:int current_le
 ```
 
 * ID : `#4959427a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 166](../../layer/166/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/premium.boostsStatus/](https://tl.liveproto.dev/constructor/premium.boostsStatus/)
 * Telegram docs : [core.telegram.org/constructor/premium.boostsStatus](https://core.telegram.org/constructor/premium.boostsStatus)

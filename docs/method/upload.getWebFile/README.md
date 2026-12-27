@@ -2,15 +2,16 @@
 
 # upload.getWebFile
 
-Returns content of a web file, by proxying the request through telegram, see the webfile docs for more info
+Returns content of a web file, by proxying the request through telegram, see the webfile docs for more info.
 
 ```tl
 upload.getWebFile#24e6818d location:InputWebFileLocation offset:int limit:int = upload.WebFile;
 ```
 
 * ID : `#24e6818d`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 64](../../layer/64/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/upload.getWebFile/](https://tl.liveproto.dev/method/upload.getWebFile/)
 * Telegram docs : [core.telegram.org/method/upload.getWebFile](https://core.telegram.org/method/upload.getWebFile)
 
@@ -32,8 +33,8 @@ Constructors that can be returned : [`upload.webFile`](../../constructor/upload.
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `DOCUMENT_INVALID` | The specified document is invalid |
-| 400 | `LOCATION_INVALID` | The provided location is invalid |
+| 400 | `DOCUMENT_INVALID` | The specified document is invalid. |
+| 400 | `LOCATION_INVALID` | The provided location is invalid. |
 
 ## Related
 

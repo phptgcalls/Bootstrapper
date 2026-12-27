@@ -9,7 +9,7 @@ inputPhotoLegacyFileLocation#d83466f3 id:long access_hash:long file_reference:by
 ```
 
 * ID : `#d83466f3`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 107](../../layer/107/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputPhotoLegacyFileLocation/](https://tl.liveproto.dev/constructor/inputPhotoLegacyFileLocation/)
 * Telegram docs : [core.telegram.org/constructor/inputPhotoLegacyFileLocation](https://core.telegram.org/constructor/inputPhotoLegacyFileLocation)

@@ -9,7 +9,7 @@ help.userInfo#1eb3758 message:string entities:Vector<MessageEntity> author:strin
 ```
 
 * ID : `#01eb3758`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 89](../../layer/89/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/help.userInfo/](https://tl.liveproto.dev/constructor/help.userInfo/)
 * Telegram docs : [core.telegram.org/constructor/help.userInfo](https://core.telegram.org/constructor/help.userInfo)

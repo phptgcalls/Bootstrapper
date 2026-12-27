@@ -9,7 +9,7 @@ channelParticipantsBots#b0d1865b = ChannelParticipantsFilter;
 ```
 
 * ID : `#b0d1865b`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 41](../../layer/41/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/channelParticipantsBots/](https://tl.liveproto.dev/constructor/channelParticipantsBots/)
 * Telegram docs : [core.telegram.org/constructor/channelParticipantsBots](https://core.telegram.org/constructor/channelParticipantsBots)

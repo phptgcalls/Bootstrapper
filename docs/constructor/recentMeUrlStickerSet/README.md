@@ -9,7 +9,7 @@ recentMeUrlStickerSet#bc0a57dc url:string set:StickerSetCovered = RecentMeUrl;
 ```
 
 * ID : `#bc0a57dc`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 72](../../layer/72/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/recentMeUrlStickerSet/](https://tl.liveproto.dev/constructor/recentMeUrlStickerSet/)
 * Telegram docs : [core.telegram.org/constructor/recentMeUrlStickerSet](https://core.telegram.org/constructor/recentMeUrlStickerSet)

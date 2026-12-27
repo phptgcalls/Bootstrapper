@@ -9,7 +9,7 @@ inputStickerSetTonGifts#1cf671a0 = InputStickerSet;
 ```
 
 * ID : `#1cf671a0`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 206](../../layer/206/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputStickerSetTonGifts/](https://tl.liveproto.dev/constructor/inputStickerSetTonGifts/)
 * Telegram docs : [core.telegram.org/constructor/inputStickerSetTonGifts](https://core.telegram.org/constructor/inputStickerSetTonGifts)

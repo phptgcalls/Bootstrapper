@@ -9,7 +9,7 @@ inputFileLocation#dfdaabe1 volume_id:long local_id:int secret:long file_referenc
 ```
 
 * ID : `#dfdaabe1`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputFileLocation/](https://tl.liveproto.dev/constructor/inputFileLocation/)
 * Telegram docs : [core.telegram.org/constructor/inputFileLocation](https://core.telegram.org/constructor/inputFileLocation)

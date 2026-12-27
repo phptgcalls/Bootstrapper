@@ -9,7 +9,7 @@ channels.channelParticipant#dfb80317 participant:ChannelParticipant chats:Vector
 ```
 
 * ID : `#dfb80317`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 38](../../layer/38/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/channels.channelParticipant/](https://tl.liveproto.dev/constructor/channels.channelParticipant/)
 * Telegram docs : [core.telegram.org/constructor/channels.channelParticipant](https://core.telegram.org/constructor/channels.channelParticipant)

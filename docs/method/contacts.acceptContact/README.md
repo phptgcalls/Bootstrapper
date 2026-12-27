@@ -9,8 +9,9 @@ contacts.acceptContact#f831a20f id:InputUser = Updates;
 ```
 
 * ID : `#f831a20f`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 102](../../layer/102/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/contacts.acceptContact/](https://tl.liveproto.dev/method/contacts.acceptContact/)
 * Telegram docs : [core.telegram.org/method/contacts.acceptContact](https://core.telegram.org/method/contacts.acceptContact)
 
@@ -30,10 +31,10 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CONTACT_ADD_MISSING` | Contact to add is missing |
-| 400 | `CONTACT_ID_INVALID` | The provided contact ID is invalid |
-| 400 | `CONTACT_REQ_MISSING` | Missing contact request |
-| 400 | `MSG_ID_INVALID` | Invalid message ID provided |
+| 400 | `CONTACT_ADD_MISSING` | Contact to add is missing. |
+| 400 | `CONTACT_ID_INVALID` | The provided contact ID is invalid. |
+| 400 | `CONTACT_REQ_MISSING` | Missing contact request. |
+| 400 | `MSG_ID_INVALID` | Invalid message ID provided. |
 
 ## Related
 

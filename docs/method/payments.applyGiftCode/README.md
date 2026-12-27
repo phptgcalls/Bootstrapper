@@ -9,8 +9,9 @@ payments.applyGiftCode#f6e26854 slug:string = Updates;
 ```
 
 * ID : `#f6e26854`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 166](../../layer/166/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/payments.applyGiftCode/](https://tl.liveproto.dev/method/payments.applyGiftCode/)
 * Telegram docs : [core.telegram.org/method/payments.applyGiftCode](https://core.telegram.org/method/payments.applyGiftCode)
 
@@ -30,9 +31,9 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `GIFT_SLUG_EXPIRED` | The specified gift slug has expired |
-| 400 | `GIFT_SLUG_INVALID` | The specified slug is invalid |
-| 420 | `PREMIUM_SUB_ACTIVE_UNTIL_%d` | You already have a premium subscription active until unixtime %d |
+| 400 | `GIFT_SLUG_EXPIRED` | The specified gift slug has expired. |
+| 400 | `GIFT_SLUG_INVALID` | The specified slug is invalid. |
+| 420 | `PREMIUM_SUB_ACTIVE_UNTIL_%d` | You already have a premium subscription active until unixtime %d . |
 
 ## Related
 

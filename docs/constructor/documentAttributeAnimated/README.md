@@ -9,7 +9,7 @@ documentAttributeAnimated#11b58939 = DocumentAttribute;
 ```
 
 * ID : `#11b58939`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 22](../../layer/22/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/documentAttributeAnimated/](https://tl.liveproto.dev/constructor/documentAttributeAnimated/)
 * Telegram docs : [core.telegram.org/constructor/documentAttributeAnimated](https://core.telegram.org/constructor/documentAttributeAnimated)

@@ -9,7 +9,7 @@ inlineQueryPeerTypeMegagroup#5ec4be43 = InlineQueryPeerType;
 ```
 
 * ID : `#5ec4be43`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 122](../../layer/122/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inlineQueryPeerTypeMegagroup/](https://tl.liveproto.dev/constructor/inlineQueryPeerTypeMegagroup/)
 * Telegram docs : [core.telegram.org/constructor/inlineQueryPeerTypeMegagroup](https://core.telegram.org/constructor/inlineQueryPeerTypeMegagroup)

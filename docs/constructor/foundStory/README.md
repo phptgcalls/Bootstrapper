@@ -9,7 +9,7 @@ foundStory#e87acbc0 peer:Peer story:StoryItem = FoundStory;
 ```
 
 * ID : `#e87acbc0`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 182](../../layer/182/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/foundStory/](https://tl.liveproto.dev/constructor/foundStory/)
 * Telegram docs : [core.telegram.org/constructor/foundStory](https://core.telegram.org/constructor/foundStory)

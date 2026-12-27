@@ -9,8 +9,9 @@ messages.toggleStickerSets#b5052fea flags:# uninstall:flags.0?true archive:flags
 ```
 
 * ID : `#b5052fea`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 110](../../layer/110/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.toggleStickerSets/](https://tl.liveproto.dev/method/messages.toggleStickerSets/)
 * Telegram docs : [core.telegram.org/method/messages.toggleStickerSets](https://core.telegram.org/method/messages.toggleStickerSets)
 

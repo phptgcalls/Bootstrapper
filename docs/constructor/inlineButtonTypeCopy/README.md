@@ -7,7 +7,7 @@ inlineButtonTypeCopy#b41d3272 copy_text:string = InlineButtonType;
 ```
 
 * ID : `#b41d3272`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 229](../../layer/229/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inlineButtonTypeCopy/](https://tl.liveproto.dev/constructor/inlineButtonTypeCopy/)
 * Telegram docs : [core.telegram.org/constructor/inlineButtonTypeCopy](https://core.telegram.org/constructor/inlineButtonTypeCopy)

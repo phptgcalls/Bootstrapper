@@ -9,7 +9,7 @@ starGiftAttributeRarityLegendary#cef7e7a8 = StarGiftAttributeRarity;
 ```
 
 * ID : `#cef7e7a8`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 222](../../layer/222/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/starGiftAttributeRarityLegendary/](https://tl.liveproto.dev/constructor/starGiftAttributeRarityLegendary/)
 * Telegram docs : [core.telegram.org/constructor/starGiftAttributeRarityLegendary](https://core.telegram.org/constructor/starGiftAttributeRarityLegendary)

@@ -7,7 +7,7 @@ messages.setBotWidgetQueryAnswer#f8cdec6a flags:# query_id:long result:flags.0?s
 ```
 
 * ID : `#f8cdec6a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 233](../../layer/233/README.md)
 * LiveProto TL : [tl.liveproto.dev/method/messages.setBotWidgetQueryAnswer/](https://tl.liveproto.dev/method/messages.setBotWidgetQueryAnswer/)
 * Telegram docs : [core.telegram.org/method/messages.setBotWidgetQueryAnswer](https://core.telegram.org/method/messages.setBotWidgetQueryAnswer)

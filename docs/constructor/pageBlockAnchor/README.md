@@ -9,7 +9,7 @@ pageBlockAnchor#ce0d37b0 name:string = PageBlock;
 ```
 
 * ID : `#ce0d37b0`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * LiveProto TL : [tl.liveproto.dev/constructor/pageBlockAnchor/](https://tl.liveproto.dev/constructor/pageBlockAnchor/)
 * Telegram docs : [core.telegram.org/constructor/pageBlockAnchor](https://core.telegram.org/constructor/pageBlockAnchor)
 

@@ -9,7 +9,7 @@ channelAdminLogEventActionChangeStickerSet#b1c3caa7 prev_stickerset:InputSticker
 ```
 
 * ID : `#b1c3caa7`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 71](../../layer/71/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/channelAdminLogEventActionChangeStickerSet/](https://tl.liveproto.dev/constructor/channelAdminLogEventActionChangeStickerSet/)
 * Telegram docs : [core.telegram.org/constructor/channelAdminLogEventActionChangeStickerSet](https://core.telegram.org/constructor/channelAdminLogEventActionChangeStickerSet)

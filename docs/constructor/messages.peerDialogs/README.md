@@ -5,11 +5,11 @@
 Dialog info of multiple peers
 
 ```tl
-messages.peerDialogs#3371c354 dialogs:Vector<Dialog> messages:Vector<Message> chats:Vector<Chat> users:Vector<User> state:updates.State = messages.PeerDialogs;
+messages.peerDialogs#a749f3e5 flags:# topics:flags.0?Vector<ForumTopic> dialogs:Vector<Dialog> messages:Vector<Message> chats:Vector<Chat> users:Vector<User> state:updates.State = messages.PeerDialogs;
 ```
 
-* ID : `#3371c354`
-* Schema : API , Layer 233
+* ID : `#a749f3e5`
+* Schema : API , Layer 238
 * Added : [Layer 52](../../layer/52/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messages.peerDialogs/](https://tl.liveproto.dev/constructor/messages.peerDialogs/)
 * Telegram docs : [core.telegram.org/constructor/messages.peerDialogs](https://core.telegram.org/constructor/messages.peerDialogs)
@@ -18,6 +18,8 @@ messages.peerDialogs#3371c354 dialogs:Vector<Dialog> messages:Vector<Message> ch
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
+| `flags` | `#` | Bit field |  |
+| `topics` | `Vector<`[`ForumTopic`](../../type/ForumTopic/README.md)`>` | Optional `flags.0` |  |
 | `dialogs` | `Vector<`[`Dialog`](../../type/Dialog/README.md)`>` | Required | Dialog info |
 | `messages` | `Vector<`[`Message`](../../type/Message/README.md)`>` | Required | Messages mentioned in dialog info |
 | `chats` | `Vector<`[`Chat`](../../type/Chat/README.md)`>` | Required | Chats |

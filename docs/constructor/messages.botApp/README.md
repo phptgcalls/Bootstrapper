@@ -9,7 +9,7 @@ messages.botApp#eb50adf5 flags:# inactive:flags.0?true request_write_access:flag
 ```
 
 * ID : `#eb50adf5`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 154](../../layer/154/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messages.botApp/](https://tl.liveproto.dev/constructor/messages.botApp/)
 * Telegram docs : [core.telegram.org/constructor/messages.botApp](https://core.telegram.org/constructor/messages.botApp)

@@ -9,7 +9,7 @@ auth.sentCodePaymentRequired#f8827ebf store_product:string phone_code_hash:strin
 ```
 
 * ID : `#f8827ebf`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 201](../../layer/201/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/auth.sentCodePaymentRequired/](https://tl.liveproto.dev/constructor/auth.sentCodePaymentRequired/)
 * Telegram docs : [core.telegram.org/constructor/auth.sentCodePaymentRequired](https://core.telegram.org/constructor/auth.sentCodePaymentRequired)

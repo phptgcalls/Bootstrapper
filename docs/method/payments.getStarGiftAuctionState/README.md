@@ -2,15 +2,16 @@
 
 # payments.getStarGiftAuctionState
 
-Returns info about a collectible gift auction ; also subscribes the user to auction updates, see here for more info on the full flow
+Returns info about a collectible gift auction ; also subscribes the user to auction updates, see here for more info on the full flow.
 
 ```tl
 payments.getStarGiftAuctionState#5c9ff4d6 auction:InputStarGiftAuction version:int = payments.StarGiftAuctionState;
 ```
 
 * ID : `#5c9ff4d6`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 218](../../layer/218/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/payments.getStarGiftAuctionState/](https://tl.liveproto.dev/method/payments.getStarGiftAuctionState/)
 * Telegram docs : [core.telegram.org/method/payments.getStarGiftAuctionState](https://core.telegram.org/method/payments.getStarGiftAuctionState)
 
@@ -18,8 +19,8 @@ payments.getStarGiftAuctionState#5c9ff4d6 auction:InputStarGiftAuction version:i
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `auction` | [`InputStarGiftAuction`](../../type/InputStarGiftAuction/README.md) | Required | Either the ID of the gift linked to the auction, or an auction deep link slug |
-| `version` | `int` | Required | Initially 0, then set to the returned [starGiftAuctionState](../../constructor/starGiftAuctionState/README.md).version, to avoid refetching results if they haven't changed |
+| `auction` | [`InputStarGiftAuction`](../../type/InputStarGiftAuction/README.md) | Required | Either the ID of the gift linked to the auction, or an auction deep link slug . |
+| `version` | `int` | Required | Initially 0, then set to the returned [starGiftAuctionState](../../constructor/starGiftAuctionState/README.md).version, to avoid refetching results if they haven't changed. |
 
 ## Result
 
@@ -31,7 +32,7 @@ Constructors that can be returned : [`payments.starGiftAuctionState`](../../cons
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `STARGIFT_INVALID` | The passed gift is invalid |
+| 400 | `STARGIFT_INVALID` | The passed gift is invalid. |
 
 ## Related
 

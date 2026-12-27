@@ -2,15 +2,16 @@
 
 # messages.checkUrlAuthMatchCode
 
-Validate the match code selected by the user against the code shown on the login page, as part of the OAuth authorization flow
+Validate the match code selected by the user against the code shown on the login page, as part of the OAuth authorization flow .
 
 ```tl
 messages.checkUrlAuthMatchCode#c9a47b0b url:string match_code:string = Bool;
 ```
 
 * ID : `#c9a47b0b`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 223](../../layer/223/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.checkUrlAuthMatchCode/](https://tl.liveproto.dev/method/messages.checkUrlAuthMatchCode/)
 * Telegram docs : [core.telegram.org/method/messages.checkUrlAuthMatchCode](https://core.telegram.org/method/messages.checkUrlAuthMatchCode)
 
@@ -31,7 +32,7 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `URL_INVALID` | Invalid URL provided |
+| 400 | `URL_INVALID` | Invalid URL provided. |
 
 ## Related
 

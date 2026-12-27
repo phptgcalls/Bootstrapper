@@ -9,7 +9,7 @@ messages.availableReactions#768e3aad hash:int reactions:Vector<AvailableReaction
 ```
 
 * ID : `#768e3aad`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 136](../../layer/136/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messages.availableReactions/](https://tl.liveproto.dev/constructor/messages.availableReactions/)
 * Telegram docs : [core.telegram.org/constructor/messages.availableReactions](https://core.telegram.org/constructor/messages.availableReactions)

@@ -9,7 +9,7 @@ chatThemeUniqueGift#3458f9c8 gift:StarGift theme_settings:Vector<ThemeSettings> 
 ```
 
 * ID : `#3458f9c8`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 214](../../layer/214/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/chatThemeUniqueGift/](https://tl.liveproto.dev/constructor/chatThemeUniqueGift/)
 * Telegram docs : [core.telegram.org/constructor/chatThemeUniqueGift](https://core.telegram.org/constructor/chatThemeUniqueGift)

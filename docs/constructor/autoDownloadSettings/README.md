@@ -9,7 +9,7 @@ autoDownloadSettings#baa57628 flags:# disabled:flags.0?true video_preload_large:
 ```
 
 * ID : `#baa57628`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 96](../../layer/96/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/autoDownloadSettings/](https://tl.liveproto.dev/constructor/autoDownloadSettings/)
 * Telegram docs : [core.telegram.org/constructor/autoDownloadSettings](https://core.telegram.org/constructor/autoDownloadSettings)
@@ -37,7 +37,7 @@ autoDownloadSettings#baa57628 flags:# disabled:flags.0?true video_preload_large:
 
 ## Related
 
-[`autoSaveSettings`](../../constructor/autoSaveSettings/README.md) , [`updateAutoSaveSettings`](../../constructor/updateAutoSaveSettings/README.md) , [`codeSettings`](../../constructor/codeSettings/README.md) , [`peerSettings`](../../constructor/peerSettings/README.md) , [`themeSettings`](../../constructor/themeSettings/README.md) , [`autoSaveException`](../../constructor/autoSaveException/README.md) , [`botAppSettings`](../../constructor/botAppSettings/README.md) , [`botVerifierSettings`](../../constructor/botVerifierSettings/README.md)
+[`autoSaveSettings`](../../constructor/autoSaveSettings/README.md) , [`updateAutoSaveSettings`](../../constructor/updateAutoSaveSettings/README.md) , [`codeSettings`](../../constructor/codeSettings/README.md) , [`feedSettings`](../../constructor/feedSettings/README.md) , [`peerSettings`](../../constructor/peerSettings/README.md) , [`themeSettings`](../../constructor/themeSettings/README.md) , [`autoSaveException`](../../constructor/autoSaveException/README.md) , [`botAppSettings`](../../constructor/botAppSettings/README.md)
 
 ## Layer history
 

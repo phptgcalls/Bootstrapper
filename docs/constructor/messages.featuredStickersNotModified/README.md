@@ -9,7 +9,7 @@ messages.featuredStickersNotModified#c6dc0c66 count:int = messages.FeaturedStick
 ```
 
 * ID : `#c6dc0c66`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 54](../../layer/54/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messages.featuredStickersNotModified/](https://tl.liveproto.dev/constructor/messages.featuredStickersNotModified/)
 * Telegram docs : [core.telegram.org/constructor/messages.featuredStickersNotModified](https://core.telegram.org/constructor/messages.featuredStickersNotModified)

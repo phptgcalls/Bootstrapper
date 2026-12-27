@@ -9,7 +9,7 @@ messages.affectedFoundMessages#ef8d3e6c pts:int pts_count:int offset:int message
 ```
 
 * ID : `#ef8d3e6c`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 123](../../layer/123/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messages.affectedFoundMessages/](https://tl.liveproto.dev/constructor/messages.affectedFoundMessages/)
 * Telegram docs : [core.telegram.org/constructor/messages.affectedFoundMessages](https://core.telegram.org/constructor/messages.affectedFoundMessages)

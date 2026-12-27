@@ -9,7 +9,7 @@ inputPrivacyKeyVoiceMessages#aee69d68 = InputPrivacyKey;
 ```
 
 * ID : `#aee69d68`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 144](../../layer/144/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputPrivacyKeyVoiceMessages/](https://tl.liveproto.dev/constructor/inputPrivacyKeyVoiceMessages/)
 * Telegram docs : [core.telegram.org/constructor/inputPrivacyKeyVoiceMessages](https://core.telegram.org/constructor/inputPrivacyKeyVoiceMessages)

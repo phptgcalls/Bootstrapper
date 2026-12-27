@@ -7,7 +7,7 @@ payments.getOnrampBaseCurrencies#1c8bedf3 provider:string crypto_currency:string
 ```
 
 * ID : `#1c8bedf3`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 230](../../layer/230/README.md)
 * LiveProto TL : [tl.liveproto.dev/method/payments.getOnrampBaseCurrencies/](https://tl.liveproto.dev/method/payments.getOnrampBaseCurrencies/)
 * Telegram docs : [core.telegram.org/method/payments.getOnrampBaseCurrencies](https://core.telegram.org/method/payments.getOnrampBaseCurrencies)

@@ -9,7 +9,7 @@ reactionNotificationsFromContacts#bac3a61a = ReactionNotificationsFrom;
 ```
 
 * ID : `#bac3a61a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 178](../../layer/178/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/reactionNotificationsFromContacts/](https://tl.liveproto.dev/constructor/reactionNotificationsFromContacts/)
 * Telegram docs : [core.telegram.org/constructor/reactionNotificationsFromContacts](https://core.telegram.org/constructor/reactionNotificationsFromContacts)

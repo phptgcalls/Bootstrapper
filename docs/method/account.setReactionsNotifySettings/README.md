@@ -2,15 +2,16 @@
 
 # account.setReactionsNotifySettings
 
-Change the reaction notification settings
+Change the reaction notification settings .
 
 ```tl
 account.setReactionsNotifySettings#316ce548 settings:ReactionsNotifySettings = ReactionsNotifySettings;
 ```
 
 * ID : `#316ce548`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 178](../../layer/178/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.setReactionsNotifySettings/](https://tl.liveproto.dev/method/account.setReactionsNotifySettings/)
 * Telegram docs : [core.telegram.org/method/account.setReactionsNotifySettings](https://core.telegram.org/method/account.setReactionsNotifySettings)
 
@@ -18,7 +19,7 @@ account.setReactionsNotifySettings#316ce548 settings:ReactionsNotifySettings = R
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `settings` | [`ReactionsNotifySettings`](../../type/ReactionsNotifySettings/README.md) | Required | New reaction notification settings |
+| `settings` | [`ReactionsNotifySettings`](../../type/ReactionsNotifySettings/README.md) | Required | New reaction notification settings. |
 
 ## Result
 

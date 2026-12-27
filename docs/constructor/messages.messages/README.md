@@ -9,7 +9,7 @@ messages.messages#1d73e7ea messages:Vector<Message> topics:Vector<ForumTopic> ch
 ```
 
 * ID : `#1d73e7ea`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messages.messages/](https://tl.liveproto.dev/constructor/messages.messages/)
 * Telegram docs : [core.telegram.org/constructor/messages.messages](https://core.telegram.org/constructor/messages.messages)

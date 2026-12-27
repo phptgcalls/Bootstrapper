@@ -2,15 +2,16 @@
 
 # chatlists.getLeaveChatlistSuggestions
 
-Returns identifiers of pinned or always included chats from a chat folder imported using a chat folder deep link , which are suggested to be left when the chat folder is deleted
+Returns identifiers of pinned or always included chats from a chat folder imported using a chat folder deep link , which are suggested to be left when the chat folder is deleted.
 
 ```tl
 chatlists.getLeaveChatlistSuggestions#fdbcd714 chatlist:InputChatlist = Vector<Peer>;
 ```
 
 * ID : `#fdbcd714`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 158](../../layer/158/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/chatlists.getLeaveChatlistSuggestions/](https://tl.liveproto.dev/method/chatlists.getLeaveChatlistSuggestions/)
 * Telegram docs : [core.telegram.org/method/chatlists.getLeaveChatlistSuggestions](https://core.telegram.org/method/chatlists.getLeaveChatlistSuggestions)
 
@@ -30,8 +31,8 @@ Constructors that can be returned : [`peerUser`](../../constructor/peerUser/READ
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `FILTER_ID_INVALID` | The specified filter ID is invalid |
-| 400 | `FILTER_NOT_SUPPORTED` | The specified filter cannot be used in this context |
+| 400 | `FILTER_ID_INVALID` | The specified filter ID is invalid. |
+| 400 | `FILTER_NOT_SUPPORTED` | The specified filter cannot be used in this context. |
 
 ## Related
 

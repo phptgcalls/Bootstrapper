@@ -2,15 +2,16 @@
 
 # messages.getEmojiStickers
 
-Gets the list of currently installed custom emoji stickersets
+Gets the list of currently installed custom emoji stickersets.
 
 ```tl
 messages.getEmojiStickers#fbfca18f hash:long = messages.AllStickers;
 ```
 
 * ID : `#fbfca18f`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 144](../../layer/144/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.getEmojiStickers/](https://tl.liveproto.dev/method/messages.getEmojiStickers/)
 * Telegram docs : [core.telegram.org/method/messages.getEmojiStickers](https://core.telegram.org/method/messages.getEmojiStickers)
 
@@ -18,7 +19,7 @@ messages.getEmojiStickers#fbfca18f hash:long = messages.AllStickers;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `hash` | `long` | Required | Hash used for caching, for more info click here |
+| `hash` | `long` | Required | Hash used for caching, for more info click here. |
 
 ## Result
 

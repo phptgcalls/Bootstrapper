@@ -9,7 +9,7 @@ emojiGroup#7a9abda9 title:string icon_emoji_id:long emoticons:Vector<string> = E
 ```
 
 * ID : `#7a9abda9`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 152](../../layer/152/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/emojiGroup/](https://tl.liveproto.dev/constructor/emojiGroup/)
 * Telegram docs : [core.telegram.org/constructor/emojiGroup](https://core.telegram.org/constructor/emojiGroup)

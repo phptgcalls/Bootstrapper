@@ -9,8 +9,9 @@ messages.sendVote#10ea6184 peer:InputPeer msg_id:int options:Vector<bytes> = Upd
 ```
 
 * ID : `#10ea6184`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 91](../../layer/91/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.sendVote/](https://tl.liveproto.dev/method/messages.sendVote/)
 * Telegram docs : [core.telegram.org/method/messages.sendVote](https://core.telegram.org/method/messages.sendVote)
 
@@ -32,17 +33,17 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNEL_INVALID` | The provided channel is invalid |
-| 400 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup |
-| 400 | `MESSAGE_ID_INVALID` | The provided message id is invalid |
-| 400 | `MESSAGE_POLL_CLOSED` | Poll closed |
-| 400 | `MSG_ID_INVALID` | Invalid message ID provided |
-| 400 | `OPTIONS_TOO_MUCH` | Too many options provided |
-| 400 | `OPTION_INVALID` | Invalid option selected |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
-| 406 | `POLL_COUNTRY_RESTRICTED` | Users from the current user's country cannot vote in this country-restricted poll |
-| 406 | `POLL_MEMBER_RESTRICTED` | Only channel subscribers can vote in this poll |
-| 400 | `REVOTE_NOT_ALLOWED` | You cannot change your vote |
+| 400 | `CHANNEL_INVALID` | The provided channel is invalid. |
+| 400 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup. |
+| 400 | `MESSAGE_ID_INVALID` | The provided message id is invalid. |
+| 400 | `MESSAGE_POLL_CLOSED` | Poll closed. |
+| 400 | `MSG_ID_INVALID` | Invalid message ID provided. |
+| 400 | `OPTIONS_TOO_MUCH` | Too many options provided. |
+| 400 | `OPTION_INVALID` | Invalid option selected. |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
+| 406 | `POLL_COUNTRY_RESTRICTED` | Users from the current user's country cannot vote in this country-restricted poll . |
+| 406 | `POLL_MEMBER_RESTRICTED` | Only channel subscribers can vote in this poll. |
+| 400 | `REVOTE_NOT_ALLOWED` | You cannot change your vote. |
 
 ## Related
 

@@ -9,7 +9,7 @@ bots.exportedBotToken#3c60b621 token:string = bots.ExportedBotToken;
 ```
 
 * ID : `#3c60b621`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 224](../../layer/224/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/bots.exportedBotToken/](https://tl.liveproto.dev/constructor/bots.exportedBotToken/)
 * Telegram docs : [core.telegram.org/constructor/bots.exportedBotToken](https://core.telegram.org/constructor/bots.exportedBotToken)

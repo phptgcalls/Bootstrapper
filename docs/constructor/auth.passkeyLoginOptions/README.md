@@ -9,7 +9,7 @@ auth.passkeyLoginOptions#e2037789 options:DataJSON = auth.PasskeyLoginOptions;
 ```
 
 * ID : `#e2037789`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 219](../../layer/219/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/auth.passkeyLoginOptions/](https://tl.liveproto.dev/constructor/auth.passkeyLoginOptions/)
 * Telegram docs : [core.telegram.org/constructor/auth.passkeyLoginOptions](https://core.telegram.org/constructor/auth.passkeyLoginOptions)

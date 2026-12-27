@@ -9,7 +9,7 @@ help.appUpdate#ccbbce30 flags:# can_not_skip:flags.0?true id:int version:string 
 ```
 
 * ID : `#ccbbce30`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/help.appUpdate/](https://tl.liveproto.dev/constructor/help.appUpdate/)
 * Telegram docs : [core.telegram.org/constructor/help.appUpdate](https://core.telegram.org/constructor/help.appUpdate)

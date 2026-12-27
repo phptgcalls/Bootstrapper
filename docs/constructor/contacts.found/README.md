@@ -9,7 +9,7 @@ contacts.found#b3134d9d my_results:Vector<Peer> results:Vector<Peer> chats:Vecto
 ```
 
 * ID : `#b3134d9d`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 18](../../layer/18/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/contacts.found/](https://tl.liveproto.dev/constructor/contacts.found/)
 * Telegram docs : [core.telegram.org/constructor/contacts.found](https://core.telegram.org/constructor/contacts.found)

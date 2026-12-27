@@ -9,8 +9,9 @@ messages.getDiscussionMessage#446972fd peer:InputPeer msg_id:int = messages.Disc
 ```
 
 * ID : `#446972fd`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 119](../../layer/119/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.getDiscussionMessage/](https://tl.liveproto.dev/method/messages.getDiscussionMessage/)
 * Telegram docs : [core.telegram.org/method/messages.getDiscussionMessage](https://core.telegram.org/method/messages.getDiscussionMessage)
 
@@ -31,11 +32,11 @@ Constructors that can be returned : [`messages.discussionMessage`](../../constru
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNEL_INVALID` | The provided channel is invalid |
-| 400 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup |
-| 400 | `MSG_ID_INVALID` | Invalid message ID provided |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
-| 400 | `TOPIC_ID_INVALID` | The specified topic ID is invalid |
+| 400 | `CHANNEL_INVALID` | The provided channel is invalid. |
+| 400 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup. |
+| 400 | `MSG_ID_INVALID` | Invalid message ID provided. |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
+| 400 | `TOPIC_ID_INVALID` | The specified topic ID is invalid. |
 
 ## Related
 

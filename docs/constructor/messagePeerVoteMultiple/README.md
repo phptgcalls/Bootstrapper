@@ -9,7 +9,7 @@ messagePeerVoteMultiple#4628f6e6 peer:Peer options:Vector<bytes> date:int = Mess
 ```
 
 * ID : `#4628f6e6`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 159](../../layer/159/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messagePeerVoteMultiple/](https://tl.liveproto.dev/constructor/messagePeerVoteMultiple/)
 * Telegram docs : [core.telegram.org/constructor/messagePeerVoteMultiple](https://core.telegram.org/constructor/messagePeerVoteMultiple)

@@ -9,7 +9,7 @@ messages.botPreparedInlineMessage#8ecf0511 id:string expire_date:int = messages.
 ```
 
 * ID : `#8ecf0511`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 193](../../layer/193/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messages.botPreparedInlineMessage/](https://tl.liveproto.dev/constructor/messages.botPreparedInlineMessage/)
 * Telegram docs : [core.telegram.org/constructor/messages.botPreparedInlineMessage](https://core.telegram.org/constructor/messages.botPreparedInlineMessage)

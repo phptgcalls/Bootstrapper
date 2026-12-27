@@ -9,7 +9,7 @@ inputNotifyBroadcasts#b1db7c7e = InputNotifyPeer;
 ```
 
 * ID : `#b1db7c7e`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 87](../../layer/87/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputNotifyBroadcasts/](https://tl.liveproto.dev/constructor/inputNotifyBroadcasts/)
 * Telegram docs : [core.telegram.org/constructor/inputNotifyBroadcasts](https://core.telegram.org/constructor/inputNotifyBroadcasts)

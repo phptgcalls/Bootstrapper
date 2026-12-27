@@ -9,8 +9,9 @@ bots.updateUserEmojiStatus#ed9f30c5 user_id:InputUser emoji_status:EmojiStatus =
 ```
 
 * ID : `#ed9f30c5`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 193](../../layer/193/README.md)
+* Who can use the method : Bots only
 * LiveProto TL : [tl.liveproto.dev/method/bots.updateUserEmojiStatus/](https://tl.liveproto.dev/method/bots.updateUserEmojiStatus/)
 * Telegram docs : [core.telegram.org/method/bots.updateUserEmojiStatus](https://core.telegram.org/method/bots.updateUserEmojiStatus)
 
@@ -31,9 +32,9 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `USER_BOT_REQUIRED` | This method can only be called by a bot |
-| 400 | `USER_ID_INVALID` | The provided user ID is invalid |
-| 403 | `USER_PERMISSION_DENIED` | The user hasn't granted or has revoked the bot's access to change their emoji status using [bots.toggleUserEmojiStatusPermission](../../method/bots.toggleUserEmojiStatusPermission/README.md) |
+| 400 | `USER_BOT_REQUIRED` | This method can only be called by a bot. |
+| 400 | `USER_ID_INVALID` | The provided user ID is invalid. |
+| 403 | `USER_PERMISSION_DENIED` | The user hasn't granted or has revoked the bot's access to change their emoji status using [bots.toggleUserEmojiStatusPermission](../../method/bots.toggleUserEmojiStatusPermission/README.md). |
 
 ## Related
 

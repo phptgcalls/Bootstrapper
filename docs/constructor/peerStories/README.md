@@ -9,7 +9,7 @@ peerStories#9a35e999 flags:# peer:Peer max_read_id:flags.0?int stories:Vector<St
 ```
 
 * ID : `#9a35e999`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 164](../../layer/164/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/peerStories/](https://tl.liveproto.dev/constructor/peerStories/)
 * Telegram docs : [core.telegram.org/constructor/peerStories](https://core.telegram.org/constructor/peerStories)

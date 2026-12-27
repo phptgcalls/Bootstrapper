@@ -9,7 +9,7 @@ channels.adminLogResults#ed8af74d events:Vector<ChannelAdminLogEvent> chats:Vect
 ```
 
 * ID : `#ed8af74d`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 68](../../layer/68/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/channels.adminLogResults/](https://tl.liveproto.dev/constructor/channels.adminLogResults/)
 * Telegram docs : [core.telegram.org/constructor/channels.adminLogResults](https://core.telegram.org/constructor/channels.adminLogResults)

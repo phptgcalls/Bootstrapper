@@ -9,7 +9,7 @@ inputPhotoFileLocation#40181ffe id:long access_hash:long file_reference:bytes th
 ```
 
 * ID : `#40181ffe`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 98](../../layer/98/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputPhotoFileLocation/](https://tl.liveproto.dev/constructor/inputPhotoFileLocation/)
 * Telegram docs : [core.telegram.org/constructor/inputPhotoFileLocation](https://core.telegram.org/constructor/inputPhotoFileLocation)

@@ -9,8 +9,9 @@ messages.clearRecentReactions#9dfeefb4 = Bool;
 ```
 
 * ID : `#9dfeefb4`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 145](../../layer/145/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.clearRecentReactions/](https://tl.liveproto.dev/method/messages.clearRecentReactions/)
 * Telegram docs : [core.telegram.org/method/messages.clearRecentReactions](https://core.telegram.org/method/messages.clearRecentReactions)
 

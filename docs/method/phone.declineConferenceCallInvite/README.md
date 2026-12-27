@@ -2,15 +2,16 @@
 
 # phone.declineConferenceCallInvite
 
-Decline a conference call invite
+Decline a conference call invite.
 
 ```tl
 phone.declineConferenceCallInvite#3c479971 msg_id:int = Updates;
 ```
 
 * ID : `#3c479971`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 202](../../layer/202/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/phone.declineConferenceCallInvite/](https://tl.liveproto.dev/method/phone.declineConferenceCallInvite/)
 * Telegram docs : [core.telegram.org/method/phone.declineConferenceCallInvite](https://core.telegram.org/method/phone.declineConferenceCallInvite)
 
@@ -18,7 +19,7 @@ phone.declineConferenceCallInvite#3c479971 msg_id:int = Updates;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `msg_id` | `int` | Required | The ID of the [messageActionConferenceCall](../../constructor/messageActionConferenceCall/README.md) to decline |
+| `msg_id` | `int` | Required | The ID of the [messageActionConferenceCall](../../constructor/messageActionConferenceCall/README.md) to decline. |
 
 ## Result
 
@@ -30,7 +31,7 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `MESSAGE_ID_INVALID` | The provided message id is invalid |
+| 400 | `MESSAGE_ID_INVALID` | The provided message id is invalid. |
 
 ## Related
 

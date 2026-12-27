@@ -2,15 +2,16 @@
 
 # messages.clearAllDrafts
 
-Clear all drafts
+Clear all drafts.
 
 ```tl
 messages.clearAllDrafts#7e58ee9c = Bool;
 ```
 
 * ID : `#7e58ee9c`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 83](../../layer/83/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.clearAllDrafts/](https://tl.liveproto.dev/method/messages.clearAllDrafts/)
 * Telegram docs : [core.telegram.org/method/messages.clearAllDrafts](https://core.telegram.org/method/messages.clearAllDrafts)
 

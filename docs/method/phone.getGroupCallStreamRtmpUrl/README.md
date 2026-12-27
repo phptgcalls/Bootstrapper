@@ -2,15 +2,16 @@
 
 # phone.getGroupCallStreamRtmpUrl
 
-Get the RTMP URL and stream key used by the single external streamer that publishes all audio and video for an RTMP-mode video chat, livestream or live story
+Get the RTMP URL and stream key used by the single external streamer that publishes all audio and video for an RTMP-mode video chat, livestream or live story.
 
 ```tl
 phone.getGroupCallStreamRtmpUrl#5af4c73a flags:# live_story:flags.0?true peer:InputPeer revoke:Bool = phone.GroupCallStreamRtmpUrl;
 ```
 
 * ID : `#5af4c73a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 139](../../layer/139/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/phone.getGroupCallStreamRtmpUrl/](https://tl.liveproto.dev/method/phone.getGroupCallStreamRtmpUrl/)
 * Telegram docs : [core.telegram.org/method/phone.getGroupCallStreamRtmpUrl](https://core.telegram.org/method/phone.getGroupCallStreamRtmpUrl)
 
@@ -33,8 +34,8 @@ Constructors that can be returned : [`phone.groupCallStreamRtmpUrl`](../../const
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHAT_ADMIN_REQUIRED` | You must be an admin in this chat to do this |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 400 | `CHAT_ADMIN_REQUIRED` | You must be an admin in this chat to do this. |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Related
 

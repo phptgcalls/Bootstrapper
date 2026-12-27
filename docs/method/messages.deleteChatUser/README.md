@@ -2,15 +2,16 @@
 
 # messages.deleteChatUser
 
-Deletes a user from a chat and sends a service message on it
+Deletes a user from a chat and sends a service message on it.
 
 ```tl
 messages.deleteChatUser#a2185cab flags:# revoke_history:flags.0?true chat_id:long user_id:InputUser = Updates;
 ```
 
 * ID : `#a2185cab`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
+* Who can use the method : Accounts and bots
 * LiveProto TL : [tl.liveproto.dev/method/messages.deleteChatUser/](https://tl.liveproto.dev/method/messages.deleteChatUser/)
 * Telegram docs : [core.telegram.org/method/messages.deleteChatUser](https://core.telegram.org/method/messages.deleteChatUser)
 
@@ -19,7 +20,7 @@ messages.deleteChatUser#a2185cab flags:# revoke_history:flags.0?true chat_id:lon
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
 | `flags` | `#` | Bit field | Flags, see TL conditional fields |
-| `revoke_history` | `true` | Flag `flags.0` | Remove the entire chat history of the specified user in this chat |
+| `revoke_history` | `true` | Flag `flags.0` | Remove the entire chat history of the specified user in this chat. |
 | `chat_id` | `long` | Required | Chat ID |
 | `user_id` | [`InputUser`](../../type/InputUser/README.md) | Required | User ID to be deleted |
 
@@ -33,12 +34,12 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHAT_ADMIN_REQUIRED` | You must be an admin in this chat to do this |
-| 400 | `CHAT_ID_INVALID` | The provided chat id is invalid |
-| 400 | `INPUT_USER_DEACTIVATED` | The specified user was deleted |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
-| 400 | `USER_ID_INVALID` | The provided user ID is invalid |
-| 400 | `USER_NOT_PARTICIPANT` | You're not a member of this supergroup/channel |
+| 400 | `CHAT_ADMIN_REQUIRED` | You must be an admin in this chat to do this. |
+| 400 | `CHAT_ID_INVALID` | The provided chat id is invalid. |
+| 400 | `INPUT_USER_DEACTIVATED` | The specified user was deleted. |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
+| 400 | `USER_ID_INVALID` | The provided user ID is invalid. |
+| 400 | `USER_NOT_PARTICIPANT` | You're not a member of this supergroup/channel. |
 
 ## Related
 

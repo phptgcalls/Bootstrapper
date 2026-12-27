@@ -9,7 +9,7 @@ inputMediaGeoLive#971fa843 flags:# stopped:flags.0?true geo_point:InputGeoPoint 
 ```
 
 * ID : `#971fa843`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 72](../../layer/72/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputMediaGeoLive/](https://tl.liveproto.dev/constructor/inputMediaGeoLive/)
 * Telegram docs : [core.telegram.org/constructor/inputMediaGeoLive](https://core.telegram.org/constructor/inputMediaGeoLive)

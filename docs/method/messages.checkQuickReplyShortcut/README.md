@@ -2,15 +2,16 @@
 
 # messages.checkQuickReplyShortcut
 
-Before offering the user the choice to add a message to a quick reply shortcut, to make sure that none of the limits specified here were reached
+Before offering the user the choice to add a message to a quick reply shortcut, to make sure that none of the limits specified here were reached.
 
 ```tl
 messages.checkQuickReplyShortcut#f1d0fbd3 shortcut:string = Bool;
 ```
 
 * ID : `#f1d0fbd3`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 176](../../layer/176/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.checkQuickReplyShortcut/](https://tl.liveproto.dev/method/messages.checkQuickReplyShortcut/)
 * Telegram docs : [core.telegram.org/method/messages.checkQuickReplyShortcut](https://core.telegram.org/method/messages.checkQuickReplyShortcut)
 
@@ -18,7 +19,7 @@ messages.checkQuickReplyShortcut#f1d0fbd3 shortcut:string = Bool;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `shortcut` | `string` | Required | Shorcut name (not ID!) |
+| `shortcut` | `string` | Required | Shorcut name (not ID!). |
 
 ## Result
 
@@ -30,7 +31,7 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 403 | `PREMIUM_ACCOUNT_REQUIRED` | A premium account is required to execute this action |
+| 403 | `PREMIUM_ACCOUNT_REQUIRED` | A premium account is required to execute this action. |
 
 ## Related
 

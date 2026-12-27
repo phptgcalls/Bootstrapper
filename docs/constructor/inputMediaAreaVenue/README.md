@@ -9,7 +9,7 @@ inputMediaAreaVenue#b282217f coordinates:MediaAreaCoordinates query_id:long resu
 ```
 
 * ID : `#b282217f`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 161](../../layer/161/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputMediaAreaVenue/](https://tl.liveproto.dev/constructor/inputMediaAreaVenue/)
 * Telegram docs : [core.telegram.org/constructor/inputMediaAreaVenue](https://core.telegram.org/constructor/inputMediaAreaVenue)

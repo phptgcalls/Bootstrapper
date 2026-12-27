@@ -9,7 +9,7 @@ messages.emojiGameUnavailable#59e65335 = messages.EmojiGameInfo;
 ```
 
 * ID : `#59e65335`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 221](../../layer/221/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messages.emojiGameUnavailable/](https://tl.liveproto.dev/constructor/messages.emojiGameUnavailable/)
 * Telegram docs : [core.telegram.org/constructor/messages.emojiGameUnavailable](https://core.telegram.org/constructor/messages.emojiGameUnavailable)

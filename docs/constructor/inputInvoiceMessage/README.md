@@ -9,7 +9,7 @@ inputInvoiceMessage#c5b56859 peer:InputPeer msg_id:int = InputInvoice;
 ```
 
 * ID : `#c5b56859`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * LiveProto TL : [tl.liveproto.dev/constructor/inputInvoiceMessage/](https://tl.liveproto.dev/constructor/inputInvoiceMessage/)
 * Telegram docs : [core.telegram.org/constructor/inputInvoiceMessage](https://core.telegram.org/constructor/inputInvoiceMessage)
 

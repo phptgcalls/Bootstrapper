@@ -9,7 +9,7 @@ starsGiveawayWinnersOption#54236209 flags:# default:flags.0?true users:int per_u
 ```
 
 * ID : `#54236209`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 187](../../layer/187/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/starsGiveawayWinnersOption/](https://tl.liveproto.dev/constructor/starsGiveawayWinnersOption/)
 * Telegram docs : [core.telegram.org/constructor/starsGiveawayWinnersOption](https://core.telegram.org/constructor/starsGiveawayWinnersOption)

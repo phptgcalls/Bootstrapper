@@ -9,7 +9,7 @@ chatBannedRights#9f120418 flags:# view_messages:flags.0?true send_messages:flags
 ```
 
 * ID : `#9f120418`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 93](../../layer/93/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/chatBannedRights/](https://tl.liveproto.dev/constructor/chatBannedRights/)
 * Telegram docs : [core.telegram.org/constructor/chatBannedRights](https://core.telegram.org/constructor/chatBannedRights)

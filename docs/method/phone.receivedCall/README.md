@@ -2,15 +2,16 @@
 
 # phone.receivedCall
 
-Optional: notify the server that the user is currently busy in a call: this will automatically refuse all incoming phone calls until the current phone call is ended, see here for more info on the full flow
+Optional: notify the server that the user is currently busy in a call: this will automatically refuse all incoming phone calls until the current phone call is ended, see here for more info on the full flow.
 
 ```tl
 phone.receivedCall#17d54f61 peer:InputPhoneCall = Bool;
 ```
 
 * ID : `#17d54f61`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 65](../../layer/65/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/phone.receivedCall/](https://tl.liveproto.dev/method/phone.receivedCall/)
 * Telegram docs : [core.telegram.org/method/phone.receivedCall](https://core.telegram.org/method/phone.receivedCall)
 
@@ -30,8 +31,8 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CALL_ALREADY_DECLINED` | The call was already declined |
-| 400 | `CALL_PEER_INVALID` | The provided call peer object is invalid |
+| 400 | `CALL_ALREADY_DECLINED` | The call was already declined. |
+| 400 | `CALL_PEER_INVALID` | The provided call peer object is invalid. |
 
 ## Related
 

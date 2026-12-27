@@ -2,15 +2,16 @@
 
 # messages.getSavedReactionTags
 
-Fetch the full list of saved message tags created by the user
+Fetch the full list of saved message tags created by the user.
 
 ```tl
 messages.getSavedReactionTags#3637e05b flags:# peer:flags.0?InputPeer hash:long = messages.SavedReactionTags;
 ```
 
 * ID : `#3637e05b`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 171](../../layer/171/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.getSavedReactionTags/](https://tl.liveproto.dev/method/messages.getSavedReactionTags/)
 * Telegram docs : [core.telegram.org/method/messages.getSavedReactionTags](https://core.telegram.org/method/messages.getSavedReactionTags)
 
@@ -19,8 +20,8 @@ messages.getSavedReactionTags#3637e05b flags:# peer:flags.0?InputPeer hash:long 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
 | `flags` | `#` | Bit field | Flags, see TL conditional fields |
-| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Optional `flags.0` | If set, returns tags only used in the specified saved message dialog |
-| `hash` | `long` | Required | Hash used for caching, for more info click here |
+| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Optional `flags.0` | If set, returns tags only used in the specified saved message dialog. |
+| `hash` | `long` | Required | Hash used for caching, for more info click here. |
 
 ## Result
 
@@ -32,7 +33,7 @@ Constructors that can be returned : [`messages.savedReactionTagsNotModified`](..
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Related
 

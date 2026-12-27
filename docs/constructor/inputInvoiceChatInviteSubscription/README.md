@@ -9,7 +9,7 @@ inputInvoiceChatInviteSubscription#34e793f1 hash:string = InputInvoice;
 ```
 
 * ID : `#34e793f1`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 186](../../layer/186/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputInvoiceChatInviteSubscription/](https://tl.liveproto.dev/constructor/inputInvoiceChatInviteSubscription/)
 * Telegram docs : [core.telegram.org/constructor/inputInvoiceChatInviteSubscription](https://core.telegram.org/constructor/inputInvoiceChatInviteSubscription)

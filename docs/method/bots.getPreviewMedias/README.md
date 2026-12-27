@@ -2,15 +2,16 @@
 
 # bots.getPreviewMedias
 
-Fetch main mini app previews, see here for more info
+Fetch main mini app previews, see here for more info.
 
 ```tl
 bots.getPreviewMedias#a2a5594d bot:InputUser = Vector<BotPreviewMedia>;
 ```
 
 * ID : `#a2a5594d`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 185](../../layer/185/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/bots.getPreviewMedias/](https://tl.liveproto.dev/method/bots.getPreviewMedias/)
 * Telegram docs : [core.telegram.org/method/bots.getPreviewMedias](https://core.telegram.org/method/bots.getPreviewMedias)
 
@@ -18,7 +19,7 @@ bots.getPreviewMedias#a2a5594d bot:InputUser = Vector<BotPreviewMedia>;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `bot` | [`InputUser`](../../type/InputUser/README.md) | Required | The bot that owns the Main Mini App |
+| `bot` | [`InputUser`](../../type/InputUser/README.md) | Required | The bot that owns the Main Mini App. |
 
 ## Result
 
@@ -30,7 +31,7 @@ Constructors that can be returned : [`botPreviewMedia`](../../constructor/botPre
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `BOT_INVALID` | This is not a valid bot |
+| 400 | `BOT_INVALID` | This is not a valid bot. |
 
 ## Related
 

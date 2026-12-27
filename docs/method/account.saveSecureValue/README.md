@@ -9,8 +9,9 @@ account.saveSecureValue#899fe31d value:InputSecureValue secure_secret_id:long = 
 ```
 
 * ID : `#899fe31d`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 80](../../layer/80/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.saveSecureValue/](https://tl.liveproto.dev/method/account.saveSecureValue/)
 * Telegram docs : [core.telegram.org/method/account.saveSecureValue](https://core.telegram.org/method/account.saveSecureValue)
 
@@ -31,8 +32,8 @@ Constructors that can be returned : [`secureValue`](../../constructor/secureValu
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `PASSWORD_REQUIRED` | A 2FA password must be configured to use Telegram Passport |
-| 400 | `SECURE_SECRET_REQUIRED` | A secure secret is required |
+| 400 | `PASSWORD_REQUIRED` | A 2FA password must be configured to use Telegram Passport. |
+| 400 | `SECURE_SECRET_REQUIRED` | A secure secret is required. |
 
 ## Related
 

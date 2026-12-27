@@ -9,7 +9,7 @@ inlineQueryPeerTypeSameBotPM#3081ed9d = InlineQueryPeerType;
 ```
 
 * ID : `#3081ed9d`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 122](../../layer/122/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inlineQueryPeerTypeSameBotPM/](https://tl.liveproto.dev/constructor/inlineQueryPeerTypeSameBotPM/)
 * Telegram docs : [core.telegram.org/constructor/inlineQueryPeerTypeSameBotPM](https://core.telegram.org/constructor/inlineQueryPeerTypeSameBotPM)

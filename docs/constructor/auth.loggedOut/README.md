@@ -9,7 +9,7 @@ auth.loggedOut#c3a2835f flags:# future_auth_token:flags.0?bytes = auth.LoggedOut
 ```
 
 * ID : `#c3a2835f`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 135](../../layer/135/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/auth.loggedOut/](https://tl.liveproto.dev/constructor/auth.loggedOut/)
 * Telegram docs : [core.telegram.org/constructor/auth.loggedOut](https://core.telegram.org/constructor/auth.loggedOut)

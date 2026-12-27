@@ -9,7 +9,7 @@ chatInvite#5c9d3702 flags:# channel:flags.0?true broadcast:flags.1?true public:f
 ```
 
 * ID : `#5c9d3702`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 28](../../layer/28/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/chatInvite/](https://tl.liveproto.dev/constructor/chatInvite/)
 * Telegram docs : [core.telegram.org/constructor/chatInvite](https://core.telegram.org/constructor/chatInvite)

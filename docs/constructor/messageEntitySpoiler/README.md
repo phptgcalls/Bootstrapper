@@ -9,7 +9,7 @@ messageEntitySpoiler#32ca960f offset:int length:int = MessageEntity;
 ```
 
 * ID : `#32ca960f`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 136](../../layer/136/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messageEntitySpoiler/](https://tl.liveproto.dev/constructor/messageEntitySpoiler/)
 * Telegram docs : [core.telegram.org/constructor/messageEntitySpoiler](https://core.telegram.org/constructor/messageEntitySpoiler)

@@ -9,7 +9,7 @@ inputMediaDocumentExternal#779600f9 flags:# spoiler:flags.1?true url:string ttl_
 ```
 
 * ID : `#779600f9`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 55](../../layer/55/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputMediaDocumentExternal/](https://tl.liveproto.dev/constructor/inputMediaDocumentExternal/)
 * Telegram docs : [core.telegram.org/constructor/inputMediaDocumentExternal](https://core.telegram.org/constructor/inputMediaDocumentExternal)

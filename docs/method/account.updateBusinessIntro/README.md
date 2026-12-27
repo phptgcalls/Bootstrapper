@@ -2,15 +2,16 @@
 
 # account.updateBusinessIntro
 
-Set or remove the Telegram Business introduction
+Set or remove the Telegram Business introduction .
 
 ```tl
 account.updateBusinessIntro#a614d034 flags:# intro:flags.0?InputBusinessIntro = Bool;
 ```
 
 * ID : `#a614d034`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 177](../../layer/177/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.updateBusinessIntro/](https://tl.liveproto.dev/method/account.updateBusinessIntro/)
 * Telegram docs : [core.telegram.org/method/account.updateBusinessIntro](https://core.telegram.org/method/account.updateBusinessIntro)
 
@@ -19,7 +20,7 @@ account.updateBusinessIntro#a614d034 flags:# intro:flags.0?InputBusinessIntro = 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
 | `flags` | `#` | Bit field | Flags, see TL conditional fields |
-| `intro` | [`InputBusinessIntro`](../../type/InputBusinessIntro/README.md) | Optional `flags.0` | Telegram Business introduction, to remove it call the method without setting this flag |
+| `intro` | [`InputBusinessIntro`](../../type/InputBusinessIntro/README.md) | Optional `flags.0` | Telegram Business introduction, to remove it call the method without setting this flag. |
 
 ## Result
 

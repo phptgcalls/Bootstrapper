@@ -9,7 +9,7 @@ account.wallPapers#cdc3858c hash:long wallpapers:Vector<WallPaper> = account.Wal
 ```
 
 * ID : `#cdc3858c`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 93](../../layer/93/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/account.wallPapers/](https://tl.liveproto.dev/constructor/account.wallPapers/)
 * Telegram docs : [core.telegram.org/constructor/account.wallPapers](https://core.telegram.org/constructor/account.wallPapers)

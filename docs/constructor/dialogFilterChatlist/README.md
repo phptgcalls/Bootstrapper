@@ -9,7 +9,7 @@ dialogFilterChatlist#96537bd7 flags:# has_my_invites:flags.26?true title_noanima
 ```
 
 * ID : `#96537bd7`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 158](../../layer/158/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/dialogFilterChatlist/](https://tl.liveproto.dev/constructor/dialogFilterChatlist/)
 * Telegram docs : [core.telegram.org/constructor/dialogFilterChatlist](https://core.telegram.org/constructor/dialogFilterChatlist)

@@ -9,7 +9,7 @@ contacts.topPeers#70b772a8 categories:Vector<TopPeerCategoryPeers> chats:Vector<
 ```
 
 * ID : `#70b772a8`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 52](../../layer/52/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/contacts.topPeers/](https://tl.liveproto.dev/constructor/contacts.topPeers/)
 * Telegram docs : [core.telegram.org/constructor/contacts.topPeers](https://core.telegram.org/constructor/contacts.topPeers)

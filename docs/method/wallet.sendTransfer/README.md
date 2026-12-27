@@ -7,7 +7,7 @@ wallet.sendTransfer#d9e5d9e2 flags:# data_normal:bytes data_gasless:flags.0?byte
 ```
 
 * ID : `#d9e5d9e2`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 230](../../layer/230/README.md)
 * LiveProto TL : [tl.liveproto.dev/method/wallet.sendTransfer/](https://tl.liveproto.dev/method/wallet.sendTransfer/)
 * Telegram docs : [core.telegram.org/method/wallet.sendTransfer](https://core.telegram.org/method/wallet.sendTransfer)

@@ -7,7 +7,7 @@ wallet.getTransactions#a8830a83 flags:# inbound:flags.0?true outbound:flags.1?tr
 ```
 
 * ID : `#a8830a83`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 230](../../layer/230/README.md)
 * LiveProto TL : [tl.liveproto.dev/method/wallet.getTransactions/](https://tl.liveproto.dev/method/wallet.getTransactions/)
 * Telegram docs : [core.telegram.org/method/wallet.getTransactions](https://core.telegram.org/method/wallet.getTransactions)

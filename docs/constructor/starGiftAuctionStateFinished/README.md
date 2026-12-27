@@ -9,7 +9,7 @@ starGiftAuctionStateFinished#972dabbf flags:# start_date:int end_date:int averag
 ```
 
 * ID : `#972dabbf`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 218](../../layer/218/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/starGiftAuctionStateFinished/](https://tl.liveproto.dev/constructor/starGiftAuctionStateFinished/)
 * Telegram docs : [core.telegram.org/constructor/starGiftAuctionStateFinished](https://core.telegram.org/constructor/starGiftAuctionStateFinished)

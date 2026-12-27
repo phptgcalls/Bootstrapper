@@ -9,7 +9,7 @@ codeSettings#ad253d78 flags:# allow_flashcall:flags.0?true current_number:flags.
 ```
 
 * ID : `#ad253d78`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 94](../../layer/94/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/codeSettings/](https://tl.liveproto.dev/constructor/codeSettings/)
 * Telegram docs : [core.telegram.org/constructor/codeSettings](https://core.telegram.org/constructor/codeSettings)
@@ -35,7 +35,7 @@ codeSettings#ad253d78 flags:# allow_flashcall:flags.0?true current_number:flags.
 
 ## Related
 
-[`peerSettings`](../../constructor/peerSettings/README.md) , [`themeSettings`](../../constructor/themeSettings/README.md) , [`autoDownloadSettings`](../../constructor/autoDownloadSettings/README.md) , [`autoSaveSettings`](../../constructor/autoSaveSettings/README.md) , [`botAppSettings`](../../constructor/botAppSettings/README.md) , [`botVerifierSettings`](../../constructor/botVerifierSettings/README.md) , [`disallowedGiftsSettings`](../../constructor/disallowedGiftsSettings/README.md) , [`emailVerificationCode`](../../constructor/emailVerificationCode/README.md)
+[`feedSettings`](../../constructor/feedSettings/README.md) , [`peerSettings`](../../constructor/peerSettings/README.md) , [`themeSettings`](../../constructor/themeSettings/README.md) , [`autoDownloadSettings`](../../constructor/autoDownloadSettings/README.md) , [`autoSaveSettings`](../../constructor/autoSaveSettings/README.md) , [`botAppSettings`](../../constructor/botAppSettings/README.md) , [`botVerifierSettings`](../../constructor/botVerifierSettings/README.md) , [`disallowedGiftsSettings`](../../constructor/disallowedGiftsSettings/README.md)
 
 ## Layer history
 

@@ -9,8 +9,9 @@ account.confirmPhone#5f2178c3 phone_code_hash:string phone_code:string = Bool;
 ```
 
 * ID : `#5f2178c3`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 54](../../layer/54/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.confirmPhone/](https://tl.liveproto.dev/method/account.confirmPhone/)
 * Telegram docs : [core.telegram.org/method/account.confirmPhone](https://core.telegram.org/method/account.confirmPhone)
 
@@ -31,8 +32,8 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CODE_HASH_INVALID` | Code hash invalid |
-| 400 | `PHONE_CODE_EMPTY` | phone\_code is missing |
+| 400 | `CODE_HASH_INVALID` | Code hash invalid. |
+| 400 | `PHONE_CODE_EMPTY` | phone\_code is missing. |
 
 ## Related
 

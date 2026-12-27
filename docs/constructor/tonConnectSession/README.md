@@ -7,7 +7,7 @@ tonConnectSession#126556c6 flags:# pending:flags.0?true closing:flags.1?true clo
 ```
 
 * ID : `#126556c6`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 230](../../layer/230/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/tonConnectSession/](https://tl.liveproto.dev/constructor/tonConnectSession/)
 * Telegram docs : [core.telegram.org/constructor/tonConnectSession](https://core.telegram.org/constructor/tonConnectSession)

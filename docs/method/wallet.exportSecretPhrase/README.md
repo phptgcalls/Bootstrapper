@@ -7,7 +7,7 @@ wallet.exportSecretPhrase#9077c9ac flags:# password:flags.0?InputCheckPasswordSR
 ```
 
 * ID : `#9077c9ac`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 230](../../layer/230/README.md)
 * LiveProto TL : [tl.liveproto.dev/method/wallet.exportSecretPhrase/](https://tl.liveproto.dev/method/wallet.exportSecretPhrase/)
 * Telegram docs : [core.telegram.org/method/wallet.exportSecretPhrase](https://core.telegram.org/method/wallet.exportSecretPhrase)

@@ -9,7 +9,7 @@ inputSingleMedia#1cc6e91f flags:# media:InputMedia random_id:long message:string
 ```
 
 * ID : `#1cc6e91f`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 73](../../layer/73/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputSingleMedia/](https://tl.liveproto.dev/constructor/inputSingleMedia/)
 * Telegram docs : [core.telegram.org/constructor/inputSingleMedia](https://core.telegram.org/constructor/inputSingleMedia)

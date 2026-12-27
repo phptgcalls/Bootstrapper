@@ -2,15 +2,16 @@
 
 # messages.requestMainWebView
 
-Open a Main Mini App
+Open a Main Mini App.
 
 ```tl
 messages.requestMainWebView#c9e01e7b flags:# compact:flags.7?true fullscreen:flags.8?true peer:InputPeer bot:InputUser start_param:flags.1?string theme_params:flags.0?DataJSON platform:string = WebViewResult;
 ```
 
 * ID : `#c9e01e7b`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 185](../../layer/185/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.requestMainWebView/](https://tl.liveproto.dev/method/messages.requestMainWebView/)
 * Telegram docs : [core.telegram.org/method/messages.requestMainWebView](https://core.telegram.org/method/messages.requestMainWebView)
 
@@ -19,11 +20,11 @@ messages.requestMainWebView#c9e01e7b flags:# compact:flags.7?true fullscreen:fla
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
 | `flags` | `#` | Bit field | Flags, see TL conditional fields |
-| `compact` | `true` | Flag `flags.7` | If set, requests to open the mini app in compact mode (as opposed to normal or fullscreen mode). Must be set if the mode parameter of the Main Mini App link is equal to compact |
-| `fullscreen` | `true` | Flag `flags.8` | If set, requests to open the mini app in fullscreen mode (as opposed to compact or normal mode). Must be set if the mode parameter of the Main Mini App link is equal to fullscreen |
-| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | Currently open chat, may be [inputPeerEmpty](../../constructor/inputPeerEmpty/README.md) if no chat is currently open |
-| `bot` | [`InputUser`](../../type/InputUser/README.md) | Required | Bot that owns the main mini app |
-| `start_param` | `string` | Optional `flags.1` | Start parameter, if opening from a Main Mini App link |
+| `compact` | `true` | Flag `flags.7` | If set, requests to open the mini app in compact mode (as opposed to normal or fullscreen mode). Must be set if the mode parameter of the Main Mini App link is equal to compact. |
+| `fullscreen` | `true` | Flag `flags.8` | If set, requests to open the mini app in fullscreen mode (as opposed to compact or normal mode). Must be set if the mode parameter of the Main Mini App link is equal to fullscreen. |
+| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | Currently open chat, may be [inputPeerEmpty](../../constructor/inputPeerEmpty/README.md) if no chat is currently open. |
+| `bot` | [`InputUser`](../../type/InputUser/README.md) | Required | Bot that owns the main mini app. |
+| `start_param` | `string` | Optional `flags.1` | Start parameter, if opening from a Main Mini App link . |
 | `theme_params` | [`DataJSON`](../../type/DataJSON/README.md) | Optional `flags.0` | Theme parameters |
 | `platform` | `string` | Required | Short name of the application; 0-64 English letters, digits, and underscores |
 
@@ -37,7 +38,7 @@ Constructors that can be returned : [`webViewResultUrl`](../../constructor/webVi
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `BOT_INVALID` | This is not a valid bot |
+| 400 | `BOT_INVALID` | This is not a valid bot. |
 
 ## Related
 

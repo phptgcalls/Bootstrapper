@@ -9,7 +9,7 @@ messageEntityBankCard#761e6af4 offset:int length:int = MessageEntity;
 ```
 
 * ID : `#761e6af4`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 110](../../layer/110/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messageEntityBankCard/](https://tl.liveproto.dev/constructor/messageEntityBankCard/)
 * Telegram docs : [core.telegram.org/constructor/messageEntityBankCard](https://core.telegram.org/constructor/messageEntityBankCard)

@@ -9,7 +9,7 @@ inputChatThemeEmpty#83268483 = InputChatTheme;
 ```
 
 * ID : `#83268483`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 214](../../layer/214/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputChatThemeEmpty/](https://tl.liveproto.dev/constructor/inputChatThemeEmpty/)
 * Telegram docs : [core.telegram.org/constructor/inputChatThemeEmpty](https://core.telegram.org/constructor/inputChatThemeEmpty)

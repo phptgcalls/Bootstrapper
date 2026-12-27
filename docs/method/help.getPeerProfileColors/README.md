@@ -2,15 +2,16 @@
 
 # help.getPeerProfileColors
 
-Get the set of accent color palettes that can be used in profile page backgrounds
+Get the set of accent color palettes that can be used in profile page backgrounds.
 
 ```tl
 help.getPeerProfileColors#abcfa9fd hash:int = help.PeerColors;
 ```
 
 * ID : `#abcfa9fd`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 167](../../layer/167/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/help.getPeerProfileColors/](https://tl.liveproto.dev/method/help.getPeerProfileColors/)
 * Telegram docs : [core.telegram.org/method/help.getPeerProfileColors](https://core.telegram.org/method/help.getPeerProfileColors)
 
@@ -18,7 +19,7 @@ help.getPeerProfileColors#abcfa9fd hash:int = help.PeerColors;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `hash` | `int` | Required | Hash used for caching, for more info click here |
+| `hash` | `int` | Required | Hash used for caching, for more info click here. |
 
 ## Result
 

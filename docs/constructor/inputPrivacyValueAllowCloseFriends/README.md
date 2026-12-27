@@ -9,7 +9,7 @@ inputPrivacyValueAllowCloseFriends#2f453e49 = InputPrivacyRule;
 ```
 
 * ID : `#2f453e49`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 160](../../layer/160/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputPrivacyValueAllowCloseFriends/](https://tl.liveproto.dev/constructor/inputPrivacyValueAllowCloseFriends/)
 * Telegram docs : [core.telegram.org/constructor/inputPrivacyValueAllowCloseFriends](https://core.telegram.org/constructor/inputPrivacyValueAllowCloseFriends)

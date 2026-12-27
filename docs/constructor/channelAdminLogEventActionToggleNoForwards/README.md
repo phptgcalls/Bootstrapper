@@ -9,7 +9,7 @@ channelAdminLogEventActionToggleNoForwards#cb2ac766 new_value:Bool = ChannelAdmi
 ```
 
 * ID : `#cb2ac766`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 135](../../layer/135/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/channelAdminLogEventActionToggleNoForwards/](https://tl.liveproto.dev/constructor/channelAdminLogEventActionToggleNoForwards/)
 * Telegram docs : [core.telegram.org/constructor/channelAdminLogEventActionToggleNoForwards](https://core.telegram.org/constructor/channelAdminLogEventActionToggleNoForwards)

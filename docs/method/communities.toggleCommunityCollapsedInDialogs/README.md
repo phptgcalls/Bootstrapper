@@ -7,7 +7,7 @@ communities.toggleCommunityCollapsedInDialogs#d766e3ea flags:# collapsed:flags.0
 ```
 
 * ID : `#d766e3ea`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 228](../../layer/228/README.md)
 * LiveProto TL : [tl.liveproto.dev/method/communities.toggleCommunityCollapsedInDialogs/](https://tl.liveproto.dev/method/communities.toggleCommunityCollapsedInDialogs/)
 * Telegram docs : [core.telegram.org/method/communities.toggleCommunityCollapsedInDialogs](https://core.telegram.org/method/communities.toggleCommunityCollapsedInDialogs)

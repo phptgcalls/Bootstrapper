@@ -9,8 +9,9 @@ messages.acceptUrlAuth#18dd4e92 flags:# write_allowed:flags.0?true share_phone_n
 ```
 
 * ID : `#18dd4e92`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 100](../../layer/100/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.acceptUrlAuth/](https://tl.liveproto.dev/method/messages.acceptUrlAuth/)
 * Telegram docs : [core.telegram.org/method/messages.acceptUrlAuth](https://core.telegram.org/method/messages.acceptUrlAuth)
 

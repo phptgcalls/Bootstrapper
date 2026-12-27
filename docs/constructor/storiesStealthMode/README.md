@@ -9,7 +9,7 @@ storiesStealthMode#712e27fd flags:# active_until_date:flags.0?int cooldown_until
 ```
 
 * ID : `#712e27fd`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 161](../../layer/161/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/storiesStealthMode/](https://tl.liveproto.dev/constructor/storiesStealthMode/)
 * Telegram docs : [core.telegram.org/constructor/storiesStealthMode](https://core.telegram.org/constructor/storiesStealthMode)

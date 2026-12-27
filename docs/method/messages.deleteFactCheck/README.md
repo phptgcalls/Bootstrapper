@@ -2,15 +2,16 @@
 
 # messages.deleteFactCheck
 
-Delete a fact-check from a message
+Delete a fact-check from a message.
 
 ```tl
 messages.deleteFactCheck#d1da940c peer:InputPeer msg_id:int = Updates;
 ```
 
 * ID : `#d1da940c`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 181](../../layer/181/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.deleteFactCheck/](https://tl.liveproto.dev/method/messages.deleteFactCheck/)
 * Telegram docs : [core.telegram.org/method/messages.deleteFactCheck](https://core.telegram.org/method/messages.deleteFactCheck)
 
@@ -18,7 +19,7 @@ messages.deleteFactCheck#d1da940c peer:InputPeer msg_id:int = Updates;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | Peer where the message was sent |
+| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | Peer where the message was sent. |
 | `msg_id` | `int` | Required | Message ID |
 
 ## Result
@@ -31,8 +32,8 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 403 | `CHAT_ACTION_FORBIDDEN` | You cannot execute this action |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 403 | `CHAT_ACTION_FORBIDDEN` | You cannot execute this action. |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Related
 

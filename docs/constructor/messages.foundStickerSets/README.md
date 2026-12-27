@@ -9,7 +9,7 @@ messages.foundStickerSets#8af09dd2 hash:long sets:Vector<StickerSetCovered> = me
 ```
 
 * ID : `#8af09dd2`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 76](../../layer/76/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messages.foundStickerSets/](https://tl.liveproto.dev/constructor/messages.foundStickerSets/)
 * Telegram docs : [core.telegram.org/constructor/messages.foundStickerSets](https://core.telegram.org/constructor/messages.foundStickerSets)

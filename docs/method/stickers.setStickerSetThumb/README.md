@@ -9,8 +9,9 @@ stickers.setStickerSetThumb#a76a5392 flags:# stickerset:InputStickerSet thumb:fl
 ```
 
 * ID : `#a76a5392`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 112](../../layer/112/README.md)
+* Who can use the method : Accounts and bots
 * LiveProto TL : [tl.liveproto.dev/method/stickers.setStickerSetThumb/](https://tl.liveproto.dev/method/stickers.setStickerSetThumb/)
 * Telegram docs : [core.telegram.org/method/stickers.setStickerSetThumb](https://core.telegram.org/method/stickers.setStickerSetThumb)
 
@@ -20,8 +21,8 @@ stickers.setStickerSetThumb#a76a5392 flags:# stickerset:InputStickerSet thumb:fl
 | --- | --- | --- | --- |
 | `flags` | `#` | Bit field | Flags, see TL conditional fields |
 | `stickerset` | [`InputStickerSet`](../../type/InputStickerSet/README.md) | Required | Stickerset |
-| `thumb` | [`InputDocument`](../../type/InputDocument/README.md) | Optional `flags.0` | Thumbnail (only for normal stickersets, not custom emoji stickersets) |
-| `thumb_document_id` | `long` | Optional `flags.1` | Only for custom emoji stickersets, ID of a custom emoji present in the set to use as thumbnail; pass 0 to fallback to the first custom emoji of the set |
+| `thumb` | [`InputDocument`](../../type/InputDocument/README.md) | Optional `flags.0` | Thumbnail (only for normal stickersets, not custom emoji stickersets). |
+| `thumb_document_id` | `long` | Optional `flags.1` | Only for custom emoji stickersets, ID of a custom emoji present in the set to use as thumbnail; pass 0 to fallback to the first custom emoji of the set. |
 
 ## Result
 
@@ -33,9 +34,9 @@ Constructors that can be returned : [`messages.stickerSet`](../../constructor/me
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `STICKERSET_INVALID` | The provided sticker set is invalid |
-| 400 | `STICKER_THUMB_PNG_NOPNG` | Incorrect stickerset thumb file provided, PNG / WEBP expected |
-| 400 | `STICKER_THUMB_TGS_NOTGS` | Incorrect stickerset TGS thumb file provided |
+| 400 | `STICKERSET_INVALID` | The provided sticker set is invalid. |
+| 400 | `STICKER_THUMB_PNG_NOPNG` | Incorrect stickerset thumb file provided, PNG / WEBP expected. |
+| 400 | `STICKER_THUMB_TGS_NOTGS` | Incorrect stickerset TGS thumb file provided. |
 
 ## Related
 

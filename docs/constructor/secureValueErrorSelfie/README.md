@@ -9,7 +9,7 @@ secureValueErrorSelfie#e537ced6 type:SecureValueType file_hash:bytes text:string
 ```
 
 * ID : `#e537ced6`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 80](../../layer/80/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/secureValueErrorSelfie/](https://tl.liveproto.dev/constructor/secureValueErrorSelfie/)
 * Telegram docs : [core.telegram.org/constructor/secureValueErrorSelfie](https://core.telegram.org/constructor/secureValueErrorSelfie)

@@ -9,7 +9,7 @@ help.userInfoEmpty#f3ae2eed = help.UserInfo;
 ```
 
 * ID : `#f3ae2eed`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 89](../../layer/89/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/help.userInfoEmpty/](https://tl.liveproto.dev/constructor/help.userInfoEmpty/)
 * Telegram docs : [core.telegram.org/constructor/help.userInfoEmpty](https://core.telegram.org/constructor/help.userInfoEmpty)

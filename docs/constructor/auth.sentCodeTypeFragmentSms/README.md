@@ -9,7 +9,7 @@ auth.sentCodeTypeFragmentSms#d9565c39 url:string length:int = auth.SentCodeType;
 ```
 
 * ID : `#d9565c39`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 150](../../layer/150/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/auth.sentCodeTypeFragmentSms/](https://tl.liveproto.dev/constructor/auth.sentCodeTypeFragmentSms/)
 * Telegram docs : [core.telegram.org/constructor/auth.sentCodeTypeFragmentSms](https://core.telegram.org/constructor/auth.sentCodeTypeFragmentSms)

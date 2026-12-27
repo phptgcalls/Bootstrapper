@@ -9,7 +9,7 @@ help.inviteText#18cb9f78 message:string = help.InviteText;
 ```
 
 * ID : `#18cb9f78`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/help.inviteText/](https://tl.liveproto.dev/constructor/help.inviteText/)
 * Telegram docs : [core.telegram.org/constructor/help.inviteText](https://core.telegram.org/constructor/help.inviteText)

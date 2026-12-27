@@ -2,15 +2,16 @@
 
 # payments.refundStarsCharge
 
-Refund a Telegram Stars transaction, see here for more info
+Refund a Telegram Stars transaction, see here for more info.
 
 ```tl
 payments.refundStarsCharge#25ae8f4a user_id:InputUser charge_id:string = Updates;
 ```
 
 * ID : `#25ae8f4a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 181](../../layer/181/README.md)
+* Who can use the method : Bots only
 * LiveProto TL : [tl.liveproto.dev/method/payments.refundStarsCharge/](https://tl.liveproto.dev/method/payments.refundStarsCharge/)
 * Telegram docs : [core.telegram.org/method/payments.refundStarsCharge](https://core.telegram.org/method/payments.refundStarsCharge)
 
@@ -18,8 +19,8 @@ payments.refundStarsCharge#25ae8f4a user_id:InputUser charge_id:string = Updates
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `user_id` | [`InputUser`](../../type/InputUser/README.md) | Required | User to refund |
-| `charge_id` | `string` | Required | Transaction ID |
+| `user_id` | [`InputUser`](../../type/InputUser/README.md) | Required | User to refund. |
+| `charge_id` | `string` | Required | Transaction ID. |
 
 ## Result
 
@@ -31,10 +32,10 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHARGE_ALREADY_REFUNDED` | The transaction was already refunded |
-| 400 | `CHARGE_ID_EMPTY` | The specified charge\_id is empty |
-| 400 | `USER_BOT_REQUIRED` | This method can only be called by a bot |
-| 400 | `USER_ID_INVALID` | The provided user ID is invalid |
+| 400 | `CHARGE_ALREADY_REFUNDED` | The transaction was already refunded. |
+| 400 | `CHARGE_ID_EMPTY` | The specified charge\_id is empty. |
+| 400 | `USER_BOT_REQUIRED` | This method can only be called by a bot. |
+| 400 | `USER_ID_INVALID` | The provided user ID is invalid. |
 
 ## Related
 

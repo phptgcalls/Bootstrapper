@@ -9,7 +9,7 @@ updateShort#78d4dec1 update:Update date:int = Updates;
 ```
 
 * ID : `#78d4dec1`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/updateShort/](https://tl.liveproto.dev/constructor/updateShort/)
 * Telegram docs : [core.telegram.org/constructor/updateShort](https://core.telegram.org/constructor/updateShort)

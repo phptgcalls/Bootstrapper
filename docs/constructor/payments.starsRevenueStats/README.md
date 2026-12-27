@@ -9,7 +9,7 @@ payments.starsRevenueStats#6c207376 flags:# top_hours_graph:flags.0?StatsGraph r
 ```
 
 * ID : `#6c207376`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 182](../../layer/182/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/payments.starsRevenueStats/](https://tl.liveproto.dev/constructor/payments.starsRevenueStats/)
 * Telegram docs : [core.telegram.org/constructor/payments.starsRevenueStats](https://core.telegram.org/constructor/payments.starsRevenueStats)

@@ -9,8 +9,9 @@ messages.updatePinnedForumTopic#175df251 peer:InputPeer topic_id:int pinned:Bool
 ```
 
 * ID : `#175df251`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 216](../../layer/216/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.updatePinnedForumTopic/](https://tl.liveproto.dev/method/messages.updatePinnedForumTopic/)
 * Telegram docs : [core.telegram.org/method/messages.updatePinnedForumTopic](https://core.telegram.org/method/messages.updatePinnedForumTopic)
 
@@ -18,7 +19,7 @@ messages.updatePinnedForumTopic#175df251 peer:InputPeer topic_id:int pinned:Bool
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | The supergroup forum, private chat (for forum-enabled bots) or bot forum (for users) where the topic is located |
+| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | The supergroup forum, private chat (for forum-enabled bots) or bot forum (for users) where the topic is located. |
 | `topic_id` | `int` | Required | Forum topic ID |
 | `pinned` | [`Bool`](../../type/Bool/README.md) | Required | Whether to pin or unpin the topic |
 
@@ -32,7 +33,7 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNEL_INVALID` | The provided channel is invalid |
+| 400 | `CHANNEL_INVALID` | The provided channel is invalid. |
 
 ## Related
 

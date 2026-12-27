@@ -9,8 +9,9 @@ account.getAccountTTL#8fc711d = AccountDaysTTL;
 ```
 
 * ID : `#08fc711d`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 19](../../layer/19/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.getAccountTTL/](https://tl.liveproto.dev/method/account.getAccountTTL/)
 * Telegram docs : [core.telegram.org/method/account.getAccountTTL](https://core.telegram.org/method/account.getAccountTTL)
 

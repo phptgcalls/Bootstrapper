@@ -2,15 +2,16 @@
 
 # phone.toggleGroupCallStartSubscription
 
-Subscribe or unsubscribe to a scheduled group call
+Subscribe or unsubscribe to a scheduled group call.
 
 ```tl
 phone.toggleGroupCallStartSubscription#219c34e6 call:InputGroupCall subscribed:Bool = Updates;
 ```
 
 * ID : `#219c34e6`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 127](../../layer/127/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/phone.toggleGroupCallStartSubscription/](https://tl.liveproto.dev/method/phone.toggleGroupCallStartSubscription/)
 * Telegram docs : [core.telegram.org/method/phone.toggleGroupCallStartSubscription](https://core.telegram.org/method/phone.toggleGroupCallStartSubscription)
 
@@ -31,9 +32,9 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 403 | `GROUPCALL_ALREADY_STARTED` | The groupcall has already started, you can join directly using [phone.joinGroupCall](../../method/phone.joinGroupCall/README.md) |
-| 403 | `GROUPCALL_FORBIDDEN` | The specified group call cannot be used in this context |
-| 400 | `GROUPCALL_INVALID` | The specified group call is invalid |
+| 403 | `GROUPCALL_ALREADY_STARTED` | The groupcall has already started, you can join directly using [phone.joinGroupCall](../../method/phone.joinGroupCall/README.md). |
+| 403 | `GROUPCALL_FORBIDDEN` | The specified group call cannot be used in this context. |
+| 400 | `GROUPCALL_INVALID` | The specified group call is invalid. |
 
 ## Related
 

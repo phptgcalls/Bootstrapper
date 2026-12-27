@@ -9,7 +9,7 @@ videoSizeStickerMarkup#da082fe stickerset:InputStickerSet sticker_id:long backgr
 ```
 
 * ID : `#0da082fe`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 152](../../layer/152/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/videoSizeStickerMarkup/](https://tl.liveproto.dev/constructor/videoSizeStickerMarkup/)
 * Telegram docs : [core.telegram.org/constructor/videoSizeStickerMarkup](https://core.telegram.org/constructor/videoSizeStickerMarkup)

@@ -9,8 +9,9 @@ payments.checkGiftCode#8e51b4c1 slug:string = payments.CheckedGiftCode;
 ```
 
 * ID : `#8e51b4c1`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 166](../../layer/166/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/payments.checkGiftCode/](https://tl.liveproto.dev/method/payments.checkGiftCode/)
 * Telegram docs : [core.telegram.org/method/payments.checkGiftCode](https://core.telegram.org/method/payments.checkGiftCode)
 
@@ -30,8 +31,8 @@ Constructors that can be returned : [`payments.checkedGiftCode`](../../construct
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `GIFT_SLUG_EXPIRED` | The specified gift slug has expired |
-| 400 | `GIFT_SLUG_INVALID` | The specified slug is invalid |
+| 400 | `GIFT_SLUG_EXPIRED` | The specified gift slug has expired. |
+| 400 | `GIFT_SLUG_INVALID` | The specified slug is invalid. |
 
 ## Related
 

@@ -9,8 +9,9 @@ channels.readHistory#cc104937 channel:InputChannel max_id:int = Bool;
 ```
 
 * ID : `#cc104937`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 38](../../layer/38/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/channels.readHistory/](https://tl.liveproto.dev/method/channels.readHistory/)
 * Telegram docs : [core.telegram.org/method/channels.readHistory](https://core.telegram.org/method/channels.readHistory)
 
@@ -31,9 +32,9 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNEL_INVALID` | The provided channel is invalid |
-| 406 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup |
-| 400 | `MSG_ID_INVALID` | Invalid message ID provided |
+| 400 | `CHANNEL_INVALID` | The provided channel is invalid. |
+| 406 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup. |
+| 400 | `MSG_ID_INVALID` | Invalid message ID provided. |
 
 ## Related
 

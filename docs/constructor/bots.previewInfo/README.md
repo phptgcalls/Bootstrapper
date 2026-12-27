@@ -9,7 +9,7 @@ bots.previewInfo#ca71d64 media:Vector<BotPreviewMedia> lang_codes:Vector<string>
 ```
 
 * ID : `#0ca71d64`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 185](../../layer/185/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/bots.previewInfo/](https://tl.liveproto.dev/constructor/bots.previewInfo/)
 * Telegram docs : [core.telegram.org/constructor/bots.previewInfo](https://core.telegram.org/constructor/bots.previewInfo)

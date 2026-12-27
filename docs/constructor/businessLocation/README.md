@@ -9,7 +9,7 @@ businessLocation#ac5c1af7 flags:# geo_point:flags.0?GeoPoint address:string = Bu
 ```
 
 * ID : `#ac5c1af7`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 176](../../layer/176/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/businessLocation/](https://tl.liveproto.dev/constructor/businessLocation/)
 * Telegram docs : [core.telegram.org/constructor/businessLocation](https://core.telegram.org/constructor/businessLocation)

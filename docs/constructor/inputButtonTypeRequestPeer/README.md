@@ -7,7 +7,7 @@ inputButtonTypeRequestPeer#3fe268fe flags:# name_requested:flags.0?true username
 ```
 
 * ID : `#3fe268fe`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 229](../../layer/229/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputButtonTypeRequestPeer/](https://tl.liveproto.dev/constructor/inputButtonTypeRequestPeer/)
 * Telegram docs : [core.telegram.org/constructor/inputButtonTypeRequestPeer](https://core.telegram.org/constructor/inputButtonTypeRequestPeer)

@@ -9,7 +9,7 @@ reactionEmpty#79f5d419 = Reaction;
 ```
 
 * ID : `#79f5d419`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 145](../../layer/145/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/reactionEmpty/](https://tl.liveproto.dev/constructor/reactionEmpty/)
 * Telegram docs : [core.telegram.org/constructor/reactionEmpty](https://core.telegram.org/constructor/reactionEmpty)

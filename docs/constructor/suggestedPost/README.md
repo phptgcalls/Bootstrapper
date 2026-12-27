@@ -9,7 +9,7 @@ suggestedPost#e8e37e5 flags:# accepted:flags.1?true rejected:flags.2?true price:
 ```
 
 * ID : `#0e8e37e5`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 206](../../layer/206/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/suggestedPost/](https://tl.liveproto.dev/constructor/suggestedPost/)
 * Telegram docs : [core.telegram.org/constructor/suggestedPost](https://core.telegram.org/constructor/suggestedPost)
@@ -30,7 +30,7 @@ suggestedPost#e8e37e5 flags:# accepted:flags.1?true rejected:flags.2?true price:
 
 ## Related
 
-[`messageActionSuggestedPostApproval`](../../constructor/messageActionSuggestedPostApproval/README.md) , [`messageActionSuggestedPostRefund`](../../constructor/messageActionSuggestedPostRefund/README.md) , [`messageActionSuggestedPostSuccess`](../../constructor/messageActionSuggestedPostSuccess/README.md) , [`postAddress`](../../constructor/postAddress/README.md) , [`dialogFilterSuggested`](../../constructor/dialogFilterSuggested/README.md) , [`profileTabPosts`](../../constructor/profileTabPosts/README.md) , [`searchPostsFlood`](../../constructor/searchPostsFlood/README.md) , [`mediaAreaChannelPost`](../../constructor/mediaAreaChannelPost/README.md)
+[`messageActionSuggestedPostApproval`](../../constructor/messageActionSuggestedPostApproval/README.md) , [`messageActionSuggestedPostRefund`](../../constructor/messageActionSuggestedPostRefund/README.md) , [`messageActionSuggestedPostSuccess`](../../constructor/messageActionSuggestedPostSuccess/README.md) , [`postAddress`](../../constructor/postAddress/README.md) , [`dialogFilterSuggested`](../../constructor/dialogFilterSuggested/README.md) , [`inputFeedPost`](../../constructor/inputFeedPost/README.md) , [`profileTabPosts`](../../constructor/profileTabPosts/README.md) , [`searchPostsFlood`](../../constructor/searchPostsFlood/README.md)
 
 ## Layer history
 

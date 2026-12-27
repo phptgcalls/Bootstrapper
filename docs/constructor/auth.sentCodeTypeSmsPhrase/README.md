@@ -9,7 +9,7 @@ auth.sentCodeTypeSmsPhrase#b37794af flags:# beginning:flags.0?string = auth.Sent
 ```
 
 * ID : `#b37794af`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 179](../../layer/179/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/auth.sentCodeTypeSmsPhrase/](https://tl.liveproto.dev/constructor/auth.sentCodeTypeSmsPhrase/)
 * Telegram docs : [core.telegram.org/constructor/auth.sentCodeTypeSmsPhrase](https://core.telegram.org/constructor/auth.sentCodeTypeSmsPhrase)

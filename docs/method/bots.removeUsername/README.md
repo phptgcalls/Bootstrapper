@@ -7,7 +7,7 @@ bots.removeUsername#c704147d bot:InputUser username:string = Bool;
 ```
 
 * ID : `#c704147d`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 230](../../layer/230/README.md)
 * LiveProto TL : [tl.liveproto.dev/method/bots.removeUsername/](https://tl.liveproto.dev/method/bots.removeUsername/)
 * Telegram docs : [core.telegram.org/method/bots.removeUsername](https://core.telegram.org/method/bots.removeUsername)

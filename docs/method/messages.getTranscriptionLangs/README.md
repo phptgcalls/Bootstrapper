@@ -7,7 +7,7 @@ messages.getTranscriptionLangs#ba6cd9aa flags:# peer:flags.0?InputPeer = Vector<
 ```
 
 * ID : `#ba6cd9aa`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 233](../../layer/233/README.md)
 * LiveProto TL : [tl.liveproto.dev/method/messages.getTranscriptionLangs/](https://tl.liveproto.dev/method/messages.getTranscriptionLangs/)
 * Telegram docs : [core.telegram.org/method/messages.getTranscriptionLangs](https://core.telegram.org/method/messages.getTranscriptionLangs)
@@ -22,6 +22,10 @@ messages.getTranscriptionLangs#ba6cd9aa flags:# peer:flags.0?InputPeer = Vector<
 ## Result
 
 `Vector<string>`
+
+## Related
+
+[`messages.getTranscriptionModels`](../../method/messages.getTranscriptionModels/README.md)
 
 ## Layer history
 

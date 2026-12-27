@@ -2,15 +2,16 @@
 
 # users.getSavedMusicByID
 
-Check if the passed songs are still pinned to the user's profile, or refresh the file references of songs pinned on a user's profile see here for more info
+Check if the passed songs are still pinned to the user's profile, or refresh the file references of songs pinned on a user's profile see here for more info.
 
 ```tl
 users.getSavedMusicByID#7573a4e9 id:InputUser documents:Vector<InputDocument> = users.SavedMusic;
 ```
 
 * ID : `#7573a4e9`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 213](../../layer/213/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/users.getSavedMusicByID/](https://tl.liveproto.dev/method/users.getSavedMusicByID/)
 * Telegram docs : [core.telegram.org/method/users.getSavedMusicByID](https://core.telegram.org/method/users.getSavedMusicByID)
 
@@ -18,8 +19,8 @@ users.getSavedMusicByID#7573a4e9 id:InputUser documents:Vector<InputDocument> = 
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `id` | [`InputUser`](../../type/InputUser/README.md) | Required | The ID of the user |
-| `documents` | `Vector<`[`InputDocument`](../../type/InputDocument/README.md)`>` | Required | The songs (here, file\_reference can be empty to refresh file references) |
+| `id` | [`InputUser`](../../type/InputUser/README.md) | Required | The ID of the user. |
+| `documents` | `Vector<`[`InputDocument`](../../type/InputDocument/README.md)`>` | Required | The songs (here, file\_reference can be empty to refresh file references). |
 
 ## Result
 
@@ -31,7 +32,7 @@ Constructors that can be returned : [`users.savedMusicNotModified`](../../constr
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `USER_ID_INVALID` | The provided user ID is invalid |
+| 400 | `USER_ID_INVALID` | The provided user ID is invalid. |
 
 ## Related
 

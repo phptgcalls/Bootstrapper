@@ -9,7 +9,7 @@ auth.authorizationSignUpRequired#44747e9a flags:# terms_of_service:flags.0?help.
 ```
 
 * ID : `#44747e9a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 104](../../layer/104/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/auth.authorizationSignUpRequired/](https://tl.liveproto.dev/constructor/auth.authorizationSignUpRequired/)
 * Telegram docs : [core.telegram.org/constructor/auth.authorizationSignUpRequired](https://core.telegram.org/constructor/auth.authorizationSignUpRequired)

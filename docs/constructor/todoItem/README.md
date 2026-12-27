@@ -9,7 +9,7 @@ todoItem#cba9a52f id:int title:TextWithEntities = TodoItem;
 ```
 
 * ID : `#cba9a52f`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 205](../../layer/205/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/todoItem/](https://tl.liveproto.dev/constructor/todoItem/)
 * Telegram docs : [core.telegram.org/constructor/todoItem](https://core.telegram.org/constructor/todoItem)
@@ -27,7 +27,7 @@ todoItem#cba9a52f id:int title:TextWithEntities = TodoItem;
 
 ## Related
 
-[`storyItem`](../../constructor/storyItem/README.md) , [`todoCompletion`](../../constructor/todoCompletion/README.md) , [`todoList`](../../constructor/todoList/README.md) , [`inputMediaTodo`](../../constructor/inputMediaTodo/README.md) , [`storyItemDeleted`](../../constructor/storyItemDeleted/README.md) , [`storyItemSkipped`](../../constructor/storyItemSkipped/README.md) , [`inputStickerSetItem`](../../constructor/inputStickerSetItem/README.md) , [`messageActionTodoCompletions`](../../constructor/messageActionTodoCompletions/README.md)
+[`storyItem`](../../constructor/storyItem/README.md) , [`todoCompletion`](../../constructor/todoCompletion/README.md) , [`todoList`](../../constructor/todoList/README.md) , [`feedItemMessage`](../../constructor/feedItemMessage/README.md) , [`inputMediaTodo`](../../constructor/inputMediaTodo/README.md) , [`storyItemDeleted`](../../constructor/storyItemDeleted/README.md) , [`storyItemSkipped`](../../constructor/storyItemSkipped/README.md) , [`feedItemInterestCategories`](../../constructor/feedItemInterestCategories/README.md)
 
 ## Layer history
 

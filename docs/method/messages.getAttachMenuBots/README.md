@@ -9,8 +9,9 @@ messages.getAttachMenuBots#16fcc2cb hash:long = AttachMenuBots;
 ```
 
 * ID : `#16fcc2cb`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 140](../../layer/140/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.getAttachMenuBots/](https://tl.liveproto.dev/method/messages.getAttachMenuBots/)
 * Telegram docs : [core.telegram.org/method/messages.getAttachMenuBots](https://core.telegram.org/method/messages.getAttachMenuBots)
 
@@ -18,7 +19,7 @@ messages.getAttachMenuBots#16fcc2cb hash:long = AttachMenuBots;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `hash` | `long` | Required | Hash used for caching, for more info click here |
+| `hash` | `long` | Required | Hash used for caching, for more info click here. |
 
 ## Result
 

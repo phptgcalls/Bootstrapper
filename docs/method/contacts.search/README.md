@@ -2,15 +2,16 @@
 
 # contacts.search
 
-Returns users found by username substring
+Returns users found by username substring.
 
 ```tl
 contacts.search#5f58d0f flags:# broadcasts:flags.0?true bots:flags.1?true q:string limit:int = contacts.Found;
 ```
 
 * ID : `#05f58d0f`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 18](../../layer/18/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/contacts.search/](https://tl.liveproto.dev/method/contacts.search/)
 * Telegram docs : [core.telegram.org/method/contacts.search](https://core.telegram.org/method/contacts.search)
 
@@ -34,8 +35,8 @@ Constructors that can be returned : [`contacts.found`](../../constructor/contact
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `QUERY_TOO_SHORT` | The query string is too short |
-| 400 | `SEARCH_QUERY_EMPTY` | The search query is empty |
+| 400 | `QUERY_TOO_SHORT` | The query string is too short. |
+| 400 | `SEARCH_QUERY_EMPTY` | The search query is empty. |
 
 ## Layer history
 

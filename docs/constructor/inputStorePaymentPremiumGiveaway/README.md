@@ -9,7 +9,7 @@ inputStorePaymentPremiumGiveaway#160544ca flags:# only_new_subscribers:flags.0?t
 ```
 
 * ID : `#160544ca`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 166](../../layer/166/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputStorePaymentPremiumGiveaway/](https://tl.liveproto.dev/constructor/inputStorePaymentPremiumGiveaway/)
 * Telegram docs : [core.telegram.org/constructor/inputStorePaymentPremiumGiveaway](https://core.telegram.org/constructor/inputStorePaymentPremiumGiveaway)

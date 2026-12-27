@@ -9,7 +9,7 @@ contacts.resolvedPeer#7f077ad9 peer:Peer chats:Vector<Chat> users:Vector<User> =
 ```
 
 * ID : `#7f077ad9`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 38](../../layer/38/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/contacts.resolvedPeer/](https://tl.liveproto.dev/constructor/contacts.resolvedPeer/)
 * Telegram docs : [core.telegram.org/constructor/contacts.resolvedPeer](https://core.telegram.org/constructor/contacts.resolvedPeer)

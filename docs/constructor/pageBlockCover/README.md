@@ -9,7 +9,7 @@ pageBlockCover#39f23300 cover:PageBlock = PageBlock;
 ```
 
 * ID : `#39f23300`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 59](../../layer/59/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/pageBlockCover/](https://tl.liveproto.dev/constructor/pageBlockCover/)
 * Telegram docs : [core.telegram.org/constructor/pageBlockCover](https://core.telegram.org/constructor/pageBlockCover)

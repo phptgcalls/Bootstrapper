@@ -5,11 +5,11 @@
 Represents a star gift, see here for more info
 
 ```tl
-starGift#313a9547 flags:# limited:flags.0?true sold_out:flags.1?true birthday:flags.2?true require_premium:flags.7?true limited_per_user:flags.8?true peer_color_available:flags.10?true auction:flags.11?true id:long sticker:Document stars:long availability_remains:flags.0?int availability_total:flags.0?int availability_resale:flags.4?long convert_stars:long first_sale_date:flags.1?int last_sale_date:flags.1?int upgrade_stars:flags.3?long resell_min_stars:flags.4?long title:flags.5?string released_by:flags.6?Peer per_user_total:flags.8?int per_user_remains:flags.8?int locked_until_date:flags.9?int auction_slug:flags.11?string gifts_per_round:flags.11?int auction_start_date:flags.11?int upgrade_variants:flags.12?int background:flags.13?StarGiftBackground = StarGift;
+starGift#313a9547 flags:# limited:flags.0?true sold_out:flags.1?true birthday:flags.2?true require_premium:flags.7?true limited_per_user:flags.8?true peer_color_available:flags.10?true auction:flags.11?true new:flags.14?true id:long sticker:Document stars:long availability_remains:flags.0?int availability_total:flags.0?int availability_resale:flags.4?long convert_stars:long first_sale_date:flags.1?int last_sale_date:flags.1?int upgrade_stars:flags.3?long resell_min_stars:flags.4?long title:flags.5?string released_by:flags.6?Peer per_user_total:flags.8?int per_user_remains:flags.8?int locked_until_date:flags.9?int auction_slug:flags.11?string gifts_per_round:flags.11?int auction_start_date:flags.11?int upgrade_variants:flags.12?int background:flags.13?StarGiftBackground = StarGift;
 ```
 
 * ID : `#313a9547`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 189](../../layer/189/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/starGift/](https://tl.liveproto.dev/constructor/starGift/)
 * Telegram docs : [core.telegram.org/constructor/starGift](https://core.telegram.org/constructor/starGift)
@@ -26,6 +26,7 @@ starGift#313a9547 flags:# limited:flags.0?true sold_out:flags.1?true birthday:fl
 | `limited_per_user` | `true` | Flag `flags.8` | If set, the maximum number of gifts of this type that can be owned by a single user is limited and specified in per\_user\_total, and the remaining slots for the current user in per\_user\_remains |
 | `peer_color_available` | `true` | Flag `flags.10` | If set, collectible gifts of this type may be used to generate a message color palette and pattern |
 | `auction` | `true` | Flag `flags.11` | If set, this is a collectible gift that can only be bought through a collectible gift auction |
+| `new` | `true` | Flag `flags.14` |  |
 | `id` | `long` | Required | Identifier of the gift |
 | `sticker` | [`Document`](../../type/Document/README.md) | Required | Sticker that represents the gift |
 | `stars` | `long` | Required | Price of the gift in Telegram Stars |

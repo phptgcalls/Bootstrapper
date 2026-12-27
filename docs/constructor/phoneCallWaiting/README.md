@@ -9,7 +9,7 @@ phoneCallWaiting#c5226f17 flags:# video:flags.6?true id:long access_hash:long da
 ```
 
 * ID : `#c5226f17`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 65](../../layer/65/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/phoneCallWaiting/](https://tl.liveproto.dev/constructor/phoneCallWaiting/)
 * Telegram docs : [core.telegram.org/constructor/phoneCallWaiting](https://core.telegram.org/constructor/phoneCallWaiting)

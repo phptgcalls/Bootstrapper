@@ -2,15 +2,16 @@
 
 # channels.getChannelRecommendations
 
-Obtain a list of similarly themed public channels, selected based on similarities in their subscriber bases
+Obtain a list of similarly themed public channels, selected based on similarities in their subscriber bases.
 
 ```tl
 channels.getChannelRecommendations#25a71742 flags:# channel:flags.0?InputChannel = messages.Chats;
 ```
 
 * ID : `#25a71742`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 167](../../layer/167/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/channels.getChannelRecommendations/](https://tl.liveproto.dev/method/channels.getChannelRecommendations/)
 * Telegram docs : [core.telegram.org/method/channels.getChannelRecommendations](https://core.telegram.org/method/channels.getChannelRecommendations)
 
@@ -19,7 +20,7 @@ channels.getChannelRecommendations#25a71742 flags:# channel:flags.0?InputChannel
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
 | `flags` | `#` | Bit field | Flags, see TL conditional fields |
-| `channel` | [`InputChannel`](../../type/InputChannel/README.md) | Optional `flags.0` | The method will return channels related to the passed channel. If not set, the method will returns channels related to channels the user has joined |
+| `channel` | [`InputChannel`](../../type/InputChannel/README.md) | Optional `flags.0` | The method will return channels related to the passed channel. If not set, the method will returns channels related to channels the user has joined. |
 
 ## Result
 
@@ -31,9 +32,9 @@ Constructors that can be returned : [`messages.chats`](../../constructor/message
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNEL_INVALID` | The provided channel is invalid |
-| 400 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup |
-| 400 | `CHAT_NOT_MODIFIED` | No changes were made to chat information because the new information you passed is identical to the current information |
+| 400 | `CHANNEL_INVALID` | The provided channel is invalid. |
+| 400 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup. |
+| 400 | `CHAT_NOT_MODIFIED` | No changes were made to chat information because the new information you passed is identical to the current information. |
 
 ## Related
 

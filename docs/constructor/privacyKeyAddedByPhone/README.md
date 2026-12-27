@@ -9,7 +9,7 @@ privacyKeyAddedByPhone#42ffd42b = PrivacyKey;
 ```
 
 * ID : `#42ffd42b`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 105](../../layer/105/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/privacyKeyAddedByPhone/](https://tl.liveproto.dev/constructor/privacyKeyAddedByPhone/)
 * Telegram docs : [core.telegram.org/constructor/privacyKeyAddedByPhone](https://core.telegram.org/constructor/privacyKeyAddedByPhone)

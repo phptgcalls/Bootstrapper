@@ -9,8 +9,9 @@ account.updatePasswordSettings#a59b102f password:InputCheckPasswordSRP new_setti
 ```
 
 * ID : `#a59b102f`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 27](../../layer/27/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.updatePasswordSettings/](https://tl.liveproto.dev/method/account.updatePasswordSettings/)
 * Telegram docs : [core.telegram.org/method/account.updatePasswordSettings](https://core.telegram.org/method/account.updatePasswordSettings)
 
@@ -31,15 +32,15 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `EMAIL_INVALID` | The specified email is invalid |
-| 400 | `EMAIL_UNCONFIRMED` | Email unconfirmed |
-| 400 | `EMAIL_UNCONFIRMED_%d` | The provided email isn't confirmed, %d is the length of the verification code that was just sent to the email: use [account.verifyEmail](../../method/account.verifyEmail/README.md) to enter the received verification code and enable the recovery email |
-| 400 | `NEW_SALT_INVALID` | The new salt is invalid |
-| 400 | `NEW_SETTINGS_EMPTY` | No password is set on the current account, and no new password was specified in new\_settings |
-| 400 | `NEW_SETTINGS_INVALID` | The new password settings are invalid |
-| 400 | `PASSWORD_HASH_INVALID` | The provided password hash is invalid |
-| 400 | `SRP_ID_INVALID` | Invalid SRP ID provided |
-| 400 | `SRP_PASSWORD_CHANGED` | Password has changed |
+| 400 | `EMAIL_INVALID` | The specified email is invalid. |
+| 400 | `EMAIL_UNCONFIRMED` | Email unconfirmed. |
+| 400 | `EMAIL_UNCONFIRMED_%d` | The provided email isn't confirmed, %d is the length of the verification code that was just sent to the email: use [account.verifyEmail](../../method/account.verifyEmail/README.md) to enter the received verification code and enable the recovery email. |
+| 400 | `NEW_SALT_INVALID` | The new salt is invalid. |
+| 400 | `NEW_SETTINGS_EMPTY` | No password is set on the current account, and no new password was specified in new\_settings. |
+| 400 | `NEW_SETTINGS_INVALID` | The new password settings are invalid. |
+| 400 | `PASSWORD_HASH_INVALID` | The provided password hash is invalid. |
+| 400 | `SRP_ID_INVALID` | Invalid SRP ID provided. |
+| 400 | `SRP_PASSWORD_CHANGED` | Password has changed. |
 
 ## Related
 

@@ -9,7 +9,7 @@ userStatusOffline#8c703f was_online:int = UserStatus;
 ```
 
 * ID : `#008c703f`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/userStatusOffline/](https://tl.liveproto.dev/constructor/userStatusOffline/)
 * Telegram docs : [core.telegram.org/constructor/userStatusOffline](https://core.telegram.org/constructor/userStatusOffline)

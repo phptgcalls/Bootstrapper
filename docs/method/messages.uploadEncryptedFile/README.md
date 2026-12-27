@@ -2,15 +2,16 @@
 
 # messages.uploadEncryptedFile
 
-Upload encrypted file and associate it to a secret chat (without actually sending it to the chat)
+Upload encrypted file and associate it to a secret chat (without actually sending it to the chat).
 
 ```tl
 messages.uploadEncryptedFile#5057c497 peer:InputEncryptedChat file:InputEncryptedFile = EncryptedFile;
 ```
 
 * ID : `#5057c497`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 73](../../layer/73/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.uploadEncryptedFile/](https://tl.liveproto.dev/method/messages.uploadEncryptedFile/)
 * Telegram docs : [core.telegram.org/method/messages.uploadEncryptedFile](https://core.telegram.org/method/messages.uploadEncryptedFile)
 
@@ -31,7 +32,7 @@ Constructors that can be returned : [`encryptedFileEmpty`](../../constructor/enc
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHAT_ID_INVALID` | The provided chat id is invalid |
+| 400 | `CHAT_ID_INVALID` | The provided chat id is invalid. |
 
 ## Related
 

@@ -9,7 +9,7 @@ reactionNotificationsFromAll#4b9e22a0 = ReactionNotificationsFrom;
 ```
 
 * ID : `#4b9e22a0`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 178](../../layer/178/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/reactionNotificationsFromAll/](https://tl.liveproto.dev/constructor/reactionNotificationsFromAll/)
 * Telegram docs : [core.telegram.org/constructor/reactionNotificationsFromAll](https://core.telegram.org/constructor/reactionNotificationsFromAll)

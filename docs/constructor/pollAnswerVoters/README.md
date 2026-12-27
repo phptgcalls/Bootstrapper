@@ -9,7 +9,7 @@ pollAnswerVoters#3645230a flags:# chosen:flags.0?true correct:flags.1?true optio
 ```
 
 * ID : `#3645230a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 91](../../layer/91/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/pollAnswerVoters/](https://tl.liveproto.dev/constructor/pollAnswerVoters/)
 * Telegram docs : [core.telegram.org/constructor/pollAnswerVoters](https://core.telegram.org/constructor/pollAnswerVoters)

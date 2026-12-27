@@ -2,15 +2,16 @@
 
 # stickers.changeStickerPosition
 
-Changes the absolute position of a sticker in the set to which it belongs. The sticker set must have been created by the current user/bot
+Changes the absolute position of a sticker in the set to which it belongs. The sticker set must have been created by the current user/bot.
 
 ```tl
 stickers.changeStickerPosition#ffb6d4ca sticker:InputDocument position:int = messages.StickerSet;
 ```
 
 * ID : `#ffb6d4ca`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 68](../../layer/68/README.md)
+* Who can use the method : Accounts and bots
 * LiveProto TL : [tl.liveproto.dev/method/stickers.changeStickerPosition/](https://tl.liveproto.dev/method/stickers.changeStickerPosition/)
 * Telegram docs : [core.telegram.org/method/stickers.changeStickerPosition](https://core.telegram.org/method/stickers.changeStickerPosition)
 
@@ -31,7 +32,7 @@ Constructors that can be returned : [`messages.stickerSet`](../../constructor/me
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `STICKER_INVALID` | The provided sticker is invalid |
+| 400 | `STICKER_INVALID` | The provided sticker is invalid. |
 
 ## Related
 

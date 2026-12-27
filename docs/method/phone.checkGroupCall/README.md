@@ -2,15 +2,16 @@
 
 # phone.checkGroupCall
 
-Check which of the specified source IDs the server still recognizes as joined to a group call. This method can be used with all group call types, see here for more info
+Check which of the specified source IDs the server still recognizes as joined to a group call. This method can be used with all group call types, see here for more info.
 
 ```tl
 phone.checkGroupCall#b59cf977 call:InputGroupCall sources:Vector<int> = Vector<int>;
 ```
 
 * ID : `#b59cf977`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 122](../../layer/122/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/phone.checkGroupCall/](https://tl.liveproto.dev/method/phone.checkGroupCall/)
 * Telegram docs : [core.telegram.org/method/phone.checkGroupCall](https://core.telegram.org/method/phone.checkGroupCall)
 
@@ -29,8 +30,8 @@ phone.checkGroupCall#b59cf977 call:InputGroupCall sources:Vector<int> = Vector<i
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `GROUPCALL_INVALID` | The specified group call is invalid |
-| 400 | `GROUPCALL_JOIN_MISSING` | You haven't joined this group call |
+| 400 | `GROUPCALL_INVALID` | The specified group call is invalid. |
+| 400 | `GROUPCALL_JOIN_MISSING` | You haven't joined this group call. |
 
 ## Related
 

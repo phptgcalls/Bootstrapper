@@ -2,15 +2,16 @@
 
 # messages.getEmojiURL
 
-Returns an HTTP URL which can be used to automatically log in into translation platform and suggest new emoji keywords . The URL will be valid for 30 seconds after generation
+Returns an HTTP URL which can be used to automatically log in into translation platform and suggest new emoji keywords . The URL will be valid for 30 seconds after generation.
 
 ```tl
 messages.getEmojiURL#d5b10c26 lang_code:string = EmojiURL;
 ```
 
 * ID : `#d5b10c26`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 97](../../layer/97/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.getEmojiURL/](https://tl.liveproto.dev/method/messages.getEmojiURL/)
 * Telegram docs : [core.telegram.org/method/messages.getEmojiURL](https://core.telegram.org/method/messages.getEmojiURL)
 

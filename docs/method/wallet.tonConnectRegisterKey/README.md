@@ -7,7 +7,7 @@ wallet.tonConnectRegisterKey#338bcf1c session_id:long client_id:string = wallet.
 ```
 
 * ID : `#338bcf1c`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 230](../../layer/230/README.md)
 * LiveProto TL : [tl.liveproto.dev/method/wallet.tonConnectRegisterKey/](https://tl.liveproto.dev/method/wallet.tonConnectRegisterKey/)
 * Telegram docs : [core.telegram.org/method/wallet.tonConnectRegisterKey](https://core.telegram.org/method/wallet.tonConnectRegisterKey)

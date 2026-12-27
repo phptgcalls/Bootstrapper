@@ -2,15 +2,16 @@
 
 # messages.setInlineGameScore
 
-Use this method to set the score of the specified user in a game sent as an inline message (bots only)
+Use this method to set the score of the specified user in a game sent as an inline message (bots only).
 
 ```tl
 messages.setInlineGameScore#15ad9f64 flags:# edit_message:flags.0?true force:flags.1?true id:InputBotInlineMessageID user_id:InputUser score:int = Bool;
 ```
 
 * ID : `#15ad9f64`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 56](../../layer/56/README.md)
+* Who can use the method : Bots only
 * LiveProto TL : [tl.liveproto.dev/method/messages.setInlineGameScore/](https://tl.liveproto.dev/method/messages.setInlineGameScore/)
 * Telegram docs : [core.telegram.org/method/messages.setInlineGameScore](https://core.telegram.org/method/messages.setInlineGameScore)
 
@@ -35,8 +36,8 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `MESSAGE_ID_INVALID` | The provided message id is invalid |
-| 400 | `USER_BOT_REQUIRED` | This method can only be called by a bot |
+| 400 | `MESSAGE_ID_INVALID` | The provided message id is invalid. |
+| 400 | `USER_BOT_REQUIRED` | This method can only be called by a bot. |
 
 ## Related
 

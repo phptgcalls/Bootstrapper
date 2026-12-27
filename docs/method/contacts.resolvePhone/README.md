@@ -2,15 +2,16 @@
 
 # contacts.resolvePhone
 
-Resolve a phone number to get user info, if their privacy settings allow it
+Resolve a phone number to get user info, if their privacy settings allow it.
 
 ```tl
 contacts.resolvePhone#8af94344 phone:string = contacts.ResolvedPeer;
 ```
 
 * ID : `#8af94344`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 139](../../layer/139/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/contacts.resolvePhone/](https://tl.liveproto.dev/method/contacts.resolvePhone/)
 * Telegram docs : [core.telegram.org/method/contacts.resolvePhone](https://core.telegram.org/method/contacts.resolvePhone)
 
@@ -18,7 +19,7 @@ contacts.resolvePhone#8af94344 phone:string = contacts.ResolvedPeer;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `phone` | `string` | Required | Phone number in international format, possibly obtained from a phone number deep link |
+| `phone` | `string` | Required | Phone number in international format, possibly obtained from a phone number deep link. |
 
 ## Result
 
@@ -30,7 +31,7 @@ Constructors that can be returned : [`contacts.resolvedPeer`](../../constructor/
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `PHONE_NOT_OCCUPIED` | No user is associated to the specified phone number |
+| 400 | `PHONE_NOT_OCCUPIED` | No user is associated to the specified phone number. |
 
 ## Related
 

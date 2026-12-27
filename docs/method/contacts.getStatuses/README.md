@@ -2,15 +2,16 @@
 
 # contacts.getStatuses
 
-Use this method to obtain the online statuses of all contacts with an accessible Telegram account
+Use this method to obtain the online statuses of all contacts with an accessible Telegram account.
 
 ```tl
 contacts.getStatuses#c4a353ee = Vector<ContactStatus>;
 ```
 
 * ID : `#c4a353ee`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/contacts.getStatuses/](https://tl.liveproto.dev/method/contacts.getStatuses/)
 * Telegram docs : [core.telegram.org/method/contacts.getStatuses](https://core.telegram.org/method/contacts.getStatuses)
 

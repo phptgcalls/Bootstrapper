@@ -9,7 +9,7 @@ stickerSetMultiCovered#3407e51b set:StickerSet covers:Vector<Document> = Sticker
 ```
 
 * ID : `#3407e51b`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 56](../../layer/56/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/stickerSetMultiCovered/](https://tl.liveproto.dev/constructor/stickerSetMultiCovered/)
 * Telegram docs : [core.telegram.org/constructor/stickerSetMultiCovered](https://core.telegram.org/constructor/stickerSetMultiCovered)

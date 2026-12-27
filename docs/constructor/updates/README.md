@@ -9,7 +9,7 @@ updates#74ae4240 updates:Vector<Update> users:Vector<User> chats:Vector<Chat> da
 ```
 
 * ID : `#74ae4240`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/updates/](https://tl.liveproto.dev/constructor/updates/)
 * Telegram docs : [core.telegram.org/constructor/updates](https://core.telegram.org/constructor/updates)

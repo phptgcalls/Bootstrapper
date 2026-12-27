@@ -2,15 +2,16 @@
 
 # messages.reportSponsoredMessage
 
-Report a sponsored message , see here for more info on the full flow
+Report a sponsored message , see here for more info on the full flow.
 
 ```tl
 messages.reportSponsoredMessage#12cbf0c4 random_id:bytes option:bytes = channels.SponsoredMessageReportResult;
 ```
 
 * ID : `#12cbf0c4`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 192](../../layer/192/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.reportSponsoredMessage/](https://tl.liveproto.dev/method/messages.reportSponsoredMessage/)
 * Telegram docs : [core.telegram.org/method/messages.reportSponsoredMessage](https://core.telegram.org/method/messages.reportSponsoredMessage)
 
@@ -18,8 +19,8 @@ messages.reportSponsoredMessage#12cbf0c4 random_id:bytes option:bytes = channels
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `random_id` | `bytes` | Required | The ad's unique ID. See here for more info on random ID deduplication and [updateMessageID](../../constructor/updateMessageID/README.md) mapping |
-| `option` | `bytes` | Required | Chosen report option, initially an empty string, see here for more info on the full flow |
+| `random_id` | `bytes` | Required | The ad's unique ID. See here for more info on random ID deduplication and [updateMessageID](../../constructor/updateMessageID/README.md) mapping. |
+| `option` | `bytes` | Required | Chosen report option, initially an empty string, see here for more info on the full flow. |
 
 ## Result
 

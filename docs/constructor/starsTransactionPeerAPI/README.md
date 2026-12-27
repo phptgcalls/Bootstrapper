@@ -9,7 +9,7 @@ starsTransactionPeerAPI#f9677aad = StarsTransactionPeer;
 ```
 
 * ID : `#f9677aad`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 192](../../layer/192/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/starsTransactionPeerAPI/](https://tl.liveproto.dev/constructor/starsTransactionPeerAPI/)
 * Telegram docs : [core.telegram.org/constructor/starsTransactionPeerAPI](https://core.telegram.org/constructor/starsTransactionPeerAPI)

@@ -9,8 +9,9 @@ stories.getStoryViewsList#7ed23c57 flags:# just_contacts:flags.0?true reactions_
 ```
 
 * ID : `#7ed23c57`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 160](../../layer/160/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/stories.getStoryViewsList/](https://tl.liveproto.dev/method/stories.getStoryViewsList/)
 * Telegram docs : [core.telegram.org/method/stories.getStoryViewsList](https://core.telegram.org/method/stories.getStoryViewsList)
 
@@ -20,8 +21,8 @@ stories.getStoryViewsList#7ed23c57 flags:# just_contacts:flags.0?true reactions_
 | --- | --- | --- | --- |
 | `flags` | `#` | Bit field | Flags, see TL conditional fields |
 | `just_contacts` | `true` | Flag `flags.0` | Whether to only fetch view reaction/views made by our contacts |
-| `reactions_first` | `true` | Flag `flags.2` | Whether to return [storyView](../../constructor/storyView/README.md) info about users that reacted to the story (i.e. if set, the server will first sort results by view date as usual, and then also additionally sort the list by putting [storyViews](../../constructor/storyViews/README.md) with an associated reaction first in the list). Ignored if forwards\_first is set |
-| `forwards_first` | `true` | Flag `flags.3` | If set, returns forwards and reposts first, then reactions, then other views; otherwise returns interactions sorted just by interaction date |
+| `reactions_first` | `true` | Flag `flags.2` | Whether to return [storyView](../../constructor/storyView/README.md) info about users that reacted to the story (i.e. if set, the server will first sort results by view date as usual, and then also additionally sort the list by putting [storyViews](../../constructor/storyViews/README.md) with an associated reaction first in the list). Ignored if forwards\_first is set. |
+| `forwards_first` | `true` | Flag `flags.3` | If set, returns forwards and reposts first, then reactions, then other views; otherwise returns interactions sorted just by interaction date. |
 | `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | Peer where the story was posted |
 | `q` | `string` | Optional `flags.1` | Search for specific peers |
 | `id` | `int` | Required | Story ID |
@@ -38,8 +39,8 @@ Constructors that can be returned : [`stories.storyViewsList`](../../constructor
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
-| 400 | `STORY_ID_INVALID` | The specified story ID is invalid |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
+| 400 | `STORY_ID_INVALID` | The specified story ID is invalid. |
 
 ## Related
 

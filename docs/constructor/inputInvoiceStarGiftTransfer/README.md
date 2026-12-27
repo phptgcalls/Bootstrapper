@@ -9,7 +9,7 @@ inputInvoiceStarGiftTransfer#4a5f5bd9 stargift:InputSavedStarGift to_id:InputPee
 ```
 
 * ID : `#4a5f5bd9`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 196](../../layer/196/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputInvoiceStarGiftTransfer/](https://tl.liveproto.dev/constructor/inputInvoiceStarGiftTransfer/)
 * Telegram docs : [core.telegram.org/constructor/inputInvoiceStarGiftTransfer](https://core.telegram.org/constructor/inputInvoiceStarGiftTransfer)

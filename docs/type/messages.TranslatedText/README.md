@@ -22,9 +22,9 @@ messages.translateResult#33db32f8 result:Vector<TextWithEntities> = messages.Tra
 
 ## Used by
 
-### Returned by 1
+### Returned by 2
 
-[`messages.translateText`](../../method/messages.translateText/README.md)
+[`feed.translatePosts`](../../method/feed.translatePosts/README.md) , [`messages.translateText`](../../method/messages.translateText/README.md)
 
 ## Layer history
 

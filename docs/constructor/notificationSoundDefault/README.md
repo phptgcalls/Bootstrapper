@@ -9,7 +9,7 @@ notificationSoundDefault#97e8bebe = NotificationSound;
 ```
 
 * ID : `#97e8bebe`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 140](../../layer/140/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/notificationSoundDefault/](https://tl.liveproto.dev/constructor/notificationSoundDefault/)
 * Telegram docs : [core.telegram.org/constructor/notificationSoundDefault](https://core.telegram.org/constructor/notificationSoundDefault)

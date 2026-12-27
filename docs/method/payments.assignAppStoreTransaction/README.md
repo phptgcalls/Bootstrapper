@@ -2,15 +2,16 @@
 
 # payments.assignAppStoreTransaction
 
-Informs server about a purchase made through the App Store: for official applications only
+Informs server about a purchase made through the App Store: for official applications only.
 
 ```tl
 payments.assignAppStoreTransaction#80ed747d receipt:bytes purpose:InputStorePaymentPurpose = Updates;
 ```
 
 * ID : `#80ed747d`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 143](../../layer/143/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/payments.assignAppStoreTransaction/](https://tl.liveproto.dev/method/payments.assignAppStoreTransaction/)
 * Telegram docs : [core.telegram.org/method/payments.assignAppStoreTransaction](https://core.telegram.org/method/payments.assignAppStoreTransaction)
 
@@ -31,8 +32,8 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `INPUT_PURPOSE_INVALID` | The specified payment purpose is invalid |
-| 400 | `RECEIPT_EMPTY` | The specified receipt is empty |
+| 400 | `INPUT_PURPOSE_INVALID` | The specified payment purpose is invalid. |
+| 400 | `RECEIPT_EMPTY` | The specified receipt is empty. |
 
 ## Related
 

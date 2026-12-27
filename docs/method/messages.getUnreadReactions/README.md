@@ -9,8 +9,9 @@ messages.getUnreadReactions#bd7f90ac flags:# peer:InputPeer top_msg_id:flags.0?i
 ```
 
 * ID : `#bd7f90ac`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 138](../../layer/138/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.getUnreadReactions/](https://tl.liveproto.dev/method/messages.getUnreadReactions/)
 * Telegram docs : [core.telegram.org/method/messages.getUnreadReactions](https://core.telegram.org/method/messages.getUnreadReactions)
 
@@ -21,7 +22,7 @@ messages.getUnreadReactions#bd7f90ac flags:# peer:InputPeer top_msg_id:flags.0?i
 | `flags` | `#` | Bit field | Flags, see TL conditional fields |
 | `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | Peer |
 | `top_msg_id` | `int` | Optional `flags.0` | If set, considers only reactions to messages within the specified forum topic |
-| `saved_peer_id` | [`InputPeer`](../../type/InputPeer/README.md) | Optional `flags.1` | If set, must be equal to the ID of a monoforum topic: will affect that topic in the monoforum passed in peer |
+| `saved_peer_id` | [`InputPeer`](../../type/InputPeer/README.md) | Optional `flags.1` | If set, must be equal to the ID of a monoforum topic: will affect that topic in the monoforum passed in peer. |
 | `offset_id` | `int` | Required | Offsets for pagination, for more info click here |
 | `add_offset` | `int` | Required | Offsets for pagination, for more info click here |
 | `limit` | `int` | Required | Maximum number of results to return, see pagination |
@@ -38,7 +39,7 @@ Constructors that can be returned : [`messages.messages`](../../constructor/mess
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Related
 

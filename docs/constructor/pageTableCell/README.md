@@ -9,7 +9,7 @@ pageTableCell#34566b6a flags:# header:flags.0?true align_center:flags.3?true ali
 ```
 
 * ID : `#34566b6a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 88](../../layer/88/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/pageTableCell/](https://tl.liveproto.dev/constructor/pageTableCell/)
 * Telegram docs : [core.telegram.org/constructor/pageTableCell](https://core.telegram.org/constructor/pageTableCell)

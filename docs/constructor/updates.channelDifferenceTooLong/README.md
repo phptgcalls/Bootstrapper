@@ -5,11 +5,11 @@
 The passed pts is too old: one or more updates starting from the specified PTS were deleted from the message box of this channel
 
 ```tl
-updates.channelDifferenceTooLong#a4bcc6fe flags:# final:flags.0?true timeout:flags.1?int dialog:Dialog messages:Vector<Message> chats:Vector<Chat> users:Vector<User> = updates.ChannelDifference;
+updates.channelDifferenceTooLong#15b37781 flags:# final:flags.0?true timeout:flags.1?int topics:flags.2?Vector<ForumTopic> dialog:Dialog messages:Vector<Message> chats:Vector<Chat> users:Vector<User> = updates.ChannelDifference;
 ```
 
-* ID : `#a4bcc6fe`
-* Schema : API , Layer 233
+* ID : `#15b37781`
+* Schema : API , Layer 238
 * Added : [Layer 38](../../layer/38/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/updates.channelDifferenceTooLong/](https://tl.liveproto.dev/constructor/updates.channelDifferenceTooLong/)
 * Telegram docs : [core.telegram.org/constructor/updates.channelDifferenceTooLong](https://core.telegram.org/constructor/updates.channelDifferenceTooLong)
@@ -21,6 +21,7 @@ updates.channelDifferenceTooLong#a4bcc6fe flags:# final:flags.0?true timeout:fla
 | `flags` | `#` | Bit field | Flags, see TL conditional fields |
 | `final` | `true` | Flag `flags.0` | Whether there are more updates that must be fetched (always set) |
 | `timeout` | `int` | Optional `flags.1` | Clients are supposed to refetch the channel difference after timeout seconds have elapsed |
+| `topics` | `Vector<`[`ForumTopic`](../../type/ForumTopic/README.md)`>` | Optional `flags.2` |  |
 | `dialog` | [`Dialog`](../../type/Dialog/README.md) | Required | Dialog containing the latest PTS that can be used to reset the channel state |
 | `messages` | `Vector<`[`Message`](../../type/Message/README.md)`>` | Required | The latest messages (not starting from the passed pts, just the latest messages) |
 | `chats` | `Vector<`[`Chat`](../../type/Chat/README.md)`>` | Required | Chats from messages |

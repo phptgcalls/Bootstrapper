@@ -7,7 +7,7 @@ payments.getOnrampAvailability#2ec29951 flags:# provider:string crypto_currency:
 ```
 
 * ID : `#2ec29951`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 230](../../layer/230/README.md)
 * LiveProto TL : [tl.liveproto.dev/method/payments.getOnrampAvailability/](https://tl.liveproto.dev/method/payments.getOnrampAvailability/)
 * Telegram docs : [core.telegram.org/method/payments.getOnrampAvailability](https://core.telegram.org/method/payments.getOnrampAvailability)

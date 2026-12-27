@@ -2,15 +2,16 @@
 
 # stories.getStoriesByID
 
-Obtain full info about a set of stories by their IDs
+Obtain full info about a set of stories by their IDs.
 
 ```tl
 stories.getStoriesByID#5774ca74 peer:InputPeer id:Vector<int> = stories.Stories;
 ```
 
 * ID : `#5774ca74`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 160](../../layer/160/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/stories.getStoriesByID/](https://tl.liveproto.dev/method/stories.getStoriesByID/)
 * Telegram docs : [core.telegram.org/method/stories.getStoriesByID](https://core.telegram.org/method/stories.getStoriesByID)
 
@@ -31,12 +32,12 @@ Constructors that can be returned : [`stories.stories`](../../constructor/storie
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNEL_INVALID` | The provided channel is invalid |
-| 400 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup |
-| 400 | `MSG_ID_INVALID` | Invalid message ID provided |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
-| 400 | `STORIES_NEVER_CREATED` | This peer hasn't ever posted any stories |
-| 400 | `STORY_ID_EMPTY` | You specified no story IDs |
+| 400 | `CHANNEL_INVALID` | The provided channel is invalid. |
+| 400 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup. |
+| 400 | `MSG_ID_INVALID` | Invalid message ID provided. |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
+| 400 | `STORIES_NEVER_CREATED` | This peer hasn't ever posted any stories. |
+| 400 | `STORY_ID_EMPTY` | You specified no story IDs. |
 
 ## Related
 

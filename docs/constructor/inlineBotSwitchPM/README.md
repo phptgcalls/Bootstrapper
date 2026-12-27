@@ -9,7 +9,7 @@ inlineBotSwitchPM#3c20629f text:string start_param:string = InlineBotSwitchPM;
 ```
 
 * ID : `#3c20629f`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 51](../../layer/51/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inlineBotSwitchPM/](https://tl.liveproto.dev/constructor/inlineBotSwitchPM/)
 * Telegram docs : [core.telegram.org/constructor/inlineBotSwitchPM](https://core.telegram.org/constructor/inlineBotSwitchPM)

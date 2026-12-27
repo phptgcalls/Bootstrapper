@@ -9,7 +9,8 @@ invokeWithLayer#da9b0d0d {X:Type} layer:int query:!X = X;
 ```
 
 * ID : `#da9b0d0d`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
+* Who can use the method : Accounts and bots
 * LiveProto TL : [tl.liveproto.dev/method/invokeWithLayer/](https://tl.liveproto.dev/method/invokeWithLayer/)
 * Telegram docs : [core.telegram.org/method/invokeWithLayer](https://core.telegram.org/method/invokeWithLayer)
 
@@ -28,12 +29,12 @@ invokeWithLayer#da9b0d0d {X:Type} layer:int query:!X = X;
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `AUTH_BYTES_INVALID` | The provided authorization is invalid |
-| 400 | `CDN_METHOD_INVALID` | You can't call this method in a CDN DC |
-| 403 | `CHAT_WRITE_FORBIDDEN` | You can't write in this chat |
-| 400 | `CONNECTION_API_ID_INVALID` | The provided API id is invalid |
-| 400 | `CONNECTION_LAYER_INVALID` | Layer invalid |
-| 406 | `INVITE_HASH_EXPIRED` | The invite link has expired |
+| 400 | `AUTH_BYTES_INVALID` | The provided authorization is invalid. |
+| 400 | `CDN_METHOD_INVALID` | You can't call this method in a CDN DC. |
+| 403 | `CHAT_WRITE_FORBIDDEN` | You can't write in this chat. |
+| 400 | `CONNECTION_API_ID_INVALID` | The provided API id is invalid. |
+| 400 | `CONNECTION_LAYER_INVALID` | Layer invalid. |
+| 406 | `INVITE_HASH_EXPIRED` | The invite link has expired. |
 
 ## Related
 

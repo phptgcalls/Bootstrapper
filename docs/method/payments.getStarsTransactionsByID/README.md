@@ -2,15 +2,16 @@
 
 # payments.getStarsTransactionsByID
 
-Obtain info about Telegram Star transactions using specific transaction IDs
+Obtain info about Telegram Star transactions using specific transaction IDs.
 
 ```tl
 payments.getStarsTransactionsByID#2dca16b8 flags:# ton:flags.0?true peer:InputPeer id:Vector<InputStarsTransaction> = payments.StarsStatus;
 ```
 
 * ID : `#2dca16b8`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 183](../../layer/183/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/payments.getStarsTransactionsByID/](https://tl.liveproto.dev/method/payments.getStarsTransactionsByID/)
 * Telegram docs : [core.telegram.org/method/payments.getStarsTransactionsByID](https://core.telegram.org/method/payments.getStarsTransactionsByID)
 
@@ -19,9 +20,9 @@ payments.getStarsTransactionsByID#2dca16b8 flags:# ton:flags.0?true peer:InputPe
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
 | `flags` | `#` | Bit field | Flags, see TL conditional fields |
-| `ton` | `true` | Flag `flags.0` | If set, returns channel/bot ad revenue transactions in nanograms |
-| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | Channel or bot |
-| `id` | `Vector<`[`InputStarsTransaction`](../../type/InputStarsTransaction/README.md)`>` | Required | Transaction IDs |
+| `ton` | `true` | Flag `flags.0` | If set, returns channel/bot ad revenue transactions in nanograms. |
+| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | Channel or bot. |
+| `id` | `Vector<`[`InputStarsTransaction`](../../type/InputStarsTransaction/README.md)`>` | Required | Transaction IDs. |
 
 ## Result
 
@@ -33,8 +34,8 @@ Constructors that can be returned : [`payments.starsStatus`](../../constructor/p
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
-| 400 | `TRANSACTION_ID_INVALID` | The specified transaction ID is invalid |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
+| 400 | `TRANSACTION_ID_INVALID` | The specified transaction ID is invalid. |
 
 ## Related
 

@@ -2,15 +2,16 @@
 
 # phone.discardGroupCall
 
-Terminate a group call, ending the room for all participants. This method can be used with all group call types, see here for more info
+Terminate a group call, ending the room for all participants. This method can be used with all group call types, see here for more info.
 
 ```tl
 phone.discardGroupCall#7a777135 call:InputGroupCall = Updates;
 ```
 
 * ID : `#7a777135`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 122](../../layer/122/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/phone.discardGroupCall/](https://tl.liveproto.dev/method/phone.discardGroupCall/)
 * Telegram docs : [core.telegram.org/method/phone.discardGroupCall](https://core.telegram.org/method/phone.discardGroupCall)
 
@@ -30,9 +31,9 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `GROUPCALL_ALREADY_DISCARDED` | The group call was already discarded |
-| 403 | `GROUPCALL_FORBIDDEN` | The specified group call cannot be used in this context |
-| 400 | `GROUPCALL_INVALID` | The specified group call is invalid |
+| 400 | `GROUPCALL_ALREADY_DISCARDED` | The group call was already discarded. |
+| 403 | `GROUPCALL_FORBIDDEN` | The specified group call cannot be used in this context. |
+| 400 | `GROUPCALL_INVALID` | The specified group call is invalid. |
 
 ## Related
 

@@ -9,7 +9,7 @@ channelParticipantBanned#d5f0ad91 flags:# left:flags.0?true peer:Peer kicked_by:
 ```
 
 * ID : `#d5f0ad91`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 68](../../layer/68/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/channelParticipantBanned/](https://tl.liveproto.dev/constructor/channelParticipantBanned/)
 * Telegram docs : [core.telegram.org/constructor/channelParticipantBanned](https://core.telegram.org/constructor/channelParticipantBanned)

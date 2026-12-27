@@ -9,7 +9,7 @@ businessRecipients#21108ff7 flags:# existing_chats:flags.0?true new_chats:flags.
 ```
 
 * ID : `#21108ff7`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 176](../../layer/176/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/businessRecipients/](https://tl.liveproto.dev/constructor/businessRecipients/)
 * Telegram docs : [core.telegram.org/constructor/businessRecipients](https://core.telegram.org/constructor/businessRecipients)

@@ -9,8 +9,9 @@ messages.reportEncryptedSpam#4b0c8c0f peer:InputEncryptedChat = Bool;
 ```
 
 * ID : `#4b0c8c0f`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 62](../../layer/62/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.reportEncryptedSpam/](https://tl.liveproto.dev/method/messages.reportEncryptedSpam/)
 * Telegram docs : [core.telegram.org/method/messages.reportEncryptedSpam](https://core.telegram.org/method/messages.reportEncryptedSpam)
 
@@ -30,11 +31,11 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHAT_ID_INVALID` | The provided chat id is invalid |
+| 400 | `CHAT_ID_INVALID` | The provided chat id is invalid. |
 
 ## Related
 
-[`messages.reportSpam`](../../method/messages.reportSpam/README.md) , [`messages.sendEncrypted`](../../method/messages.sendEncrypted/README.md) , [`messages.readEncryptedHistory`](../../method/messages.readEncryptedHistory/README.md) , [`messages.sendEncryptedFile`](../../method/messages.sendEncryptedFile/README.md) , [`messages.sendEncryptedService`](../../method/messages.sendEncryptedService/README.md) , [`messages.setEncryptedTyping`](../../method/messages.setEncryptedTyping/README.md) , [`messages.uploadEncryptedFile`](../../method/messages.uploadEncryptedFile/README.md)
+[`messages.reportSpam`](../../method/messages.reportSpam/README.md) , [`messages.reportNotSpam`](../../method/messages.reportNotSpam/README.md) , [`messages.sendEncrypted`](../../method/messages.sendEncrypted/README.md) , [`messages.readEncryptedHistory`](../../method/messages.readEncryptedHistory/README.md) , [`messages.sendEncryptedFile`](../../method/messages.sendEncryptedFile/README.md) , [`messages.sendEncryptedService`](../../method/messages.sendEncryptedService/README.md) , [`messages.setEncryptedTyping`](../../method/messages.setEncryptedTyping/README.md) , [`messages.uploadEncryptedFile`](../../method/messages.uploadEncryptedFile/README.md)
 
 ## Layer history
 

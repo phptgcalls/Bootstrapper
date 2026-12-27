@@ -2,15 +2,16 @@
 
 # account.reorderUsernames
 
-Reorder usernames associated with the currently logged-in user
+Reorder usernames associated with the currently logged-in user.
 
 ```tl
 account.reorderUsernames#ef500eab order:Vector<string> = Bool;
 ```
 
 * ID : `#ef500eab`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 148](../../layer/148/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.reorderUsernames/](https://tl.liveproto.dev/method/account.reorderUsernames/)
 * Telegram docs : [core.telegram.org/method/account.reorderUsernames](https://core.telegram.org/method/account.reorderUsernames)
 
@@ -18,7 +19,7 @@ account.reorderUsernames#ef500eab order:Vector<string> = Bool;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `order` | `Vector<string>` | Required | The new order for active usernames. All active usernames must be specified |
+| `order` | `Vector<string>` | Required | The new order for active usernames. All active usernames must be specified. |
 
 ## Result
 
@@ -30,8 +31,8 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `ORDER_INVALID` | The specified username order is invalid |
-| 400 | `USERNAME_NOT_MODIFIED` | The username was not modified |
+| 400 | `ORDER_INVALID` | The specified username order is invalid. |
+| 400 | `USERNAME_NOT_MODIFIED` | The username was not modified. |
 
 ## Related
 

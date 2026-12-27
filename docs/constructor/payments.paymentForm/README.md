@@ -9,7 +9,7 @@ payments.paymentForm#a0058751 flags:# can_save_credentials:flags.2?true password
 ```
 
 * ID : `#a0058751`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 64](../../layer/64/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/payments.paymentForm/](https://tl.liveproto.dev/constructor/payments.paymentForm/)
 * Telegram docs : [core.telegram.org/constructor/payments.paymentForm](https://core.telegram.org/constructor/payments.paymentForm)

@@ -7,7 +7,7 @@ wallet.userAddresses#928e7b55 addresses:Vector<WalletUserAddress> users:Vector<U
 ```
 
 * ID : `#928e7b55`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 230](../../layer/230/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/wallet.userAddresses/](https://tl.liveproto.dev/constructor/wallet.userAddresses/)
 * Telegram docs : [core.telegram.org/constructor/wallet.userAddresses](https://core.telegram.org/constructor/wallet.userAddresses)

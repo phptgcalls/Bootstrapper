@@ -9,7 +9,7 @@ messagePeerVoteInputOption#74cda504 peer:Peer date:int = MessagePeerVote;
 ```
 
 * ID : `#74cda504`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 159](../../layer/159/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messagePeerVoteInputOption/](https://tl.liveproto.dev/constructor/messagePeerVoteInputOption/)
 * Telegram docs : [core.telegram.org/constructor/messagePeerVoteInputOption](https://core.telegram.org/constructor/messagePeerVoteInputOption)

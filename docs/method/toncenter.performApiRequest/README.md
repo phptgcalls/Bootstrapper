@@ -7,7 +7,7 @@ toncenter.performApiRequest#8d7bdd61 flags:# post:flags.0?true endpoint:string q
 ```
 
 * ID : `#8d7bdd61`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 230](../../layer/230/README.md)
 * LiveProto TL : [tl.liveproto.dev/method/toncenter.performApiRequest/](https://tl.liveproto.dev/method/toncenter.performApiRequest/)
 * Telegram docs : [core.telegram.org/method/toncenter.performApiRequest](https://core.telegram.org/method/toncenter.performApiRequest)

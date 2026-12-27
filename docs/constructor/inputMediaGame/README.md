@@ -9,7 +9,7 @@ inputMediaGame#d33f43f3 id:InputGame = InputMedia;
 ```
 
 * ID : `#d33f43f3`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 57](../../layer/57/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputMediaGame/](https://tl.liveproto.dev/constructor/inputMediaGame/)
 * Telegram docs : [core.telegram.org/constructor/inputMediaGame](https://core.telegram.org/constructor/inputMediaGame)

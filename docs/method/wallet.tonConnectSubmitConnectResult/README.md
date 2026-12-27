@@ -7,7 +7,7 @@ wallet.tonConnectSubmitConnectResult#c2c00779 flags:# error:flags.0?true session
 ```
 
 * ID : `#c2c00779`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 230](../../layer/230/README.md)
 * LiveProto TL : [tl.liveproto.dev/method/wallet.tonConnectSubmitConnectResult/](https://tl.liveproto.dev/method/wallet.tonConnectSubmitConnectResult/)
 * Telegram docs : [core.telegram.org/method/wallet.tonConnectSubmitConnectResult](https://core.telegram.org/method/wallet.tonConnectSubmitConnectResult)

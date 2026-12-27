@@ -7,7 +7,7 @@ onrampAvailability#f9c84973 flags:# allowed:flags.0?true buy_allowed:flags.1?tru
 ```
 
 * ID : `#f9c84973`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 230](../../layer/230/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/onrampAvailability/](https://tl.liveproto.dev/constructor/onrampAvailability/)
 * Telegram docs : [core.telegram.org/constructor/onrampAvailability](https://core.telegram.org/constructor/onrampAvailability)

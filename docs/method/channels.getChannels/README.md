@@ -9,8 +9,9 @@ channels.getChannels#a7f6bbb id:Vector<InputChannel> = messages.Chats;
 ```
 
 * ID : `#0a7f6bbb`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 38](../../layer/38/README.md)
+* Who can use the method : Accounts and bots
 * LiveProto TL : [tl.liveproto.dev/method/channels.getChannels/](https://tl.liveproto.dev/method/channels.getChannels/)
 * Telegram docs : [core.telegram.org/method/channels.getChannels](https://core.telegram.org/method/channels.getChannels)
 
@@ -30,10 +31,10 @@ Constructors that can be returned : [`messages.chats`](../../constructor/message
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNEL_INVALID` | The provided channel is invalid |
-| 406 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup |
-| 400 | `MSG_ID_INVALID` | Invalid message ID provided |
-| 400 | `USER_BANNED_IN_CHANNEL` | You're banned from sending messages in supergroups/channels |
+| 400 | `CHANNEL_INVALID` | The provided channel is invalid. |
+| 406 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup. |
+| 400 | `MSG_ID_INVALID` | Invalid message ID provided. |
+| 400 | `USER_BANNED_IN_CHANNEL` | You're banned from sending messages in supergroups/channels. |
 
 ## Related
 

@@ -2,15 +2,16 @@
 
 # payments.reorderStarGiftCollections
 
-Reorder the star gift collections on an owned peer's profile
+Reorder the star gift collections on an owned peer's profile.
 
 ```tl
 payments.reorderStarGiftCollections#c32af4cc peer:InputPeer order:Vector<int> = Bool;
 ```
 
 * ID : `#c32af4cc`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 210](../../layer/210/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/payments.reorderStarGiftCollections/](https://tl.liveproto.dev/method/payments.reorderStarGiftCollections/)
 * Telegram docs : [core.telegram.org/method/payments.reorderStarGiftCollections](https://core.telegram.org/method/payments.reorderStarGiftCollections)
 
@@ -18,8 +19,8 @@ payments.reorderStarGiftCollections#c32af4cc peer:InputPeer order:Vector<int> = 
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | The owned peer |
-| `order` | `Vector<int>` | Required | New collection order |
+| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | The owned peer. |
+| `order` | `Vector<int>` | Required | New collection order. |
 
 ## Result
 
@@ -31,7 +32,7 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Related
 

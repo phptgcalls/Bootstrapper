@@ -2,15 +2,16 @@
 
 # stickers.addStickerToSet
 
-Add a sticker to a stickerset. The sticker set must have been created by the current user/bot
+Add a sticker to a stickerset. The sticker set must have been created by the current user/bot.
 
 ```tl
 stickers.addStickerToSet#8653febe stickerset:InputStickerSet sticker:InputStickerSetItem = messages.StickerSet;
 ```
 
 * ID : `#8653febe`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 68](../../layer/68/README.md)
+* Who can use the method : Accounts and bots
 * LiveProto TL : [tl.liveproto.dev/method/stickers.addStickerToSet/](https://tl.liveproto.dev/method/stickers.addStickerToSet/)
 * Telegram docs : [core.telegram.org/method/stickers.addStickerToSet](https://core.telegram.org/method/stickers.addStickerToSet)
 
@@ -31,11 +32,11 @@ Constructors that can be returned : [`messages.stickerSet`](../../constructor/me
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `STICKERPACK_STICKERS_TOO_MUCH` | There are too many stickers in this stickerpack, you can't add any more |
-| 406 | `STICKERSET_INVALID` | The provided sticker set is invalid |
-| 400 | `STICKERS_TOO_MUCH` | There are too many stickers in this stickerpack, you can't add any more |
-| 400 | `STICKER_PNG_NOPNG` | One of the specified stickers is not a valid PNG file |
-| 400 | `STICKER_TGS_NOTGS` | Invalid TGS sticker provided |
+| 400 | `STICKERPACK_STICKERS_TOO_MUCH` | There are too many stickers in this stickerpack, you can't add any more. |
+| 406 | `STICKERSET_INVALID` | The provided sticker set is invalid. |
+| 400 | `STICKERS_TOO_MUCH` | There are too many stickers in this stickerpack, you can't add any more. |
+| 400 | `STICKER_PNG_NOPNG` | One of the specified stickers is not a valid PNG file. |
+| 400 | `STICKER_TGS_NOTGS` | Invalid TGS sticker provided. |
 
 ## Related
 

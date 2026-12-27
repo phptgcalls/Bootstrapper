@@ -9,7 +9,7 @@ account.passwordInputSettings#c23727c9 flags:# new_algo:flags.0?PasswordKdfAlgo 
 ```
 
 * ID : `#c23727c9`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 27](../../layer/27/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/account.passwordInputSettings/](https://tl.liveproto.dev/constructor/account.passwordInputSettings/)
 * Telegram docs : [core.telegram.org/constructor/account.passwordInputSettings](https://core.telegram.org/constructor/account.passwordInputSettings)

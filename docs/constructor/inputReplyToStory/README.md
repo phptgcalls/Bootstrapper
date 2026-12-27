@@ -9,7 +9,7 @@ inputReplyToStory#5881323a peer:InputPeer story_id:int = InputReplyTo;
 ```
 
 * ID : `#5881323a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 160](../../layer/160/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputReplyToStory/](https://tl.liveproto.dev/constructor/inputReplyToStory/)
 * Telegram docs : [core.telegram.org/constructor/inputReplyToStory](https://core.telegram.org/constructor/inputReplyToStory)

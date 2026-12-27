@@ -9,8 +9,9 @@ upload.getCdnFileHashes#91dc3f31 file_token:bytes offset:long = Vector<FileHash>
 ```
 
 * ID : `#91dc3f31`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 70](../../layer/70/README.md)
+* Who can use the method : Accounts and bots
 * LiveProto TL : [tl.liveproto.dev/method/upload.getCdnFileHashes/](https://tl.liveproto.dev/method/upload.getCdnFileHashes/)
 * Telegram docs : [core.telegram.org/method/upload.getCdnFileHashes](https://core.telegram.org/method/upload.getCdnFileHashes)
 
@@ -31,9 +32,9 @@ Constructors that can be returned : [`fileHash`](../../constructor/fileHash/READ
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CDN_METHOD_INVALID` | You can't call this method in a CDN DC |
-| 400 | `FILE_TOKEN_INVALID` | The master DC did not accept the file\_token (e.g., the token has expired). Continue downloading the file from the master DC using [upload.getFile](../../method/upload.getFile/README.md) |
-| 400 | `RSA_DECRYPT_FAILED` | Internal RSA decryption failed |
+| 400 | `CDN_METHOD_INVALID` | You can't call this method in a CDN DC. |
+| 400 | `FILE_TOKEN_INVALID` | The master DC did not accept the file\_token (e.g., the token has expired). Continue downloading the file from the master DC using [upload.getFile](../../method/upload.getFile/README.md). |
+| 400 | `RSA_DECRYPT_FAILED` | Internal RSA decryption failed. |
 
 ## Related
 

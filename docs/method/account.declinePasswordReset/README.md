@@ -9,8 +9,9 @@ account.declinePasswordReset#4c9409f6 = Bool;
 ```
 
 * ID : `#4c9409f6`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 131](../../layer/131/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.declinePasswordReset/](https://tl.liveproto.dev/method/account.declinePasswordReset/)
 * Telegram docs : [core.telegram.org/method/account.declinePasswordReset](https://core.telegram.org/method/account.declinePasswordReset)
 
@@ -24,7 +25,7 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `RESET_REQUEST_MISSING` | No password reset is in progress |
+| 400 | `RESET_REQUEST_MISSING` | No password reset is in progress. |
 
 ## Related
 

@@ -9,7 +9,7 @@ premiumGiftCodeOption#257e962b flags:# users:int months:int store_product:flags.
 ```
 
 * ID : `#257e962b`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 166](../../layer/166/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/premiumGiftCodeOption/](https://tl.liveproto.dev/constructor/premiumGiftCodeOption/)
 * Telegram docs : [core.telegram.org/constructor/premiumGiftCodeOption](https://core.telegram.org/constructor/premiumGiftCodeOption)

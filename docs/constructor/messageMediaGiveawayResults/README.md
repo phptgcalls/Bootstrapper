@@ -9,7 +9,7 @@ messageMediaGiveawayResults#ceaa3ea1 flags:# only_new_subscribers:flags.0?true r
 ```
 
 * ID : `#ceaa3ea1`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 168](../../layer/168/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messageMediaGiveawayResults/](https://tl.liveproto.dev/constructor/messageMediaGiveawayResults/)
 * Telegram docs : [core.telegram.org/constructor/messageMediaGiveawayResults](https://core.telegram.org/constructor/messageMediaGiveawayResults)

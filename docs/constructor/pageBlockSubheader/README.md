@@ -9,7 +9,7 @@ pageBlockSubheader#f12bb6e1 text:RichText = PageBlock;
 ```
 
 * ID : `#f12bb6e1`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 59](../../layer/59/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/pageBlockSubheader/](https://tl.liveproto.dev/constructor/pageBlockSubheader/)
 * Telegram docs : [core.telegram.org/constructor/pageBlockSubheader](https://core.telegram.org/constructor/pageBlockSubheader)

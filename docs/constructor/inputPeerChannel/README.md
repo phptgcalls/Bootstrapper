@@ -9,7 +9,7 @@ inputPeerChannel#27bcbbfc channel_id:long access_hash:long = InputPeer;
 ```
 
 * ID : `#27bcbbfc`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 38](../../layer/38/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputPeerChannel/](https://tl.liveproto.dev/constructor/inputPeerChannel/)
 * Telegram docs : [core.telegram.org/constructor/inputPeerChannel](https://core.telegram.org/constructor/inputPeerChannel)

@@ -2,15 +2,16 @@
 
 # messages.toggleDialogFilterTags
 
-Enable or disable folder tags
+Enable or disable folder tags .
 
 ```tl
 messages.toggleDialogFilterTags#fd2dda49 enabled:Bool = Bool;
 ```
 
 * ID : `#fd2dda49`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 176](../../layer/176/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.toggleDialogFilterTags/](https://tl.liveproto.dev/method/messages.toggleDialogFilterTags/)
 * Telegram docs : [core.telegram.org/method/messages.toggleDialogFilterTags](https://core.telegram.org/method/messages.toggleDialogFilterTags)
 
@@ -18,7 +19,7 @@ messages.toggleDialogFilterTags#fd2dda49 enabled:Bool = Bool;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `enabled` | [`Bool`](../../type/Bool/README.md) | Required | Enable or disable folder tags |
+| `enabled` | [`Bool`](../../type/Bool/README.md) | Required | Enable or disable folder tags. |
 
 ## Result
 
@@ -30,7 +31,7 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 403 | `PREMIUM_ACCOUNT_REQUIRED` | A premium account is required to execute this action |
+| 403 | `PREMIUM_ACCOUNT_REQUIRED` | A premium account is required to execute this action. |
 
 ## Related
 

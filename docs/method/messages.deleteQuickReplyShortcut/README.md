@@ -2,13 +2,16 @@
 
 # messages.deleteQuickReplyShortcut
 
+Completely delete a quick reply shortcut. This will also emit an [updateDeleteQuickReply](../../constructor/updateDeleteQuickReply/README.md) update to other logged-in sessions (and no [updateDeleteQuickReplyMessages](../../constructor/updateDeleteQuickReplyMessages/README.md) updates, even if all the messages in the shortcuts are also deleted by this method).
+
 ```tl
 messages.deleteQuickReplyShortcut#3cc04740 shortcut_id:int = Bool;
 ```
 
 * ID : `#3cc04740`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 176](../../layer/176/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.deleteQuickReplyShortcut/](https://tl.liveproto.dev/method/messages.deleteQuickReplyShortcut/)
 * Telegram docs : [core.telegram.org/method/messages.deleteQuickReplyShortcut](https://core.telegram.org/method/messages.deleteQuickReplyShortcut)
 
@@ -28,7 +31,7 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `SHORTCUT_INVALID` | The specified shortcut is invalid |
+| 400 | `SHORTCUT_INVALID` | The specified shortcut is invalid. |
 
 ## Related
 

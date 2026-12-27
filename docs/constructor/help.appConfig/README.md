@@ -9,7 +9,7 @@ help.appConfig#dd18782e hash:int config:JSONValue = help.AppConfig;
 ```
 
 * ID : `#dd18782e`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 153](../../layer/153/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/help.appConfig/](https://tl.liveproto.dev/constructor/help.appConfig/)
 * Telegram docs : [core.telegram.org/constructor/help.appConfig](https://core.telegram.org/constructor/help.appConfig)

@@ -2,15 +2,16 @@
 
 # account.updateBusinessAwayMessage
 
-Set a list of Telegram Business away messages
+Set a list of Telegram Business away messages.
 
 ```tl
 account.updateBusinessAwayMessage#a26a7fa5 flags:# message:flags.0?InputBusinessAwayMessage = Bool;
 ```
 
 * ID : `#a26a7fa5`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 176](../../layer/176/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.updateBusinessAwayMessage/](https://tl.liveproto.dev/method/account.updateBusinessAwayMessage/)
 * Telegram docs : [core.telegram.org/method/account.updateBusinessAwayMessage](https://core.telegram.org/method/account.updateBusinessAwayMessage)
 
@@ -19,7 +20,7 @@ account.updateBusinessAwayMessage#a26a7fa5 flags:# message:flags.0?InputBusiness
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
 | `flags` | `#` | Bit field | Flags, see TL conditional fields |
-| `message` | [`InputBusinessAwayMessage`](../../type/InputBusinessAwayMessage/README.md) | Optional `flags.0` | Away message configuration and contents |
+| `message` | [`InputBusinessAwayMessage`](../../type/InputBusinessAwayMessage/README.md) | Optional `flags.0` | Away message configuration and contents. |
 
 ## Result
 

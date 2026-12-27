@@ -9,7 +9,7 @@ payments.resaleStarGifts#947a12df flags:# count:int gifts:Vector<StarGift> next_
 ```
 
 * ID : `#947a12df`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 203](../../layer/203/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/payments.resaleStarGifts/](https://tl.liveproto.dev/constructor/payments.resaleStarGifts/)
 * Telegram docs : [core.telegram.org/constructor/payments.resaleStarGifts](https://core.telegram.org/constructor/payments.resaleStarGifts)

@@ -9,8 +9,9 @@ account.reportProfilePhoto#fa8cc6f5 peer:InputPeer photo_id:InputPhoto reason:Re
 ```
 
 * ID : `#fa8cc6f5`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 124](../../layer/124/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.reportProfilePhoto/](https://tl.liveproto.dev/method/account.reportProfilePhoto/)
 * Telegram docs : [core.telegram.org/method/account.reportProfilePhoto](https://core.telegram.org/method/account.reportProfilePhoto)
 
@@ -33,7 +34,7 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Related
 

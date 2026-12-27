@@ -9,7 +9,7 @@ inputWebFileAudioAlbumThumbLocation#f46fe924 flags:# small:flags.2?true document
 ```
 
 * ID : `#f46fe924`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 144](../../layer/144/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputWebFileAudioAlbumThumbLocation/](https://tl.liveproto.dev/constructor/inputWebFileAudioAlbumThumbLocation/)
 * Telegram docs : [core.telegram.org/constructor/inputWebFileAudioAlbumThumbLocation](https://core.telegram.org/constructor/inputWebFileAudioAlbumThumbLocation)

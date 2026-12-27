@@ -9,7 +9,7 @@ prepaidGiveaway#b2539d54 id:long months:int quantity:int date:int = PrepaidGivea
 ```
 
 * ID : `#b2539d54`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 166](../../layer/166/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/prepaidGiveaway/](https://tl.liveproto.dev/constructor/prepaidGiveaway/)
 * Telegram docs : [core.telegram.org/constructor/prepaidGiveaway](https://core.telegram.org/constructor/prepaidGiveaway)

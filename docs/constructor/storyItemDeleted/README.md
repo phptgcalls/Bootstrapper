@@ -9,7 +9,7 @@ storyItemDeleted#51e6ee4f id:int = StoryItem;
 ```
 
 * ID : `#51e6ee4f`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 160](../../layer/160/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/storyItemDeleted/](https://tl.liveproto.dev/constructor/storyItemDeleted/)
 * Telegram docs : [core.telegram.org/constructor/storyItemDeleted](https://core.telegram.org/constructor/storyItemDeleted)

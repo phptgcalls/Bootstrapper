@@ -9,8 +9,9 @@ account.getNotifyExceptions#53577479 flags:# compare_sound:flags.1?true compare_
 ```
 
 * ID : `#53577479`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 90](../../layer/90/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.getNotifyExceptions/](https://tl.liveproto.dev/method/account.getNotifyExceptions/)
 * Telegram docs : [core.telegram.org/method/account.getNotifyExceptions](https://core.telegram.org/method/account.getNotifyExceptions)
 

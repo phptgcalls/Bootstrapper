@@ -9,8 +9,9 @@ account.getContentSettings#8b9b4dae = account.ContentSettings;
 ```
 
 * ID : `#8b9b4dae`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 107](../../layer/107/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.getContentSettings/](https://tl.liveproto.dev/method/account.getContentSettings/)
 * Telegram docs : [core.telegram.org/method/account.getContentSettings](https://core.telegram.org/method/account.getContentSettings)
 

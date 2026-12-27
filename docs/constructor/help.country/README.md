@@ -9,7 +9,7 @@ help.country#c3878e23 flags:# hidden:flags.0?true iso2:string default_name:strin
 ```
 
 * ID : `#c3878e23`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 118](../../layer/118/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/help.country/](https://tl.liveproto.dev/constructor/help.country/)
 * Telegram docs : [core.telegram.org/constructor/help.country](https://core.telegram.org/constructor/help.country)

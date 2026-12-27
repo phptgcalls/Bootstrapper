@@ -9,7 +9,7 @@ help.countryCode#4203c5ef flags:# country_code:string prefixes:flags.0?Vector<st
 ```
 
 * ID : `#4203c5ef`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 118](../../layer/118/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/help.countryCode/](https://tl.liveproto.dev/constructor/help.countryCode/)
 * Telegram docs : [core.telegram.org/constructor/help.countryCode](https://core.telegram.org/constructor/help.countryCode)

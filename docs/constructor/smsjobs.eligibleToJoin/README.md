@@ -9,7 +9,7 @@ smsjobs.eligibleToJoin#dc8b44cf terms_url:string monthly_sent_sms:int = smsjobs.
 ```
 
 * ID : `#dc8b44cf`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 175](../../layer/175/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/smsjobs.eligibleToJoin/](https://tl.liveproto.dev/constructor/smsjobs.eligibleToJoin/)
 * Telegram docs : [core.telegram.org/constructor/smsjobs.eligibleToJoin](https://core.telegram.org/constructor/smsjobs.eligibleToJoin)

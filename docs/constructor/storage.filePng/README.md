@@ -9,7 +9,7 @@ storage.filePng#a4f63c0 = storage.FileType;
 ```
 
 * ID : `#0a4f63c0`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/storage.filePng/](https://tl.liveproto.dev/constructor/storage.filePng/)
 * Telegram docs : [core.telegram.org/constructor/storage.filePng](https://core.telegram.org/constructor/storage.filePng)

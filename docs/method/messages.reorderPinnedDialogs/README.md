@@ -9,8 +9,9 @@ messages.reorderPinnedDialogs#3b1adf37 flags:# force:flags.0?true folder_id:int 
 ```
 
 * ID : `#3b1adf37`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 61](../../layer/61/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.reorderPinnedDialogs/](https://tl.liveproto.dev/method/messages.reorderPinnedDialogs/)
 * Telegram docs : [core.telegram.org/method/messages.reorderPinnedDialogs](https://core.telegram.org/method/messages.reorderPinnedDialogs)
 
@@ -19,7 +20,7 @@ messages.reorderPinnedDialogs#3b1adf37 flags:# force:flags.0?true folder_id:int 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
 | `flags` | `#` | Bit field | Flags, see TL conditional fields |
-| `force` | `true` | Flag `flags.0` | If set, dialogs pinned server-side but not present in the order field will be unpinned |
+| `force` | `true` | Flag `flags.0` | If set, dialogs pinned server-side but not present in the order field will be unpinned. |
 | `folder_id` | `int` | Required | Peer folder ID, for more info click here |
 | `order` | `Vector<`[`InputDialogPeer`](../../type/InputDialogPeer/README.md)`>` | Required | New dialog order |
 
@@ -33,7 +34,7 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Related
 

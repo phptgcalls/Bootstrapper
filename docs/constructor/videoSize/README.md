@@ -9,7 +9,7 @@ videoSize#de33b094 flags:# type:string w:int h:int size:int video_start_ts:flags
 ```
 
 * ID : `#de33b094`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 114](../../layer/114/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/videoSize/](https://tl.liveproto.dev/constructor/videoSize/)
 * Telegram docs : [core.telegram.org/constructor/videoSize](https://core.telegram.org/constructor/videoSize)

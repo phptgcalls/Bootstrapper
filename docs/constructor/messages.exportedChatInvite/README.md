@@ -9,7 +9,7 @@ messages.exportedChatInvite#1871be50 invite:ExportedChatInvite users:Vector<User
 ```
 
 * ID : `#1871be50`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 124](../../layer/124/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messages.exportedChatInvite/](https://tl.liveproto.dev/constructor/messages.exportedChatInvite/)
 * Telegram docs : [core.telegram.org/constructor/messages.exportedChatInvite](https://core.telegram.org/constructor/messages.exportedChatInvite)

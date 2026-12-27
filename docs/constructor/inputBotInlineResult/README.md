@@ -9,7 +9,7 @@ inputBotInlineResult#88bf9319 flags:# id:string type:string title:flags.1?string
 ```
 
 * ID : `#88bf9319`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 45](../../layer/45/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputBotInlineResult/](https://tl.liveproto.dev/constructor/inputBotInlineResult/)
 * Telegram docs : [core.telegram.org/constructor/inputBotInlineResult](https://core.telegram.org/constructor/inputBotInlineResult)

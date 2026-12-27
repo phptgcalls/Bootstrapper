@@ -7,7 +7,7 @@ shareThemeBackdropOption#45c1d652 backdrop_id:int name:string center_color:int e
 ```
 
 * ID : `#45c1d652`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 232](../../layer/232/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/shareThemeBackdropOption/](https://tl.liveproto.dev/constructor/shareThemeBackdropOption/)
 * Telegram docs : [core.telegram.org/constructor/shareThemeBackdropOption](https://core.telegram.org/constructor/shareThemeBackdropOption)

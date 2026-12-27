@@ -9,7 +9,7 @@ sendMessageRecordRoundAction#88f27fbc = SendMessageAction;
 ```
 
 * ID : `#88f27fbc`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 66](../../layer/66/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/sendMessageRecordRoundAction/](https://tl.liveproto.dev/constructor/sendMessageRecordRoundAction/)
 * Telegram docs : [core.telegram.org/constructor/sendMessageRecordRoundAction](https://core.telegram.org/constructor/sendMessageRecordRoundAction)

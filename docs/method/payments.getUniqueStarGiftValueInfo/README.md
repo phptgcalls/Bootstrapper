@@ -2,15 +2,16 @@
 
 # payments.getUniqueStarGiftValueInfo
 
-Get information about the value of a collectible gift
+Get information about the value of a collectible gift .
 
 ```tl
 payments.getUniqueStarGiftValueInfo#4365af6b slug:string = payments.UniqueStarGiftValueInfo;
 ```
 
 * ID : `#4365af6b`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 212](../../layer/212/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/payments.getUniqueStarGiftValueInfo/](https://tl.liveproto.dev/method/payments.getUniqueStarGiftValueInfo/)
 * Telegram docs : [core.telegram.org/method/payments.getUniqueStarGiftValueInfo](https://core.telegram.org/method/payments.getUniqueStarGiftValueInfo)
 
@@ -18,7 +19,7 @@ payments.getUniqueStarGiftValueInfo#4365af6b slug:string = payments.UniqueStarGi
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `slug` | `string` | Required | slug from a [starGiftUnique](../../constructor/starGiftUnique/README.md) |
+| `slug` | `string` | Required | slug from a [starGiftUnique](../../constructor/starGiftUnique/README.md). |
 
 ## Result
 
@@ -30,7 +31,7 @@ Constructors that can be returned : [`payments.uniqueStarGiftValueInfo`](../../c
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `STARGIFT_SLUG_INVALID` | The specified gift slug is invalid |
+| 400 | `STARGIFT_SLUG_INVALID` | The specified gift slug is invalid. |
 
 ## Related
 

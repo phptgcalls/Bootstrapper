@@ -9,7 +9,7 @@ inputMediaInvoice#405fef0d flags:# title:string description:string photo:flags.0
 ```
 
 * ID : `#405fef0d`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 64](../../layer/64/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputMediaInvoice/](https://tl.liveproto.dev/constructor/inputMediaInvoice/)
 * Telegram docs : [core.telegram.org/constructor/inputMediaInvoice](https://core.telegram.org/constructor/inputMediaInvoice)

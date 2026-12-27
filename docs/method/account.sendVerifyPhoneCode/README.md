@@ -2,15 +2,16 @@
 
 # account.sendVerifyPhoneCode
 
-Send the verification phone code for telegram passport
+Send the verification phone code for telegram passport.
 
 ```tl
 account.sendVerifyPhoneCode#a5a356f9 phone_number:string settings:CodeSettings = auth.SentCode;
 ```
 
 * ID : `#a5a356f9`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 80](../../layer/80/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.sendVerifyPhoneCode/](https://tl.liveproto.dev/method/account.sendVerifyPhoneCode/)
 * Telegram docs : [core.telegram.org/method/account.sendVerifyPhoneCode](https://core.telegram.org/method/account.sendVerifyPhoneCode)
 
@@ -31,7 +32,7 @@ Constructors that can be returned : [`auth.sentCode`](../../constructor/auth.sen
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `PHONE_NUMBER_INVALID` | The phone number is invalid |
+| 400 | `PHONE_NUMBER_INVALID` | The phone number is invalid. |
 
 ## Related
 

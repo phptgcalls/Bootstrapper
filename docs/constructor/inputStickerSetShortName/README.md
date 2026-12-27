@@ -9,7 +9,7 @@ inputStickerSetShortName#861cc8a0 short_name:string = InputStickerSet;
 ```
 
 * ID : `#861cc8a0`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 29](../../layer/29/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputStickerSetShortName/](https://tl.liveproto.dev/constructor/inputStickerSetShortName/)
 * Telegram docs : [core.telegram.org/constructor/inputStickerSetShortName](https://core.telegram.org/constructor/inputStickerSetShortName)

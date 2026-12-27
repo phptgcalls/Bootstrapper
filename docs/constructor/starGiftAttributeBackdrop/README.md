@@ -9,7 +9,7 @@ starGiftAttributeBackdrop#9f2504e4 name:string backdrop_id:int center_color:int 
 ```
 
 * ID : `#9f2504e4`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 196](../../layer/196/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/starGiftAttributeBackdrop/](https://tl.liveproto.dev/constructor/starGiftAttributeBackdrop/)
 * Telegram docs : [core.telegram.org/constructor/starGiftAttributeBackdrop](https://core.telegram.org/constructor/starGiftAttributeBackdrop)

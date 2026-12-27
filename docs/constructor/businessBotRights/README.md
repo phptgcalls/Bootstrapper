@@ -9,7 +9,7 @@ businessBotRights#a0624cf7 flags:# reply:flags.0?true read_messages:flags.1?true
 ```
 
 * ID : `#a0624cf7`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 201](../../layer/201/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/businessBotRights/](https://tl.liveproto.dev/constructor/businessBotRights/)
 * Telegram docs : [core.telegram.org/constructor/businessBotRights](https://core.telegram.org/constructor/businessBotRights)

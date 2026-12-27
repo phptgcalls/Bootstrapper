@@ -2,15 +2,16 @@
 
 # messages.readEncryptedHistory
 
-Marks message history within a secret chat as read
+Marks message history within a secret chat as read.
 
 ```tl
 messages.readEncryptedHistory#7f4b690a peer:InputEncryptedChat max_date:int = Bool;
 ```
 
 * ID : `#7f4b690a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 8](../../layer/8/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.readEncryptedHistory/](https://tl.liveproto.dev/method/messages.readEncryptedHistory/)
 * Telegram docs : [core.telegram.org/method/messages.readEncryptedHistory](https://core.telegram.org/method/messages.readEncryptedHistory)
 
@@ -31,9 +32,9 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHAT_ID_INVALID` | The provided chat id is invalid |
-| 400 | `MAX_DATE_INVALID` | The specified maximum date is invalid |
-| 400 | `MSG_WAIT_FAILED` | A waiting call returned an error |
+| 400 | `CHAT_ID_INVALID` | The provided chat id is invalid. |
+| 400 | `MAX_DATE_INVALID` | The specified maximum date is invalid. |
+| 400 | `MSG_WAIT_FAILED` | A waiting call returned an error. |
 
 ## Related
 

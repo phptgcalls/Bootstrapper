@@ -7,7 +7,7 @@ widgetQueryTypeSentTransaction#ff3b33b4 wallet:UserWallet msg_hash:string = Widg
 ```
 
 * ID : `#ff3b33b4`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 233](../../layer/233/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/widgetQueryTypeSentTransaction/](https://tl.liveproto.dev/constructor/widgetQueryTypeSentTransaction/)
 * Telegram docs : [core.telegram.org/constructor/widgetQueryTypeSentTransaction](https://core.telegram.org/constructor/widgetQueryTypeSentTransaction)

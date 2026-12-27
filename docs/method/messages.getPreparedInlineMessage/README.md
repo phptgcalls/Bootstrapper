@@ -9,8 +9,9 @@ messages.getPreparedInlineMessage#857ebdb8 bot:InputUser id:string = messages.Pr
 ```
 
 * ID : `#857ebdb8`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 193](../../layer/193/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.getPreparedInlineMessage/](https://tl.liveproto.dev/method/messages.getPreparedInlineMessage/)
 * Telegram docs : [core.telegram.org/method/messages.getPreparedInlineMessage](https://core.telegram.org/method/messages.getPreparedInlineMessage)
 
@@ -31,8 +32,8 @@ Constructors that can be returned : [`messages.preparedInlineMessage`](../../con
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `ID_EXPIRED` | The passed prepared inline message ID has expired |
-| 400 | `ID_INVALID` | The passed ID is invalid |
+| 400 | `ID_EXPIRED` | The passed prepared inline message ID has expired. |
+| 400 | `ID_INVALID` | The passed ID is invalid. |
 
 ## Related
 

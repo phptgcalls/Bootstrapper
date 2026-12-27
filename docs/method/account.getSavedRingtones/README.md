@@ -9,8 +9,9 @@ account.getSavedRingtones#e1902288 hash:long = account.SavedRingtones;
 ```
 
 * ID : `#e1902288`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 140](../../layer/140/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.getSavedRingtones/](https://tl.liveproto.dev/method/account.getSavedRingtones/)
 * Telegram docs : [core.telegram.org/method/account.getSavedRingtones](https://core.telegram.org/method/account.getSavedRingtones)
 
@@ -18,7 +19,7 @@ account.getSavedRingtones#e1902288 hash:long = account.SavedRingtones;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `hash` | `long` | Required | Hash used for caching, for more info click here |
+| `hash` | `long` | Required | Hash used for caching, for more info click here. |
 
 ## Result
 

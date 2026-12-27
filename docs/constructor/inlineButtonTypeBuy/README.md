@@ -7,7 +7,7 @@ inlineButtonTypeBuy#48bad7a5 = InlineButtonType;
 ```
 
 * ID : `#48bad7a5`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 229](../../layer/229/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inlineButtonTypeBuy/](https://tl.liveproto.dev/constructor/inlineButtonTypeBuy/)
 * Telegram docs : [core.telegram.org/constructor/inlineButtonTypeBuy](https://core.telegram.org/constructor/inlineButtonTypeBuy)

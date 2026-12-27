@@ -7,7 +7,7 @@ inputPageBlockMap#574b617f geo:InputGeoPoint zoom:int w:int h:int caption:PageCa
 ```
 
 * ID : `#574b617f`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 227](../../layer/227/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputPageBlockMap/](https://tl.liveproto.dev/constructor/inputPageBlockMap/)
 * Telegram docs : [core.telegram.org/constructor/inputPageBlockMap](https://core.telegram.org/constructor/inputPageBlockMap)

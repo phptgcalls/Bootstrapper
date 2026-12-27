@@ -9,7 +9,7 @@ inputStarsTransaction#206ae6d1 flags:# refund:flags.0?true id:string = InputStar
 ```
 
 * ID : `#206ae6d1`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 183](../../layer/183/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputStarsTransaction/](https://tl.liveproto.dev/constructor/inputStarsTransaction/)
 * Telegram docs : [core.telegram.org/constructor/inputStarsTransaction](https://core.telegram.org/constructor/inputStarsTransaction)

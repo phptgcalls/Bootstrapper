@@ -9,7 +9,7 @@ sendAsPeer#b81c7034 flags:# premium_required:flags.0?true peer:Peer = SendAsPeer
 ```
 
 * ID : `#b81c7034`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 145](../../layer/145/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/sendAsPeer/](https://tl.liveproto.dev/constructor/sendAsPeer/)
 * Telegram docs : [core.telegram.org/constructor/sendAsPeer](https://core.telegram.org/constructor/sendAsPeer)

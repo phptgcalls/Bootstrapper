@@ -7,7 +7,7 @@ toncenter.apiResponse#ac8dfe19 response:DataJSON = toncenter.ApiResponse;
 ```
 
 * ID : `#ac8dfe19`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 230](../../layer/230/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/toncenter.apiResponse/](https://tl.liveproto.dev/constructor/toncenter.apiResponse/)
 * Telegram docs : [core.telegram.org/constructor/toncenter.apiResponse](https://core.telegram.org/constructor/toncenter.apiResponse)

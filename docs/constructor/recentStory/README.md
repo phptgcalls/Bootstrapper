@@ -9,7 +9,7 @@ recentStory#711d692d flags:# live:flags.0?true max_id:flags.1?int = RecentStory;
 ```
 
 * ID : `#711d692d`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 217](../../layer/217/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/recentStory/](https://tl.liveproto.dev/constructor/recentStory/)
 * Telegram docs : [core.telegram.org/constructor/recentStory](https://core.telegram.org/constructor/recentStory)

@@ -9,7 +9,7 @@ chatReactionsSome#661d4037 reactions:Vector<Reaction> = ChatReactions;
 ```
 
 * ID : `#661d4037`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 145](../../layer/145/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/chatReactionsSome/](https://tl.liveproto.dev/constructor/chatReactionsSome/)
 * Telegram docs : [core.telegram.org/constructor/chatReactionsSome](https://core.telegram.org/constructor/chatReactionsSome)

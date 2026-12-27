@@ -9,7 +9,7 @@ payments.uniqueStarGiftValueInfo#512fe446 flags:# last_sale_on_fragment:flags.1?
 ```
 
 * ID : `#512fe446`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 212](../../layer/212/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/payments.uniqueStarGiftValueInfo/](https://tl.liveproto.dev/constructor/payments.uniqueStarGiftValueInfo/)
 * Telegram docs : [core.telegram.org/constructor/payments.uniqueStarGiftValueInfo](https://core.telegram.org/constructor/payments.uniqueStarGiftValueInfo)

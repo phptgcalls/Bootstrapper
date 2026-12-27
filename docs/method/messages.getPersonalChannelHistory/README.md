@@ -2,15 +2,16 @@
 
 # messages.getPersonalChannelHistory
 
-Fetch the message history of a user's personal channel
+Fetch the message history of a user's personal channel .
 
 ```tl
 messages.getPersonalChannelHistory#55fb0996 user_id:InputUser limit:int max_id:int min_id:int hash:long = messages.Messages;
 ```
 
 * ID : `#55fb0996`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 225](../../layer/225/README.md)
+* Who can use the method : Bots only
 * LiveProto TL : [tl.liveproto.dev/method/messages.getPersonalChannelHistory/](https://tl.liveproto.dev/method/messages.getPersonalChannelHistory/)
 * Telegram docs : [core.telegram.org/method/messages.getPersonalChannelHistory](https://core.telegram.org/method/messages.getPersonalChannelHistory)
 
@@ -34,8 +35,8 @@ Constructors that can be returned : [`messages.messages`](../../constructor/mess
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `USER_BOT_REQUIRED` | This method can only be called by a bot |
-| 400 | `USER_ID_INVALID` | The provided user ID is invalid |
+| 400 | `USER_BOT_REQUIRED` | This method can only be called by a bot. |
+| 400 | `USER_ID_INVALID` | The provided user ID is invalid. |
 
 ## Related
 

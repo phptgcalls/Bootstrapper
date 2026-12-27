@@ -7,7 +7,7 @@ onrampProviderInfo#dc27582 flags:# supports_base_currencies:flags.0?true support
 ```
 
 * ID : `#0dc27582`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 230](../../layer/230/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/onrampProviderInfo/](https://tl.liveproto.dev/constructor/onrampProviderInfo/)
 * Telegram docs : [core.telegram.org/constructor/onrampProviderInfo](https://core.telegram.org/constructor/onrampProviderInfo)
@@ -30,7 +30,7 @@ onrampProviderInfo#dc27582 flags:# supports_base_currencies:flags.0?true support
 
 ## Related
 
-[`botInfo`](../../constructor/botInfo/README.md) , [`onrampAvailability`](../../constructor/onrampAvailability/README.md) , [`onrampLimits`](../../constructor/onrampLimits/README.md) , [`onrampQuote`](../../constructor/onrampQuote/README.md) , [`onrampSession`](../../constructor/onrampSession/README.md) , [`onrampMethodAvailability`](../../constructor/onrampMethodAvailability/README.md) , [`paymentRequestedInfo`](../../constructor/paymentRequestedInfo/README.md) , [`updateEmojiGameInfo`](../../constructor/updateEmojiGameInfo/README.md)
+[`botInfo`](../../constructor/botInfo/README.md) , [`onrampAvailability`](../../constructor/onrampAvailability/README.md) , [`onrampLimits`](../../constructor/onrampLimits/README.md) , [`onrampQuote`](../../constructor/onrampQuote/README.md) , [`onrampSession`](../../constructor/onrampSession/README.md) , [`inputSimInfo`](../../constructor/inputSimInfo/README.md) , [`onrampMethodAvailability`](../../constructor/onrampMethodAvailability/README.md) , [`paymentRequestedInfo`](../../constructor/paymentRequestedInfo/README.md)
 
 ## Layer history
 

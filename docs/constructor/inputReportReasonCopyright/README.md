@@ -9,7 +9,7 @@ inputReportReasonCopyright#9b89f93a = ReportReason;
 ```
 
 * ID : `#9b89f93a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 83](../../layer/83/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputReportReasonCopyright/](https://tl.liveproto.dev/constructor/inputReportReasonCopyright/)
 * Telegram docs : [core.telegram.org/constructor/inputReportReasonCopyright](https://core.telegram.org/constructor/inputReportReasonCopyright)

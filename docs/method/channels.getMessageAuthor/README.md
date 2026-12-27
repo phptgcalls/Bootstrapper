@@ -2,15 +2,16 @@
 
 # channels.getMessageAuthor
 
-Can only be invoked by non-bot admins of a monoforum , obtains the original sender of a message sent by other monoforum admins to the monoforum, on behalf of the channel associated to the monoforum
+Can only be invoked by non-bot admins of a monoforum , obtains the original sender of a message sent by other monoforum admins to the monoforum, on behalf of the channel associated to the monoforum.
 
 ```tl
 channels.getMessageAuthor#ece2a0e6 channel:InputChannel id:int = User;
 ```
 
 * ID : `#ece2a0e6`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 204](../../layer/204/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/channels.getMessageAuthor/](https://tl.liveproto.dev/method/channels.getMessageAuthor/)
 * Telegram docs : [core.telegram.org/method/channels.getMessageAuthor](https://core.telegram.org/method/channels.getMessageAuthor)
 
@@ -18,8 +19,8 @@ channels.getMessageAuthor#ece2a0e6 channel:InputChannel id:int = User;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `channel` | [`InputChannel`](../../type/InputChannel/README.md) | Required | ID of the monoforum |
-| `id` | `int` | Required | ID of the message sent by a monoforum admin |
+| `channel` | [`InputChannel`](../../type/InputChannel/README.md) | Required | ID of the monoforum. |
+| `id` | `int` | Required | ID of the message sent by a monoforum admin. |
 
 ## Result
 
@@ -31,7 +32,7 @@ Constructors that can be returned : [`userEmpty`](../../constructor/userEmpty/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNEL_INVALID` | The provided channel is invalid |
+| 400 | `CHANNEL_INVALID` | The provided channel is invalid. |
 
 ## Related
 

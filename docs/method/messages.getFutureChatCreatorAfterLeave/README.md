@@ -2,15 +2,16 @@
 
 # messages.getFutureChatCreatorAfterLeave
 
-Group/channel owners only: returns the ID of the user that will become the new owner of the group if we decide to leave the group, see here for more info on the full flow
+Group/channel owners only: returns the ID of the user that will become the new owner of the group if we decide to leave the group, see here for more info on the full flow.
 
 ```tl
 messages.getFutureChatCreatorAfterLeave#3b7d0ea6 peer:InputPeer = User;
 ```
 
 * ID : `#3b7d0ea6`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 223](../../layer/223/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.getFutureChatCreatorAfterLeave/](https://tl.liveproto.dev/method/messages.getFutureChatCreatorAfterLeave/)
 * Telegram docs : [core.telegram.org/method/messages.getFutureChatCreatorAfterLeave](https://core.telegram.org/method/messages.getFutureChatCreatorAfterLeave)
 
@@ -18,7 +19,7 @@ messages.getFutureChatCreatorAfterLeave#3b7d0ea6 peer:InputPeer = User;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | The basic group/supergroup/channel we're about to leave |
+| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | The basic group/supergroup/channel we're about to leave. |
 
 ## Result
 
@@ -30,7 +31,7 @@ Constructors that can be returned : [`userEmpty`](../../constructor/userEmpty/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNEL_ID_INVALID` | The specified supergroup ID is invalid |
+| 400 | `CHANNEL_ID_INVALID` | The specified supergroup ID is invalid. |
 
 ## Related
 

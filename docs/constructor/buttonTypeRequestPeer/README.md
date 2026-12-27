@@ -7,7 +7,7 @@ buttonTypeRequestPeer#4f58a237 flags:# button_id:int peer_type:RequestPeerType m
 ```
 
 * ID : `#4f58a237`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 229](../../layer/229/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/buttonTypeRequestPeer/](https://tl.liveproto.dev/constructor/buttonTypeRequestPeer/)
 * Telegram docs : [core.telegram.org/constructor/buttonTypeRequestPeer](https://core.telegram.org/constructor/buttonTypeRequestPeer)

@@ -7,7 +7,7 @@ inputBotInlineMessageRichMessage#b43df56c flags:# reply_markup:flags.2?ReplyMark
 ```
 
 * ID : `#b43df56c`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 227](../../layer/227/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputBotInlineMessageRichMessage/](https://tl.liveproto.dev/constructor/inputBotInlineMessageRichMessage/)
 * Telegram docs : [core.telegram.org/constructor/inputBotInlineMessageRichMessage](https://core.telegram.org/constructor/inputBotInlineMessageRichMessage)

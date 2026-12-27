@@ -9,7 +9,7 @@ messages.peerSettings#6880b94d settings:PeerSettings chats:Vector<Chat> users:Ve
 ```
 
 * ID : `#6880b94d`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 135](../../layer/135/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messages.peerSettings/](https://tl.liveproto.dev/constructor/messages.peerSettings/)
 * Telegram docs : [core.telegram.org/constructor/messages.peerSettings](https://core.telegram.org/constructor/messages.peerSettings)

@@ -9,8 +9,9 @@ messages.getCommonChats#e40ca104 user_id:InputUser max_id:long limit:int = messa
 ```
 
 * ID : `#e40ca104`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 58](../../layer/58/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.getCommonChats/](https://tl.liveproto.dev/method/messages.getCommonChats/)
 * Telegram docs : [core.telegram.org/method/messages.getCommonChats](https://core.telegram.org/method/messages.getCommonChats)
 
@@ -32,9 +33,9 @@ Constructors that can be returned : [`messages.chats`](../../constructor/message
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup |
-| 400 | `MSG_ID_INVALID` | Invalid message ID provided |
-| 400 | `USER_ID_INVALID` | The provided user ID is invalid |
+| 400 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup. |
+| 400 | `MSG_ID_INVALID` | Invalid message ID provided. |
+| 400 | `USER_ID_INVALID` | The provided user ID is invalid. |
 
 ## Related
 

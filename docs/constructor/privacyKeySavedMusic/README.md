@@ -9,7 +9,7 @@ privacyKeySavedMusic#ff7a571b = PrivacyKey;
 ```
 
 * ID : `#ff7a571b`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 217](../../layer/217/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/privacyKeySavedMusic/](https://tl.liveproto.dev/constructor/privacyKeySavedMusic/)
 * Telegram docs : [core.telegram.org/constructor/privacyKeySavedMusic](https://core.telegram.org/constructor/privacyKeySavedMusic)

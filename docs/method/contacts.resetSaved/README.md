@@ -2,15 +2,16 @@
 
 # contacts.resetSaved
 
-Removes all contacts without an associated Telegram account
+Removes all contacts without an associated Telegram account.
 
 ```tl
 contacts.resetSaved#879537f1 = Bool;
 ```
 
 * ID : `#879537f1`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 71](../../layer/71/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/contacts.resetSaved/](https://tl.liveproto.dev/method/contacts.resetSaved/)
 * Telegram docs : [core.telegram.org/method/contacts.resetSaved](https://core.telegram.org/method/contacts.resetSaved)
 

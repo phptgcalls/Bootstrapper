@@ -2,15 +2,16 @@
 
 # account.resetNotifySettings
 
-Resets all notification settings from users and groups
+Resets all notification settings from users and groups.
 
 ```tl
 account.resetNotifySettings#db7e1747 = Bool;
 ```
 
 * ID : `#db7e1747`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.resetNotifySettings/](https://tl.liveproto.dev/method/account.resetNotifySettings/)
 * Telegram docs : [core.telegram.org/method/account.resetNotifySettings](https://core.telegram.org/method/account.resetNotifySettings)
 

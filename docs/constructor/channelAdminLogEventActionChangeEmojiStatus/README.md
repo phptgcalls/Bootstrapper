@@ -9,7 +9,7 @@ channelAdminLogEventActionChangeEmojiStatus#3ea9feb1 prev_value:EmojiStatus new_
 ```
 
 * ID : `#3ea9feb1`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 168](../../layer/168/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/channelAdminLogEventActionChangeEmojiStatus/](https://tl.liveproto.dev/constructor/channelAdminLogEventActionChangeEmojiStatus/)
 * Telegram docs : [core.telegram.org/constructor/channelAdminLogEventActionChangeEmojiStatus](https://core.telegram.org/constructor/channelAdminLogEventActionChangeEmojiStatus)

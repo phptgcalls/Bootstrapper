@@ -9,7 +9,7 @@ phoneCallEmpty#5366c915 id:long = PhoneCall;
 ```
 
 * ID : `#5366c915`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 65](../../layer/65/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/phoneCallEmpty/](https://tl.liveproto.dev/constructor/phoneCallEmpty/)
 * Telegram docs : [core.telegram.org/constructor/phoneCallEmpty](https://core.telegram.org/constructor/phoneCallEmpty)

@@ -9,7 +9,7 @@ inputBotInlineMessageText#3dcd7a87 flags:# no_webpage:flags.0?true invert_media:
 ```
 
 * ID : `#3dcd7a87`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 45](../../layer/45/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputBotInlineMessageText/](https://tl.liveproto.dev/constructor/inputBotInlineMessageText/)
 * Telegram docs : [core.telegram.org/constructor/inputBotInlineMessageText](https://core.telegram.org/constructor/inputBotInlineMessageText)

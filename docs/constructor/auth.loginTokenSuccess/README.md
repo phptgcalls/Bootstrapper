@@ -9,7 +9,7 @@ auth.loginTokenSuccess#390d5c5e authorization:auth.Authorization = auth.LoginTok
 ```
 
 * ID : `#390d5c5e`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 107](../../layer/107/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/auth.loginTokenSuccess/](https://tl.liveproto.dev/constructor/auth.loginTokenSuccess/)
 * Telegram docs : [core.telegram.org/constructor/auth.loginTokenSuccess](https://core.telegram.org/constructor/auth.loginTokenSuccess)

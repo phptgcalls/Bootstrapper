@@ -9,7 +9,7 @@ groupCallDonor#ee430c85 flags:# top:flags.0?true my:flags.1?true peer_id:flags.3
 ```
 
 * ID : `#ee430c85`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 217](../../layer/217/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/groupCallDonor/](https://tl.liveproto.dev/constructor/groupCallDonor/)
 * Telegram docs : [core.telegram.org/constructor/groupCallDonor](https://core.telegram.org/constructor/groupCallDonor)

@@ -9,7 +9,7 @@ inputMediaPhoto#e3af4434 flags:# spoiler:flags.1?true live_photo:flags.2?true id
 ```
 
 * ID : `#e3af4434`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputMediaPhoto/](https://tl.liveproto.dev/constructor/inputMediaPhoto/)
 * Telegram docs : [core.telegram.org/constructor/inputMediaPhoto](https://core.telegram.org/constructor/inputMediaPhoto)

@@ -9,7 +9,7 @@ auth.codeTypeSms#72a3158c = auth.CodeType;
 ```
 
 * ID : `#72a3158c`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 50](../../layer/50/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/auth.codeTypeSms/](https://tl.liveproto.dev/constructor/auth.codeTypeSms/)
 * Telegram docs : [core.telegram.org/constructor/auth.codeTypeSms](https://core.telegram.org/constructor/auth.codeTypeSms)

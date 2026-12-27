@@ -9,7 +9,7 @@ starsRevenueStatus#febe5491 flags:# withdrawal_enabled:flags.0?true current_bala
 ```
 
 * ID : `#febe5491`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 182](../../layer/182/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/starsRevenueStatus/](https://tl.liveproto.dev/constructor/starsRevenueStatus/)
 * Telegram docs : [core.telegram.org/constructor/starsRevenueStatus](https://core.telegram.org/constructor/starsRevenueStatus)

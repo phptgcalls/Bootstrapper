@@ -9,7 +9,7 @@ payments.giveawayInfo#4367daa0 flags:# participating:flags.0?true preparing_resu
 ```
 
 * ID : `#4367daa0`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 166](../../layer/166/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/payments.giveawayInfo/](https://tl.liveproto.dev/constructor/payments.giveawayInfo/)
 * Telegram docs : [core.telegram.org/constructor/payments.giveawayInfo](https://core.telegram.org/constructor/payments.giveawayInfo)

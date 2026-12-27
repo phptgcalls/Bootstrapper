@@ -7,7 +7,7 @@ widgetQueryTypeSignData#192047dc wallet:UserWallet sign_data:DataJSON = WidgetQu
 ```
 
 * ID : `#192047dc`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 233](../../layer/233/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/widgetQueryTypeSignData/](https://tl.liveproto.dev/constructor/widgetQueryTypeSignData/)
 * Telegram docs : [core.telegram.org/constructor/widgetQueryTypeSignData](https://core.telegram.org/constructor/widgetQueryTypeSignData)

@@ -9,7 +9,7 @@ webPageAttributeUniqueStarGift#cf6f6db8 gift:StarGift = WebPageAttribute;
 ```
 
 * ID : `#cf6f6db8`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 197](../../layer/197/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/webPageAttributeUniqueStarGift/](https://tl.liveproto.dev/constructor/webPageAttributeUniqueStarGift/)
 * Telegram docs : [core.telegram.org/constructor/webPageAttributeUniqueStarGift](https://core.telegram.org/constructor/webPageAttributeUniqueStarGift)

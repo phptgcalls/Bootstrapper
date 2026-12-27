@@ -2,15 +2,16 @@
 
 # messages.getSavedDialogs
 
-Returns the current saved dialog list or monoforum topic list
+Returns the current saved dialog list or monoforum topic list .
 
 ```tl
 messages.getSavedDialogs#1e91fc99 flags:# exclude_pinned:flags.0?true parent_peer:flags.1?InputPeer offset_date:int offset_id:int offset_peer:InputPeer limit:int hash:long = messages.SavedDialogs;
 ```
 
 * ID : `#1e91fc99`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 170](../../layer/170/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.getSavedDialogs/](https://tl.liveproto.dev/method/messages.getSavedDialogs/)
 * Telegram docs : [core.telegram.org/method/messages.getSavedDialogs](https://core.telegram.org/method/messages.getSavedDialogs)
 
@@ -20,7 +21,7 @@ messages.getSavedDialogs#1e91fc99 flags:# exclude_pinned:flags.0?true parent_pee
 | --- | --- | --- | --- |
 | `flags` | `#` | Bit field | Flags, see TL conditional fields |
 | `exclude_pinned` | `true` | Flag `flags.0` | Exclude pinned dialogs |
-| `parent_peer` | [`InputPeer`](../../type/InputPeer/README.md) | Optional `flags.1` | If set, fetches the topic list of the passed monoforum, otherwise fetches the saved dialog list |
+| `parent_peer` | [`InputPeer`](../../type/InputPeer/README.md) | Optional `flags.1` | If set, fetches the topic list of the passed monoforum, otherwise fetches the saved dialog list. |
 | `offset_date` | `int` | Required | Offsets for pagination, for more info click here |
 | `offset_id` | `int` | Required | Offsets for pagination, for more info click here (top\_message ID used for pagination) |
 | `offset_peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | Offset peer for pagination |

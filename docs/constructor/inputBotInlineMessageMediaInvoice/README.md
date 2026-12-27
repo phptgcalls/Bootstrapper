@@ -9,7 +9,7 @@ inputBotInlineMessageMediaInvoice#d7e78225 flags:# title:string description:stri
 ```
 
 * ID : `#d7e78225`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 127](../../layer/127/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputBotInlineMessageMediaInvoice/](https://tl.liveproto.dev/constructor/inputBotInlineMessageMediaInvoice/)
 * Telegram docs : [core.telegram.org/constructor/inputBotInlineMessageMediaInvoice](https://core.telegram.org/constructor/inputBotInlineMessageMediaInvoice)

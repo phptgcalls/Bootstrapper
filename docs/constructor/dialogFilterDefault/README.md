@@ -9,7 +9,7 @@ dialogFilterDefault#363293ae = DialogFilter;
 ```
 
 * ID : `#363293ae`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 143](../../layer/143/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/dialogFilterDefault/](https://tl.liveproto.dev/constructor/dialogFilterDefault/)
 * Telegram docs : [core.telegram.org/constructor/dialogFilterDefault](https://core.telegram.org/constructor/dialogFilterDefault)

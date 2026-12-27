@@ -9,7 +9,7 @@ starsRating#1b0e4f07 flags:# level:int current_level_stars:long stars:long next_
 ```
 
 * ID : `#1b0e4f07`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 210](../../layer/210/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/starsRating/](https://tl.liveproto.dev/constructor/starsRating/)
 * Telegram docs : [core.telegram.org/constructor/starsRating](https://core.telegram.org/constructor/starsRating)

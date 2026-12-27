@@ -9,8 +9,9 @@ messages.editExportedChatInvite#bdca2f75 flags:# revoked:flags.2?true peer:Input
 ```
 
 * ID : `#bdca2f75`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 124](../../layer/124/README.md)
+* Who can use the method : Accounts and bots
 * LiveProto TL : [tl.liveproto.dev/method/messages.editExportedChatInvite/](https://tl.liveproto.dev/method/messages.editExportedChatInvite/)
 * Telegram docs : [core.telegram.org/method/messages.editExportedChatInvite](https://core.telegram.org/method/messages.editExportedChatInvite)
 
@@ -37,14 +38,14 @@ Constructors that can be returned : [`messages.exportedChatInvite`](../../constr
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup |
-| 400 | `CHAT_ADMIN_REQUIRED` | You must be an admin in this chat to do this |
-| 400 | `CHAT_INVITE_PERMANENT` | You can't set an expiration date on permanent invite links |
-| 403 | `CHAT_WRITE_FORBIDDEN` | You can't write in this chat |
-| 403 | `EDIT_BOT_INVITE_FORBIDDEN` | Normal users can't edit invites that were created by bots |
-| 400 | `INVITE_HASH_EXPIRED` | The invite link has expired |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
-| 400 | `USAGE_LIMIT_INVALID` | The specified usage limit is invalid |
+| 400 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup. |
+| 400 | `CHAT_ADMIN_REQUIRED` | You must be an admin in this chat to do this. |
+| 400 | `CHAT_INVITE_PERMANENT` | You can't set an expiration date on permanent invite links. |
+| 403 | `CHAT_WRITE_FORBIDDEN` | You can't write in this chat. |
+| 403 | `EDIT_BOT_INVITE_FORBIDDEN` | Normal users can't edit invites that were created by bots. |
+| 400 | `INVITE_HASH_EXPIRED` | The invite link has expired. |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
+| 400 | `USAGE_LIMIT_INVALID` | The specified usage limit is invalid. |
 
 ## Related
 

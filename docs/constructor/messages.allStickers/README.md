@@ -9,7 +9,7 @@ messages.allStickers#cdbbcebb hash:long sets:Vector<StickerSet> = messages.AllSt
 ```
 
 * ID : `#cdbbcebb`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 22](../../layer/22/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messages.allStickers/](https://tl.liveproto.dev/constructor/messages.allStickers/)
 * Telegram docs : [core.telegram.org/constructor/messages.allStickers](https://core.telegram.org/constructor/messages.allStickers)

@@ -9,7 +9,7 @@ inputPeerSelf#7da07ec9 = InputPeer;
 ```
 
 * ID : `#7da07ec9`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputPeerSelf/](https://tl.liveproto.dev/constructor/inputPeerSelf/)
 * Telegram docs : [core.telegram.org/constructor/inputPeerSelf](https://core.telegram.org/constructor/inputPeerSelf)

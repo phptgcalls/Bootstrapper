@@ -9,7 +9,7 @@ messages.composedMessageWithAI#90d7adfa flags:# result_text:TextWithEntities dif
 ```
 
 * ID : `#90d7adfa`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 224](../../layer/224/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messages.composedMessageWithAI/](https://tl.liveproto.dev/constructor/messages.composedMessageWithAI/)
 * Telegram docs : [core.telegram.org/constructor/messages.composedMessageWithAI](https://core.telegram.org/constructor/messages.composedMessageWithAI)

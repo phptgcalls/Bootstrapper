@@ -9,7 +9,7 @@ messageEntityDiffInsert#71777116 offset:int length:int = MessageEntity;
 ```
 
 * ID : `#71777116`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 224](../../layer/224/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messageEntityDiffInsert/](https://tl.liveproto.dev/constructor/messageEntityDiffInsert/)
 * Telegram docs : [core.telegram.org/constructor/messageEntityDiffInsert](https://core.telegram.org/constructor/messageEntityDiffInsert)

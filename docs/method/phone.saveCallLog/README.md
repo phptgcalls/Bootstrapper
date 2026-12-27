@@ -9,7 +9,8 @@ phone.saveCallLog#41248786 peer:InputPhoneCall file:InputFile = Bool;
 ```
 
 * ID : `#41248786`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/phone.saveCallLog/](https://tl.liveproto.dev/method/phone.saveCallLog/)
 * Telegram docs : [core.telegram.org/method/phone.saveCallLog](https://core.telegram.org/method/phone.saveCallLog)
 
@@ -30,7 +31,7 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CALL_PEER_INVALID` | The provided call peer object is invalid |
+| 400 | `CALL_PEER_INVALID` | The provided call peer object is invalid. |
 
 ## Related
 

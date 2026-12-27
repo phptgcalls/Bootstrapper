@@ -2,15 +2,16 @@
 
 # messages.readHistory
 
-Marks message history as read
+Marks message history as read.
 
 ```tl
 messages.readHistory#e306d3a peer:InputPeer max_id:int = messages.AffectedMessages;
 ```
 
 * ID : `#0e306d3a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
+* Who can use the method : Accounts only , Business connection
 * LiveProto TL : [tl.liveproto.dev/method/messages.readHistory/](https://tl.liveproto.dev/method/messages.readHistory/)
 * Telegram docs : [core.telegram.org/method/messages.readHistory](https://core.telegram.org/method/messages.readHistory)
 
@@ -31,11 +32,11 @@ Constructors that can be returned : [`messages.affectedMessages`](../../construc
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `BUSINESS_CONNECTION_INVALID` | The connection\_id passed to the wrapping [invokeWithBusinessConnection](../../method/invokeWithBusinessConnection/README.md) call is invalid |
-| 400 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup |
-| 400 | `CHAT_ID_INVALID` | The provided chat id is invalid |
-| 400 | `MSG_ID_INVALID` | Invalid message ID provided |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 400 | `BUSINESS_CONNECTION_INVALID` | The connection\_id passed to the wrapping [invokeWithBusinessConnection](../../method/invokeWithBusinessConnection/README.md) call is invalid. |
+| 400 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup. |
+| 400 | `CHAT_ID_INVALID` | The provided chat id is invalid. |
+| 400 | `MSG_ID_INVALID` | Invalid message ID provided. |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Related
 

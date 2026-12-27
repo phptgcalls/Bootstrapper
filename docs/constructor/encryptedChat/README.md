@@ -9,7 +9,7 @@ encryptedChat#61f0d4c7 id:int access_hash:long date:int admin_id:long participan
 ```
 
 * ID : `#61f0d4c7`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 8](../../layer/8/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/encryptedChat/](https://tl.liveproto.dev/constructor/encryptedChat/)
 * Telegram docs : [core.telegram.org/constructor/encryptedChat](https://core.telegram.org/constructor/encryptedChat)

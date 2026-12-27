@@ -9,8 +9,9 @@ contacts.resolveUsername#725afbbc flags:# username:string referer:flags.0?string
 ```
 
 * ID : `#725afbbc`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 20](../../layer/20/README.md)
+* Who can use the method : Accounts and bots
 * LiveProto TL : [tl.liveproto.dev/method/contacts.resolveUsername/](https://tl.liveproto.dev/method/contacts.resolveUsername/)
 * Telegram docs : [core.telegram.org/method/contacts.resolveUsername](https://core.telegram.org/method/contacts.resolveUsername)
 
@@ -20,7 +21,7 @@ contacts.resolveUsername#725afbbc flags:# username:string referer:flags.0?string
 | --- | --- | --- | --- |
 | `flags` | `#` | Bit field | Flags, see TL conditional fields |
 | `username` | `string` | Required | @username to resolve |
-| `referer` | `string` | Optional `flags.0` | Referrer ID from referral links |
+| `referer` | `string` | Optional `flags.0` | Referrer ID from referral links . |
 
 ## Result
 
@@ -32,10 +33,10 @@ Constructors that can be returned : [`contacts.resolvedPeer`](../../constructor/
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CONNECTION_LAYER_INVALID` | Layer invalid |
-| 400 | `STARREF_EXPIRED` | The specified referral link is invalid |
-| 400 | `USERNAME_INVALID` | The provided username is not valid |
-| 400 | `USERNAME_NOT_OCCUPIED` | The provided username is not occupied |
+| 400 | `CONNECTION_LAYER_INVALID` | Layer invalid. |
+| 400 | `STARREF_EXPIRED` | The specified referral link is invalid. |
+| 400 | `USERNAME_INVALID` | The provided username is not valid. |
+| 400 | `USERNAME_NOT_OCCUPIED` | The provided username is not occupied. |
 
 ## Layer history
 

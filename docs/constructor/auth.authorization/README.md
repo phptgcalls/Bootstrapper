@@ -9,7 +9,7 @@ auth.authorization#2ea2c0d4 flags:# setup_password_required:flags.1?true otherwi
 ```
 
 * ID : `#2ea2c0d4`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/auth.authorization/](https://tl.liveproto.dev/constructor/auth.authorization/)
 * Telegram docs : [core.telegram.org/constructor/auth.authorization](https://core.telegram.org/constructor/auth.authorization)

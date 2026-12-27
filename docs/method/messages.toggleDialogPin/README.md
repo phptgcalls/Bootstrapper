@@ -9,8 +9,9 @@ messages.toggleDialogPin#a731e257 flags:# pinned:flags.0?true peer:InputDialogPe
 ```
 
 * ID : `#a731e257`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 61](../../layer/61/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.toggleDialogPin/](https://tl.liveproto.dev/method/messages.toggleDialogPin/)
 * Telegram docs : [core.telegram.org/method/messages.toggleDialogPin](https://core.telegram.org/method/messages.toggleDialogPin)
 
@@ -32,10 +33,10 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup |
-| 400 | `PEER_HISTORY_EMPTY` | You can't pin an empty chat with a user |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
-| 400 | `PINNED_DIALOGS_TOO_MUCH` | Too many pinned dialogs |
+| 400 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup. |
+| 400 | `PEER_HISTORY_EMPTY` | You can't pin an empty chat with a user. |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
+| 400 | `PINNED_DIALOGS_TOO_MUCH` | Too many pinned dialogs. |
 
 ## Related
 

@@ -9,8 +9,9 @@ messages.getDialogUnreadMarks#21202222 flags:# parent_peer:flags.0?InputPeer = V
 ```
 
 * ID : `#21202222`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 82](../../layer/82/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.getDialogUnreadMarks/](https://tl.liveproto.dev/method/messages.getDialogUnreadMarks/)
 * Telegram docs : [core.telegram.org/method/messages.getDialogUnreadMarks](https://core.telegram.org/method/messages.getDialogUnreadMarks)
 
@@ -19,7 +20,7 @@ messages.getDialogUnreadMarks#21202222 flags:# parent_peer:flags.0?InputPeer = V
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
 | `flags` | `#` | Bit field | Flags, see TL conditional fields |
-| `parent_peer` | [`InputPeer`](../../type/InputPeer/README.md) | Optional `flags.0` | Can be equal to the ID of a monoforum, to fetch monoforum topics manually marked as unread |
+| `parent_peer` | [`InputPeer`](../../type/InputPeer/README.md) | Optional `flags.0` | Can be equal to the ID of a monoforum, to fetch monoforum topics manually marked as unread. |
 
 ## Result
 

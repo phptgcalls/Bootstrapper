@@ -2,15 +2,16 @@
 
 # upload.reuploadCdnFile
 
-Request a reupload of a certain file to a CDN DC
+Request a reupload of a certain file to a CDN DC.
 
 ```tl
 upload.reuploadCdnFile#9b2754a8 file_token:bytes request_token:bytes = Vector<FileHash>;
 ```
 
 * ID : `#9b2754a8`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 66](../../layer/66/README.md)
+* Who can use the method : Accounts and bots
 * LiveProto TL : [tl.liveproto.dev/method/upload.reuploadCdnFile/](https://tl.liveproto.dev/method/upload.reuploadCdnFile/)
 * Telegram docs : [core.telegram.org/method/upload.reuploadCdnFile](https://core.telegram.org/method/upload.reuploadCdnFile)
 
@@ -31,12 +32,12 @@ Constructors that can be returned : [`fileHash`](../../constructor/fileHash/READ
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CDN_METHOD_INVALID` | You can't call this method in a CDN DC |
-| 500 | `CDN_UPLOAD_TIMEOUT` | A server-side timeout occurred while reuploading the file to the CDN DC |
-| 400 | `FILE_TOKEN_INVALID` | The master DC did not accept the file\_token (e.g., the token has expired). Continue downloading the file from the master DC using [upload.getFile](../../method/upload.getFile/README.md) |
-| 400 | `LOCATION_INVALID` | The provided location is invalid |
-| 400 | `REQUEST_TOKEN_INVALID` | The master DC did not accept the request\_token from the CDN DC. Continue downloading the file from the master DC using [upload.getFile](../../method/upload.getFile/README.md) |
-| 400 | `RSA_DECRYPT_FAILED` | Internal RSA decryption failed |
+| 400 | `CDN_METHOD_INVALID` | You can't call this method in a CDN DC. |
+| 500 | `CDN_UPLOAD_TIMEOUT` | A server-side timeout occurred while reuploading the file to the CDN DC. |
+| 400 | `FILE_TOKEN_INVALID` | The master DC did not accept the file\_token (e.g., the token has expired). Continue downloading the file from the master DC using [upload.getFile](../../method/upload.getFile/README.md). |
+| 400 | `LOCATION_INVALID` | The provided location is invalid. |
+| 400 | `REQUEST_TOKEN_INVALID` | The master DC did not accept the request\_token from the CDN DC. Continue downloading the file from the master DC using [upload.getFile](../../method/upload.getFile/README.md). |
+| 400 | `RSA_DECRYPT_FAILED` | Internal RSA decryption failed. |
 
 ## Related
 

@@ -7,7 +7,7 @@ textBotCommand#2ff29d3 text:RichText = RichText;
 ```
 
 * ID : `#02ff29d3`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 227](../../layer/227/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/textBotCommand/](https://tl.liveproto.dev/constructor/textBotCommand/)
 * Telegram docs : [core.telegram.org/constructor/textBotCommand](https://core.telegram.org/constructor/textBotCommand)

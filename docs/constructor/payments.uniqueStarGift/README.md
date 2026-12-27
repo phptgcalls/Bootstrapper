@@ -9,7 +9,7 @@ payments.uniqueStarGift#416c56e8 gift:StarGift chats:Vector<Chat> users:Vector<U
 ```
 
 * ID : `#416c56e8`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 197](../../layer/197/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/payments.uniqueStarGift/](https://tl.liveproto.dev/constructor/payments.uniqueStarGift/)
 * Telegram docs : [core.telegram.org/constructor/payments.uniqueStarGift](https://core.telegram.org/constructor/payments.uniqueStarGift)

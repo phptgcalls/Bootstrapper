@@ -2,15 +2,16 @@
 
 # users.getRequirementsToContact
 
-Check whether we can write to the specified users, used to implement bulk checks for Premium-only messages and paid messages
+Check whether we can write to the specified users, used to implement bulk checks for Premium-only messages and paid messages .
 
 ```tl
 users.getRequirementsToContact#d89a83a3 id:Vector<InputUser> = Vector<RequirementToContact>;
 ```
 
 * ID : `#d89a83a3`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 200](../../layer/200/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/users.getRequirementsToContact/](https://tl.liveproto.dev/method/users.getRequirementsToContact/)
 * Telegram docs : [core.telegram.org/method/users.getRequirementsToContact](https://core.telegram.org/method/users.getRequirementsToContact)
 
@@ -18,7 +19,7 @@ users.getRequirementsToContact#d89a83a3 id:Vector<InputUser> = Vector<Requiremen
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `id` | `Vector<`[`InputUser`](../../type/InputUser/README.md)`>` | Required | Users to check |
+| `id` | `Vector<`[`InputUser`](../../type/InputUser/README.md)`>` | Required | Users to check. |
 
 ## Result
 

@@ -7,7 +7,7 @@ communities.peerLinkRequests#2244afad flags:# total_count:int requests:Vector<Co
 ```
 
 * ID : `#2244afad`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 228](../../layer/228/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/communities.peerLinkRequests/](https://tl.liveproto.dev/constructor/communities.peerLinkRequests/)
 * Telegram docs : [core.telegram.org/constructor/communities.peerLinkRequests](https://core.telegram.org/constructor/communities.peerLinkRequests)

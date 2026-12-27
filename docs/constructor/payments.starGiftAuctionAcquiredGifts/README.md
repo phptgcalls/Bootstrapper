@@ -9,7 +9,7 @@ payments.starGiftAuctionAcquiredGifts#7d5bd1f0 gifts:Vector<StarGiftAuctionAcqui
 ```
 
 * ID : `#7d5bd1f0`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 218](../../layer/218/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/payments.starGiftAuctionAcquiredGifts/](https://tl.liveproto.dev/constructor/payments.starGiftAuctionAcquiredGifts/)
 * Telegram docs : [core.telegram.org/constructor/payments.starGiftAuctionAcquiredGifts](https://core.telegram.org/constructor/payments.starGiftAuctionAcquiredGifts)

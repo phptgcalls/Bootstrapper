@@ -2,15 +2,16 @@
 
 # bots.checkUsername
 
-Check whether a username is available and valid for use when creating a managed bot
+Check whether a username is available and valid for use when creating a managed bot .
 
 ```tl
 bots.checkUsername#e3ac4c61 flags:# additional:flags.0?true username:string = Bool;
 ```
 
 * ID : `#e3ac4c61`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 224](../../layer/224/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/bots.checkUsername/](https://tl.liveproto.dev/method/bots.checkUsername/)
 * Telegram docs : [core.telegram.org/method/bots.checkUsername](https://core.telegram.org/method/bots.checkUsername)
 
@@ -32,9 +33,9 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `USERNAME_INVALID` | The provided username is not valid |
-| 400 | `USERNAME_OCCUPIED` | The provided username is already occupied |
-| 400 | `USERNAME_SUFFIX_MISSING` | The required bot suffix is missing from the passed username |
+| 400 | `USERNAME_INVALID` | The provided username is not valid. |
+| 400 | `USERNAME_OCCUPIED` | The provided username is already occupied. |
+| 400 | `USERNAME_SUFFIX_MISSING` | The required bot suffix is missing from the passed username. |
 
 ## Related
 

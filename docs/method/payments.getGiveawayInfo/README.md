@@ -2,15 +2,16 @@
 
 # payments.getGiveawayInfo
 
-Obtain information about a Telegram Premium giveaway
+Obtain information about a Telegram Premium giveaway .
 
 ```tl
 payments.getGiveawayInfo#f4239425 peer:InputPeer msg_id:int = payments.GiveawayInfo;
 ```
 
 * ID : `#f4239425`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 166](../../layer/166/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/payments.getGiveawayInfo/](https://tl.liveproto.dev/method/payments.getGiveawayInfo/)
 * Telegram docs : [core.telegram.org/method/payments.getGiveawayInfo](https://core.telegram.org/method/payments.getGiveawayInfo)
 
@@ -18,7 +19,7 @@ payments.getGiveawayInfo#f4239425 peer:InputPeer msg_id:int = payments.GiveawayI
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | The peer where the giveaway was posted |
+| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | The peer where the giveaway was posted. |
 | `msg_id` | `int` | Required | Message ID of the [messageActionGiveawayLaunch](../../constructor/messageActionGiveawayLaunch/README.md) service message |
 
 ## Result
@@ -31,8 +32,8 @@ Constructors that can be returned : [`payments.giveawayInfo`](../../constructor/
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `MESSAGE_ID_INVALID` | The provided message id is invalid |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 400 | `MESSAGE_ID_INVALID` | The provided message id is invalid. |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Related
 

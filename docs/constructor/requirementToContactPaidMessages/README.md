@@ -9,7 +9,7 @@ requirementToContactPaidMessages#b4f67e93 stars_amount:long = RequirementToConta
 ```
 
 * ID : `#b4f67e93`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 200](../../layer/200/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/requirementToContactPaidMessages/](https://tl.liveproto.dev/constructor/requirementToContactPaidMessages/)
 * Telegram docs : [core.telegram.org/constructor/requirementToContactPaidMessages](https://core.telegram.org/constructor/requirementToContactPaidMessages)

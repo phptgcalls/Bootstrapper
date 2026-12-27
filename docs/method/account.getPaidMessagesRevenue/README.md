@@ -2,15 +2,16 @@
 
 # account.getPaidMessagesRevenue
 
-Get the number of stars we have received from the specified user thanks to paid messages ; the received amount will be equal to the sent amount multiplied by stars\_paid\_message\_commission\_permille divided by 1000
+Get the number of stars we have received from the specified user thanks to paid messages ; the received amount will be equal to the sent amount multiplied by stars\_paid\_message\_commission\_permille divided by 1000.
 
 ```tl
 account.getPaidMessagesRevenue#19ba4a67 flags:# parent_peer:flags.0?InputPeer user_id:InputUser = account.PaidMessagesRevenue;
 ```
 
 * ID : `#19ba4a67`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 200](../../layer/200/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.getPaidMessagesRevenue/](https://tl.liveproto.dev/method/account.getPaidMessagesRevenue/)
 * Telegram docs : [core.telegram.org/method/account.getPaidMessagesRevenue](https://core.telegram.org/method/account.getPaidMessagesRevenue)
 
@@ -19,8 +20,8 @@ account.getPaidMessagesRevenue#19ba4a67 flags:# parent_peer:flags.0?InputPeer us
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
 | `flags` | `#` | Bit field | Flags, see TL conditional fields |
-| `parent_peer` | [`InputPeer`](../../type/InputPeer/README.md) | Optional `flags.0` | If set, can contain the ID of a monoforum (channel direct messages) to obtain the number of stars the user has spent to send us direct messages via the channel |
-| `user_id` | [`InputUser`](../../type/InputUser/README.md) | Required | The user that paid to send us messages |
+| `parent_peer` | [`InputPeer`](../../type/InputPeer/README.md) | Optional `flags.0` | If set, can contain the ID of a monoforum (channel direct messages) to obtain the number of stars the user has spent to send us direct messages via the channel. |
+| `user_id` | [`InputUser`](../../type/InputUser/README.md) | Required | The user that paid to send us messages. |
 
 ## Result
 
@@ -32,8 +33,8 @@ Constructors that can be returned : [`account.paidMessagesRevenue`](../../constr
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `PARENT_PEER_INVALID` | The specified parent\_peer is invalid |
-| 400 | `USER_ID_INVALID` | The provided user ID is invalid |
+| 400 | `PARENT_PEER_INVALID` | The specified parent\_peer is invalid. |
+| 400 | `USER_ID_INVALID` | The provided user ID is invalid. |
 
 ## Related
 

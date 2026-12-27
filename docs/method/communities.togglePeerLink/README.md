@@ -7,7 +7,7 @@ communities.togglePeerLink#736dcfea flags:# visible:flags.0?true hidden:flags.1?
 ```
 
 * ID : `#736dcfea`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 228](../../layer/228/README.md)
 * LiveProto TL : [tl.liveproto.dev/method/communities.togglePeerLink/](https://tl.liveproto.dev/method/communities.togglePeerLink/)
 * Telegram docs : [core.telegram.org/method/communities.togglePeerLink](https://core.telegram.org/method/communities.togglePeerLink)

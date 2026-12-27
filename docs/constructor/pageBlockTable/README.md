@@ -9,7 +9,7 @@ pageBlockTable#bf4dea82 flags:# bordered:flags.0?true striped:flags.1?true compa
 ```
 
 * ID : `#bf4dea82`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 88](../../layer/88/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/pageBlockTable/](https://tl.liveproto.dev/constructor/pageBlockTable/)
 * Telegram docs : [core.telegram.org/constructor/pageBlockTable](https://core.telegram.org/constructor/pageBlockTable)

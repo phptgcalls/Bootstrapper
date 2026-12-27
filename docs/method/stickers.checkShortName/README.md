@@ -9,8 +9,9 @@ stickers.checkShortName#284b3639 short_name:string = Bool;
 ```
 
 * ID : `#284b3639`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 130](../../layer/130/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/stickers.checkShortName/](https://tl.liveproto.dev/method/stickers.checkShortName/)
 * Telegram docs : [core.telegram.org/method/stickers.checkShortName](https://core.telegram.org/method/stickers.checkShortName)
 
@@ -30,8 +31,8 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `SHORT_NAME_INVALID` | The specified short name is invalid |
-| 400 | `SHORT_NAME_OCCUPIED` | The specified short name is already in use |
+| 400 | `SHORT_NAME_INVALID` | The specified short name is invalid. |
+| 400 | `SHORT_NAME_OCCUPIED` | The specified short name is already in use. |
 
 ## Related
 

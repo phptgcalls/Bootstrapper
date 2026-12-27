@@ -9,8 +9,9 @@ messages.getRecentStickers#9da9403b flags:# attached:flags.0?true hash:long = me
 ```
 
 * ID : `#9da9403b`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 54](../../layer/54/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.getRecentStickers/](https://tl.liveproto.dev/method/messages.getRecentStickers/)
 * Telegram docs : [core.telegram.org/method/messages.getRecentStickers](https://core.telegram.org/method/messages.getRecentStickers)
 
@@ -20,7 +21,7 @@ messages.getRecentStickers#9da9403b flags:# attached:flags.0?true hash:long = me
 | --- | --- | --- | --- |
 | `flags` | `#` | Bit field | Flags, see TL conditional fields |
 | `attached` | `true` | Flag `flags.0` | Get stickers recently attached to photo or video files |
-| `hash` | `long` | Required | Hash used for caching, for more info click here |
+| `hash` | `long` | Required | Hash used for caching, for more info click here. |
 
 ## Result
 

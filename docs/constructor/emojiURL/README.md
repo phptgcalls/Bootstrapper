@@ -9,7 +9,7 @@ emojiURL#a575739d url:string = EmojiURL;
 ```
 
 * ID : `#a575739d`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 97](../../layer/97/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/emojiURL/](https://tl.liveproto.dev/constructor/emojiURL/)
 * Telegram docs : [core.telegram.org/constructor/emojiURL](https://core.telegram.org/constructor/emojiURL)

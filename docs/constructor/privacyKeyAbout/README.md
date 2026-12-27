@@ -9,7 +9,7 @@ privacyKeyAbout#a486b761 = PrivacyKey;
 ```
 
 * ID : `#a486b761`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 159](../../layer/159/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/privacyKeyAbout/](https://tl.liveproto.dev/constructor/privacyKeyAbout/)
 * Telegram docs : [core.telegram.org/constructor/privacyKeyAbout](https://core.telegram.org/constructor/privacyKeyAbout)

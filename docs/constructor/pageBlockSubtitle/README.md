@@ -9,7 +9,7 @@ pageBlockSubtitle#8ffa9a1f text:RichText = PageBlock;
 ```
 
 * ID : `#8ffa9a1f`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 59](../../layer/59/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/pageBlockSubtitle/](https://tl.liveproto.dev/constructor/pageBlockSubtitle/)
 * Telegram docs : [core.telegram.org/constructor/pageBlockSubtitle](https://core.telegram.org/constructor/pageBlockSubtitle)

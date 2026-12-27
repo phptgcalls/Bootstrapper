@@ -9,7 +9,7 @@ inputMessagesFilterMusic#3751b49e = MessagesFilter;
 ```
 
 * ID : `#3751b49e`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 46](../../layer/46/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputMessagesFilterMusic/](https://tl.liveproto.dev/constructor/inputMessagesFilterMusic/)
 * Telegram docs : [core.telegram.org/constructor/inputMessagesFilterMusic](https://core.telegram.org/constructor/inputMessagesFilterMusic)

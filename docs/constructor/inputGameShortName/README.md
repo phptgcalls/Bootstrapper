@@ -9,7 +9,7 @@ inputGameShortName#c331e80a bot_id:InputUser short_name:string = InputGame;
 ```
 
 * ID : `#c331e80a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 57](../../layer/57/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputGameShortName/](https://tl.liveproto.dev/constructor/inputGameShortName/)
 * Telegram docs : [core.telegram.org/constructor/inputGameShortName](https://core.telegram.org/constructor/inputGameShortName)

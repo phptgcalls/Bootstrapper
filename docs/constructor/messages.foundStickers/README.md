@@ -9,7 +9,7 @@ messages.foundStickers#82c9e290 flags:# next_offset:flags.0?int hash:long sticke
 ```
 
 * ID : `#82c9e290`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 195](../../layer/195/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messages.foundStickers/](https://tl.liveproto.dev/constructor/messages.foundStickers/)
 * Telegram docs : [core.telegram.org/constructor/messages.foundStickers](https://core.telegram.org/constructor/messages.foundStickers)

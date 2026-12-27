@@ -9,7 +9,7 @@ encryptedChatRequested#48f1d94c flags:# folder_id:flags.0?int id:int access_hash
 ```
 
 * ID : `#48f1d94c`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 8](../../layer/8/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/encryptedChatRequested/](https://tl.liveproto.dev/constructor/encryptedChatRequested/)
 * Telegram docs : [core.telegram.org/constructor/encryptedChatRequested](https://core.telegram.org/constructor/encryptedChatRequested)

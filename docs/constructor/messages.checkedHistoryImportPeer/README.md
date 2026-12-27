@@ -9,7 +9,7 @@ messages.checkedHistoryImportPeer#a24de717 confirm_text:string = messages.Checke
 ```
 
 * ID : `#a24de717`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 125](../../layer/125/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messages.checkedHistoryImportPeer/](https://tl.liveproto.dev/constructor/messages.checkedHistoryImportPeer/)
 * Telegram docs : [core.telegram.org/constructor/messages.checkedHistoryImportPeer](https://core.telegram.org/constructor/messages.checkedHistoryImportPeer)

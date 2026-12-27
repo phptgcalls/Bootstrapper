@@ -7,7 +7,7 @@ wallet.tonConnectClaimRequest#66b57b41 flags:# declined:flags.1?true session_id:
 ```
 
 * ID : `#66b57b41`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 230](../../layer/230/README.md)
 * LiveProto TL : [tl.liveproto.dev/method/wallet.tonConnectClaimRequest/](https://tl.liveproto.dev/method/wallet.tonConnectClaimRequest/)
 * Telegram docs : [core.telegram.org/method/wallet.tonConnectClaimRequest](https://core.telegram.org/method/wallet.tonConnectClaimRequest)

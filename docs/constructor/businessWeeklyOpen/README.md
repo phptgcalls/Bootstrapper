@@ -9,7 +9,7 @@ businessWeeklyOpen#120b1ab9 start_minute:int end_minute:int = BusinessWeeklyOpen
 ```
 
 * ID : `#120b1ab9`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 176](../../layer/176/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/businessWeeklyOpen/](https://tl.liveproto.dev/constructor/businessWeeklyOpen/)
 * Telegram docs : [core.telegram.org/constructor/businessWeeklyOpen](https://core.telegram.org/constructor/businessWeeklyOpen)

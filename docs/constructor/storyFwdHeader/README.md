@@ -9,7 +9,7 @@ storyFwdHeader#b826e150 flags:# modified:flags.3?true from:flags.0?Peer from_nam
 ```
 
 * ID : `#b826e150`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 167](../../layer/167/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/storyFwdHeader/](https://tl.liveproto.dev/constructor/storyFwdHeader/)
 * Telegram docs : [core.telegram.org/constructor/storyFwdHeader](https://core.telegram.org/constructor/storyFwdHeader)

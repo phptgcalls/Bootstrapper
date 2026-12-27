@@ -9,8 +9,9 @@ payments.getBankCardData#2e79d779 number:string = payments.BankCardData;
 ```
 
 * ID : `#2e79d779`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 110](../../layer/110/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/payments.getBankCardData/](https://tl.liveproto.dev/method/payments.getBankCardData/)
 * Telegram docs : [core.telegram.org/method/payments.getBankCardData](https://core.telegram.org/method/payments.getBankCardData)
 
@@ -30,7 +31,7 @@ Constructors that can be returned : [`payments.bankCardData`](../../constructor/
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `BANK_CARD_NUMBER_INVALID` | The specified card number is invalid |
+| 400 | `BANK_CARD_NUMBER_INVALID` | The specified card number is invalid. |
 
 ## Layer history
 

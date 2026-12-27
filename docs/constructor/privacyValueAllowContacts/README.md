@@ -9,7 +9,7 @@ privacyValueAllowContacts#fffe1bac = PrivacyRule;
 ```
 
 * ID : `#fffe1bac`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 19](../../layer/19/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/privacyValueAllowContacts/](https://tl.liveproto.dev/constructor/privacyValueAllowContacts/)
 * Telegram docs : [core.telegram.org/constructor/privacyValueAllowContacts](https://core.telegram.org/constructor/privacyValueAllowContacts)

@@ -9,7 +9,7 @@ messageMediaGame#fdb19008 game:Game = MessageMedia;
 ```
 
 * ID : `#fdb19008`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 57](../../layer/57/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messageMediaGame/](https://tl.liveproto.dev/constructor/messageMediaGame/)
 * Telegram docs : [core.telegram.org/constructor/messageMediaGame](https://core.telegram.org/constructor/messageMediaGame)

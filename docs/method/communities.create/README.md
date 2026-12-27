@@ -7,7 +7,7 @@ communities.create#a63859ec flags:# hidden:flags.1?true title:string about:flags
 ```
 
 * ID : `#a63859ec`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 228](../../layer/228/README.md)
 * LiveProto TL : [tl.liveproto.dev/method/communities.create/](https://tl.liveproto.dev/method/communities.create/)
 * Telegram docs : [core.telegram.org/method/communities.create](https://core.telegram.org/method/communities.create)

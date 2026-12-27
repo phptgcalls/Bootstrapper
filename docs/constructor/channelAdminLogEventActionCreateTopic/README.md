@@ -9,7 +9,7 @@ channelAdminLogEventActionCreateTopic#58707d28 topic:ForumTopic = ChannelAdminLo
 ```
 
 * ID : `#58707d28`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 148](../../layer/148/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/channelAdminLogEventActionCreateTopic/](https://tl.liveproto.dev/constructor/channelAdminLogEventActionCreateTopic/)
 * Telegram docs : [core.telegram.org/constructor/channelAdminLogEventActionCreateTopic](https://core.telegram.org/constructor/channelAdminLogEventActionCreateTopic)

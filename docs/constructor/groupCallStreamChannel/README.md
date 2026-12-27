@@ -9,7 +9,7 @@ groupCallStreamChannel#80eb48af channel:int scale:int last_timestamp_ms:long = G
 ```
 
 * ID : `#80eb48af`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 139](../../layer/139/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/groupCallStreamChannel/](https://tl.liveproto.dev/constructor/groupCallStreamChannel/)
 * Telegram docs : [core.telegram.org/constructor/groupCallStreamChannel](https://core.telegram.org/constructor/groupCallStreamChannel)

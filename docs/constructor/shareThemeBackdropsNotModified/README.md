@@ -7,7 +7,7 @@ shareThemeBackdropsNotModified#7a3f6dff = ShareThemeBackdrops;
 ```
 
 * ID : `#7a3f6dff`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 232](../../layer/232/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/shareThemeBackdropsNotModified/](https://tl.liveproto.dev/constructor/shareThemeBackdropsNotModified/)
 * Telegram docs : [core.telegram.org/constructor/shareThemeBackdropsNotModified](https://core.telegram.org/constructor/shareThemeBackdropsNotModified)

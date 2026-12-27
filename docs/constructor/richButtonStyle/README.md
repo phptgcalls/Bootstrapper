@@ -7,7 +7,7 @@ richButtonStyle#3c610bd flags:# bg_primary:flags.0?true bg_danger:flags.1?true b
 ```
 
 * ID : `#03c610bd`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 229](../../layer/229/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/richButtonStyle/](https://tl.liveproto.dev/constructor/richButtonStyle/)
 * Telegram docs : [core.telegram.org/constructor/richButtonStyle](https://core.telegram.org/constructor/richButtonStyle)

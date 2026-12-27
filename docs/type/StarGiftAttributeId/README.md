@@ -26,9 +26,9 @@ starGiftAttributeIdBackdrop#1f01c757 backdrop_id:int = StarGiftAttributeId;
 
 ## Used by
 
-### Accepted by 1
+### Accepted by 2
 
-[`payments.getResaleStarGifts`](../../method/payments.getResaleStarGifts/README.md)
+[`payments.getResaleStarGifts`](../../method/payments.getResaleStarGifts/README.md) , [`payments.getResaleStarGiftsMerged`](../../method/payments.getResaleStarGiftsMerged/README.md)
 
 ### Contained in 1
 

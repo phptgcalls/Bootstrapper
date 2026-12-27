@@ -2,15 +2,16 @@
 
 # account.getChannelRestrictedStatusEmojis
 
-Returns fetch the full list of custom emoji IDs that cannot be used in channel emoji statuses
+Returns fetch the full list of custom emoji IDs that cannot be used in channel emoji statuses .
 
 ```tl
 account.getChannelRestrictedStatusEmojis#35a9e0d5 hash:long = EmojiList;
 ```
 
 * ID : `#35a9e0d5`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 168](../../layer/168/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.getChannelRestrictedStatusEmojis/](https://tl.liveproto.dev/method/account.getChannelRestrictedStatusEmojis/)
 * Telegram docs : [core.telegram.org/method/account.getChannelRestrictedStatusEmojis](https://core.telegram.org/method/account.getChannelRestrictedStatusEmojis)
 
@@ -18,7 +19,7 @@ account.getChannelRestrictedStatusEmojis#35a9e0d5 hash:long = EmojiList;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `hash` | `long` | Required | Hash used for caching, for more info click here |
+| `hash` | `long` | Required | Hash used for caching, for more info click here. |
 
 ## Result
 

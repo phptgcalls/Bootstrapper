@@ -9,7 +9,7 @@ inputDocumentEmpty#72f0eaae = InputDocument;
 ```
 
 * ID : `#72f0eaae`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 10](../../layer/10/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputDocumentEmpty/](https://tl.liveproto.dev/constructor/inputDocumentEmpty/)
 * Telegram docs : [core.telegram.org/constructor/inputDocumentEmpty](https://core.telegram.org/constructor/inputDocumentEmpty)

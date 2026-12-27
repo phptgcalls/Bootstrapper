@@ -2,15 +2,16 @@
 
 # messages.getMessages
 
-Returns the list of messages by their IDs
+Returns the list of messages by their IDs.
 
 ```tl
 messages.getMessages#63c66506 id:Vector<InputMessage> = messages.Messages;
 ```
 
 * ID : `#63c66506`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
+* Who can use the method : Accounts and bots
 * LiveProto TL : [tl.liveproto.dev/method/messages.getMessages/](https://tl.liveproto.dev/method/messages.getMessages/)
 * Telegram docs : [core.telegram.org/method/messages.getMessages](https://core.telegram.org/method/messages.getMessages)
 
@@ -30,8 +31,8 @@ Constructors that can be returned : [`messages.messages`](../../constructor/mess
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `MESSAGE_ID_INVALID` | The provided message id is invalid |
-| 400 | `MSG_ID_INVALID` | Invalid message ID provided |
+| 400 | `MESSAGE_ID_INVALID` | The provided message id is invalid. |
+| 400 | `MSG_ID_INVALID` | Invalid message ID provided. |
 
 ## Related
 

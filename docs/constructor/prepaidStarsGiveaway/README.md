@@ -9,7 +9,7 @@ prepaidStarsGiveaway#9a9d77e0 id:long stars:long quantity:int boosts:int date:in
 ```
 
 * ID : `#9a9d77e0`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 187](../../layer/187/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/prepaidStarsGiveaway/](https://tl.liveproto.dev/constructor/prepaidStarsGiveaway/)
 * Telegram docs : [core.telegram.org/constructor/prepaidStarsGiveaway](https://core.telegram.org/constructor/prepaidStarsGiveaway)

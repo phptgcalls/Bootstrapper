@@ -9,7 +9,7 @@ stories.albumsNotModified#564edaeb = stories.Albums;
 ```
 
 * ID : `#564edaeb`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 211](../../layer/211/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/stories.albumsNotModified/](https://tl.liveproto.dev/constructor/stories.albumsNotModified/)
 * Telegram docs : [core.telegram.org/constructor/stories.albumsNotModified](https://core.telegram.org/constructor/stories.albumsNotModified)

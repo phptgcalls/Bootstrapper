@@ -2,15 +2,16 @@
 
 # messages.deleteQuickReplyMessages
 
-Delete one or more messages from a quick reply shortcut. This will also emit an [updateDeleteQuickReplyMessages](../../constructor/updateDeleteQuickReplyMessages/README.md) update
+Delete one or more messages from a quick reply shortcut. This will also emit an [updateDeleteQuickReplyMessages](../../constructor/updateDeleteQuickReplyMessages/README.md) update.
 
 ```tl
 messages.deleteQuickReplyMessages#e105e910 shortcut_id:int id:Vector<int> = Updates;
 ```
 
 * ID : `#e105e910`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 176](../../layer/176/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.deleteQuickReplyMessages/](https://tl.liveproto.dev/method/messages.deleteQuickReplyMessages/)
 * Telegram docs : [core.telegram.org/method/messages.deleteQuickReplyMessages](https://core.telegram.org/method/messages.deleteQuickReplyMessages)
 
@@ -18,8 +19,8 @@ messages.deleteQuickReplyMessages#e105e910 shortcut_id:int id:Vector<int> = Upda
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `shortcut_id` | `int` | Required | Shortcut ID |
-| `id` | `Vector<int>` | Required | IDs of shortcut messages to delete |
+| `shortcut_id` | `int` | Required | Shortcut ID. |
+| `id` | `Vector<int>` | Required | IDs of shortcut messages to delete. |
 
 ## Result
 
@@ -31,7 +32,7 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `SHORTCUT_INVALID` | The specified shortcut is invalid |
+| 400 | `SHORTCUT_INVALID` | The specified shortcut is invalid. |
 
 ## Related
 

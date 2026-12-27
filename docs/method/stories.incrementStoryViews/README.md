@@ -2,15 +2,16 @@
 
 # stories.incrementStoryViews
 
-Increment the view counter of one or more stories
+Increment the view counter of one or more stories.
 
 ```tl
 stories.incrementStoryViews#b2028afb peer:InputPeer id:Vector<int> = Bool;
 ```
 
 * ID : `#b2028afb`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 160](../../layer/160/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/stories.incrementStoryViews/](https://tl.liveproto.dev/method/stories.incrementStoryViews/)
 * Telegram docs : [core.telegram.org/method/stories.incrementStoryViews](https://core.telegram.org/method/stories.incrementStoryViews)
 
@@ -18,8 +19,8 @@ stories.incrementStoryViews#b2028afb peer:InputPeer id:Vector<int> = Bool;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | Peer where the stories were posted |
-| `id` | `Vector<int>` | Required | IDs of the stories (maximum 200 at a time) |
+| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | Peer where the stories were posted. |
+| `id` | `Vector<int>` | Required | IDs of the stories (maximum 200 at a time). |
 
 ## Result
 
@@ -31,8 +32,8 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
-| 400 | `STORY_ID_EMPTY` | You specified no story IDs |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
+| 400 | `STORY_ID_EMPTY` | You specified no story IDs. |
 
 ## Related
 

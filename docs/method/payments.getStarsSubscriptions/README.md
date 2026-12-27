@@ -2,15 +2,16 @@
 
 # payments.getStarsSubscriptions
 
-Obtain a list of active, expired or cancelled Telegram Star subscriptions
+Obtain a list of active, expired or cancelled Telegram Star subscriptions .
 
 ```tl
 payments.getStarsSubscriptions#32512c5 flags:# missing_balance:flags.0?true peer:InputPeer offset:string = payments.StarsStatus;
 ```
 
 * ID : `#032512c5`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 186](../../layer/186/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/payments.getStarsSubscriptions/](https://tl.liveproto.dev/method/payments.getStarsSubscriptions/)
 * Telegram docs : [core.telegram.org/method/payments.getStarsSubscriptions](https://core.telegram.org/method/payments.getStarsSubscriptions)
 
@@ -19,9 +20,9 @@ payments.getStarsSubscriptions#32512c5 flags:# missing_balance:flags.0?true peer
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
 | `flags` | `#` | Bit field | Flags, see TL conditional fields |
-| `missing_balance` | `true` | Flag `flags.0` | Whether to return only subscriptions expired due to an excessively low Telegram Star balance |
-| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | Always pass [inputPeerSelf](../../constructor/inputPeerSelf/README.md) |
-| `offset` | `string` | Required | Offset for pagination, taken from [payments.starsStatus](../../constructor/payments.starsStatus/README.md).subscriptions\_next\_offset |
+| `missing_balance` | `true` | Flag `flags.0` | Whether to return only subscriptions expired due to an excessively low Telegram Star balance. |
+| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | Always pass [inputPeerSelf](../../constructor/inputPeerSelf/README.md). |
+| `offset` | `string` | Required | Offset for pagination, taken from [payments.starsStatus](../../constructor/payments.starsStatus/README.md).subscriptions\_next\_offset. |
 
 ## Result
 
@@ -33,7 +34,7 @@ Constructors that can be returned : [`payments.starsStatus`](../../constructor/p
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Related
 

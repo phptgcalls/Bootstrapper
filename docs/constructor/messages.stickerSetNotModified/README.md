@@ -9,7 +9,7 @@ messages.stickerSetNotModified#d3f924eb = messages.StickerSet;
 ```
 
 * ID : `#d3f924eb`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 135](../../layer/135/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messages.stickerSetNotModified/](https://tl.liveproto.dev/constructor/messages.stickerSetNotModified/)
 * Telegram docs : [core.telegram.org/constructor/messages.stickerSetNotModified](https://core.telegram.org/constructor/messages.stickerSetNotModified)

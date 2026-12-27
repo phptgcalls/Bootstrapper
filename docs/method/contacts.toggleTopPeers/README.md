@@ -9,8 +9,9 @@ contacts.toggleTopPeers#8514bdda enabled:Bool = Bool;
 ```
 
 * ID : `#8514bdda`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 82](../../layer/82/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/contacts.toggleTopPeers/](https://tl.liveproto.dev/method/contacts.toggleTopPeers/)
 * Telegram docs : [core.telegram.org/method/contacts.toggleTopPeers](https://core.telegram.org/method/contacts.toggleTopPeers)
 

@@ -2,15 +2,16 @@
 
 # account.resendPasswordEmail
 
-Resend the code to verify an email to use as 2FA recovery method
+Resend the code to verify an email to use as 2FA recovery method.
 
 ```tl
 account.resendPasswordEmail#7a7f2a15 = Bool;
 ```
 
 * ID : `#7a7f2a15`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 89](../../layer/89/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.resendPasswordEmail/](https://tl.liveproto.dev/method/account.resendPasswordEmail/)
 * Telegram docs : [core.telegram.org/method/account.resendPasswordEmail](https://core.telegram.org/method/account.resendPasswordEmail)
 
@@ -24,7 +25,7 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `EMAIL_HASH_EXPIRED` | Email hash expired |
+| 400 | `EMAIL_HASH_EXPIRED` | Email hash expired. |
 
 ## Related
 

@@ -7,7 +7,7 @@ wallet.getProofChallenge#2025e697 = wallet.ProofChallenge;
 ```
 
 * ID : `#2025e697`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 230](../../layer/230/README.md)
 * LiveProto TL : [tl.liveproto.dev/method/wallet.getProofChallenge/](https://tl.liveproto.dev/method/wallet.getProofChallenge/)
 * Telegram docs : [core.telegram.org/method/wallet.getProofChallenge](https://core.telegram.org/method/wallet.getProofChallenge)

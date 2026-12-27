@@ -9,8 +9,9 @@ stickers.suggestShortName#4dafc503 title:string = stickers.SuggestedShortName;
 ```
 
 * ID : `#4dafc503`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 130](../../layer/130/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/stickers.suggestShortName/](https://tl.liveproto.dev/method/stickers.suggestShortName/)
 * Telegram docs : [core.telegram.org/method/stickers.suggestShortName](https://core.telegram.org/method/stickers.suggestShortName)
 
@@ -30,7 +31,7 @@ Constructors that can be returned : [`stickers.suggestedShortName`](../../constr
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `TITLE_INVALID` | The specified stickerpack title is invalid |
+| 400 | `TITLE_INVALID` | The specified stickerpack title is invalid. |
 
 ## Related
 

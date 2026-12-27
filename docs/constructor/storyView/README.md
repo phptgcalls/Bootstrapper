@@ -9,7 +9,7 @@ storyView#b0bdeac5 flags:# blocked:flags.0?true blocked_my_stories_from:flags.1?
 ```
 
 * ID : `#b0bdeac5`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 160](../../layer/160/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/storyView/](https://tl.liveproto.dev/constructor/storyView/)
 * Telegram docs : [core.telegram.org/constructor/storyView](https://core.telegram.org/constructor/storyView)

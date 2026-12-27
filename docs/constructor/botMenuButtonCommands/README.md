@@ -9,7 +9,7 @@ botMenuButtonCommands#4258c205 = BotMenuButton;
 ```
 
 * ID : `#4258c205`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 140](../../layer/140/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/botMenuButtonCommands/](https://tl.liveproto.dev/constructor/botMenuButtonCommands/)
 * Telegram docs : [core.telegram.org/constructor/botMenuButtonCommands](https://core.telegram.org/constructor/botMenuButtonCommands)

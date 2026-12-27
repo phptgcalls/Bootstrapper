@@ -9,7 +9,7 @@ profileTabMedia#72c64955 = ProfileTab;
 ```
 
 * ID : `#72c64955`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 213](../../layer/213/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/profileTabMedia/](https://tl.liveproto.dev/constructor/profileTabMedia/)
 * Telegram docs : [core.telegram.org/constructor/profileTabMedia](https://core.telegram.org/constructor/profileTabMedia)

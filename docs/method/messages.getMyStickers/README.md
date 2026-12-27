@@ -2,15 +2,16 @@
 
 # messages.getMyStickers
 
-Fetch all stickersets owned by the current user
+Fetch all stickersets owned by the current user.
 
 ```tl
 messages.getMyStickers#d0b5e1fc offset_id:long limit:int = messages.MyStickers;
 ```
 
 * ID : `#d0b5e1fc`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 177](../../layer/177/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.getMyStickers/](https://tl.liveproto.dev/method/messages.getMyStickers/)
 * Telegram docs : [core.telegram.org/method/messages.getMyStickers](https://core.telegram.org/method/messages.getMyStickers)
 

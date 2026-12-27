@@ -9,7 +9,7 @@ secureValueTypePhone#b320aadb = SecureValueType;
 ```
 
 * ID : `#b320aadb`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 80](../../layer/80/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/secureValueTypePhone/](https://tl.liveproto.dev/constructor/secureValueTypePhone/)
 * Telegram docs : [core.telegram.org/constructor/secureValueTypePhone](https://core.telegram.org/constructor/secureValueTypePhone)

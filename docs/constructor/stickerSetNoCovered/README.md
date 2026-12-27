@@ -9,7 +9,7 @@ stickerSetNoCovered#77b15d1c set:StickerSet = StickerSetCovered;
 ```
 
 * ID : `#77b15d1c`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 151](../../layer/151/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/stickerSetNoCovered/](https://tl.liveproto.dev/constructor/stickerSetNoCovered/)
 * Telegram docs : [core.telegram.org/constructor/stickerSetNoCovered](https://core.telegram.org/constructor/stickerSetNoCovered)

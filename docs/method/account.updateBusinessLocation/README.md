@@ -2,15 +2,16 @@
 
 # account.updateBusinessLocation
 
-Businesses may advertise their location using this method, see here for more info
+Businesses may advertise their location using this method, see here for more info.
 
 ```tl
 account.updateBusinessLocation#9e6b131a flags:# geo_point:flags.1?InputGeoPoint address:flags.0?string = Bool;
 ```
 
 * ID : `#9e6b131a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 176](../../layer/176/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.updateBusinessLocation/](https://tl.liveproto.dev/method/account.updateBusinessLocation/)
 * Telegram docs : [core.telegram.org/method/account.updateBusinessLocation](https://core.telegram.org/method/account.updateBusinessLocation)
 
@@ -19,8 +20,8 @@ account.updateBusinessLocation#9e6b131a flags:# geo_point:flags.1?InputGeoPoint 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
 | `flags` | `#` | Bit field | Flags, see TL conditional fields |
-| `geo_point` | [`InputGeoPoint`](../../type/InputGeoPoint/README.md) | Optional `flags.1` | Optional, contains a set of geographical coordinates |
-| `address` | `string` | Optional `flags.0` | Mandatory when setting/updating the location, contains a textual description of the address (max 96 UTF-8 chars) |
+| `geo_point` | [`InputGeoPoint`](../../type/InputGeoPoint/README.md) | Optional `flags.1` | Optional, contains a set of geographical coordinates. |
+| `address` | `string` | Optional `flags.0` | Mandatory when setting/updating the location, contains a textual description of the address (max 96 UTF-8 chars). |
 
 ## Result
 

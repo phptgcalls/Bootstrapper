@@ -9,7 +9,7 @@ messages.stickerSet#6e153f16 set:StickerSet packs:Vector<StickerPack> keywords:V
 ```
 
 * ID : `#6e153f16`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 29](../../layer/29/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messages.stickerSet/](https://tl.liveproto.dev/constructor/messages.stickerSet/)
 * Telegram docs : [core.telegram.org/constructor/messages.stickerSet](https://core.telegram.org/constructor/messages.stickerSet)

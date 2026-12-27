@@ -2,15 +2,16 @@
 
 # account.getNotifySettings
 
-Gets current notification settings for a given user/group, from all users/all groups
+Gets current notification settings for a given user/group, from all users/all groups.
 
 ```tl
 account.getNotifySettings#12b3ad31 peer:InputNotifyPeer = PeerNotifySettings;
 ```
 
 * ID : `#12b3ad31`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.getNotifySettings/](https://tl.liveproto.dev/method/account.getNotifySettings/)
 * Telegram docs : [core.telegram.org/method/account.getNotifySettings](https://core.telegram.org/method/account.getNotifySettings)
 
@@ -30,9 +31,9 @@ Constructors that can be returned : [`peerNotifySettings`](../../constructor/pee
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNEL_INVALID` | The provided channel is invalid |
-| 400 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 400 | `CHANNEL_INVALID` | The provided channel is invalid. |
+| 400 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup. |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Related
 

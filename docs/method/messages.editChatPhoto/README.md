@@ -9,8 +9,9 @@ messages.editChatPhoto#35ddd674 chat_id:long photo:InputChatPhoto = Updates;
 ```
 
 * ID : `#35ddd674`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
+* Who can use the method : Accounts and bots
 * LiveProto TL : [tl.liveproto.dev/method/messages.editChatPhoto/](https://tl.liveproto.dev/method/messages.editChatPhoto/)
 * Telegram docs : [core.telegram.org/method/messages.editChatPhoto](https://core.telegram.org/method/messages.editChatPhoto)
 
@@ -31,13 +32,13 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHAT_ID_INVALID` | The provided chat id is invalid |
-| 400 | `CHAT_NOT_MODIFIED` | No changes were made to chat information because the new information you passed is identical to the current information |
-| 400 | `IMAGE_PROCESS_FAILED` | Failure while processing image |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
-| 400 | `PHOTO_CROP_SIZE_SMALL` | Photo is too small |
-| 400 | `PHOTO_EXT_INVALID` | The extension of the photo is invalid |
-| 400 | `PHOTO_INVALID` | Photo invalid |
+| 400 | `CHAT_ID_INVALID` | The provided chat id is invalid. |
+| 400 | `CHAT_NOT_MODIFIED` | No changes were made to chat information because the new information you passed is identical to the current information. |
+| 400 | `IMAGE_PROCESS_FAILED` | Failure while processing image. |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
+| 400 | `PHOTO_CROP_SIZE_SMALL` | Photo is too small. |
+| 400 | `PHOTO_EXT_INVALID` | The extension of the photo is invalid. |
+| 400 | `PHOTO_INVALID` | Photo invalid. |
 
 ## Related
 

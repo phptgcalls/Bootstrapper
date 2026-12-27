@@ -2,15 +2,16 @@
 
 # channels.getLeftChannels
 
-Get a list of channels/supergroups we left, requires a takeout session, see here for more info
+Get a list of channels/supergroups we left, requires a takeout session, see here for more info.
 
 ```tl
 channels.getLeftChannels#8341ecc0 offset:int = messages.Chats;
 ```
 
 * ID : `#8341ecc0`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 81](../../layer/81/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/channels.getLeftChannels/](https://tl.liveproto.dev/method/channels.getLeftChannels/)
 * Telegram docs : [core.telegram.org/method/channels.getLeftChannels](https://core.telegram.org/method/channels.getLeftChannels)
 
@@ -30,8 +31,8 @@ Constructors that can be returned : [`messages.chats`](../../constructor/message
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `TAKEOUT_INVALID` | The specified takeout ID is invalid |
-| 403 | `TAKEOUT_REQUIRED` | A takeout session needs to be initialized first, see here for more info |
+| 400 | `TAKEOUT_INVALID` | The specified takeout ID is invalid. |
+| 403 | `TAKEOUT_REQUIRED` | A takeout session needs to be initialized first, see here for more info. |
 
 ## Related
 

@@ -9,7 +9,7 @@ payments.paymentReceiptStars#dabbf83a flags:# date:int bot_id:long title:string 
 ```
 
 * ID : `#dabbf83a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 181](../../layer/181/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/payments.paymentReceiptStars/](https://tl.liveproto.dev/constructor/payments.paymentReceiptStars/)
 * Telegram docs : [core.telegram.org/constructor/payments.paymentReceiptStars](https://core.telegram.org/constructor/payments.paymentReceiptStars)

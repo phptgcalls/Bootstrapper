@@ -9,7 +9,7 @@ channelAdminLogEventActionChangeProfilePeerColor#5e477b25 prev_value:PeerColor n
 ```
 
 * ID : `#5e477b25`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 168](../../layer/168/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/channelAdminLogEventActionChangeProfilePeerColor/](https://tl.liveproto.dev/constructor/channelAdminLogEventActionChangeProfilePeerColor/)
 * Telegram docs : [core.telegram.org/constructor/channelAdminLogEventActionChangeProfilePeerColor](https://core.telegram.org/constructor/channelAdminLogEventActionChangeProfilePeerColor)

@@ -9,7 +9,7 @@ inputPrivacyKeyAbout#3823cc40 = InputPrivacyKey;
 ```
 
 * ID : `#3823cc40`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 159](../../layer/159/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputPrivacyKeyAbout/](https://tl.liveproto.dev/constructor/inputPrivacyKeyAbout/)
 * Telegram docs : [core.telegram.org/constructor/inputPrivacyKeyAbout](https://core.telegram.org/constructor/inputPrivacyKeyAbout)

@@ -9,8 +9,9 @@ account.getAllSecureValues#b288bc7d = Vector<SecureValue>;
 ```
 
 * ID : `#b288bc7d`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 80](../../layer/80/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.getAllSecureValues/](https://tl.liveproto.dev/method/account.getAllSecureValues/)
 * Telegram docs : [core.telegram.org/method/account.getAllSecureValues](https://core.telegram.org/method/account.getAllSecureValues)
 

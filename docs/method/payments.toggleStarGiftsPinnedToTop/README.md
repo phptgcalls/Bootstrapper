@@ -2,15 +2,16 @@
 
 # payments.toggleStarGiftsPinnedToTop
 
-Pins a received gift on top of the profile of the user or owned channels by using payments.toggleStarGiftsPinnedToTop
+Pins a received gift on top of the profile of the user or owned channels by using payments.toggleStarGiftsPinnedToTop.
 
 ```tl
 payments.toggleStarGiftsPinnedToTop#1513e7b0 peer:InputPeer stargift:Vector<InputSavedStarGift> = Bool;
 ```
 
 * ID : `#1513e7b0`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 200](../../layer/200/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/payments.toggleStarGiftsPinnedToTop/](https://tl.liveproto.dev/method/payments.toggleStarGiftsPinnedToTop/)
 * Telegram docs : [core.telegram.org/method/payments.toggleStarGiftsPinnedToTop](https://core.telegram.org/method/payments.toggleStarGiftsPinnedToTop)
 
@@ -18,8 +19,8 @@ payments.toggleStarGiftsPinnedToTop#1513e7b0 peer:InputPeer stargift:Vector<Inpu
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | The peer where to pin the gift |
-| `stargift` | `Vector<`[`InputSavedStarGift`](../../type/InputSavedStarGift/README.md)`>` | Required | The gift to pin |
+| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | The peer where to pin the gift. |
+| `stargift` | `Vector<`[`InputSavedStarGift`](../../type/InputSavedStarGift/README.md)`>` | Required | The gift to pin. |
 
 ## Result
 
@@ -31,7 +32,7 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Related
 

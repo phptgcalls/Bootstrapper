@@ -2,12 +2,14 @@
 
 # statsPercentValue
 
+Channel statistics percentage. Compute the percentage simply by doing part \* total / 100
+
 ```tl
 statsPercentValue#cbce2fe0 part:double total:double = StatsPercentValue;
 ```
 
 * ID : `#cbce2fe0`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 111](../../layer/111/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/statsPercentValue/](https://tl.liveproto.dev/constructor/statsPercentValue/)
 * Telegram docs : [core.telegram.org/constructor/statsPercentValue](https://core.telegram.org/constructor/statsPercentValue)

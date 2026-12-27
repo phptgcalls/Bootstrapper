@@ -7,7 +7,7 @@ wallet.tonConnectGetPending#11aee065 flags:# dapp_client_id:flags.0?string sessi
 ```
 
 * ID : `#11aee065`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 230](../../layer/230/README.md)
 * LiveProto TL : [tl.liveproto.dev/method/wallet.tonConnectGetPending/](https://tl.liveproto.dev/method/wallet.tonConnectGetPending/)
 * Telegram docs : [core.telegram.org/method/wallet.tonConnectGetPending](https://core.telegram.org/method/wallet.tonConnectGetPending)

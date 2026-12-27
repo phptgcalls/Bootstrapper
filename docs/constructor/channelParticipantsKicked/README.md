@@ -9,7 +9,7 @@ channelParticipantsKicked#a3b54985 q:string = ChannelParticipantsFilter;
 ```
 
 * ID : `#a3b54985`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 38](../../layer/38/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/channelParticipantsKicked/](https://tl.liveproto.dev/constructor/channelParticipantsKicked/)
 * Telegram docs : [core.telegram.org/constructor/channelParticipantsKicked](https://core.telegram.org/constructor/channelParticipantsKicked)

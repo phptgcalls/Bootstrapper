@@ -9,7 +9,7 @@ channelAdminLogEventActionDefaultBannedRights#2df5fc0a prev_banned_rights:ChatBa
 ```
 
 * ID : `#2df5fc0a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 93](../../layer/93/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/channelAdminLogEventActionDefaultBannedRights/](https://tl.liveproto.dev/constructor/channelAdminLogEventActionDefaultBannedRights/)
 * Telegram docs : [core.telegram.org/constructor/channelAdminLogEventActionDefaultBannedRights](https://core.telegram.org/constructor/channelAdminLogEventActionDefaultBannedRights)

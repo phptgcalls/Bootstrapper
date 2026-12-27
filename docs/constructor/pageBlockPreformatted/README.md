@@ -9,7 +9,7 @@ pageBlockPreformatted#c070d93e text:RichText language:string = PageBlock;
 ```
 
 * ID : `#c070d93e`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 59](../../layer/59/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/pageBlockPreformatted/](https://tl.liveproto.dev/constructor/pageBlockPreformatted/)
 * Telegram docs : [core.telegram.org/constructor/pageBlockPreformatted](https://core.telegram.org/constructor/pageBlockPreformatted)

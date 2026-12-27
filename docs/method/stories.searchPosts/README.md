@@ -2,15 +2,16 @@
 
 # stories.searchPosts
 
-Globally search for stories using a hashtag or a location media area, see here for more info on the full flow
+Globally search for stories using a hashtag or a location media area, see here for more info on the full flow.
 
 ```tl
 stories.searchPosts#d1810907 flags:# hashtag:flags.0?string area:flags.1?MediaArea peer:flags.2?InputPeer offset:string limit:int = stories.FoundStories;
 ```
 
 * ID : `#d1810907`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 182](../../layer/182/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/stories.searchPosts/](https://tl.liveproto.dev/method/stories.searchPosts/)
 * Telegram docs : [core.telegram.org/method/stories.searchPosts](https://core.telegram.org/method/stories.searchPosts)
 
@@ -20,9 +21,9 @@ stories.searchPosts#d1810907 flags:# hashtag:flags.0?string area:flags.1?MediaAr
 | --- | --- | --- | --- |
 | `flags` | `#` | Bit field | Flags, see TL conditional fields |
 | `hashtag` | `string` | Optional `flags.0` | Hashtag (without the \#) |
-| `area` | [`MediaArea`](../../type/MediaArea/README.md) | Optional `flags.1` | A [mediaAreaGeoPoint](../../constructor/mediaAreaGeoPoint/README.md) or a [mediaAreaVenue](../../constructor/mediaAreaVenue/README.md). Note [mediaAreaGeoPoint](../../constructor/mediaAreaGeoPoint/README.md) areas may be searched only if they have an associated address |
-| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Optional `flags.2` | If set, returns only stories posted by this peer |
-| `offset` | `string` | Required | Offset for pagination: initially an empty string, then the next\_offset from the previously returned [stories.foundStories](../../constructor/stories.foundStories/README.md) |
+| `area` | [`MediaArea`](../../type/MediaArea/README.md) | Optional `flags.1` | A [mediaAreaGeoPoint](../../constructor/mediaAreaGeoPoint/README.md) or a [mediaAreaVenue](../../constructor/mediaAreaVenue/README.md). Note [mediaAreaGeoPoint](../../constructor/mediaAreaGeoPoint/README.md) areas may be searched only if they have an associated address. |
+| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Optional `flags.2` | If set, returns only stories posted by this peer. |
+| `offset` | `string` | Required | Offset for pagination: initially an empty string, then the next\_offset from the previously returned [stories.foundStories](../../constructor/stories.foundStories/README.md). |
 | `limit` | `int` | Required | Maximum number of results to return, see pagination |
 
 ## Result
@@ -35,7 +36,7 @@ Constructors that can be returned : [`stories.foundStories`](../../constructor/s
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `HASHTAG_INVALID` | The specified hashtag is invalid |
+| 400 | `HASHTAG_INVALID` | The specified hashtag is invalid. |
 
 ## Layer history
 

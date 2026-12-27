@@ -9,7 +9,7 @@ inputMediaPaidMedia#c4103386 flags:# stars_amount:long extended_media:Vector<Inp
 ```
 
 * ID : `#c4103386`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 183](../../layer/183/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputMediaPaidMedia/](https://tl.liveproto.dev/constructor/inputMediaPaidMedia/)
 * Telegram docs : [core.telegram.org/constructor/inputMediaPaidMedia](https://core.telegram.org/constructor/inputMediaPaidMedia)

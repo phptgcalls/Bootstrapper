@@ -9,8 +9,9 @@ messages.installStickerSet#c78fe460 stickerset:InputStickerSet archived:Bool = m
 ```
 
 * ID : `#c78fe460`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 29](../../layer/29/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.installStickerSet/](https://tl.liveproto.dev/method/messages.installStickerSet/)
 * Telegram docs : [core.telegram.org/method/messages.installStickerSet](https://core.telegram.org/method/messages.installStickerSet)
 
@@ -31,7 +32,7 @@ Constructors that can be returned : [`messages.stickerSetInstallResultSuccess`](
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 406 | `STICKERSET_INVALID` | The provided sticker set is invalid |
+| 406 | `STICKERSET_INVALID` | The provided sticker set is invalid. |
 
 ## Related
 

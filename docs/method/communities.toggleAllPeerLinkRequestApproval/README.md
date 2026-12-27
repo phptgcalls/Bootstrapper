@@ -7,7 +7,7 @@ communities.toggleAllPeerLinkRequestApproval#bfe3dd3d flags:# reject:flags.0?tru
 ```
 
 * ID : `#bfe3dd3d`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 228](../../layer/228/README.md)
 * LiveProto TL : [tl.liveproto.dev/method/communities.toggleAllPeerLinkRequestApproval/](https://tl.liveproto.dev/method/communities.toggleAllPeerLinkRequestApproval/)
 * Telegram docs : [core.telegram.org/method/communities.toggleAllPeerLinkRequestApproval](https://core.telegram.org/method/communities.toggleAllPeerLinkRequestApproval)

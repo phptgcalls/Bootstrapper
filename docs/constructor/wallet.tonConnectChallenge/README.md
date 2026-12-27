@@ -7,7 +7,7 @@ wallet.tonConnectChallenge#4bc89693 challenge:bytes event_id:long = wallet.TonCo
 ```
 
 * ID : `#4bc89693`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 230](../../layer/230/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/wallet.tonConnectChallenge/](https://tl.liveproto.dev/constructor/wallet.tonConnectChallenge/)
 * Telegram docs : [core.telegram.org/constructor/wallet.tonConnectChallenge](https://core.telegram.org/constructor/wallet.tonConnectChallenge)

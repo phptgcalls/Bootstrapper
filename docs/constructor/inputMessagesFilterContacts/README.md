@@ -9,7 +9,7 @@ inputMessagesFilterContacts#e062db83 = MessagesFilter;
 ```
 
 * ID : `#e062db83`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 72](../../layer/72/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputMessagesFilterContacts/](https://tl.liveproto.dev/constructor/inputMessagesFilterContacts/)
 * Telegram docs : [core.telegram.org/constructor/inputMessagesFilterContacts](https://core.telegram.org/constructor/inputMessagesFilterContacts)

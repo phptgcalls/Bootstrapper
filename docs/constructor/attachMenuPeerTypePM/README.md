@@ -9,7 +9,7 @@ attachMenuPeerTypePM#f146d31f = AttachMenuPeerType;
 ```
 
 * ID : `#f146d31f`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * LiveProto TL : [tl.liveproto.dev/constructor/attachMenuPeerTypePM/](https://tl.liveproto.dev/constructor/attachMenuPeerTypePM/)
 * Telegram docs : [core.telegram.org/constructor/attachMenuPeerTypePM](https://core.telegram.org/constructor/attachMenuPeerTypePM)
 

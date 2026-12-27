@@ -2,15 +2,16 @@
 
 # phone.toggleGroupCallSettings
 
-Change group call settings. Each setting supports different group call types, see here for more info
+Change group call settings. Each setting supports different group call types, see here for more info.
 
 ```tl
 phone.toggleGroupCallSettings#974392f2 flags:# reset_invite_hash:flags.1?true call:InputGroupCall join_muted:flags.0?Bool messages_enabled:flags.2?Bool send_paid_messages_stars:flags.3?long = Updates;
 ```
 
 * ID : `#974392f2`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 122](../../layer/122/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/phone.toggleGroupCallSettings/](https://tl.liveproto.dev/method/phone.toggleGroupCallSettings/)
 * Telegram docs : [core.telegram.org/method/phone.toggleGroupCallSettings](https://core.telegram.org/method/phone.toggleGroupCallSettings)
 
@@ -35,10 +36,10 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 403 | `GROUPCALL_CHANGE_FORBIDDEN` | You cannot change this group call setting |
-| 403 | `GROUPCALL_FORBIDDEN` | The specified group call cannot be used in this context |
-| 400 | `GROUPCALL_INVALID` | The specified group call is invalid |
-| 400 | `GROUPCALL_NOT_MODIFIED` | Group call settings weren't modified |
+| 403 | `GROUPCALL_CHANGE_FORBIDDEN` | You cannot change this group call setting. |
+| 403 | `GROUPCALL_FORBIDDEN` | The specified group call cannot be used in this context. |
+| 400 | `GROUPCALL_INVALID` | The specified group call is invalid. |
+| 400 | `GROUPCALL_NOT_MODIFIED` | Group call settings weren't modified. |
 
 ## Related
 

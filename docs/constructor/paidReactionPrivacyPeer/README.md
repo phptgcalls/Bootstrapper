@@ -9,7 +9,7 @@ paidReactionPrivacyPeer#dc6cfcf0 peer:InputPeer = PaidReactionPrivacy;
 ```
 
 * ID : `#dc6cfcf0`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 199](../../layer/199/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/paidReactionPrivacyPeer/](https://tl.liveproto.dev/constructor/paidReactionPrivacyPeer/)
 * Telegram docs : [core.telegram.org/constructor/paidReactionPrivacyPeer](https://core.telegram.org/constructor/paidReactionPrivacyPeer)

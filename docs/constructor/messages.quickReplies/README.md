@@ -9,7 +9,7 @@ messages.quickReplies#c68d6695 quick_replies:Vector<QuickReply> messages:Vector<
 ```
 
 * ID : `#c68d6695`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 176](../../layer/176/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messages.quickReplies/](https://tl.liveproto.dev/constructor/messages.quickReplies/)
 * Telegram docs : [core.telegram.org/constructor/messages.quickReplies](https://core.telegram.org/constructor/messages.quickReplies)

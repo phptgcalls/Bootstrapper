@@ -2,15 +2,16 @@
 
 # channels.editLocation
 
-Edit location of geogroup, see here for more info on geogroups
+Edit location of geogroup, see here for more info on geogroups.
 
 ```tl
 channels.editLocation#58e63f6d channel:InputChannel geo_point:InputGeoPoint address:string = Bool;
 ```
 
 * ID : `#58e63f6d`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 102](../../layer/102/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/channels.editLocation/](https://tl.liveproto.dev/method/channels.editLocation/)
 * Telegram docs : [core.telegram.org/method/channels.editLocation](https://core.telegram.org/method/channels.editLocation)
 
@@ -32,11 +33,11 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNEL_INVALID` | The provided channel is invalid |
-| 400 | `CHAT_ADMIN_REQUIRED` | You must be an admin in this chat to do this |
-| 400 | `CHAT_NOT_MODIFIED` | No changes were made to chat information because the new information you passed is identical to the current information |
-| 400 | `MEGAGROUP_GEO_REQUIRED` | This method can only be invoked on a geogroup |
-| 400 | `MEGAGROUP_REQUIRED` | You can only use this method on a supergroup |
+| 400 | `CHANNEL_INVALID` | The provided channel is invalid. |
+| 400 | `CHAT_ADMIN_REQUIRED` | You must be an admin in this chat to do this. |
+| 400 | `CHAT_NOT_MODIFIED` | No changes were made to chat information because the new information you passed is identical to the current information. |
+| 400 | `MEGAGROUP_GEO_REQUIRED` | This method can only be invoked on a geogroup. |
+| 400 | `MEGAGROUP_REQUIRED` | You can only use this method on a supergroup. |
 
 ## Layer history
 

@@ -9,7 +9,7 @@ storyReactionPublicRepost#cfcd0f13 peer_id:Peer story:StoryItem = StoryReaction;
 ```
 
 * ID : `#cfcd0f13`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 168](../../layer/168/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/storyReactionPublicRepost/](https://tl.liveproto.dev/constructor/storyReactionPublicRepost/)
 * Telegram docs : [core.telegram.org/constructor/storyReactionPublicRepost](https://core.telegram.org/constructor/storyReactionPublicRepost)

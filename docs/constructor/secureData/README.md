@@ -9,7 +9,7 @@ secureData#8aeabec3 data:bytes data_hash:bytes secret:bytes = SecureData;
 ```
 
 * ID : `#8aeabec3`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 80](../../layer/80/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/secureData/](https://tl.liveproto.dev/constructor/secureData/)
 * Telegram docs : [core.telegram.org/constructor/secureData](https://core.telegram.org/constructor/secureData)

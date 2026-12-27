@@ -9,8 +9,9 @@ account.installWallPaper#feed5769 wallpaper:InputWallPaper settings:WallPaperSet
 ```
 
 * ID : `#feed5769`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 95](../../layer/95/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.installWallPaper/](https://tl.liveproto.dev/method/account.installWallPaper/)
 * Telegram docs : [core.telegram.org/method/account.installWallPaper](https://core.telegram.org/method/account.installWallPaper)
 
@@ -31,7 +32,7 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `WALLPAPER_INVALID` | The specified wallpaper is invalid |
+| 400 | `WALLPAPER_INVALID` | The specified wallpaper is invalid. |
 
 ## Related
 

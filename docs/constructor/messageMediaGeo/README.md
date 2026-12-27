@@ -9,7 +9,7 @@ messageMediaGeo#56e0d474 geo:GeoPoint = MessageMedia;
 ```
 
 * ID : `#56e0d474`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messageMediaGeo/](https://tl.liveproto.dev/constructor/messageMediaGeo/)
 * Telegram docs : [core.telegram.org/constructor/messageMediaGeo](https://core.telegram.org/constructor/messageMediaGeo)

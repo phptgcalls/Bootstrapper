@@ -2,15 +2,16 @@
 
 # channels.getSendAs
 
-Obtains a list of peers that can be displayed as the sender in a specific context. With for\_live\_stories, returns peers that may author live story in-call messages
+Obtains a list of peers that can be displayed as the sender in a specific context. With for\_live\_stories, returns peers that may author live story in-call messages .
 
 ```tl
 channels.getSendAs#e785a43f flags:# for_paid_reactions:flags.0?true for_live_stories:flags.1?true peer:InputPeer = channels.SendAsPeers;
 ```
 
 * ID : `#e785a43f`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 135](../../layer/135/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/channels.getSendAs/](https://tl.liveproto.dev/method/channels.getSendAs/)
 * Telegram docs : [core.telegram.org/method/channels.getSendAs](https://core.telegram.org/method/channels.getSendAs)
 
@@ -19,9 +20,9 @@ channels.getSendAs#e785a43f flags:# for_paid_reactions:flags.0?true for_live_sto
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
 | `flags` | `#` | Bit field | Flags, see TL conditional fields |
-| `for_paid_reactions` | `true` | Flag `flags.0` | If set, fetches the list of peers that can be used to send paid reactions to messages of a specific peer |
-| `for_live_stories` | `true` | Flag `flags.1` | Fetch the peers that may be passed to [phone.sendGroupCallMessage](../../method/phone.sendGroupCallMessage/README.md).send\_as to comment or react in a live story |
-| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | The target peer; when for\_live\_stories is set, the peer that owns the live story |
+| `for_paid_reactions` | `true` | Flag `flags.0` | If set, fetches the list of peers that can be used to send paid reactions to messages of a specific peer. |
+| `for_live_stories` | `true` | Flag `flags.1` | Fetch the peers that may be passed to [phone.sendGroupCallMessage](../../method/phone.sendGroupCallMessage/README.md).send\_as to comment or react in a live story . |
+| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | The target peer; when for\_live\_stories is set, the peer that owns the live story. |
 
 ## Result
 
@@ -33,10 +34,10 @@ Constructors that can be returned : [`channels.sendAsPeers`](../../constructor/c
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNEL_INVALID` | The provided channel is invalid |
-| 400 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup |
-| 400 | `CHAT_ID_INVALID` | The provided chat id is invalid |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 400 | `CHANNEL_INVALID` | The provided channel is invalid. |
+| 400 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup. |
+| 400 | `CHAT_ID_INVALID` | The provided chat id is invalid. |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Related
 

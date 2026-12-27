@@ -9,7 +9,7 @@ inputMediaAreaChannelPost#2271f2bf coordinates:MediaAreaCoordinates channel:Inpu
 ```
 
 * ID : `#2271f2bf`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 168](../../layer/168/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputMediaAreaChannelPost/](https://tl.liveproto.dev/constructor/inputMediaAreaChannelPost/)
 * Telegram docs : [core.telegram.org/constructor/inputMediaAreaChannelPost](https://core.telegram.org/constructor/inputMediaAreaChannelPost)
@@ -30,7 +30,7 @@ Other constructors of this type : [`mediaAreaVenue`](../../constructor/mediaArea
 
 ## Related
 
-[`mediaAreaChannelPost`](../../constructor/mediaAreaChannelPost/README.md) , [`inputMediaAreaVenue`](../../constructor/inputMediaAreaVenue/README.md) , [`inputChannel`](../../constructor/inputChannel/README.md) , [`inputChannelEmpty`](../../constructor/inputChannelEmpty/README.md) , [`inputMediaContact`](../../constructor/inputMediaContact/README.md) , [`inputMediaDice`](../../constructor/inputMediaDice/README.md) , [`inputMediaDocument`](../../constructor/inputMediaDocument/README.md) , [`inputMediaEmpty`](../../constructor/inputMediaEmpty/README.md)
+[`mediaAreaChannelPost`](../../constructor/mediaAreaChannelPost/README.md) , [`inputMediaAreaVenue`](../../constructor/inputMediaAreaVenue/README.md) , [`inputChannel`](../../constructor/inputChannel/README.md) , [`inputChannelEmpty`](../../constructor/inputChannelEmpty/README.md) , [`inputFeedPost`](../../constructor/inputFeedPost/README.md) , [`inputMediaContact`](../../constructor/inputMediaContact/README.md) , [`inputMediaDice`](../../constructor/inputMediaDice/README.md) , [`inputMediaDocument`](../../constructor/inputMediaDocument/README.md)
 
 ## Layer history
 

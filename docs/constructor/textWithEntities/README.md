@@ -9,7 +9,7 @@ textWithEntities#751f3146 text:string entities:Vector<MessageEntity> = TextWithE
 ```
 
 * ID : `#751f3146`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 152](../../layer/152/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/textWithEntities/](https://tl.liveproto.dev/constructor/textWithEntities/)
 * Telegram docs : [core.telegram.org/constructor/textWithEntities](https://core.telegram.org/constructor/textWithEntities)

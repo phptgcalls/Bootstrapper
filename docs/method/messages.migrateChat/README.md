@@ -9,8 +9,9 @@ messages.migrateChat#a2875319 chat_id:long = Updates;
 ```
 
 * ID : `#a2875319`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 41](../../layer/41/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.migrateChat/](https://tl.liveproto.dev/method/messages.migrateChat/)
 * Telegram docs : [core.telegram.org/method/messages.migrateChat](https://core.telegram.org/method/messages.migrateChat)
 
@@ -30,11 +31,11 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNELS_TOO_MUCH` | You have joined too many channels/supergroups |
-| 403 | `CHAT_ADMIN_REQUIRED` | You must be an admin in this chat to do this |
-| 400 | `CHAT_ID_INVALID` | The provided chat id is invalid |
-| 500 | `CHAT_INVALID` | Invalid chat |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 400 | `CHANNELS_TOO_MUCH` | You have joined too many channels/supergroups. |
+| 403 | `CHAT_ADMIN_REQUIRED` | You must be an admin in this chat to do this. |
+| 400 | `CHAT_ID_INVALID` | The provided chat id is invalid. |
+| 500 | `CHAT_INVALID` | Invalid chat. |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Related
 

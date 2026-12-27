@@ -9,7 +9,7 @@ inputPeerChannelFromMessage#bd2a0840 peer:InputPeer msg_id:int channel_id:long =
 ```
 
 * ID : `#bd2a0840`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 100](../../layer/100/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputPeerChannelFromMessage/](https://tl.liveproto.dev/constructor/inputPeerChannelFromMessage/)
 * Telegram docs : [core.telegram.org/constructor/inputPeerChannelFromMessage](https://core.telegram.org/constructor/inputPeerChannelFromMessage)

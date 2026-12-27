@@ -2,15 +2,16 @@
 
 # messages.getAvailableEffects
 
-Fetch the full list of usable animated message effects
+Fetch the full list of usable animated message effects .
 
 ```tl
 messages.getAvailableEffects#dea20a39 hash:int = messages.AvailableEffects;
 ```
 
 * ID : `#dea20a39`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 180](../../layer/180/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.getAvailableEffects/](https://tl.liveproto.dev/method/messages.getAvailableEffects/)
 * Telegram docs : [core.telegram.org/method/messages.getAvailableEffects](https://core.telegram.org/method/messages.getAvailableEffects)
 
@@ -18,7 +19,7 @@ messages.getAvailableEffects#dea20a39 hash:int = messages.AvailableEffects;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `hash` | `int` | Required | Hash used for caching, for more info click here |
+| `hash` | `int` | Required | Hash used for caching, for more info click here. |
 
 ## Result
 

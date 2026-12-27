@@ -7,7 +7,7 @@ inputBotInlineMessageWidget#f597a3f0 flags:# allow_queries:flags.0?true shared_w
 ```
 
 * ID : `#f597a3f0`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 233](../../layer/233/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputBotInlineMessageWidget/](https://tl.liveproto.dev/constructor/inputBotInlineMessageWidget/)
 * Telegram docs : [core.telegram.org/constructor/inputBotInlineMessageWidget](https://core.telegram.org/constructor/inputBotInlineMessageWidget)

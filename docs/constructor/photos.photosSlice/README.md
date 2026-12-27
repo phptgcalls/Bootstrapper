@@ -9,7 +9,7 @@ photos.photosSlice#15051f54 count:int photos:Vector<Photo> users:Vector<User> = 
 ```
 
 * ID : `#15051f54`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/photos.photosSlice/](https://tl.liveproto.dev/constructor/photos.photosSlice/)
 * Telegram docs : [core.telegram.org/constructor/photos.photosSlice](https://core.telegram.org/constructor/photos.photosSlice)

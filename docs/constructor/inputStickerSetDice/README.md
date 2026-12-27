@@ -9,7 +9,7 @@ inputStickerSetDice#e67f520e emoticon:string = InputStickerSet;
 ```
 
 * ID : `#e67f520e`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 111](../../layer/111/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputStickerSetDice/](https://tl.liveproto.dev/constructor/inputStickerSetDice/)
 * Telegram docs : [core.telegram.org/constructor/inputStickerSetDice](https://core.telegram.org/constructor/inputStickerSetDice)

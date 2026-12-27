@@ -9,7 +9,7 @@ reportResultChooseOption#f0e4e0b6 title:string options:Vector<MessageReportOptio
 ```
 
 * ID : `#f0e4e0b6`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 189](../../layer/189/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/reportResultChooseOption/](https://tl.liveproto.dev/constructor/reportResultChooseOption/)
 * Telegram docs : [core.telegram.org/constructor/reportResultChooseOption](https://core.telegram.org/constructor/reportResultChooseOption)

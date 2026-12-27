@@ -2,15 +2,16 @@
 
 # payments.getStarGiftActiveAuctions
 
-Fetches all currently active gift auctions the user has ever bid on (including auctions where the user was outbid and their bid was returned), as long as the auction hasn't ended yet
+Fetches all currently active gift auctions the user has ever bid on (including auctions where the user was outbid and their bid was returned), as long as the auction hasn't ended yet.
 
 ```tl
 payments.getStarGiftActiveAuctions#a5d0514d hash:long = payments.StarGiftActiveAuctions;
 ```
 
 * ID : `#a5d0514d`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 218](../../layer/218/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/payments.getStarGiftActiveAuctions/](https://tl.liveproto.dev/method/payments.getStarGiftActiveAuctions/)
 * Telegram docs : [core.telegram.org/method/payments.getStarGiftActiveAuctions](https://core.telegram.org/method/payments.getStarGiftActiveAuctions)
 

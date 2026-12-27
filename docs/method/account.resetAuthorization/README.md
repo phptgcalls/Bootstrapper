@@ -9,8 +9,9 @@ account.resetAuthorization#df77f3bc hash:long = Bool;
 ```
 
 * ID : `#df77f3bc`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 26](../../layer/26/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.resetAuthorization/](https://tl.liveproto.dev/method/account.resetAuthorization/)
 * Telegram docs : [core.telegram.org/method/account.resetAuthorization](https://core.telegram.org/method/account.resetAuthorization)
 
@@ -30,8 +31,8 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 406 | `FRESH_RESET_AUTHORISATION_FORBIDDEN` | You can't logout other sessions if less than 24 hours have passed since you logged on the current session |
-| 400 | `HASH_INVALID` | The provided hash is invalid |
+| 406 | `FRESH_RESET_AUTHORISATION_FORBIDDEN` | You can't logout other sessions if less than 24 hours have passed since you logged on the current session. |
+| 400 | `HASH_INVALID` | The provided hash is invalid. |
 
 ## Related
 

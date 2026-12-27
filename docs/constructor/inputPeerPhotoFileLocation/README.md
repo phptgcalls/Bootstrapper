@@ -9,7 +9,7 @@ inputPeerPhotoFileLocation#37257e99 flags:# big:flags.0?true peer:InputPeer phot
 ```
 
 * ID : `#37257e99`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 98](../../layer/98/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputPeerPhotoFileLocation/](https://tl.liveproto.dev/constructor/inputPeerPhotoFileLocation/)
 * Telegram docs : [core.telegram.org/constructor/inputPeerPhotoFileLocation](https://core.telegram.org/constructor/inputPeerPhotoFileLocation)

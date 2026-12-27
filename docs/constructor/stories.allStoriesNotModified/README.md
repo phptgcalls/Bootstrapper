@@ -9,7 +9,7 @@ stories.allStoriesNotModified#1158fe3e flags:# state:string stealth_mode:Stories
 ```
 
 * ID : `#1158fe3e`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 160](../../layer/160/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/stories.allStoriesNotModified/](https://tl.liveproto.dev/constructor/stories.allStoriesNotModified/)
 * Telegram docs : [core.telegram.org/constructor/stories.allStoriesNotModified](https://core.telegram.org/constructor/stories.allStoriesNotModified)

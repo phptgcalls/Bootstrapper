@@ -9,7 +9,7 @@ channelAdminLogEventActionEditMessage#709b2405 prev_message:Message new_message:
 ```
 
 * ID : `#709b2405`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 68](../../layer/68/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/channelAdminLogEventActionEditMessage/](https://tl.liveproto.dev/constructor/channelAdminLogEventActionEditMessage/)
 * Telegram docs : [core.telegram.org/constructor/channelAdminLogEventActionEditMessage](https://core.telegram.org/constructor/channelAdminLogEventActionEditMessage)

@@ -5,11 +5,11 @@
 Incomplete list of dialogs with messages and auxiliary data
 
 ```tl
-messages.dialogsSlice#71e094f3 count:int dialogs:Vector<Dialog> messages:Vector<Message> chats:Vector<Chat> users:Vector<User> = messages.Dialogs;
+messages.dialogsSlice#d1747044 flags:# count:int topics:flags.0?Vector<ForumTopic> dialogs:Vector<Dialog> messages:Vector<Message> chats:Vector<Chat> users:Vector<User> = messages.Dialogs;
 ```
 
-* ID : `#71e094f3`
-* Schema : API , Layer 233
+* ID : `#d1747044`
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messages.dialogsSlice/](https://tl.liveproto.dev/constructor/messages.dialogsSlice/)
 * Telegram docs : [core.telegram.org/constructor/messages.dialogsSlice](https://core.telegram.org/constructor/messages.dialogsSlice)
@@ -18,7 +18,9 @@ messages.dialogsSlice#71e094f3 count:int dialogs:Vector<Dialog> messages:Vector<
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
+| `flags` | `#` | Bit field |  |
 | `count` | `int` | Required | Total number of dialogs |
+| `topics` | `Vector<`[`ForumTopic`](../../type/ForumTopic/README.md)`>` | Optional `flags.0` |  |
 | `dialogs` | `Vector<`[`Dialog`](../../type/Dialog/README.md)`>` | Required | List of dialogs |
 | `messages` | `Vector<`[`Message`](../../type/Message/README.md)`>` | Required | List of last messages from dialogs |
 | `chats` | `Vector<`[`Chat`](../../type/Chat/README.md)`>` | Required | List of chats mentioned in dialogs |

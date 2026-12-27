@@ -9,7 +9,7 @@ secureValueTypeTemporaryRegistration#ea02ec33 = SecureValueType;
 ```
 
 * ID : `#ea02ec33`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 81](../../layer/81/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/secureValueTypeTemporaryRegistration/](https://tl.liveproto.dev/constructor/secureValueTypeTemporaryRegistration/)
 * Telegram docs : [core.telegram.org/constructor/secureValueTypeTemporaryRegistration](https://core.telegram.org/constructor/secureValueTypeTemporaryRegistration)

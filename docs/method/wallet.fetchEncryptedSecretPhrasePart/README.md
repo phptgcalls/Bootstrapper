@@ -7,7 +7,7 @@ wallet.fetchEncryptedSecretPhrasePart#f53925cf token:string public_key:bytes = w
 ```
 
 * ID : `#f53925cf`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 230](../../layer/230/README.md)
 * LiveProto TL : [tl.liveproto.dev/method/wallet.fetchEncryptedSecretPhrasePart/](https://tl.liveproto.dev/method/wallet.fetchEncryptedSecretPhrasePart/)
 * Telegram docs : [core.telegram.org/method/wallet.fetchEncryptedSecretPhrasePart](https://core.telegram.org/method/wallet.fetchEncryptedSecretPhrasePart)

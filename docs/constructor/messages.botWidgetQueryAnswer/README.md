@@ -7,7 +7,7 @@ messages.botWidgetQueryAnswer#95b73023 flags:# result:flags.0?string = messages.
 ```
 
 * ID : `#95b73023`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 233](../../layer/233/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messages.botWidgetQueryAnswer/](https://tl.liveproto.dev/constructor/messages.botWidgetQueryAnswer/)
 * Telegram docs : [core.telegram.org/constructor/messages.botWidgetQueryAnswer](https://core.telegram.org/constructor/messages.botWidgetQueryAnswer)

@@ -2,15 +2,16 @@
 
 # account.getWallPapers
 
-Returns a list of available wallpapers
+Returns a list of available wallpapers.
 
 ```tl
 account.getWallPapers#7967d36 hash:long = account.WallPapers;
 ```
 
 * ID : `#07967d36`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.getWallPapers/](https://tl.liveproto.dev/method/account.getWallPapers/)
 * Telegram docs : [core.telegram.org/method/account.getWallPapers](https://core.telegram.org/method/account.getWallPapers)
 
@@ -18,7 +19,7 @@ account.getWallPapers#7967d36 hash:long = account.WallPapers;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `hash` | `long` | Required | Hash used for caching, for more info click here |
+| `hash` | `long` | Required | Hash used for caching, for more info click here. |
 
 ## Result
 

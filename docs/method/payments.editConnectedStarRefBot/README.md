@@ -9,8 +9,9 @@ payments.editConnectedStarRefBot#e4fca4a3 flags:# revoked:flags.0?true peer:Inpu
 ```
 
 * ID : `#e4fca4a3`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 195](../../layer/195/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/payments.editConnectedStarRefBot/](https://tl.liveproto.dev/method/payments.editConnectedStarRefBot/)
 * Telegram docs : [core.telegram.org/method/payments.editConnectedStarRefBot](https://core.telegram.org/method/payments.editConnectedStarRefBot)
 
@@ -33,7 +34,7 @@ Constructors that can be returned : [`payments.connectedStarRefBots`](../../cons
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `STARREF_HASH_REVOKED` | The specified affiliate link was already revoked |
+| 400 | `STARREF_HASH_REVOKED` | The specified affiliate link was already revoked. |
 
 ## Related
 

@@ -2,15 +2,16 @@
 
 # channels.toggleAntiSpam
 
-Enable or disable the native antispam system
+Enable or disable the native antispam system.
 
 ```tl
 channels.toggleAntiSpam#68f3e4eb channel:InputChannel enabled:Bool = Updates;
 ```
 
 * ID : `#68f3e4eb`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 150](../../layer/150/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/channels.toggleAntiSpam/](https://tl.liveproto.dev/method/channels.toggleAntiSpam/)
 * Telegram docs : [core.telegram.org/method/channels.toggleAntiSpam](https://core.telegram.org/method/channels.toggleAntiSpam)
 
@@ -18,8 +19,8 @@ channels.toggleAntiSpam#68f3e4eb channel:InputChannel enabled:Bool = Updates;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `channel` | [`InputChannel`](../../type/InputChannel/README.md) | Required | Supergroup ID. The specified supergroup must have at least telegram\_antispam\_group\_size\_min members to enable antispam functionality, as specified by the client configuration parameters |
-| `enabled` | [`Bool`](../../type/Bool/README.md) | Required | Enable or disable the native antispam system |
+| `channel` | [`InputChannel`](../../type/InputChannel/README.md) | Required | Supergroup ID. The specified supergroup must have at least telegram\_antispam\_group\_size\_min members to enable antispam functionality, as specified by the client configuration parameters. |
+| `enabled` | [`Bool`](../../type/Bool/README.md) | Required | Enable or disable the native antispam system. |
 
 ## Result
 
@@ -31,8 +32,8 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNEL_INVALID` | The provided channel is invalid |
-| 400 | `CHAT_NOT_MODIFIED` | No changes were made to chat information because the new information you passed is identical to the current information |
+| 400 | `CHANNEL_INVALID` | The provided channel is invalid. |
+| 400 | `CHAT_NOT_MODIFIED` | No changes were made to chat information because the new information you passed is identical to the current information. |
 
 ## Related
 

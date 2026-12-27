@@ -2,15 +2,16 @@
 
 # auth.logOut
 
-Logs out the user
+Logs out the user.
 
 ```tl
 auth.logOut#3e72ba19 = auth.LoggedOut;
 ```
 
 * ID : `#3e72ba19`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
+* Who can use the method : Accounts and bots
 * LiveProto TL : [tl.liveproto.dev/method/auth.logOut/](https://tl.liveproto.dev/method/auth.logOut/)
 * Telegram docs : [core.telegram.org/method/auth.logOut](https://core.telegram.org/method/auth.logOut)
 

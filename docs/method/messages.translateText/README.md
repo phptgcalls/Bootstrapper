@@ -2,15 +2,16 @@
 
 # messages.translateText
 
-Translate a given text
+Translate a given text.
 
 ```tl
 messages.translateText#a5eec345 flags:# peer:flags.0?InputPeer id:flags.0?Vector<int> text:flags.1?Vector<TextWithEntities> to_lang:string tone:flags.2?string = messages.TranslatedText;
 ```
 
 * ID : `#a5eec345`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 138](../../layer/138/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.translateText/](https://tl.liveproto.dev/method/messages.translateText/)
 * Telegram docs : [core.telegram.org/method/messages.translateText](https://core.telegram.org/method/messages.translateText)
 
@@ -35,15 +36,15 @@ Constructors that can be returned : [`messages.translateResult`](../../construct
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `INPUT_TEXT_EMPTY` | The specified text is empty |
-| 400 | `INPUT_TEXT_TOO_LONG` | The specified text is too long |
-| 400 | `MSG_ID_INVALID` | Invalid message ID provided |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
-| 400 | `TO_LANG_INVALID` | The specified destination language is invalid |
-| 500 | `TRANSLATE_REQ_FAILED` | Translation failed, please try again later |
-| 400 | `TRANSLATE_REQ_QUOTA_EXCEEDED` | Translation is currently unavailable due to a temporary server-side lack of resources |
-| 406 | `TRANSLATIONS_DISABLED` | Translations are unavailable, a detailed and localized description for the error will be emitted via an [updateServiceNotification](../../constructor/updateServiceNotification/README.md) as specified here |
-| 500 | `TRANSLATION_TIMEOUT` | A timeout occurred while translating the specified text |
+| 400 | `INPUT_TEXT_EMPTY` | The specified text is empty. |
+| 400 | `INPUT_TEXT_TOO_LONG` | The specified text is too long. |
+| 400 | `MSG_ID_INVALID` | Invalid message ID provided. |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
+| 400 | `TO_LANG_INVALID` | The specified destination language is invalid. |
+| 500 | `TRANSLATE_REQ_FAILED` | Translation failed, please try again later. |
+| 400 | `TRANSLATE_REQ_QUOTA_EXCEEDED` | Translation is currently unavailable due to a temporary server-side lack of resources. |
+| 406 | `TRANSLATIONS_DISABLED` | Translations are unavailable, a detailed and localized description for the error will be emitted via an [updateServiceNotification](../../constructor/updateServiceNotification/README.md) as specified here . |
+| 500 | `TRANSLATION_TIMEOUT` | A timeout occurred while translating the specified text. |
 
 ## Related
 

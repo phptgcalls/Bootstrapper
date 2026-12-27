@@ -7,7 +7,7 @@ bots.setJoinChatResults#e71a4810 query_id:long result:JoinChatBotResult = Bool;
 ```
 
 * ID : `#e71a4810`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 226](../../layer/226/README.md)
 * LiveProto TL : [tl.liveproto.dev/method/bots.setJoinChatResults/](https://tl.liveproto.dev/method/bots.setJoinChatResults/)
 * Telegram docs : [core.telegram.org/method/bots.setJoinChatResults](https://core.telegram.org/method/bots.setJoinChatResults)
@@ -24,6 +24,10 @@ bots.setJoinChatResults#e71a4810 query_id:long result:JoinChatBotResult = Bool;
 [`Bool`](../../type/Bool/README.md)
 
 Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/README.md) , [`boolTrue`](../../constructor/boolTrue/README.md)
+
+## Related
+
+[`bots.editProfileWidgetChatData`](../../method/bots.editProfileWidgetChatData/README.md)
 
 ## Layer history
 

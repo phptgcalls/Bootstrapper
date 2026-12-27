@@ -9,7 +9,7 @@ messages.translateResult#33db32f8 result:Vector<TextWithEntities> = messages.Tra
 ```
 
 * ID : `#33db32f8`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 152](../../layer/152/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messages.translateResult/](https://tl.liveproto.dev/constructor/messages.translateResult/)
 * Telegram docs : [core.telegram.org/constructor/messages.translateResult](https://core.telegram.org/constructor/messages.translateResult)

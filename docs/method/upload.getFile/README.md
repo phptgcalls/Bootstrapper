@@ -2,15 +2,16 @@
 
 # upload.getFile
 
-Returns content of a whole file or its part
+Returns content of a whole file or its part.
 
 ```tl
 upload.getFile#be5335be flags:# precise:flags.0?true cdn_supported:flags.1?true location:InputFileLocation offset:long limit:int = upload.File;
 ```
 
 * ID : `#be5335be`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
+* Who can use the method : Accounts and bots
 * LiveProto TL : [tl.liveproto.dev/method/upload.getFile/](https://tl.liveproto.dev/method/upload.getFile/)
 * Telegram docs : [core.telegram.org/method/upload.getFile](https://core.telegram.org/method/upload.getFile)
 
@@ -35,20 +36,20 @@ Constructors that can be returned : [`upload.file`](../../constructor/upload.fil
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CDN_METHOD_INVALID` | You can't call this method in a CDN DC |
-| 400 | `CHANNEL_INVALID` | The provided channel is invalid |
-| 400 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup |
-| 406 | `FILEREF_UPGRADE_NEEDED` | The client has to be updated in order to support file references |
-| 400 | `FILE_ID_INVALID` | The provided file id is invalid |
-| 400 | `FILE_REFERENCE_EMPTY` | An empty file reference was specified |
-| 400 | `FILE_REFERENCE_EXPIRED` | File reference expired, it must be refetched as described in the documentation |
-| 400 | `FILE_REFERENCE_INVALID` | The specified file reference is invalid |
-| 420 | `FLOOD_PREMIUM_WAIT_%d` | Please wait %d seconds before repeating the action, or purchase a Telegram Premium subscription to remove this rate limit |
-| 400 | `LIMIT_INVALID` | The provided limit is invalid |
-| 400 | `LOCATION_INVALID` | The provided location is invalid |
-| 400 | `MSG_ID_INVALID` | Invalid message ID provided |
-| 400 | `OFFSET_INVALID` | The provided offset is invalid |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 400 | `CDN_METHOD_INVALID` | You can't call this method in a CDN DC. |
+| 400 | `CHANNEL_INVALID` | The provided channel is invalid. |
+| 400 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup. |
+| 406 | `FILEREF_UPGRADE_NEEDED` | The client has to be updated in order to support file references. |
+| 400 | `FILE_ID_INVALID` | The provided file id is invalid. |
+| 400 | `FILE_REFERENCE_EMPTY` | An empty file reference was specified. |
+| 400 | `FILE_REFERENCE_EXPIRED` | File reference expired, it must be refetched as described in the documentation. |
+| 400 | `FILE_REFERENCE_INVALID` | The specified file reference is invalid. |
+| 420 | `FLOOD_PREMIUM_WAIT_%d` | Please wait %d seconds before repeating the action, or purchase a Telegram Premium subscription to remove this rate limit. |
+| 400 | `LIMIT_INVALID` | The provided limit is invalid. |
+| 400 | `LOCATION_INVALID` | The provided location is invalid. |
+| 400 | `MSG_ID_INVALID` | Invalid message ID provided. |
+| 400 | `OFFSET_INVALID` | The provided offset is invalid. |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Related
 

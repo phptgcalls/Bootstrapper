@@ -9,7 +9,7 @@ inputAppEvent#1d1b1245 time:double type:string peer:long data:JSONValue = InputA
 ```
 
 * ID : `#1d1b1245`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * LiveProto TL : [tl.liveproto.dev/constructor/inputAppEvent/](https://tl.liveproto.dev/constructor/inputAppEvent/)
 * Telegram docs : [core.telegram.org/constructor/inputAppEvent](https://core.telegram.org/constructor/inputAppEvent)
 
@@ -28,7 +28,7 @@ inputAppEvent#1d1b1245 time:double type:string peer:long data:JSONValue = InputA
 
 ## Related
 
-[`inputBotAppID`](../../constructor/inputBotAppID/README.md) , [`inputBotAppShortName`](../../constructor/inputBotAppShortName/README.md) , [`botApp`](../../constructor/botApp/README.md) , [`inputChannel`](../../constructor/inputChannel/README.md) , [`inputDocument`](../../constructor/inputDocument/README.md) , [`inputFile`](../../constructor/inputFile/README.md) , [`inputPhoto`](../../constructor/inputPhoto/README.md) , [`inputTheme`](../../constructor/inputTheme/README.md)
+[`inputFeedEvent`](../../constructor/inputFeedEvent/README.md) , [`inputBotAppID`](../../constructor/inputBotAppID/README.md) , [`inputBotAppShortName`](../../constructor/inputBotAppShortName/README.md) , [`inputSimBindDiagnosticEvent`](../../constructor/inputSimBindDiagnosticEvent/README.md) , [`botApp`](../../constructor/botApp/README.md) , [`inputChannel`](../../constructor/inputChannel/README.md) , [`inputDocument`](../../constructor/inputDocument/README.md) , [`inputFile`](../../constructor/inputFile/README.md)
 
 ## Layer history
 

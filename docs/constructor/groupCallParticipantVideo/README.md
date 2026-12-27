@@ -9,7 +9,7 @@ groupCallParticipantVideo#67753ac8 flags:# paused:flags.0?true endpoint:string s
 ```
 
 * ID : `#67753ac8`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 129](../../layer/129/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/groupCallParticipantVideo/](https://tl.liveproto.dev/constructor/groupCallParticipantVideo/)
 * Telegram docs : [core.telegram.org/constructor/groupCallParticipantVideo](https://core.telegram.org/constructor/groupCallParticipantVideo)

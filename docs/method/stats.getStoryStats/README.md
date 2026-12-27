@@ -2,15 +2,16 @@
 
 # stats.getStoryStats
 
-Get statistics for a certain story
+Get statistics for a certain story.
 
 ```tl
 stats.getStoryStats#374fef40 flags:# dark:flags.0?true peer:InputPeer id:int = stats.StoryStats;
 ```
 
 * ID : `#374fef40`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 167](../../layer/167/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/stats.getStoryStats/](https://tl.liveproto.dev/method/stats.getStoryStats/)
 * Telegram docs : [core.telegram.org/method/stats.getStoryStats](https://core.telegram.org/method/stats.getStoryStats)
 
@@ -33,9 +34,9 @@ Constructors that can be returned : [`stats.storyStats`](../../constructor/stats
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNEL_INVALID` | The provided channel is invalid |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
-| 400 | `STORIES_NEVER_CREATED` | This peer hasn't ever posted any stories |
+| 400 | `CHANNEL_INVALID` | The provided channel is invalid. |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
+| 400 | `STORIES_NEVER_CREATED` | This peer hasn't ever posted any stories. |
 
 ## Related
 

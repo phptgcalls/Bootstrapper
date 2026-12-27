@@ -2,15 +2,16 @@
 
 # messages.setBotGuestChatResult
 
-Bots may use this method to answer a guest mode query received via an [updateBotGuestChatQuery](../../constructor/updateBotGuestChatQuery/README.md) update, providing the message to post into the chat as a guest, see here for more info
+Bots may use this method to answer a guest mode query received via an [updateBotGuestChatQuery](../../constructor/updateBotGuestChatQuery/README.md) update, providing the message to post into the chat as a guest, see here for more info.
 
 ```tl
 messages.setBotGuestChatResult#b8f106e3 query_id:long result:InputBotInlineResult = InputBotInlineMessageID;
 ```
 
 * ID : `#b8f106e3`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 225](../../layer/225/README.md)
+* Who can use the method : Bots only
 * LiveProto TL : [tl.liveproto.dev/method/messages.setBotGuestChatResult/](https://tl.liveproto.dev/method/messages.setBotGuestChatResult/)
 * Telegram docs : [core.telegram.org/method/messages.setBotGuestChatResult](https://core.telegram.org/method/messages.setBotGuestChatResult)
 
@@ -31,8 +32,8 @@ Constructors that can be returned : [`inputBotInlineMessageID`](../../constructo
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 403 | `USER_BOT_INVALID` | User accounts must provide the bot method parameter when calling this method. If there is no such method parameter, this method can only be invoked by bot accounts |
-| 400 | `USER_BOT_REQUIRED` | This method can only be called by a bot |
+| 403 | `USER_BOT_INVALID` | User accounts must provide the bot method parameter when calling this method. If there is no such method parameter, this method can only be invoked by bot accounts. |
+| 400 | `USER_BOT_REQUIRED` | This method can only be called by a bot. |
 
 ## Related
 

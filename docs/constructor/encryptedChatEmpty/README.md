@@ -9,7 +9,7 @@ encryptedChatEmpty#ab7ec0a0 id:int = EncryptedChat;
 ```
 
 * ID : `#ab7ec0a0`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 8](../../layer/8/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/encryptedChatEmpty/](https://tl.liveproto.dev/constructor/encryptedChatEmpty/)
 * Telegram docs : [core.telegram.org/constructor/encryptedChatEmpty](https://core.telegram.org/constructor/encryptedChatEmpty)

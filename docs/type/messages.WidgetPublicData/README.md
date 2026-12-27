@@ -22,9 +22,9 @@ messages.widgetPublicData#4493bff hash:long data:string period:int = messages.Wi
 
 ## Used by
 
-### Returned by 1
+### Returned by 2
 
-[`messages.getWidgetPublicData`](../../method/messages.getWidgetPublicData/README.md)
+[`bots.getProfileWidgetPublicData`](../../method/bots.getProfileWidgetPublicData/README.md) , [`messages.getWidgetPublicData`](../../method/messages.getWidgetPublicData/README.md)
 
 ## Layer history
 

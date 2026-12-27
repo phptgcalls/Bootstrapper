@@ -9,7 +9,7 @@ peerUser#59511722 user_id:long = Peer;
 ```
 
 * ID : `#59511722`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/peerUser/](https://tl.liveproto.dev/constructor/peerUser/)
 * Telegram docs : [core.telegram.org/constructor/peerUser](https://core.telegram.org/constructor/peerUser)

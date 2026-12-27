@@ -9,7 +9,7 @@ contacts.sponsoredPeersEmpty#ea32b4b1 = contacts.SponsoredPeers;
 ```
 
 * ID : `#ea32b4b1`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 201](../../layer/201/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/contacts.sponsoredPeersEmpty/](https://tl.liveproto.dev/constructor/contacts.sponsoredPeersEmpty/)
 * Telegram docs : [core.telegram.org/constructor/contacts.sponsoredPeersEmpty](https://core.telegram.org/constructor/contacts.sponsoredPeersEmpty)

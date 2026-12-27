@@ -9,7 +9,7 @@ quickReply#697102b shortcut_id:int shortcut:string top_message:int count:int = Q
 ```
 
 * ID : `#0697102b`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 176](../../layer/176/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/quickReply/](https://tl.liveproto.dev/constructor/quickReply/)
 * Telegram docs : [core.telegram.org/constructor/quickReply](https://core.telegram.org/constructor/quickReply)

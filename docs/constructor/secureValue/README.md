@@ -9,7 +9,7 @@ secureValue#187fa0ca flags:# type:SecureValueType data:flags.0?SecureData front_
 ```
 
 * ID : `#187fa0ca`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 80](../../layer/80/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/secureValue/](https://tl.liveproto.dev/constructor/secureValue/)
 * Telegram docs : [core.telegram.org/constructor/secureValue](https://core.telegram.org/constructor/secureValue)

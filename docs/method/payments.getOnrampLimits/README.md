@@ -7,7 +7,7 @@ payments.getOnrampLimits#80e851fd flags:# provider:string crypto_currency:string
 ```
 
 * ID : `#80e851fd`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 230](../../layer/230/README.md)
 * LiveProto TL : [tl.liveproto.dev/method/payments.getOnrampLimits/](https://tl.liveproto.dev/method/payments.getOnrampLimits/)
 * Telegram docs : [core.telegram.org/method/payments.getOnrampLimits](https://core.telegram.org/method/payments.getOnrampLimits)

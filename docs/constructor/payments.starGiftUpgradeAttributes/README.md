@@ -9,7 +9,7 @@ payments.starGiftUpgradeAttributes#46c6e36f attributes:Vector<StarGiftAttribute>
 ```
 
 * ID : `#46c6e36f`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 220](../../layer/220/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/payments.starGiftUpgradeAttributes/](https://tl.liveproto.dev/constructor/payments.starGiftUpgradeAttributes/)
 * Telegram docs : [core.telegram.org/constructor/payments.starGiftUpgradeAttributes](https://core.telegram.org/constructor/payments.starGiftUpgradeAttributes)

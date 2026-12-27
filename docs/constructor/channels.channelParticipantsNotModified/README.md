@@ -9,7 +9,7 @@ channels.channelParticipantsNotModified#f0173fe9 = channels.ChannelParticipants;
 ```
 
 * ID : `#f0173fe9`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 72](../../layer/72/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/channels.channelParticipantsNotModified/](https://tl.liveproto.dev/constructor/channels.channelParticipantsNotModified/)
 * Telegram docs : [core.telegram.org/constructor/channels.channelParticipantsNotModified](https://core.telegram.org/constructor/channels.channelParticipantsNotModified)

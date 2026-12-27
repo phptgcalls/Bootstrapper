@@ -9,7 +9,7 @@ inputDialogPeer#fcaafeb7 peer:InputPeer = InputDialogPeer;
 ```
 
 * ID : `#fcaafeb7`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 75](../../layer/75/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputDialogPeer/](https://tl.liveproto.dev/constructor/inputDialogPeer/)
 * Telegram docs : [core.telegram.org/constructor/inputDialogPeer](https://core.telegram.org/constructor/inputDialogPeer)

@@ -9,7 +9,7 @@ chatParticipant#38e79fde flags:# user_id:long inviter_id:long date:int rank:flag
 ```
 
 * ID : `#38e79fde`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/chatParticipant/](https://tl.liveproto.dev/constructor/chatParticipant/)
 * Telegram docs : [core.telegram.org/constructor/chatParticipant](https://core.telegram.org/constructor/chatParticipant)

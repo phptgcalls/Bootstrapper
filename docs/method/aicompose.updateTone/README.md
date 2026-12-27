@@ -2,15 +2,16 @@
 
 # aicompose.updateTone
 
-Edit a custom AI composer tone previously created by the current user. Only the fields whose flag is set will be modified
+Edit a custom AI composer tone previously created by the current user. Only the fields whose flag is set will be modified.
 
 ```tl
 aicompose.updateTone#903bcf59 flags:# tone:InputAiComposeTone display_author:flags.0?Bool emoji_id:flags.1?long title:flags.2?string prompt:flags.3?string = AiComposeTone;
 ```
 
 * ID : `#903bcf59`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 225](../../layer/225/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/aicompose.updateTone/](https://tl.liveproto.dev/method/aicompose.updateTone/)
 * Telegram docs : [core.telegram.org/method/aicompose.updateTone](https://core.telegram.org/method/aicompose.updateTone)
 
@@ -20,7 +21,7 @@ aicompose.updateTone#903bcf59 flags:# tone:InputAiComposeTone display_author:fla
 | --- | --- | --- | --- |
 | `flags` | `#` | Bit field | Flags, see TL conditional fields |
 | `tone` | [`InputAiComposeTone`](../../type/InputAiComposeTone/README.md) | Required | The tone to edit |
-| `display_author` | [`Bool`](../../type/Bool/README.md) | Optional `flags.0` | If set, changes whether the current user is publicly credited as the author of the tone (ternary value, can be not set, set and true, set and false) |
+| `display_author` | [`Bool`](../../type/Bool/README.md) | Optional `flags.0` | If set, changes whether the current user is publicly credited as the author of the tone (ternary value, can be not set, set and true, set and false). |
 | `emoji_id` | `long` | Optional `flags.1` | If set, the new custom emoji ID of the tone's icon |
 | `title` | `string` | Optional `flags.2` | If set, the new human-readable tone name, up to aicompose\_tone\_title\_length\_max UTF-8 characters long |
 | `prompt` | `string` | Optional `flags.3` | If set, the new prompt that describes how the AI should rephrase messages using this tone, up to aicompose\_tone\_prompt\_length\_max UTF-8 characters long |
@@ -35,7 +36,7 @@ Constructors that can be returned : [`aiComposeTone`](../../constructor/aiCompos
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `AICOMPOSE_TONE_INVALID` | The specified tone is invalid |
+| 400 | `AICOMPOSE_TONE_INVALID` | The specified tone is invalid. |
 
 ## Related
 

@@ -9,7 +9,7 @@ messageMediaPaidMedia#a8852491 stars_amount:long extended_media:Vector<MessageEx
 ```
 
 * ID : `#a8852491`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 183](../../layer/183/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messageMediaPaidMedia/](https://tl.liveproto.dev/constructor/messageMediaPaidMedia/)
 * Telegram docs : [core.telegram.org/constructor/messageMediaPaidMedia](https://core.telegram.org/constructor/messageMediaPaidMedia)

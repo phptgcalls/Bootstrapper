@@ -7,7 +7,7 @@ walletState#95c5346b flags:# backup_enabled:flags.0?true can_export_phrase:flags
 ```
 
 * ID : `#95c5346b`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 230](../../layer/230/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/walletState/](https://tl.liveproto.dev/constructor/walletState/)
 * Telegram docs : [core.telegram.org/constructor/walletState](https://core.telegram.org/constructor/walletState)
@@ -32,7 +32,7 @@ Other constructors of this type : [`walletStateEmpty`](../../constructor/walletS
 
 ## Related
 
-[`updateWalletState`](../../constructor/updateWalletState/README.md) , [`walletStateEmpty`](../../constructor/walletStateEmpty/README.md) , [`userWallet`](../../constructor/userWallet/README.md) , [`walletTransaction`](../../constructor/walletTransaction/README.md) , [`inputWalletImported`](../../constructor/inputWalletImported/README.md) , [`inputWalletNew`](../../constructor/inputWalletNew/README.md) , [`walletOwnershipProof`](../../constructor/walletOwnershipProof/README.md) , [`walletUserAddress`](../../constructor/walletUserAddress/README.md)
+[`updateWalletState`](../../constructor/updateWalletState/README.md) , [`walletStateEmpty`](../../constructor/walletStateEmpty/README.md) , [`userWallet`](../../constructor/userWallet/README.md) , [`walletTransaction`](../../constructor/walletTransaction/README.md) , [`inputWalletImported`](../../constructor/inputWalletImported/README.md) , [`inputWalletNew`](../../constructor/inputWalletNew/README.md) , [`walletOwnershipProof`](../../constructor/walletOwnershipProof/README.md) , [`walletStakingInfo`](../../constructor/walletStakingInfo/README.md)
 
 ## Layer history
 

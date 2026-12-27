@@ -29,6 +29,8 @@ Compared with layer 233
 + payments.withdrawStarsRevenueToWallet#5717e709 flags:# ton:flags.0?true peer:InputPeer amount:flags.1?long tmp_password:bytes = Bool;
 ```
 
+[`aicompose.setChatStyle`](../../method/aicompose.setChatStyle/README.md) , [`messages.getTranscriptionModels`](../../method/messages.getTranscriptionModels/README.md) , [`messages.inviteUsersToBot`](../../method/messages.inviteUsersToBot/README.md) , [`payments.acceptStarGiftOnchainOffer`](../../method/payments.acceptStarGiftOnchainOffer/README.md) , [`payments.buyStarGiftOnchain`](../../method/payments.buyStarGiftOnchain/README.md) , [`payments.cancelStarGiftOnchainOffer`](../../method/payments.cancelStarGiftOnchainOffer/README.md) , [`payments.cancelStarGiftOnchainSale`](../../method/payments.cancelStarGiftOnchainSale/README.md) , [`payments.declineStarGiftOnchainOffer`](../../method/payments.declineStarGiftOnchainOffer/README.md) , [`payments.sendStarGiftOnchainOffer`](../../method/payments.sendStarGiftOnchainOffer/README.md) , [`payments.updateStarGiftOnchainPrice`](../../method/payments.updateStarGiftOnchainPrice/README.md) , [`payments.withdrawStarsRevenueToWallet`](../../method/payments.withdrawStarsRevenueToWallet/README.md)
+
 ### Changed 2
 
 ```diff
@@ -64,6 +66,8 @@ Compared with layer 233
 + walletOnchainGiftActionOfferExpire#da858ed0 flags:# offer_address:string counterparty_address:flags.0?string price:flags.1?long refund_amount:long = WalletOnchainGiftAction;
 + walletTransactionPeerOnchainGift#4af4aff8 action:WalletOnchainGiftAction = WalletTransactionPeer;
 ```
+
+[`inputAiComposeStyle`](../../constructor/inputAiComposeStyle/README.md) , [`messageActionBotInvite`](../../constructor/messageActionBotInvite/README.md) , [`messageActionStarGiftOnchainOffer`](../../constructor/messageActionStarGiftOnchainOffer/README.md) , [`payments.starGiftOnchainFixedSalePayload`](../../constructor/payments.starGiftOnchainFixedSalePayload/README.md) , [`payments.starGiftOnchainOfferTx`](../../constructor/payments.starGiftOnchainOfferTx/README.md) , [`payments.starGiftOnchainOfferTxInitState`](../../constructor/payments.starGiftOnchainOfferTxInitState/README.md) , [`payments.starGiftOnchainOfferTxMessage`](../../constructor/payments.starGiftOnchainOfferTxMessage/README.md) , [`payments.starGiftOnchainSalePayload`](../../constructor/payments.starGiftOnchainSalePayload/README.md) , [`transcriptionModel`](../../constructor/transcriptionModel/README.md) , [`walletOnchainGiftActionBuy`](../../constructor/walletOnchainGiftActionBuy/README.md) , [`walletOnchainGiftActionChangePrice`](../../constructor/walletOnchainGiftActionChangePrice/README.md) , [`walletOnchainGiftActionDelist`](../../constructor/walletOnchainGiftActionDelist/README.md) , [`walletOnchainGiftActionOfferAccept`](../../constructor/walletOnchainGiftActionOfferAccept/README.md) , [`walletOnchainGiftActionOfferCancel`](../../constructor/walletOnchainGiftActionOfferCancel/README.md) , [`walletOnchainGiftActionOfferCreate`](../../constructor/walletOnchainGiftActionOfferCreate/README.md) , [`walletOnchainGiftActionOfferDecline`](../../constructor/walletOnchainGiftActionOfferDecline/README.md) , [`walletOnchainGiftActionOfferExpire`](../../constructor/walletOnchainGiftActionOfferExpire/README.md) , [`walletTransactionPeerOnchainGift`](../../constructor/walletTransactionPeerOnchainGift/README.md)
 
 ### Changed 18
 
@@ -112,4 +116,4 @@ Compared with layer 233
 
 ### Added 7
 
-`InputAiComposeStyle` , `payments.StarGiftOnchainOfferTx` , `payments.StarGiftOnchainOfferTxInitState` , `payments.StarGiftOnchainOfferTxMessage` , `payments.StarGiftOnchainSalePayload` , `TranscriptionModel` , `WalletOnchainGiftAction`
+[`InputAiComposeStyle`](../../type/InputAiComposeStyle/README.md) , [`payments.StarGiftOnchainOfferTx`](../../type/payments.StarGiftOnchainOfferTx/README.md) , [`payments.StarGiftOnchainOfferTxInitState`](../../type/payments.StarGiftOnchainOfferTxInitState/README.md) , [`payments.StarGiftOnchainOfferTxMessage`](../../type/payments.StarGiftOnchainOfferTxMessage/README.md) , [`payments.StarGiftOnchainSalePayload`](../../type/payments.StarGiftOnchainSalePayload/README.md) , [`TranscriptionModel`](../../type/TranscriptionModel/README.md) , [`WalletOnchainGiftAction`](../../type/WalletOnchainGiftAction/README.md)

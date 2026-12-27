@@ -9,7 +9,7 @@ channelAdminLogEventActionChangeWallpaper#31bb5d52 prev_value:WallPaper new_valu
 ```
 
 * ID : `#31bb5d52`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 168](../../layer/168/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/channelAdminLogEventActionChangeWallpaper/](https://tl.liveproto.dev/constructor/channelAdminLogEventActionChangeWallpaper/)
 * Telegram docs : [core.telegram.org/constructor/channelAdminLogEventActionChangeWallpaper](https://core.telegram.org/constructor/channelAdminLogEventActionChangeWallpaper)

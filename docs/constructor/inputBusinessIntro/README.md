@@ -9,7 +9,7 @@ inputBusinessIntro#9c469cd flags:# title:string description:string sticker:flags
 ```
 
 * ID : `#09c469cd`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 177](../../layer/177/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputBusinessIntro/](https://tl.liveproto.dev/constructor/inputBusinessIntro/)
 * Telegram docs : [core.telegram.org/constructor/inputBusinessIntro](https://core.telegram.org/constructor/inputBusinessIntro)

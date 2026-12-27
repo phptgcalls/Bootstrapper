@@ -2,15 +2,16 @@
 
 # messages.toggleSavedDialogPin
 
-Pin or unpin a saved message dialog
+Pin or unpin a saved message dialog .
 
 ```tl
 messages.toggleSavedDialogPin#ac81bbde flags:# pinned:flags.0?true peer:InputDialogPeer = Bool;
 ```
 
 * ID : `#ac81bbde`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 170](../../layer/170/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.toggleSavedDialogPin/](https://tl.liveproto.dev/method/messages.toggleSavedDialogPin/)
 * Telegram docs : [core.telegram.org/method/messages.toggleSavedDialogPin](https://core.telegram.org/method/messages.toggleSavedDialogPin)
 
@@ -32,7 +33,7 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Related
 

@@ -7,7 +7,7 @@ ephemeral.deleteWelcomeMessage#e882a9e1 peer:InputPeer id:int = Bool;
 ```
 
 * ID : `#e882a9e1`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 229](../../layer/229/README.md)
 * LiveProto TL : [tl.liveproto.dev/method/ephemeral.deleteWelcomeMessage/](https://tl.liveproto.dev/method/ephemeral.deleteWelcomeMessage/)
 * Telegram docs : [core.telegram.org/method/ephemeral.deleteWelcomeMessage](https://core.telegram.org/method/ephemeral.deleteWelcomeMessage)

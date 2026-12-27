@@ -9,8 +9,9 @@ invokeWithMessagesRange#365275f2 {X:Type} range:MessageRange query:!X = X;
 ```
 
 * ID : `#365275f2`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 81](../../layer/81/README.md)
+* Who can use the method : Accounts and bots
 * LiveProto TL : [tl.liveproto.dev/method/invokeWithMessagesRange/](https://tl.liveproto.dev/method/invokeWithMessagesRange/)
 * Telegram docs : [core.telegram.org/method/invokeWithMessagesRange](https://core.telegram.org/method/invokeWithMessagesRange)
 

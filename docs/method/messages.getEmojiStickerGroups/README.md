@@ -2,15 +2,16 @@
 
 # messages.getEmojiStickerGroups
 
-Represents a list of emoji categories, to be used when choosing a sticker
+Represents a list of emoji categories, to be used when choosing a sticker.
 
 ```tl
 messages.getEmojiStickerGroups#1dd840f5 hash:int = messages.EmojiGroups;
 ```
 
 * ID : `#1dd840f5`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 179](../../layer/179/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.getEmojiStickerGroups/](https://tl.liveproto.dev/method/messages.getEmojiStickerGroups/)
 * Telegram docs : [core.telegram.org/method/messages.getEmojiStickerGroups](https://core.telegram.org/method/messages.getEmojiStickerGroups)
 
@@ -18,7 +19,7 @@ messages.getEmojiStickerGroups#1dd840f5 hash:int = messages.EmojiGroups;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `hash` | `int` | Required | Hash used for caching, for more info click here |
+| `hash` | `int` | Required | Hash used for caching, for more info click here. |
 
 ## Result
 

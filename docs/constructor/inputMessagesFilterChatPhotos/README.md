@@ -9,7 +9,7 @@ inputMessagesFilterChatPhotos#3a20ecb8 = MessagesFilter;
 ```
 
 * ID : `#3a20ecb8`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 53](../../layer/53/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputMessagesFilterChatPhotos/](https://tl.liveproto.dev/constructor/inputMessagesFilterChatPhotos/)
 * Telegram docs : [core.telegram.org/constructor/inputMessagesFilterChatPhotos](https://core.telegram.org/constructor/inputMessagesFilterChatPhotos)

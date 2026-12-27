@@ -9,8 +9,9 @@ messages.getAllStickers#b8a0a1a8 hash:long = messages.AllStickers;
 ```
 
 * ID : `#b8a0a1a8`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 22](../../layer/22/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.getAllStickers/](https://tl.liveproto.dev/method/messages.getAllStickers/)
 * Telegram docs : [core.telegram.org/method/messages.getAllStickers](https://core.telegram.org/method/messages.getAllStickers)
 
@@ -18,7 +19,7 @@ messages.getAllStickers#b8a0a1a8 hash:long = messages.AllStickers;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `hash` | `long` | Required | Hash used for caching, for more info click here |
+| `hash` | `long` | Required | Hash used for caching, for more info click here. |
 
 ## Result
 

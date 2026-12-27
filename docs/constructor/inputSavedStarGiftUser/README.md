@@ -9,7 +9,7 @@ inputSavedStarGiftUser#69279795 msg_id:int = InputSavedStarGift;
 ```
 
 * ID : `#69279795`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 198](../../layer/198/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputSavedStarGiftUser/](https://tl.liveproto.dev/constructor/inputSavedStarGiftUser/)
 * Telegram docs : [core.telegram.org/constructor/inputSavedStarGiftUser](https://core.telegram.org/constructor/inputSavedStarGiftUser)

@@ -9,7 +9,7 @@ help.timezonesListNotModified#970708cc = help.TimezonesList;
 ```
 
 * ID : `#970708cc`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 176](../../layer/176/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/help.timezonesListNotModified/](https://tl.liveproto.dev/constructor/help.timezonesListNotModified/)
 * Telegram docs : [core.telegram.org/constructor/help.timezonesListNotModified](https://core.telegram.org/constructor/help.timezonesListNotModified)

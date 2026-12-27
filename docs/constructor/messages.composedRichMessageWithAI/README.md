@@ -7,7 +7,7 @@ messages.composedRichMessageWithAI#4c4537c8 result:RichMessage = messages.Compos
 ```
 
 * ID : `#4c4537c8`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 228](../../layer/228/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messages.composedRichMessageWithAI/](https://tl.liveproto.dev/constructor/messages.composedRichMessageWithAI/)
 * Telegram docs : [core.telegram.org/constructor/messages.composedRichMessageWithAI](https://core.telegram.org/constructor/messages.composedRichMessageWithAI)

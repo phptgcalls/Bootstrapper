@@ -2,15 +2,16 @@
 
 # bots.getBotRecommendations
 
-Obtain a list of similarly themed bots, selected based on similarities in their subscriber bases, see here for more info
+Obtain a list of similarly themed bots, selected based on similarities in their subscriber bases, see here for more info.
 
 ```tl
 bots.getBotRecommendations#a1b70815 bot:InputUser = users.Users;
 ```
 
 * ID : `#a1b70815`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 196](../../layer/196/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/bots.getBotRecommendations/](https://tl.liveproto.dev/method/bots.getBotRecommendations/)
 * Telegram docs : [core.telegram.org/method/bots.getBotRecommendations](https://core.telegram.org/method/bots.getBotRecommendations)
 
@@ -18,7 +19,7 @@ bots.getBotRecommendations#a1b70815 bot:InputUser = users.Users;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `bot` | [`InputUser`](../../type/InputUser/README.md) | Required | The method will return bots related to the passed bot |
+| `bot` | [`InputUser`](../../type/InputUser/README.md) | Required | The method will return bots related to the passed bot. |
 
 ## Result
 
@@ -30,7 +31,7 @@ Constructors that can be returned : [`users.users`](../../constructor/users.user
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `BOT_INVALID` | This is not a valid bot |
+| 400 | `BOT_INVALID` | This is not a valid bot. |
 
 ## Related
 

@@ -9,7 +9,7 @@ requestedPeerUser#d62ff46a flags:# user_id:long first_name:flags.0?string last_n
 ```
 
 * ID : `#d62ff46a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 177](../../layer/177/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/requestedPeerUser/](https://tl.liveproto.dev/constructor/requestedPeerUser/)
 * Telegram docs : [core.telegram.org/constructor/requestedPeerUser](https://core.telegram.org/constructor/requestedPeerUser)

@@ -2,15 +2,16 @@
 
 # stories.getAlbumStories
 
-Get stories in a story album
+Get stories in a story album .
 
 ```tl
 stories.getAlbumStories#ac806d61 peer:InputPeer album_id:int offset:int limit:int = stories.Stories;
 ```
 
 * ID : `#ac806d61`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 211](../../layer/211/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/stories.getAlbumStories/](https://tl.liveproto.dev/method/stories.getAlbumStories/)
 * Telegram docs : [core.telegram.org/method/stories.getAlbumStories](https://core.telegram.org/method/stories.getAlbumStories)
 
@@ -18,9 +19,9 @@ stories.getAlbumStories#ac806d61 peer:InputPeer album_id:int offset:int limit:in
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | Peer where the album is posted |
-| `album_id` | `int` | Required | ID of the album |
-| `offset` | `int` | Required | Offset for pagination |
+| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | Peer where the album is posted. |
+| `album_id` | `int` | Required | ID of the album. |
+| `offset` | `int` | Required | Offset for pagination. |
 | `limit` | `int` | Required | Maximum number of results to return, see pagination |
 
 ## Result
@@ -33,7 +34,7 @@ Constructors that can be returned : [`stories.stories`](../../constructor/storie
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Related
 

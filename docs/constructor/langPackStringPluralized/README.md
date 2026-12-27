@@ -9,7 +9,7 @@ langPackStringPluralized#6c47ac9f flags:# key:string zero_value:flags.0?string o
 ```
 
 * ID : `#6c47ac9f`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 67](../../layer/67/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/langPackStringPluralized/](https://tl.liveproto.dev/constructor/langPackStringPluralized/)
 * Telegram docs : [core.telegram.org/constructor/langPackStringPluralized](https://core.telegram.org/constructor/langPackStringPluralized)

@@ -2,15 +2,16 @@
 
 # account.toggleUsername
 
-Activate or deactivate a purchased fragment.com username associated to the currently logged-in user
+Activate or deactivate a purchased fragment.com username associated to the currently logged-in user.
 
 ```tl
 account.toggleUsername#58d6b376 username:string active:Bool = Bool;
 ```
 
 * ID : `#58d6b376`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 148](../../layer/148/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.toggleUsername/](https://tl.liveproto.dev/method/account.toggleUsername/)
 * Telegram docs : [core.telegram.org/method/account.toggleUsername](https://core.telegram.org/method/account.toggleUsername)
 
@@ -31,9 +32,9 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `USERNAMES_ACTIVE_TOO_MUCH` | The maximum number of active usernames was reached |
-| 400 | `USERNAME_INVALID` | The provided username is not valid |
-| 400 | `USERNAME_NOT_MODIFIED` | The username was not modified |
+| 400 | `USERNAMES_ACTIVE_TOO_MUCH` | The maximum number of active usernames was reached. |
+| 400 | `USERNAME_INVALID` | The provided username is not valid. |
+| 400 | `USERNAME_NOT_MODIFIED` | The username was not modified. |
 
 ## Related
 

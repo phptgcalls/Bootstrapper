@@ -9,7 +9,7 @@ photo#fb197a65 flags:# has_stickers:flags.0?true id:long access_hash:long file_r
 ```
 
 * ID : `#fb197a65`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/photo/](https://tl.liveproto.dev/constructor/photo/)
 * Telegram docs : [core.telegram.org/constructor/photo](https://core.telegram.org/constructor/photo)

@@ -9,7 +9,7 @@ mediaAreaStarGift#5787686d coordinates:MediaAreaCoordinates slug:string = MediaA
 ```
 
 * ID : `#5787686d`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 197](../../layer/197/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/mediaAreaStarGift/](https://tl.liveproto.dev/constructor/mediaAreaStarGift/)
 * Telegram docs : [core.telegram.org/constructor/mediaAreaStarGift](https://core.telegram.org/constructor/mediaAreaStarGift)

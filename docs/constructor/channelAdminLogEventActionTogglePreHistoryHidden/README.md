@@ -9,7 +9,7 @@ channelAdminLogEventActionTogglePreHistoryHidden#5f5c95f1 new_value:Bool = Chann
 ```
 
 * ID : `#5f5c95f1`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 72](../../layer/72/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/channelAdminLogEventActionTogglePreHistoryHidden/](https://tl.liveproto.dev/constructor/channelAdminLogEventActionTogglePreHistoryHidden/)
 * Telegram docs : [core.telegram.org/constructor/channelAdminLogEventActionTogglePreHistoryHidden](https://core.telegram.org/constructor/channelAdminLogEventActionTogglePreHistoryHidden)

@@ -9,7 +9,7 @@ inputMediaDocument#a8763ab5 flags:# spoiler:flags.2?true id:InputDocument video_
 ```
 
 * ID : `#a8763ab5`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 10](../../layer/10/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputMediaDocument/](https://tl.liveproto.dev/constructor/inputMediaDocument/)
 * Telegram docs : [core.telegram.org/constructor/inputMediaDocument](https://core.telegram.org/constructor/inputMediaDocument)

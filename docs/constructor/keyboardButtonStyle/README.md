@@ -9,7 +9,7 @@ keyboardButtonStyle#4fdd3430 flags:# bg_primary:flags.0?true bg_danger:flags.1?t
 ```
 
 * ID : `#4fdd3430`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 222](../../layer/222/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/keyboardButtonStyle/](https://tl.liveproto.dev/constructor/keyboardButtonStyle/)
 * Telegram docs : [core.telegram.org/constructor/keyboardButtonStyle](https://core.telegram.org/constructor/keyboardButtonStyle)

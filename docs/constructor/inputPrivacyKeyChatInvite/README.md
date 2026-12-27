@@ -9,7 +9,7 @@ inputPrivacyKeyChatInvite#bdfb0426 = InputPrivacyKey;
 ```
 
 * ID : `#bdfb0426`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 46](../../layer/46/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputPrivacyKeyChatInvite/](https://tl.liveproto.dev/constructor/inputPrivacyKeyChatInvite/)
 * Telegram docs : [core.telegram.org/constructor/inputPrivacyKeyChatInvite](https://core.telegram.org/constructor/inputPrivacyKeyChatInvite)

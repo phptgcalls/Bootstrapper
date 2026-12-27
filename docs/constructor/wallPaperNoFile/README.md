@@ -9,7 +9,7 @@ wallPaperNoFile#e0804116 id:long flags:# default:flags.1?true dark:flags.4?true 
 ```
 
 * ID : `#e0804116`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 107](../../layer/107/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/wallPaperNoFile/](https://tl.liveproto.dev/constructor/wallPaperNoFile/)
 * Telegram docs : [core.telegram.org/constructor/wallPaperNoFile](https://core.telegram.org/constructor/wallPaperNoFile)

@@ -9,7 +9,7 @@ secureValueTypePersonalDetails#9d2a81e3 = SecureValueType;
 ```
 
 * ID : `#9d2a81e3`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 80](../../layer/80/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/secureValueTypePersonalDetails/](https://tl.liveproto.dev/constructor/secureValueTypePersonalDetails/)
 * Telegram docs : [core.telegram.org/constructor/secureValueTypePersonalDetails](https://core.telegram.org/constructor/secureValueTypePersonalDetails)

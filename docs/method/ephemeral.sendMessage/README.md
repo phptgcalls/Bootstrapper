@@ -7,7 +7,7 @@ ephemeral.sendMessage#ba8d5f35 flags:# invert_media:flags.6?true welcome:flags.7
 ```
 
 * ID : `#ba8d5f35`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 228](../../layer/228/README.md)
 * LiveProto TL : [tl.liveproto.dev/method/ephemeral.sendMessage/](https://tl.liveproto.dev/method/ephemeral.sendMessage/)
 * Telegram docs : [core.telegram.org/method/ephemeral.sendMessage](https://core.telegram.org/method/ephemeral.sendMessage)

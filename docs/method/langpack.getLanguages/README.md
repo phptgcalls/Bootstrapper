@@ -9,8 +9,9 @@ langpack.getLanguages#42c6978f lang_pack:string = Vector<LangPackLanguage>;
 ```
 
 * ID : `#42c6978f`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 67](../../layer/67/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/langpack.getLanguages/](https://tl.liveproto.dev/method/langpack.getLanguages/)
 * Telegram docs : [core.telegram.org/method/langpack.getLanguages](https://core.telegram.org/method/langpack.getLanguages)
 
@@ -18,7 +19,7 @@ langpack.getLanguages#42c6978f lang_pack:string = Vector<LangPackLanguage>;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `lang_pack` | `string` | Required | Platform identifier (i.e. android, tdesktop, etc) |
+| `lang_pack` | `string` | Required | Platform identifier (i.e. android, tdesktop, etc). |
 
 ## Result
 
@@ -30,7 +31,7 @@ Constructors that can be returned : [`langPackLanguage`](../../constructor/langP
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `LANG_PACK_INVALID` | The provided language pack is invalid |
+| 400 | `LANG_PACK_INVALID` | The provided language pack is invalid. |
 
 ## Related
 

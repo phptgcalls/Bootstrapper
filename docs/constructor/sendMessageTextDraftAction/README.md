@@ -9,7 +9,7 @@ sendMessageTextDraftAction#3630b85a flags:# can_stop:flags.0?true keep_on_stop:f
 ```
 
 * ID : `#3630b85a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 216](../../layer/216/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/sendMessageTextDraftAction/](https://tl.liveproto.dev/constructor/sendMessageTextDraftAction/)
 * Telegram docs : [core.telegram.org/constructor/sendMessageTextDraftAction](https://core.telegram.org/constructor/sendMessageTextDraftAction)

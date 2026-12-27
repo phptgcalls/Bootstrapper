@@ -9,7 +9,7 @@ channelAdminLogEventActionChangeEmojiStickerSet#46d840ab prev_stickerset:InputSt
 ```
 
 * ID : `#46d840ab`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 174](../../layer/174/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/channelAdminLogEventActionChangeEmojiStickerSet/](https://tl.liveproto.dev/constructor/channelAdminLogEventActionChangeEmojiStickerSet/)
 * Telegram docs : [core.telegram.org/constructor/channelAdminLogEventActionChangeEmojiStickerSet](https://core.telegram.org/constructor/channelAdminLogEventActionChangeEmojiStickerSet)

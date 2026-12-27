@@ -9,7 +9,7 @@ account.authorizationForm#ad2e1cd8 flags:# required_types:Vector<SecureRequiredT
 ```
 
 * ID : `#ad2e1cd8`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 80](../../layer/80/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/account.authorizationForm/](https://tl.liveproto.dev/constructor/account.authorizationForm/)
 * Telegram docs : [core.telegram.org/constructor/account.authorizationForm](https://core.telegram.org/constructor/account.authorizationForm)

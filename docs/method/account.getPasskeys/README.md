@@ -2,15 +2,16 @@
 
 # account.getPasskeys
 
-List the passkeys associated to the current account that can be used to log in, see here for more info on passkeys
+List the passkeys associated to the current account that can be used to log in, see here for more info on passkeys.
 
 ```tl
 account.getPasskeys#ea1f0c52 = account.Passkeys;
 ```
 
 * ID : `#ea1f0c52`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 219](../../layer/219/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.getPasskeys/](https://tl.liveproto.dev/method/account.getPasskeys/)
 * Telegram docs : [core.telegram.org/method/account.getPasskeys](https://core.telegram.org/method/account.getPasskeys)
 

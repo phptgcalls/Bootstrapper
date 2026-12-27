@@ -9,8 +9,9 @@ messages.uninstallStickerSet#f96e55de stickerset:InputStickerSet = Bool;
 ```
 
 * ID : `#f96e55de`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 29](../../layer/29/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.uninstallStickerSet/](https://tl.liveproto.dev/method/messages.uninstallStickerSet/)
 * Telegram docs : [core.telegram.org/method/messages.uninstallStickerSet](https://core.telegram.org/method/messages.uninstallStickerSet)
 
@@ -30,7 +31,7 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 406 | `STICKERSET_INVALID` | The provided sticker set is invalid |
+| 406 | `STICKERSET_INVALID` | The provided sticker set is invalid. |
 
 ## Related
 

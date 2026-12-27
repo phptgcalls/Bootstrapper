@@ -38,7 +38,7 @@ The previous layer was archived from another official client , so a few of these
 + walletStakingInfo#d90a0d4a flags:# halted:flags.0?true deposits_closed:flags.1?true apr:double staked:long available:long pending_ton:long round_closes_at:int daily_profit:flags.2?long monthly_profit:flags.3?long earned_total:flags.4?long = wallet.StakingInfo;
 ```
 
-[`authorization`](../../constructor/authorization/README.md) , [`updateChannelTooLong`](../../constructor/updateChannelTooLong/README.md)
+[`authorization`](../../constructor/authorization/README.md) , [`updateChannelTooLong`](../../constructor/updateChannelTooLong/README.md) , [`walletStakingInfo`](../../constructor/walletStakingInfo/README.md)
 
 ### Removed 2
 

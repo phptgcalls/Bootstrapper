@@ -9,7 +9,7 @@ starGiftAttributeIdModel#48aaae3c document_id:long = StarGiftAttributeId;
 ```
 
 * ID : `#48aaae3c`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 203](../../layer/203/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/starGiftAttributeIdModel/](https://tl.liveproto.dev/constructor/starGiftAttributeIdModel/)
 * Telegram docs : [core.telegram.org/constructor/starGiftAttributeIdModel](https://core.telegram.org/constructor/starGiftAttributeIdModel)

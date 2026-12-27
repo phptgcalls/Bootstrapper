@@ -2,15 +2,16 @@
 
 # auth.acceptLoginToken
 
-Accept QR code login token, logging in the app that generated it
+Accept QR code login token, logging in the app that generated it.
 
 ```tl
 auth.acceptLoginToken#e894ad4d token:bytes = Authorization;
 ```
 
 * ID : `#e894ad4d`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 107](../../layer/107/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/auth.acceptLoginToken/](https://tl.liveproto.dev/method/auth.acceptLoginToken/)
 * Telegram docs : [core.telegram.org/method/auth.acceptLoginToken](https://core.telegram.org/method/auth.acceptLoginToken)
 
@@ -18,7 +19,7 @@ auth.acceptLoginToken#e894ad4d token:bytes = Authorization;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `token` | `bytes` | Required | Login token embedded in QR code, for more info, see login via QR code |
+| `token` | `bytes` | Required | Login token embedded in QR code, for more info, see login via QR code. |
 
 ## Result
 
@@ -30,10 +31,10 @@ Constructors that can be returned : [`authorization`](../../constructor/authoriz
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `AUTH_TOKEN_ALREADY_ACCEPTED` | The specified auth token was already accepted |
-| 400 | `AUTH_TOKEN_EXCEPTION` | An error occurred while importing the auth token |
-| 400 | `AUTH_TOKEN_EXPIRED` | The authorization token has expired |
-| 400 | `AUTH_TOKEN_INVALIDX` | The specified auth token is invalid |
+| 400 | `AUTH_TOKEN_ALREADY_ACCEPTED` | The specified auth token was already accepted. |
+| 400 | `AUTH_TOKEN_EXCEPTION` | An error occurred while importing the auth token. |
+| 400 | `AUTH_TOKEN_EXPIRED` | The authorization token has expired. |
+| 400 | `AUTH_TOKEN_INVALIDX` | The specified auth token is invalid. |
 
 ## Related
 

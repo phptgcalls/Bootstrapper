@@ -7,7 +7,7 @@ inputRichFilePhoto#9b00622b id:string photo:InputPhoto = InputRichFile;
 ```
 
 * ID : `#9b00622b`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 227](../../layer/227/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputRichFilePhoto/](https://tl.liveproto.dev/constructor/inputRichFilePhoto/)
 * Telegram docs : [core.telegram.org/constructor/inputRichFilePhoto](https://core.telegram.org/constructor/inputRichFilePhoto)

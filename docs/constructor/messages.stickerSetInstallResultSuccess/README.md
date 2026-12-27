@@ -9,7 +9,7 @@ messages.stickerSetInstallResultSuccess#38641628 = messages.StickerSetInstallRes
 ```
 
 * ID : `#38641628`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 54](../../layer/54/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messages.stickerSetInstallResultSuccess/](https://tl.liveproto.dev/constructor/messages.stickerSetInstallResultSuccess/)
 * Telegram docs : [core.telegram.org/constructor/messages.stickerSetInstallResultSuccess](https://core.telegram.org/constructor/messages.stickerSetInstallResultSuccess)

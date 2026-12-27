@@ -9,7 +9,7 @@ boolTrue#997275b5 = Bool;
 ```
 
 * ID : `#997275b5`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/boolTrue/](https://tl.liveproto.dev/constructor/boolTrue/)
 * Telegram docs : [core.telegram.org/constructor/boolTrue](https://core.telegram.org/constructor/boolTrue)

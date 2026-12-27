@@ -9,7 +9,7 @@ businessBotRecipients#b88cf373 flags:# existing_chats:flags.0?true new_chats:fla
 ```
 
 * ID : `#b88cf373`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 177](../../layer/177/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/businessBotRecipients/](https://tl.liveproto.dev/constructor/businessBotRecipients/)
 * Telegram docs : [core.telegram.org/constructor/businessBotRecipients](https://core.telegram.org/constructor/businessBotRecipients)

@@ -9,7 +9,7 @@ storyReactionPublicForward#bbab2643 message:Message = StoryReaction;
 ```
 
 * ID : `#bbab2643`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 168](../../layer/168/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/storyReactionPublicForward/](https://tl.liveproto.dev/constructor/storyReactionPublicForward/)
 * Telegram docs : [core.telegram.org/constructor/storyReactionPublicForward](https://core.telegram.org/constructor/storyReactionPublicForward)

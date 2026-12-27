@@ -9,7 +9,7 @@ starGiftAuctionRoundExtendable#aa021e5 num:int duration:int extend_top:int exten
 ```
 
 * ID : `#0aa021e5`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 220](../../layer/220/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/starGiftAuctionRoundExtendable/](https://tl.liveproto.dev/constructor/starGiftAuctionRoundExtendable/)
 * Telegram docs : [core.telegram.org/constructor/starGiftAuctionRoundExtendable](https://core.telegram.org/constructor/starGiftAuctionRoundExtendable)

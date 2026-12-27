@@ -9,7 +9,7 @@ messages.inactiveChats#a927fec5 dates:Vector<int> chats:Vector<Chat> users:Vecto
 ```
 
 * ID : `#a927fec5`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 107](../../layer/107/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messages.inactiveChats/](https://tl.liveproto.dev/constructor/messages.inactiveChats/)
 * Telegram docs : [core.telegram.org/constructor/messages.inactiveChats](https://core.telegram.org/constructor/messages.inactiveChats)

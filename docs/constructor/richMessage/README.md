@@ -7,7 +7,7 @@ richMessage#baf39d8b flags:# rtl:flags.0?true part:flags.1?true blocks:Vector<Pa
 ```
 
 * ID : `#baf39d8b`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 227](../../layer/227/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/richMessage/](https://tl.liveproto.dev/constructor/richMessage/)
 * Telegram docs : [core.telegram.org/constructor/richMessage](https://core.telegram.org/constructor/richMessage)

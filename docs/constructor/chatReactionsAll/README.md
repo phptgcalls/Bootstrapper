@@ -9,7 +9,7 @@ chatReactionsAll#52928bca flags:# allow_custom:flags.0?true = ChatReactions;
 ```
 
 * ID : `#52928bca`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 145](../../layer/145/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/chatReactionsAll/](https://tl.liveproto.dev/constructor/chatReactionsAll/)
 * Telegram docs : [core.telegram.org/constructor/chatReactionsAll](https://core.telegram.org/constructor/chatReactionsAll)

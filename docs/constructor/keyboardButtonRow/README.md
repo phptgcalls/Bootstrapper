@@ -9,7 +9,7 @@ keyboardButtonRow#77608b83 buttons:Vector<KeyboardButton> = KeyboardButtonRow;
 ```
 
 * ID : `#77608b83`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 31](../../layer/31/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/keyboardButtonRow/](https://tl.liveproto.dev/constructor/keyboardButtonRow/)
 * Telegram docs : [core.telegram.org/constructor/keyboardButtonRow](https://core.telegram.org/constructor/keyboardButtonRow)

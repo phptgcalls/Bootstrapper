@@ -2,15 +2,16 @@
 
 # premium.getBoostsStatus
 
-Gets the current number of boosts of a channel/supergroup
+Gets the current number of boosts of a channel/supergroup.
 
 ```tl
 premium.getBoostsStatus#42f1f61 peer:InputPeer = premium.BoostsStatus;
 ```
 
 * ID : `#042f1f61`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 166](../../layer/166/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/premium.getBoostsStatus/](https://tl.liveproto.dev/method/premium.getBoostsStatus/)
 * Telegram docs : [core.telegram.org/method/premium.getBoostsStatus](https://core.telegram.org/method/premium.getBoostsStatus)
 
@@ -18,7 +19,7 @@ premium.getBoostsStatus#42f1f61 peer:InputPeer = premium.BoostsStatus;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | The peer |
+| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | The peer. |
 
 ## Result
 
@@ -30,9 +31,9 @@ Constructors that can be returned : [`premium.boostsStatus`](../../constructor/p
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNEL_INVALID` | The provided channel is invalid |
-| 400 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 400 | `CHANNEL_INVALID` | The provided channel is invalid. |
+| 400 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup. |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Related
 

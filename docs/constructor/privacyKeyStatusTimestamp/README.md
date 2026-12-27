@@ -9,7 +9,7 @@ privacyKeyStatusTimestamp#bc2eab30 = PrivacyKey;
 ```
 
 * ID : `#bc2eab30`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 19](../../layer/19/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/privacyKeyStatusTimestamp/](https://tl.liveproto.dev/constructor/privacyKeyStatusTimestamp/)
 * Telegram docs : [core.telegram.org/constructor/privacyKeyStatusTimestamp](https://core.telegram.org/constructor/privacyKeyStatusTimestamp)

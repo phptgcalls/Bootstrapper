@@ -9,8 +9,9 @@ payments.getSuggestedStarRefBots#d6b48f7 flags:# order_by_revenue:flags.0?true o
 ```
 
 * ID : `#0d6b48f7`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 195](../../layer/195/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/payments.getSuggestedStarRefBots/](https://tl.liveproto.dev/method/payments.getSuggestedStarRefBots/)
 * Telegram docs : [core.telegram.org/method/payments.getSuggestedStarRefBots](https://core.telegram.org/method/payments.getSuggestedStarRefBots)
 
@@ -21,8 +22,8 @@ payments.getSuggestedStarRefBots#d6b48f7 flags:# order_by_revenue:flags.0?true o
 | `flags` | `#` | Bit field | Flags, see TL conditional fields |
 | `order_by_revenue` | `true` | Flag `flags.0` | If set, orders results by the expected revenue |
 | `order_by_date` | `true` | Flag `flags.1` | If set, orders results by the creation date of the affiliate program |
-| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | The peer that will become the affiliate: star commissions will be transferred to this peer's star balance |
-| `offset` | `string` | Required | Offset for pagination, taken from [payments.suggestedStarRefBots](../../constructor/payments.suggestedStarRefBots/README.md).next\_offset, initially empty |
+| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | The peer that will become the affiliate: star commissions will be transferred to this peer's star balance. |
+| `offset` | `string` | Required | Offset for pagination, taken from [payments.suggestedStarRefBots](../../constructor/payments.suggestedStarRefBots/README.md).next\_offset, initially empty. |
 | `limit` | `int` | Required | Maximum number of results to return, see pagination |
 
 ## Result
@@ -35,7 +36,7 @@ Constructors that can be returned : [`payments.suggestedStarRefBots`](../../cons
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 403 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 403 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Related
 

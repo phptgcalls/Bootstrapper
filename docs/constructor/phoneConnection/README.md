@@ -9,7 +9,7 @@ phoneConnection#9cc123c7 flags:# tcp:flags.0?true id:long ip:string ipv6:string 
 ```
 
 * ID : `#9cc123c7`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 65](../../layer/65/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/phoneConnection/](https://tl.liveproto.dev/constructor/phoneConnection/)
 * Telegram docs : [core.telegram.org/constructor/phoneConnection](https://core.telegram.org/constructor/phoneConnection)

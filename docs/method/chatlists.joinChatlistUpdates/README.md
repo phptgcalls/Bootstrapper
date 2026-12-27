@@ -2,15 +2,16 @@
 
 # chatlists.joinChatlistUpdates
 
-Join channels and supergroups recently added to a chat folder deep link
+Join channels and supergroups recently added to a chat folder deep link .
 
 ```tl
 chatlists.joinChatlistUpdates#e089f8f5 chatlist:InputChatlist peers:Vector<InputPeer> = Updates;
 ```
 
 * ID : `#e089f8f5`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 158](../../layer/158/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/chatlists.joinChatlistUpdates/](https://tl.liveproto.dev/method/chatlists.joinChatlistUpdates/)
 * Telegram docs : [core.telegram.org/method/chatlists.joinChatlistUpdates](https://core.telegram.org/method/chatlists.joinChatlistUpdates)
 
@@ -19,7 +20,7 @@ chatlists.joinChatlistUpdates#e089f8f5 chatlist:InputChatlist peers:Vector<Input
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
 | `chatlist` | [`InputChatlist`](../../type/InputChatlist/README.md) | Required | The folder |
-| `peers` | `Vector<`[`InputPeer`](../../type/InputPeer/README.md)`>` | Required | List of new chats to join, fetched using [chatlists.getChatlistUpdates](../../method/chatlists.getChatlistUpdates/README.md) and filtered as specified in the documentation |
+| `peers` | `Vector<`[`InputPeer`](../../type/InputPeer/README.md)`>` | Required | List of new chats to join, fetched using [chatlists.getChatlistUpdates](../../method/chatlists.getChatlistUpdates/README.md) and filtered as specified in the documentation . |
 
 ## Result
 
@@ -31,8 +32,8 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `FILTER_ID_INVALID` | The specified filter ID is invalid |
-| 400 | `FILTER_INCLUDE_EMPTY` | The include\_peers vector of the filter is empty |
+| 400 | `FILTER_ID_INVALID` | The specified filter ID is invalid. |
+| 400 | `FILTER_INCLUDE_EMPTY` | The include\_peers vector of the filter is empty. |
 
 ## Related
 

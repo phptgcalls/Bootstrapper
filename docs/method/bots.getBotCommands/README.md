@@ -9,8 +9,9 @@ bots.getBotCommands#e34c0dd6 scope:BotCommandScope lang_code:string = Vector<Bot
 ```
 
 * ID : `#e34c0dd6`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 130](../../layer/130/README.md)
+* Who can use the method : Bots only
 * LiveProto TL : [tl.liveproto.dev/method/bots.getBotCommands/](https://tl.liveproto.dev/method/bots.getBotCommands/)
 * Telegram docs : [core.telegram.org/method/bots.getBotCommands](https://core.telegram.org/method/bots.getBotCommands)
 
@@ -31,7 +32,7 @@ Constructors that can be returned : [`botCommand`](../../constructor/botCommand/
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `USER_BOT_REQUIRED` | This method can only be called by a bot |
+| 400 | `USER_BOT_REQUIRED` | This method can only be called by a bot. |
 
 ## Related
 

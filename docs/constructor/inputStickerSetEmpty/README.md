@@ -9,7 +9,7 @@ inputStickerSetEmpty#ffb62b95 = InputStickerSet;
 ```
 
 * ID : `#ffb62b95`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 29](../../layer/29/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputStickerSetEmpty/](https://tl.liveproto.dev/constructor/inputStickerSetEmpty/)
 * Telegram docs : [core.telegram.org/constructor/inputStickerSetEmpty](https://core.telegram.org/constructor/inputStickerSetEmpty)

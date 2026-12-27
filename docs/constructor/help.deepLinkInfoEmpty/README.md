@@ -9,7 +9,7 @@ help.deepLinkInfoEmpty#66afa166 = help.DeepLinkInfo;
 ```
 
 * ID : `#66afa166`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 80](../../layer/80/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/help.deepLinkInfoEmpty/](https://tl.liveproto.dev/constructor/help.deepLinkInfoEmpty/)
 * Telegram docs : [core.telegram.org/constructor/help.deepLinkInfoEmpty](https://core.telegram.org/constructor/help.deepLinkInfoEmpty)

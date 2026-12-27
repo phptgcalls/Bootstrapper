@@ -7,7 +7,7 @@ wallet.getTransactionsByMsgHash#a6bb795d msg_hash:Vector<string> = wallet.Transa
 ```
 
 * ID : `#a6bb795d`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 230](../../layer/230/README.md)
 * LiveProto TL : [tl.liveproto.dev/method/wallet.getTransactionsByMsgHash/](https://tl.liveproto.dev/method/wallet.getTransactionsByMsgHash/)
 * Telegram docs : [core.telegram.org/method/wallet.getTransactionsByMsgHash](https://core.telegram.org/method/wallet.getTransactionsByMsgHash)

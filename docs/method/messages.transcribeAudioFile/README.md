@@ -7,7 +7,7 @@ messages.transcribeAudioFile#72d2ef7 file:InputFile = messages.TranscribedAudio;
 ```
 
 * ID : `#072d2ef7`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 233](../../layer/233/README.md)
 * LiveProto TL : [tl.liveproto.dev/method/messages.transcribeAudioFile/](https://tl.liveproto.dev/method/messages.transcribeAudioFile/)
 * Telegram docs : [core.telegram.org/method/messages.transcribeAudioFile](https://core.telegram.org/method/messages.transcribeAudioFile)

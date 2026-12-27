@@ -9,7 +9,7 @@ inputUserSelf#f7c1b13f = InputUser;
 ```
 
 * ID : `#f7c1b13f`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputUserSelf/](https://tl.liveproto.dev/constructor/inputUserSelf/)
 * Telegram docs : [core.telegram.org/constructor/inputUserSelf](https://core.telegram.org/constructor/inputUserSelf)

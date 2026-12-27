@@ -9,8 +9,9 @@ bots.checkDownloadFileParams#50077589 bot:InputUser file_name:string url:string 
 ```
 
 * ID : `#50077589`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 193](../../layer/193/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/bots.checkDownloadFileParams/](https://tl.liveproto.dev/method/bots.checkDownloadFileParams/)
 * Telegram docs : [core.telegram.org/method/bots.checkDownloadFileParams](https://core.telegram.org/method/bots.checkDownloadFileParams)
 
@@ -32,7 +33,7 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `BOT_INVALID` | This is not a valid bot |
+| 400 | `BOT_INVALID` | This is not a valid bot. |
 
 ## Layer history
 

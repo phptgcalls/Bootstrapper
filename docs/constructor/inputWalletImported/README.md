@@ -7,7 +7,7 @@ inputWalletImported#66a66a3b flags:# public_key:bytes anchor_public_key:flags.0?
 ```
 
 * ID : `#66a66a3b`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 230](../../layer/230/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputWalletImported/](https://tl.liveproto.dev/constructor/inputWalletImported/)
 * Telegram docs : [core.telegram.org/constructor/inputWalletImported](https://core.telegram.org/constructor/inputWalletImported)

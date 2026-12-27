@@ -9,7 +9,7 @@ recentMeUrlChat#b2da71d2 url:string chat_id:long = RecentMeUrl;
 ```
 
 * ID : `#b2da71d2`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 72](../../layer/72/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/recentMeUrlChat/](https://tl.liveproto.dev/constructor/recentMeUrlChat/)
 * Telegram docs : [core.telegram.org/constructor/recentMeUrlChat](https://core.telegram.org/constructor/recentMeUrlChat)

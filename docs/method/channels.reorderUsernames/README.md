@@ -9,8 +9,9 @@ channels.reorderUsernames#b45ced1d channel:InputChannel order:Vector<string> = B
 ```
 
 * ID : `#b45ced1d`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 148](../../layer/148/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/channels.reorderUsernames/](https://tl.liveproto.dev/method/channels.reorderUsernames/)
 * Telegram docs : [core.telegram.org/method/channels.reorderUsernames](https://core.telegram.org/method/channels.reorderUsernames)
 
@@ -19,7 +20,7 @@ channels.reorderUsernames#b45ced1d channel:InputChannel order:Vector<string> = B
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
 | `channel` | [`InputChannel`](../../type/InputChannel/README.md) | Required | The supergroup or channel |
-| `order` | `Vector<string>` | Required | The new order for active usernames. All active usernames must be specified |
+| `order` | `Vector<string>` | Required | The new order for active usernames. All active usernames must be specified. |
 
 ## Result
 
@@ -31,8 +32,8 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNEL_INVALID` | The provided channel is invalid |
-| 400 | `CHAT_NOT_MODIFIED` | No changes were made to chat information because the new information you passed is identical to the current information |
+| 400 | `CHANNEL_INVALID` | The provided channel is invalid. |
+| 400 | `CHAT_NOT_MODIFIED` | No changes were made to chat information because the new information you passed is identical to the current information. |
 
 ## Related
 

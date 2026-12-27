@@ -9,7 +9,7 @@ auth.sentCodeSuccess#2390fe44 authorization:auth.Authorization = auth.SentCode;
 ```
 
 * ID : `#2390fe44`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 152](../../layer/152/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/auth.sentCodeSuccess/](https://tl.liveproto.dev/constructor/auth.sentCodeSuccess/)
 * Telegram docs : [core.telegram.org/constructor/auth.sentCodeSuccess](https://core.telegram.org/constructor/auth.sentCodeSuccess)

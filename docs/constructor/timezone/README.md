@@ -9,7 +9,7 @@ timezone#ff9289f5 id:string name:string utc_offset:int = Timezone;
 ```
 
 * ID : `#ff9289f5`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 176](../../layer/176/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/timezone/](https://tl.liveproto.dev/constructor/timezone/)
 * Telegram docs : [core.telegram.org/constructor/timezone](https://core.telegram.org/constructor/timezone)

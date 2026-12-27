@@ -9,7 +9,7 @@ channels.channelParticipants#9ab0feaf count:int participants:Vector<ChannelParti
 ```
 
 * ID : `#9ab0feaf`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 38](../../layer/38/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/channels.channelParticipants/](https://tl.liveproto.dev/constructor/channels.channelParticipants/)
 * Telegram docs : [core.telegram.org/constructor/channels.channelParticipants](https://core.telegram.org/constructor/channels.channelParticipants)

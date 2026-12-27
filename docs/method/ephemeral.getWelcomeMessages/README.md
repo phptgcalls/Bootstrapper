@@ -7,7 +7,7 @@ ephemeral.getWelcomeMessages#db9ac18d peer:InputPeer hash:long = ephemeral.Welco
 ```
 
 * ID : `#db9ac18d`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 229](../../layer/229/README.md)
 * LiveProto TL : [tl.liveproto.dev/method/ephemeral.getWelcomeMessages/](https://tl.liveproto.dev/method/ephemeral.getWelcomeMessages/)
 * Telegram docs : [core.telegram.org/method/ephemeral.getWelcomeMessages](https://core.telegram.org/method/ephemeral.getWelcomeMessages)

@@ -9,7 +9,7 @@ inputPrivacyValueDisallowAll#d66b66c9 = InputPrivacyRule;
 ```
 
 * ID : `#d66b66c9`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 19](../../layer/19/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputPrivacyValueDisallowAll/](https://tl.liveproto.dev/constructor/inputPrivacyValueDisallowAll/)
 * Telegram docs : [core.telegram.org/constructor/inputPrivacyValueDisallowAll](https://core.telegram.org/constructor/inputPrivacyValueDisallowAll)

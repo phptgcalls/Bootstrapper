@@ -9,7 +9,7 @@ inputInvoiceStarGift#e8625e92 flags:# hide_name:flags.0?true include_upgrade:fla
 ```
 
 * ID : `#e8625e92`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 189](../../layer/189/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputInvoiceStarGift/](https://tl.liveproto.dev/constructor/inputInvoiceStarGift/)
 * Telegram docs : [core.telegram.org/constructor/inputInvoiceStarGift](https://core.telegram.org/constructor/inputInvoiceStarGift)

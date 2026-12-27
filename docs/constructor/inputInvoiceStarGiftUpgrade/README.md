@@ -9,7 +9,7 @@ inputInvoiceStarGiftUpgrade#4d818d5d flags:# keep_original_details:flags.0?true 
 ```
 
 * ID : `#4d818d5d`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 196](../../layer/196/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputInvoiceStarGiftUpgrade/](https://tl.liveproto.dev/constructor/inputInvoiceStarGiftUpgrade/)
 * Telegram docs : [core.telegram.org/constructor/inputInvoiceStarGiftUpgrade](https://core.telegram.org/constructor/inputInvoiceStarGiftUpgrade)

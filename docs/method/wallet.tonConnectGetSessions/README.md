@@ -7,7 +7,7 @@ wallet.tonConnectGetSessions#a7ffb56e = wallet.TonConnectSessions;
 ```
 
 * ID : `#a7ffb56e`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 230](../../layer/230/README.md)
 * LiveProto TL : [tl.liveproto.dev/method/wallet.tonConnectGetSessions/](https://tl.liveproto.dev/method/wallet.tonConnectGetSessions/)
 * Telegram docs : [core.telegram.org/method/wallet.tonConnectGetSessions](https://core.telegram.org/method/wallet.tonConnectGetSessions)

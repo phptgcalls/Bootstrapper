@@ -9,7 +9,7 @@ help.termsOfService#780a0310 flags:# popup:flags.0?true id:DataJSON text:string 
 ```
 
 * ID : `#780a0310`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 43](../../layer/43/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/help.termsOfService/](https://tl.liveproto.dev/constructor/help.termsOfService/)
 * Telegram docs : [core.telegram.org/constructor/help.termsOfService](https://core.telegram.org/constructor/help.termsOfService)

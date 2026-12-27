@@ -2,15 +2,16 @@
 
 # users.suggestBirthday
 
-Suggest a birthday to another user, see here for more info on birthdays in the API
+Suggest a birthday to another user, see here for more info on birthdays in the API.
 
 ```tl
 users.suggestBirthday#fc533372 id:InputUser birthday:Birthday = Updates;
 ```
 
 * ID : `#fc533372`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 216](../../layer/216/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/users.suggestBirthday/](https://tl.liveproto.dev/method/users.suggestBirthday/)
 * Telegram docs : [core.telegram.org/method/users.suggestBirthday](https://core.telegram.org/method/users.suggestBirthday)
 
@@ -18,8 +19,8 @@ users.suggestBirthday#fc533372 id:InputUser birthday:Birthday = Updates;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `id` | [`InputUser`](../../type/InputUser/README.md) | Required | The user that will receive the suggested birthday date |
-| `birthday` | [`Birthday`](../../type/Birthday/README.md) | Required | The birthday to suggest |
+| `id` | [`InputUser`](../../type/InputUser/README.md) | Required | The user that will receive the suggested birthday date. |
+| `birthday` | [`Birthday`](../../type/Birthday/README.md) | Required | The birthday to suggest. |
 
 ## Result
 
@@ -31,8 +32,8 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `BIRTHDAY_ALREADY` | The target user already has a birthday set |
-| 400 | `USER_ID_INVALID` | The provided user ID is invalid |
+| 400 | `BIRTHDAY_ALREADY` | The target user already has a birthday set. |
+| 400 | `USER_ID_INVALID` | The provided user ID is invalid. |
 
 ## Layer history
 

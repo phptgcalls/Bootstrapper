@@ -12,12 +12,12 @@ List of dialogs
 
 | Constructor | ID | Description |
 | --- | --- | --- |
-| [`messages.peerDialogs`](../../constructor/messages.peerDialogs/README.md) | `#3371c354` | Dialog info of multiple peers |
+| [`messages.peerDialogs`](../../constructor/messages.peerDialogs/README.md) | `#a749f3e5` | Dialog info of multiple peers |
 
 ## Signature
 
 ```tl
-messages.peerDialogs#3371c354 dialogs:Vector<Dialog> messages:Vector<Message> chats:Vector<Chat> users:Vector<User> state:updates.State = messages.PeerDialogs;
+messages.peerDialogs#a749f3e5 flags:# topics:flags.0?Vector<ForumTopic> dialogs:Vector<Dialog> messages:Vector<Message> chats:Vector<Chat> users:Vector<User> state:updates.State = messages.PeerDialogs;
 ```
 
 ## Used by

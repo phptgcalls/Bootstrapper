@@ -9,7 +9,7 @@ payments.starsStatus#6c9ce8ed flags:# balance:StarsAmount subscriptions:flags.1?
 ```
 
 * ID : `#6c9ce8ed`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 181](../../layer/181/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/payments.starsStatus/](https://tl.liveproto.dev/constructor/payments.starsStatus/)
 * Telegram docs : [core.telegram.org/constructor/payments.starsStatus](https://core.telegram.org/constructor/payments.starsStatus)

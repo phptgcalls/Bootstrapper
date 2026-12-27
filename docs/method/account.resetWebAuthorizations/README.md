@@ -9,8 +9,9 @@ account.resetWebAuthorizations#682d2594 = Bool;
 ```
 
 * ID : `#682d2594`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 76](../../layer/76/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.resetWebAuthorizations/](https://tl.liveproto.dev/method/account.resetWebAuthorizations/)
 * Telegram docs : [core.telegram.org/method/account.resetWebAuthorizations](https://core.telegram.org/method/account.resetWebAuthorizations)
 

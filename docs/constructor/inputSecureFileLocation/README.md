@@ -9,7 +9,7 @@ inputSecureFileLocation#cbc7ee28 id:long access_hash:long = InputFileLocation;
 ```
 
 * ID : `#cbc7ee28`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 80](../../layer/80/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputSecureFileLocation/](https://tl.liveproto.dev/constructor/inputSecureFileLocation/)
 * Telegram docs : [core.telegram.org/constructor/inputSecureFileLocation](https://core.telegram.org/constructor/inputSecureFileLocation)

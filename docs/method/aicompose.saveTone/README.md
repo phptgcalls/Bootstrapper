@@ -2,15 +2,16 @@
 
 # aicompose.saveTone
 
-Install or uninstall an AI composer tone , adding it to or removing it from the list of saved tones of the current user
+Install or uninstall an AI composer tone , adding it to or removing it from the list of saved tones of the current user.
 
 ```tl
 aicompose.saveTone#1782cbb1 tone:InputAiComposeTone unsave:Bool = Bool;
 ```
 
 * ID : `#1782cbb1`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 225](../../layer/225/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/aicompose.saveTone/](https://tl.liveproto.dev/method/aicompose.saveTone/)
 * Telegram docs : [core.telegram.org/method/aicompose.saveTone](https://core.telegram.org/method/aicompose.saveTone)
 
@@ -31,7 +32,7 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `AICOMPOSE_TONE_INVALID` | The specified tone is invalid |
+| 400 | `AICOMPOSE_TONE_INVALID` | The specified tone is invalid. |
 
 ## Related
 

@@ -9,7 +9,7 @@ autoSaveException#81602d47 peer:Peer settings:AutoSaveSettings = AutoSaveExcepti
 ```
 
 * ID : `#81602d47`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 152](../../layer/152/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/autoSaveException/](https://tl.liveproto.dev/constructor/autoSaveException/)
 * Telegram docs : [core.telegram.org/constructor/autoSaveException](https://core.telegram.org/constructor/autoSaveException)

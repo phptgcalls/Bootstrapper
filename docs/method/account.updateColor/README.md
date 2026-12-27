@@ -2,15 +2,16 @@
 
 # account.updateColor
 
-Update the accent color and background custom emoji of the current account
+Update the accent color and background custom emoji of the current account.
 
 ```tl
 account.updateColor#684d214e flags:# for_profile:flags.1?true color:flags.2?PeerColor = Bool;
 ```
 
 * ID : `#684d214e`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 166](../../layer/166/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.updateColor/](https://tl.liveproto.dev/method/account.updateColor/)
 * Telegram docs : [core.telegram.org/method/account.updateColor](https://core.telegram.org/method/account.updateColor)
 
@@ -19,8 +20,8 @@ account.updateColor#684d214e flags:# for_profile:flags.1?true color:flags.2?Peer
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
 | `flags` | `#` | Bit field | Flags, see TL conditional fields |
-| `for_profile` | `true` | Flag `flags.1` | Whether to change the accent color emoji pattern of the profile page; otherwise, the accent color and emoji pattern of messages will be changed |
-| `color` | [`PeerColor`](../../type/PeerColor/README.md) | Optional `flags.2` | ID of the accent color palette to use (not RGB24, see here for more info) |
+| `for_profile` | `true` | Flag `flags.1` | Whether to change the accent color emoji pattern of the profile page; otherwise, the accent color and emoji pattern of messages will be changed. |
+| `color` | [`PeerColor`](../../type/PeerColor/README.md) | Optional `flags.2` | ID of the accent color palette to use (not RGB24, see here for more info). |
 
 ## Result
 
@@ -32,9 +33,9 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `COLOR_INVALID` | The specified color palette ID was invalid |
-| 400 | `DOCUMENT_INVALID` | The specified document is invalid |
-| 403 | `PREMIUM_ACCOUNT_REQUIRED` | A premium account is required to execute this action |
+| 400 | `COLOR_INVALID` | The specified color palette ID was invalid. |
+| 400 | `DOCUMENT_INVALID` | The specified document is invalid. |
+| 403 | `PREMIUM_ACCOUNT_REQUIRED` | A premium account is required to execute this action. |
 
 ## Layer history
 

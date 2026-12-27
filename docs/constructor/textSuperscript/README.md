@@ -9,7 +9,7 @@ textSuperscript#c7fb5e01 text:RichText = RichText;
 ```
 
 * ID : `#c7fb5e01`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 88](../../layer/88/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/textSuperscript/](https://tl.liveproto.dev/constructor/textSuperscript/)
 * Telegram docs : [core.telegram.org/constructor/textSuperscript](https://core.telegram.org/constructor/textSuperscript)

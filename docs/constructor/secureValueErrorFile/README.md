@@ -9,7 +9,7 @@ secureValueErrorFile#7a700873 type:SecureValueType file_hash:bytes text:string =
 ```
 
 * ID : `#7a700873`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 80](../../layer/80/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/secureValueErrorFile/](https://tl.liveproto.dev/constructor/secureValueErrorFile/)
 * Telegram docs : [core.telegram.org/constructor/secureValueErrorFile](https://core.telegram.org/constructor/secureValueErrorFile)

@@ -5,11 +5,11 @@
 List of actions that are possible when interacting with this user, to be shown as suggested actions in the chat action bar , see here for more info
 
 ```tl
-peerSettings#f47741f7 flags:# report_spam:flags.0?true add_contact:flags.1?true block_contact:flags.2?true share_contact:flags.3?true need_contacts_exception:flags.4?true report_geo:flags.5?true autoarchived:flags.7?true invite_members:flags.8?true request_chat_broadcast:flags.10?true business_bot_paused:flags.11?true business_bot_can_reply:flags.12?true geo_distance:flags.6?int request_chat_title:flags.9?string request_chat_date:flags.9?int business_bot_id:flags.13?long business_bot_manage_url:flags.13?string charge_paid_message_stars:flags.14?long registration_month:flags.15?string phone_country:flags.16?string name_change_date:flags.17?int photo_change_date:flags.18?int = PeerSettings;
+peerSettings#2441c84b flags:# report_spam:flags.0?true add_contact:flags.1?true block_contact:flags.2?true share_contact:flags.3?true need_contacts_exception:flags.4?true report_geo:flags.5?true autoarchived:flags.7?true invite_members:flags.8?true request_chat_broadcast:flags.10?true business_bot_paused:flags.11?true business_bot_can_reply:flags.12?true spam:flags.21?true geo_distance:flags.6?int request_chat_title:flags.9?string request_chat_date:flags.9?int business_bot_id:flags.13?long business_bot_manage_url:flags.13?string charge_paid_message_stars:flags.14?long registration_month:flags.15?string phone_country:flags.16?string name_change_date:flags.17?int photo_change_date:flags.18?int bot_inviter_id:flags.19?long bot_owner_id:flags.20?long = PeerSettings;
 ```
 
-* ID : `#f47741f7`
-* Schema : API , Layer 233
+* ID : `#2441c84b`
+* Schema : API , Layer 238
 * Added : [Layer 49](../../layer/49/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/peerSettings/](https://tl.liveproto.dev/constructor/peerSettings/)
 * Telegram docs : [core.telegram.org/constructor/peerSettings](https://core.telegram.org/constructor/peerSettings)
@@ -30,6 +30,7 @@ peerSettings#f47741f7 flags:# report_spam:flags.0?true add_contact:flags.1?true 
 | `request_chat_broadcast` | `true` | Flag `flags.10` | This flag is set if request\_chat\_title and request\_chat\_date fields are set and the join request is related to a channel (otherwise if only the request fields are set, the join request is related to a chat) |
 | `business_bot_paused` | `true` | Flag `flags.11` | This flag is set if both business\_bot\_id and business\_bot\_manage\_url are set and all connected business bots were paused in this chat using [account.toggleConnectedBotPaused](../../method/account.toggleConnectedBotPaused/README.md) |
 | `business_bot_can_reply` | `true` | Flag `flags.12` | This flag is set if both business\_bot\_id and business\_bot\_manage\_url are set and connected business bots can reply to messages in this chat, as specified by the settings during initial configuration |
+| `spam` | `true` | Flag `flags.21` |  |
 | `geo_distance` | `int` | Optional `flags.6` | Distance in meters between us and this peer |
 | `request_chat_title` | `string` | Optional `flags.9` | If set, this is a private chat with an administrator of a chat or channel to which the user sent a join request, and this field contains the chat/channel's title |
 | `request_chat_date` | `int` | Optional `flags.9` | If set, this is a private chat with an administrator of a chat or channel to which the user sent a join request, and this field contains the timestamp when the join request was sent |
@@ -40,6 +41,8 @@ peerSettings#f47741f7 flags:# report_spam:flags.0?true add_contact:flags.1?true 
 | `phone_country` | `string` | Optional `flags.16` | The country code of the user's phone number |
 | `name_change_date` | `int` | Optional `flags.17` | When was the user's name last changed |
 | `photo_change_date` | `int` | Optional `flags.18` | When was the user's photo last changed |
+| `bot_inviter_id` | `long` | Optional `flags.19` |  |
+| `bot_owner_id` | `long` | Optional `flags.20` |  |
 
 ## Type
 
@@ -47,7 +50,7 @@ peerSettings#f47741f7 flags:# report_spam:flags.0?true add_contact:flags.1?true 
 
 ## Related
 
-[`peerNotifySettings`](../../constructor/peerNotifySettings/README.md) , [`updatePeerSettings`](../../constructor/updatePeerSettings/README.md) , [`inputPeerNotifySettings`](../../constructor/inputPeerNotifySettings/README.md) , [`codeSettings`](../../constructor/codeSettings/README.md) , [`communityPeer`](../../constructor/communityPeer/README.md) , [`dialogPeer`](../../constructor/dialogPeer/README.md) , [`folderPeer`](../../constructor/folderPeer/README.md) , [`notifyPeer`](../../constructor/notifyPeer/README.md)
+[`peerNotifySettings`](../../constructor/peerNotifySettings/README.md) , [`updatePeerSettings`](../../constructor/updatePeerSettings/README.md) , [`inputPeerNotifySettings`](../../constructor/inputPeerNotifySettings/README.md) , [`codeSettings`](../../constructor/codeSettings/README.md) , [`communityPeer`](../../constructor/communityPeer/README.md) , [`dialogPeer`](../../constructor/dialogPeer/README.md) , [`feedSettings`](../../constructor/feedSettings/README.md) , [`folderPeer`](../../constructor/folderPeer/README.md)
 
 ## Layer history
 

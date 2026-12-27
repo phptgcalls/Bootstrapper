@@ -2,15 +2,16 @@
 
 # stories.toggleAllStoriesHidden
 
-Hide the active stories of a specific peer, preventing them from being displayed on the action bar on the homescreen
+Hide the active stories of a specific peer, preventing them from being displayed on the action bar on the homescreen.
 
 ```tl
 stories.toggleAllStoriesHidden#7c2557c4 hidden:Bool = Bool;
 ```
 
 * ID : `#7c2557c4`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 160](../../layer/160/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/stories.toggleAllStoriesHidden/](https://tl.liveproto.dev/method/stories.toggleAllStoriesHidden/)
 * Telegram docs : [core.telegram.org/method/stories.toggleAllStoriesHidden](https://core.telegram.org/method/stories.toggleAllStoriesHidden)
 

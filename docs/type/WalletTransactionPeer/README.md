@@ -16,6 +16,8 @@
 | [`walletTransactionPeerUnsupported`](../../constructor/walletTransactionPeerUnsupported/README.md) | `#728bed5a` |  |
 | [`walletTransactionPeerChannel`](../../constructor/walletTransactionPeerChannel/README.md) | `#54e70c31` |  |
 | [`walletTransactionPeerTelegramGift`](../../constructor/walletTransactionPeerTelegramGift/README.md) | `#f4729499` |  |
+| [`walletTransactionPeerOnchainGift`](../../constructor/walletTransactionPeerOnchainGift/README.md) | `#4af4aff8` |  |
+| [`walletTransactionPeerStaking`](../../constructor/walletTransactionPeerStaking/README.md) | `#9f7783f7` |  |
 
 ## Signature
 
@@ -26,6 +28,8 @@ walletTransactionPeerOnramp#e595186e flags:# address:string domain:flags.0?strin
 walletTransactionPeerUnsupported#728bed5a = WalletTransactionPeer;
 walletTransactionPeerChannel#54e70c31 flags:# channel_id:long address:string domain:flags.0?string = WalletTransactionPeer;
 walletTransactionPeerTelegramGift#f4729499 flags:# own_profile:flags.0?true = WalletTransactionPeer;
+walletTransactionPeerOnchainGift#4af4aff8 action:WalletOnchainGiftAction = WalletTransactionPeer;
+walletTransactionPeerStaking#9f7783f7 action:WalletStakingAction = WalletTransactionPeer;
 ```
 
 ## Used by

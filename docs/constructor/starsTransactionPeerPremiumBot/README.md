@@ -9,7 +9,7 @@ starsTransactionPeerPremiumBot#250dbaf8 = StarsTransactionPeer;
 ```
 
 * ID : `#250dbaf8`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 181](../../layer/181/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/starsTransactionPeerPremiumBot/](https://tl.liveproto.dev/constructor/starsTransactionPeerPremiumBot/)
 * Telegram docs : [core.telegram.org/constructor/starsTransactionPeerPremiumBot](https://core.telegram.org/constructor/starsTransactionPeerPremiumBot)

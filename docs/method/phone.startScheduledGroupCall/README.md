@@ -2,15 +2,16 @@
 
 # phone.startScheduledGroupCall
 
-Start a scheduled group call
+Start a scheduled group call.
 
 ```tl
 phone.startScheduledGroupCall#5680e342 call:InputGroupCall = Updates;
 ```
 
 * ID : `#5680e342`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 127](../../layer/127/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/phone.startScheduledGroupCall/](https://tl.liveproto.dev/method/phone.startScheduledGroupCall/)
 * Telegram docs : [core.telegram.org/method/phone.startScheduledGroupCall](https://core.telegram.org/method/phone.startScheduledGroupCall)
 
@@ -30,8 +31,8 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 403 | `GROUPCALL_ALREADY_STARTED` | The groupcall has already started, you can join directly using [phone.joinGroupCall](../../method/phone.joinGroupCall/README.md) |
-| 400 | `GROUPCALL_INVALID` | The specified group call is invalid |
+| 403 | `GROUPCALL_ALREADY_STARTED` | The groupcall has already started, you can join directly using [phone.joinGroupCall](../../method/phone.joinGroupCall/README.md). |
+| 400 | `GROUPCALL_INVALID` | The specified group call is invalid. |
 
 ## Related
 

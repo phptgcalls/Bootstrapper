@@ -9,7 +9,7 @@ secureFileEmpty#64199744 = SecureFile;
 ```
 
 * ID : `#64199744`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 80](../../layer/80/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/secureFileEmpty/](https://tl.liveproto.dev/constructor/secureFileEmpty/)
 * Telegram docs : [core.telegram.org/constructor/secureFileEmpty](https://core.telegram.org/constructor/secureFileEmpty)

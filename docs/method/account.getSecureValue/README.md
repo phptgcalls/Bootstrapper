@@ -9,8 +9,9 @@ account.getSecureValue#73665bc2 types:Vector<SecureValueType> = Vector<SecureVal
 ```
 
 * ID : `#73665bc2`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 80](../../layer/80/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.getSecureValue/](https://tl.liveproto.dev/method/account.getSecureValue/)
 * Telegram docs : [core.telegram.org/method/account.getSecureValue](https://core.telegram.org/method/account.getSecureValue)
 

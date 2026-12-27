@@ -9,7 +9,7 @@ inputStickerSetThumb#9d84f3db stickerset:InputStickerSet thumb_version:int = Inp
 ```
 
 * ID : `#9d84f3db`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 98](../../layer/98/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputStickerSetThumb/](https://tl.liveproto.dev/constructor/inputStickerSetThumb/)
 * Telegram docs : [core.telegram.org/constructor/inputStickerSetThumb](https://core.telegram.org/constructor/inputStickerSetThumb)

@@ -9,7 +9,7 @@ inputChatTheme#c93de95c emoticon:string = InputChatTheme;
 ```
 
 * ID : `#c93de95c`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 214](../../layer/214/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputChatTheme/](https://tl.liveproto.dev/constructor/inputChatTheme/)
 * Telegram docs : [core.telegram.org/constructor/inputChatTheme](https://core.telegram.org/constructor/inputChatTheme)

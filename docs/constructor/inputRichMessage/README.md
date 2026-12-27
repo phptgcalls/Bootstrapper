@@ -7,7 +7,7 @@ inputRichMessage#e4c449fc flags:# rtl:flags.0?true noautolink:flags.1?true block
 ```
 
 * ID : `#e4c449fc`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 227](../../layer/227/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputRichMessage/](https://tl.liveproto.dev/constructor/inputRichMessage/)
 * Telegram docs : [core.telegram.org/constructor/inputRichMessage](https://core.telegram.org/constructor/inputRichMessage)

@@ -9,8 +9,9 @@ messages.getWebPage#8d9692a3 url:string hash:int = messages.WebPage;
 ```
 
 * ID : `#8d9692a3`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 59](../../layer/59/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.getWebPage/](https://tl.liveproto.dev/method/messages.getWebPage/)
 * Telegram docs : [core.telegram.org/method/messages.getWebPage](https://core.telegram.org/method/messages.getWebPage)
 
@@ -19,7 +20,7 @@ messages.getWebPage#8d9692a3 url:string hash:int = messages.WebPage;
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
 | `url` | `string` | Required | URL of IV page to fetch |
-| `hash` | `int` | Required | Hash used for caching, for more info click here. Note: the usual hash generation algorithm cannot be used in this case, please re-use the [webPage](../../constructor/webPage/README.md).hash field returned by a previous call to the method, or pass 0 if this is the first call or if the previous call did not return a [webPage](../../constructor/webPage/README.md) |
+| `hash` | `int` | Required | Hash used for caching, for more info click here. Note: the usual hash generation algorithm cannot be used in this case, please re-use the [webPage](../../constructor/webPage/README.md).hash field returned by a previous call to the method, or pass 0 if this is the first call or if the previous call did not return a [webPage](../../constructor/webPage/README.md). |
 
 ## Result
 
@@ -31,7 +32,7 @@ Constructors that can be returned : [`messages.webPage`](../../constructor/messa
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `WC_CONVERT_URL_INVALID` | WC convert URL invalid |
+| 400 | `WC_CONVERT_URL_INVALID` | WC convert URL invalid. |
 
 ## Related
 

@@ -9,7 +9,7 @@ messages.historyImport#1662af0b id:long = messages.HistoryImport;
 ```
 
 * ID : `#1662af0b`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 123](../../layer/123/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messages.historyImport/](https://tl.liveproto.dev/constructor/messages.historyImport/)
 * Telegram docs : [core.telegram.org/constructor/messages.historyImport](https://core.telegram.org/constructor/messages.historyImport)

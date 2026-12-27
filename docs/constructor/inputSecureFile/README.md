@@ -9,7 +9,7 @@ inputSecureFile#5367e5be id:long access_hash:long = InputSecureFile;
 ```
 
 * ID : `#5367e5be`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 80](../../layer/80/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputSecureFile/](https://tl.liveproto.dev/constructor/inputSecureFile/)
 * Telegram docs : [core.telegram.org/constructor/inputSecureFile](https://core.telegram.org/constructor/inputSecureFile)

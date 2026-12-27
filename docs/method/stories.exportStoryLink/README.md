@@ -9,8 +9,9 @@ stories.exportStoryLink#7b8def20 peer:InputPeer id:int = ExportedStoryLink;
 ```
 
 * ID : `#7b8def20`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 160](../../layer/160/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/stories.exportStoryLink/](https://tl.liveproto.dev/method/stories.exportStoryLink/)
 * Telegram docs : [core.telegram.org/method/stories.exportStoryLink](https://core.telegram.org/method/stories.exportStoryLink)
 
@@ -31,9 +32,9 @@ Constructors that can be returned : [`exportedStoryLink`](../../constructor/expo
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
-| 400 | `STORY_ID_EMPTY` | You specified no story IDs |
-| 400 | `USER_PUBLIC_MISSING` | Cannot generate a link to stories posted by a peer without a username |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
+| 400 | `STORY_ID_EMPTY` | You specified no story IDs. |
+| 400 | `USER_PUBLIC_MISSING` | Cannot generate a link to stories posted by a peer without a username. |
 
 ## Related
 

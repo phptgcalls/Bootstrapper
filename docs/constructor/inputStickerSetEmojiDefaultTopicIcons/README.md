@@ -9,7 +9,7 @@ inputStickerSetEmojiDefaultTopicIcons#44c1f8e9 = InputStickerSet;
 ```
 
 * ID : `#44c1f8e9`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 148](../../layer/148/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputStickerSetEmojiDefaultTopicIcons/](https://tl.liveproto.dev/constructor/inputStickerSetEmojiDefaultTopicIcons/)
 * Telegram docs : [core.telegram.org/constructor/inputStickerSetEmojiDefaultTopicIcons](https://core.telegram.org/constructor/inputStickerSetEmojiDefaultTopicIcons)

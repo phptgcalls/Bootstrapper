@@ -9,7 +9,7 @@ channelAdminLogEventActionToggleSlowMode#53909779 prev_value:int new_value:int =
 ```
 
 * ID : `#53909779`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 104](../../layer/104/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/channelAdminLogEventActionToggleSlowMode/](https://tl.liveproto.dev/constructor/channelAdminLogEventActionToggleSlowMode/)
 * Telegram docs : [core.telegram.org/constructor/channelAdminLogEventActionToggleSlowMode](https://core.telegram.org/constructor/channelAdminLogEventActionToggleSlowMode)

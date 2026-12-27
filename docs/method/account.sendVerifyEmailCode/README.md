@@ -2,15 +2,16 @@
 
 # account.sendVerifyEmailCode
 
-Send an email verification code
+Send an email verification code.
 
 ```tl
 account.sendVerifyEmailCode#98e037bb purpose:EmailVerifyPurpose email:string = account.SentEmailCode;
 ```
 
 * ID : `#98e037bb`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 80](../../layer/80/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.sendVerifyEmailCode/](https://tl.liveproto.dev/method/account.sendVerifyEmailCode/)
 * Telegram docs : [core.telegram.org/method/account.sendVerifyEmailCode](https://core.telegram.org/method/account.sendVerifyEmailCode)
 
@@ -18,8 +19,8 @@ account.sendVerifyEmailCode#98e037bb purpose:EmailVerifyPurpose email:string = a
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `purpose` | [`EmailVerifyPurpose`](../../type/EmailVerifyPurpose/README.md) | Required | Verification purpose |
-| `email` | `string` | Required | The email where to send the code |
+| `purpose` | [`EmailVerifyPurpose`](../../type/EmailVerifyPurpose/README.md) | Required | Verification purpose. |
+| `email` | `string` | Required | The email where to send the code. |
 
 ## Result
 
@@ -31,12 +32,12 @@ Constructors that can be returned : [`account.sentEmailCode`](../../constructor/
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `EMAIL_INVALID` | The specified email is invalid |
-| 400 | `EMAIL_NOT_ALLOWED` | The specified email cannot be used to complete the operation |
-| 400 | `EMAIL_NOT_SETUP` | In order to change the login email with [emailVerifyPurposeLoginChange](../../constructor/emailVerifyPurposeLoginChange/README.md), an existing login email must already be set using [emailVerifyPurposeLoginSetup](../../constructor/emailVerifyPurposeLoginSetup/README.md) |
-| 400 | `PHONE_CODE_EMPTY` | phone\_code is missing |
-| 400 | `PHONE_HASH_EXPIRED` | An invalid or expired phone\_code\_hash was provided |
-| 400 | `PHONE_NUMBER_INVALID` | The phone number is invalid |
+| 400 | `EMAIL_INVALID` | The specified email is invalid. |
+| 400 | `EMAIL_NOT_ALLOWED` | The specified email cannot be used to complete the operation. |
+| 400 | `EMAIL_NOT_SETUP` | In order to change the login email with [emailVerifyPurposeLoginChange](../../constructor/emailVerifyPurposeLoginChange/README.md), an existing login email must already be set using [emailVerifyPurposeLoginSetup](../../constructor/emailVerifyPurposeLoginSetup/README.md). |
+| 400 | `PHONE_CODE_EMPTY` | phone\_code is missing. |
+| 400 | `PHONE_HASH_EXPIRED` | An invalid or expired phone\_code\_hash was provided. |
+| 400 | `PHONE_NUMBER_INVALID` | The phone number is invalid. |
 
 ## Related
 

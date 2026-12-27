@@ -9,7 +9,7 @@ payments.exportedInvoice#aed0cbd9 url:string = payments.ExportedInvoice;
 ```
 
 * ID : `#aed0cbd9`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * LiveProto TL : [tl.liveproto.dev/constructor/payments.exportedInvoice/](https://tl.liveproto.dev/constructor/payments.exportedInvoice/)
 * Telegram docs : [core.telegram.org/constructor/payments.exportedInvoice](https://core.telegram.org/constructor/payments.exportedInvoice)
 

@@ -9,8 +9,9 @@ channels.getInactiveChannels#11e831ee = messages.InactiveChats;
 ```
 
 * ID : `#11e831ee`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 107](../../layer/107/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/channels.getInactiveChannels/](https://tl.liveproto.dev/method/channels.getInactiveChannels/)
 * Telegram docs : [core.telegram.org/method/channels.getInactiveChannels](https://core.telegram.org/method/channels.getInactiveChannels)
 

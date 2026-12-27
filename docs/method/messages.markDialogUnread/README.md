@@ -9,8 +9,9 @@ messages.markDialogUnread#8c5006f8 flags:# unread:flags.0?true parent_peer:flags
 ```
 
 * ID : `#8c5006f8`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 82](../../layer/82/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.markDialogUnread/](https://tl.liveproto.dev/method/messages.markDialogUnread/)
 * Telegram docs : [core.telegram.org/method/messages.markDialogUnread](https://core.telegram.org/method/messages.markDialogUnread)
 
@@ -20,7 +21,7 @@ messages.markDialogUnread#8c5006f8 flags:# unread:flags.0?true parent_peer:flags
 | --- | --- | --- | --- |
 | `flags` | `#` | Bit field | Flags, see TL conditional fields |
 | `unread` | `true` | Flag `flags.0` | Mark as unread/read |
-| `parent_peer` | [`InputPeer`](../../type/InputPeer/README.md) | Optional `flags.1` | If set, must be equal to the ID of a monoforum, and will affect the monoforum topic passed in peer |
+| `parent_peer` | [`InputPeer`](../../type/InputPeer/README.md) | Optional `flags.1` | If set, must be equal to the ID of a monoforum, and will affect the monoforum topic passed in peer. |
 | `peer` | [`InputDialogPeer`](../../type/InputDialogPeer/README.md) | Required | Dialog |
 
 ## Result
@@ -33,7 +34,7 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Related
 

@@ -9,8 +9,9 @@ chatlists.leaveChatlist#74fae13a chatlist:InputChatlist peers:Vector<InputPeer> 
 ```
 
 * ID : `#74fae13a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 158](../../layer/158/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/chatlists.leaveChatlist/](https://tl.liveproto.dev/method/chatlists.leaveChatlist/)
 * Telegram docs : [core.telegram.org/method/chatlists.leaveChatlist](https://core.telegram.org/method/chatlists.leaveChatlist)
 
@@ -31,7 +32,7 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `FILTER_ID_INVALID` | The specified filter ID is invalid |
+| 400 | `FILTER_ID_INVALID` | The specified filter ID is invalid. |
 
 ## Related
 

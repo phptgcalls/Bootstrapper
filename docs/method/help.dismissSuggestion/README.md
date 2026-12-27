@@ -2,15 +2,16 @@
 
 # help.dismissSuggestion
 
-Dismiss a suggestion, see here for more info
+Dismiss a suggestion, see here for more info .
 
 ```tl
 help.dismissSuggestion#f50dbaa1 peer:InputPeer suggestion:string = Bool;
 ```
 
 * ID : `#f50dbaa1`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 116](../../layer/116/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/help.dismissSuggestion/](https://tl.liveproto.dev/method/help.dismissSuggestion/)
 * Telegram docs : [core.telegram.org/method/help.dismissSuggestion](https://core.telegram.org/method/help.dismissSuggestion)
 
@@ -18,8 +19,8 @@ help.dismissSuggestion#f50dbaa1 peer:InputPeer suggestion:string = Bool;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | In the case of pending suggestions in channels, the channel ID |
-| `suggestion` | `string` | Required | Suggestion, see here for more info |
+| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | In the case of pending suggestions in channels, the channel ID. |
+| `suggestion` | `string` | Required | Suggestion, see here for more info . |
 
 ## Result
 

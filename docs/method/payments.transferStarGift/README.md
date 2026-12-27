@@ -2,15 +2,16 @@
 
 # payments.transferStarGift
 
-Transfer a collectible gift to another user or channel: can only be used if transfer is free (i.e. [messageActionStarGiftUnique](../../constructor/messageActionStarGiftUnique/README.md).transfer\_stars is not set); see here for more info on the full flow (including the different flow to use in case the transfer isn't free)
+Transfer a collectible gift to another user or channel: can only be used if transfer is free (i.e. [messageActionStarGiftUnique](../../constructor/messageActionStarGiftUnique/README.md).transfer\_stars is not set); see here for more info on the full flow (including the different flow to use in case the transfer isn't free).
 
 ```tl
 payments.transferStarGift#7f18176a stargift:InputSavedStarGift to_id:InputPeer = Updates;
 ```
 
 * ID : `#7f18176a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 196](../../layer/196/README.md)
+* Who can use the method : Accounts only , Business connection
 * LiveProto TL : [tl.liveproto.dev/method/payments.transferStarGift/](https://tl.liveproto.dev/method/payments.transferStarGift/)
 * Telegram docs : [core.telegram.org/method/payments.transferStarGift](https://core.telegram.org/method/payments.transferStarGift)
 
@@ -18,8 +19,8 @@ payments.transferStarGift#7f18176a stargift:InputSavedStarGift to_id:InputPeer =
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `stargift` | [`InputSavedStarGift`](../../type/InputSavedStarGift/README.md) | Required | The gift to transfer |
-| `to_id` | [`InputPeer`](../../type/InputPeer/README.md) | Required | Destination peer |
+| `stargift` | [`InputSavedStarGift`](../../type/InputSavedStarGift/README.md) | Required | The gift to transfer. |
+| `to_id` | [`InputPeer`](../../type/InputPeer/README.md) | Required | Destination peer. |
 
 ## Result
 
@@ -31,17 +32,17 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `BUSINESS_CONNECTION_INVALID` | The connection\_id passed to the wrapping [invokeWithBusinessConnection](../../method/invokeWithBusinessConnection/README.md) call is invalid |
-| 400 | `MESSAGE_ID_INVALID` | The provided message id is invalid |
-| 400 | `PAYMENT_REQUIRED` | Payment is required for this action, see here for more info |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
-| 400 | `SAVED_ID_EMPTY` | The passed [inputSavedStarGiftChat](../../constructor/inputSavedStarGiftChat/README.md).saved\_id is empty |
-| 400 | `STARGIFT_NOT_FOUND` | The specified gift was not found |
-| 400 | `STARGIFT_NOT_OWNER` | You're not the owner of the gift you trying to transfer |
-| 400 | `STARGIFT_NOT_UNIQUE` | You can't transfer a non-collectible gift |
-| 400 | `STARGIFT_OWNER_INVALID` | You cannot transfer or sell a gift owned by another user |
-| 400 | `STARGIFT_PEER_INVALID` | The specified [inputSavedStarGiftChat](../../constructor/inputSavedStarGiftChat/README.md).peer is invalid |
-| 400 | `STARGIFT_TRANSFER_TOO_EARLY_%d` | You cannot transfer this gift yet, wait %d seconds |
+| 400 | `BUSINESS_CONNECTION_INVALID` | The connection\_id passed to the wrapping [invokeWithBusinessConnection](../../method/invokeWithBusinessConnection/README.md) call is invalid. |
+| 400 | `MESSAGE_ID_INVALID` | The provided message id is invalid. |
+| 400 | `PAYMENT_REQUIRED` | Payment is required for this action, see here for more info. |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
+| 400 | `SAVED_ID_EMPTY` | The passed [inputSavedStarGiftChat](../../constructor/inputSavedStarGiftChat/README.md).saved\_id is empty. |
+| 400 | `STARGIFT_NOT_FOUND` | The specified gift was not found. |
+| 400 | `STARGIFT_NOT_OWNER` | You're not the owner of the gift you trying to transfer. |
+| 400 | `STARGIFT_NOT_UNIQUE` | You can't transfer a non-collectible gift. |
+| 400 | `STARGIFT_OWNER_INVALID` | You cannot transfer or sell a gift owned by another user. |
+| 400 | `STARGIFT_PEER_INVALID` | The specified [inputSavedStarGiftChat](../../constructor/inputSavedStarGiftChat/README.md).peer is invalid. |
+| 400 | `STARGIFT_TRANSFER_TOO_EARLY_%d` | You cannot transfer this gift yet, wait %d seconds. |
 
 ## Related
 

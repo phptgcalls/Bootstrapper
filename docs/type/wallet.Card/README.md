@@ -24,9 +24,9 @@ wallet.card#8ed043b1 flags:# stickers:flags.0?Vector<wallet.CardSticker> bg_nft_
 
 [`wallet.setCardStickers`](../../method/wallet.setCardStickers/README.md)
 
-### Contained in 4
+### Contained in 5
 
-[`updateBotWidgetCopyQuery`](../../constructor/updateBotWidgetCopyQuery/README.md) , [`updateBotWidgetQuery`](../../constructor/updateBotWidgetQuery/README.md) , [`updateInlineBotWidgetQuery`](../../constructor/updateInlineBotWidgetQuery/README.md) , [`userFull`](../../constructor/userFull/README.md)
+[`updateBotProfileWidgetQuery`](../../constructor/updateBotProfileWidgetQuery/README.md) , [`updateBotWidgetCopyQuery`](../../constructor/updateBotWidgetCopyQuery/README.md) , [`updateBotWidgetQuery`](../../constructor/updateBotWidgetQuery/README.md) , [`updateInlineBotWidgetQuery`](../../constructor/updateInlineBotWidgetQuery/README.md) , [`userFull`](../../constructor/userFull/README.md)
 
 ## Layer history
 

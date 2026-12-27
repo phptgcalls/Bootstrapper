@@ -9,7 +9,7 @@ webPageAttributeStory#2e94c3e7 flags:# peer:Peer id:int story:flags.0?StoryItem 
 ```
 
 * ID : `#2e94c3e7`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 160](../../layer/160/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/webPageAttributeStory/](https://tl.liveproto.dev/constructor/webPageAttributeStory/)
 * Telegram docs : [core.telegram.org/constructor/webPageAttributeStory](https://core.telegram.org/constructor/webPageAttributeStory)

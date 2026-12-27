@@ -9,7 +9,7 @@ inputMessagePinned#86872538 = InputMessage;
 ```
 
 * ID : `#86872538`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 76](../../layer/76/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputMessagePinned/](https://tl.liveproto.dev/constructor/inputMessagePinned/)
 * Telegram docs : [core.telegram.org/constructor/inputMessagePinned](https://core.telegram.org/constructor/inputMessagePinned)

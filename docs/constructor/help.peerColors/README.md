@@ -9,7 +9,7 @@ help.peerColors#f8ed08 hash:int colors:Vector<help.PeerColorOption> = help.PeerC
 ```
 
 * ID : `#00f8ed08`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 167](../../layer/167/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/help.peerColors/](https://tl.liveproto.dev/constructor/help.peerColors/)
 * Telegram docs : [core.telegram.org/constructor/help.peerColors](https://core.telegram.org/constructor/help.peerColors)

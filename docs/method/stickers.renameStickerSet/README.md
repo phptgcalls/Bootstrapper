@@ -2,15 +2,16 @@
 
 # stickers.renameStickerSet
 
-Renames a stickerset
+Renames a stickerset.
 
 ```tl
 stickers.renameStickerSet#124b1c00 stickerset:InputStickerSet title:string = messages.StickerSet;
 ```
 
 * ID : `#124b1c00`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 153](../../layer/153/README.md)
+* Who can use the method : Accounts and bots
 * LiveProto TL : [tl.liveproto.dev/method/stickers.renameStickerSet/](https://tl.liveproto.dev/method/stickers.renameStickerSet/)
 * Telegram docs : [core.telegram.org/method/stickers.renameStickerSet](https://core.telegram.org/method/stickers.renameStickerSet)
 
@@ -31,7 +32,7 @@ Constructors that can be returned : [`messages.stickerSet`](../../constructor/me
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `STICKERSET_INVALID` | The provided sticker set is invalid |
+| 400 | `STICKERSET_INVALID` | The provided sticker set is invalid. |
 
 ## Related
 

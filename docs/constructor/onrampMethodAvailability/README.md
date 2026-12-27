@@ -7,7 +7,7 @@ onrampMethodAvailability#9ec8c6a8 flags:# available:flags.0?true payment_method:
 ```
 
 * ID : `#9ec8c6a8`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 230](../../layer/230/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/onrampMethodAvailability/](https://tl.liveproto.dev/constructor/onrampMethodAvailability/)
 * Telegram docs : [core.telegram.org/constructor/onrampMethodAvailability](https://core.telegram.org/constructor/onrampMethodAvailability)

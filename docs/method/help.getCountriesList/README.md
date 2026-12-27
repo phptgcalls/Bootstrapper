@@ -9,8 +9,9 @@ help.getCountriesList#735787a8 lang_code:string hash:int = help.CountriesList;
 ```
 
 * ID : `#735787a8`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 118](../../layer/118/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/help.getCountriesList/](https://tl.liveproto.dev/method/help.getCountriesList/)
 * Telegram docs : [core.telegram.org/method/help.getCountriesList](https://core.telegram.org/method/help.getCountriesList)
 
@@ -19,7 +20,7 @@ help.getCountriesList#735787a8 lang_code:string hash:int = help.CountriesList;
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
 | `lang_code` | `string` | Required | Language code of the current user |
-| `hash` | `int` | Required | Hash used for caching, for more info click here |
+| `hash` | `int` | Required | Hash used for caching, for more info click here. |
 
 ## Result
 

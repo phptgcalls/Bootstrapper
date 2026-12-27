@@ -9,7 +9,7 @@ payments.bankCardData#3e24e573 title:string open_urls:Vector<BankCardOpenUrl> = 
 ```
 
 * ID : `#3e24e573`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 110](../../layer/110/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/payments.bankCardData/](https://tl.liveproto.dev/constructor/payments.bankCardData/)
 * Telegram docs : [core.telegram.org/constructor/payments.bankCardData](https://core.telegram.org/constructor/payments.bankCardData)

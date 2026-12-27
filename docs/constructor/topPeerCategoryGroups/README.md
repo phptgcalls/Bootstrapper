@@ -9,7 +9,7 @@ topPeerCategoryGroups#bd17a14a = TopPeerCategory;
 ```
 
 * ID : `#bd17a14a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 52](../../layer/52/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/topPeerCategoryGroups/](https://tl.liveproto.dev/constructor/topPeerCategoryGroups/)
 * Telegram docs : [core.telegram.org/constructor/topPeerCategoryGroups](https://core.telegram.org/constructor/topPeerCategoryGroups)

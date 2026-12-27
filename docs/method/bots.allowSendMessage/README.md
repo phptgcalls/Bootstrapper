@@ -9,8 +9,9 @@ bots.allowSendMessage#f132e3ef bot:InputUser = Updates;
 ```
 
 * ID : `#f132e3ef`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 162](../../layer/162/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/bots.allowSendMessage/](https://tl.liveproto.dev/method/bots.allowSendMessage/)
 * Telegram docs : [core.telegram.org/method/bots.allowSendMessage](https://core.telegram.org/method/bots.allowSendMessage)
 
@@ -30,7 +31,7 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `BOT_INVALID` | This is not a valid bot |
+| 400 | `BOT_INVALID` | This is not a valid bot. |
 
 ## Related
 

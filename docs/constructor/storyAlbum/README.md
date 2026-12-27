@@ -9,7 +9,7 @@ storyAlbum#9325705a flags:# album_id:int title:string icon_photo:flags.0?Photo i
 ```
 
 * ID : `#9325705a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 211](../../layer/211/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/storyAlbum/](https://tl.liveproto.dev/constructor/storyAlbum/)
 * Telegram docs : [core.telegram.org/constructor/storyAlbum](https://core.telegram.org/constructor/storyAlbum)

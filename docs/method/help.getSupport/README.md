@@ -2,15 +2,16 @@
 
 # help.getSupport
 
-Returns the support user for the "ask a question" feature
+Returns the support user for the "ask a question" feature.
 
 ```tl
 help.getSupport#9cdf08cd = help.Support;
 ```
 
 * ID : `#9cdf08cd`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 12](../../layer/12/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/help.getSupport/](https://tl.liveproto.dev/method/help.getSupport/)
 * Telegram docs : [core.telegram.org/method/help.getSupport](https://core.telegram.org/method/help.getSupport)
 

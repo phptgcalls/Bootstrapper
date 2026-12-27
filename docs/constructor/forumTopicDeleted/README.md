@@ -9,7 +9,7 @@ forumTopicDeleted#23f109b id:int = ForumTopic;
 ```
 
 * ID : `#023f109b`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 148](../../layer/148/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/forumTopicDeleted/](https://tl.liveproto.dev/constructor/forumTopicDeleted/)
 * Telegram docs : [core.telegram.org/constructor/forumTopicDeleted](https://core.telegram.org/constructor/forumTopicDeleted)

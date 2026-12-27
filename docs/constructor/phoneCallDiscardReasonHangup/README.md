@@ -9,7 +9,7 @@ phoneCallDiscardReasonHangup#57adc690 = PhoneCallDiscardReason;
 ```
 
 * ID : `#57adc690`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 61](../../layer/61/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/phoneCallDiscardReasonHangup/](https://tl.liveproto.dev/constructor/phoneCallDiscardReasonHangup/)
 * Telegram docs : [core.telegram.org/constructor/phoneCallDiscardReasonHangup](https://core.telegram.org/constructor/phoneCallDiscardReasonHangup)

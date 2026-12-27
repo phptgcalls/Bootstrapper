@@ -7,7 +7,7 @@ wallet.getBackupHolderDcs#d179d494 = Vector<wallet.HolderDc>;
 ```
 
 * ID : `#d179d494`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 230](../../layer/230/README.md)
 * LiveProto TL : [tl.liveproto.dev/method/wallet.getBackupHolderDcs/](https://tl.liveproto.dev/method/wallet.getBackupHolderDcs/)
 * Telegram docs : [core.telegram.org/method/wallet.getBackupHolderDcs](https://core.telegram.org/method/wallet.getBackupHolderDcs)

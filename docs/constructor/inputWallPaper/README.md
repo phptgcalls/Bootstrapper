@@ -9,7 +9,7 @@ inputWallPaper#e630b979 id:long access_hash:long = InputWallPaper;
 ```
 
 * ID : `#e630b979`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 93](../../layer/93/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputWallPaper/](https://tl.liveproto.dev/constructor/inputWallPaper/)
 * Telegram docs : [core.telegram.org/constructor/inputWallPaper](https://core.telegram.org/constructor/inputWallPaper)

@@ -9,7 +9,7 @@ searchPostsFlood#3e0b5b6a flags:# query_is_free:flags.0?true total_daily:int rem
 ```
 
 * ID : `#3e0b5b6a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 211](../../layer/211/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/searchPostsFlood/](https://tl.liveproto.dev/constructor/searchPostsFlood/)
 * Telegram docs : [core.telegram.org/constructor/searchPostsFlood](https://core.telegram.org/constructor/searchPostsFlood)
@@ -31,7 +31,7 @@ searchPostsFlood#3e0b5b6a flags:# query_is_free:flags.0?true total_daily:int rem
 
 ## Related
 
-[`postAddress`](../../constructor/postAddress/README.md) , [`suggestedPost`](../../constructor/suggestedPost/README.md) , [`profileTabPosts`](../../constructor/profileTabPosts/README.md) , [`mediaAreaChannelPost`](../../constructor/mediaAreaChannelPost/README.md) , [`pageBlockEmbedPost`](../../constructor/pageBlockEmbedPost/README.md) , [`postInteractionCountersMessage`](../../constructor/postInteractionCountersMessage/README.md) , [`postInteractionCountersStory`](../../constructor/postInteractionCountersStory/README.md) , [`inputMediaAreaChannelPost`](../../constructor/inputMediaAreaChannelPost/README.md)
+[`postAddress`](../../constructor/postAddress/README.md) , [`suggestedPost`](../../constructor/suggestedPost/README.md) , [`inputFeedPost`](../../constructor/inputFeedPost/README.md) , [`profileTabPosts`](../../constructor/profileTabPosts/README.md) , [`inputFeedPostText`](../../constructor/inputFeedPostText/README.md) , [`mediaAreaChannelPost`](../../constructor/mediaAreaChannelPost/README.md) , [`pageBlockEmbedPost`](../../constructor/pageBlockEmbedPost/README.md) , [`postInteractionCountersMessage`](../../constructor/postInteractionCountersMessage/README.md)
 
 ## Layer history
 

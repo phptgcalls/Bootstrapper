@@ -9,7 +9,7 @@ inputMediaStory#89fdd778 peer:InputPeer id:int = InputMedia;
 ```
 
 * ID : `#89fdd778`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 160](../../layer/160/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputMediaStory/](https://tl.liveproto.dev/constructor/inputMediaStory/)
 * Telegram docs : [core.telegram.org/constructor/inputMediaStory](https://core.telegram.org/constructor/inputMediaStory)

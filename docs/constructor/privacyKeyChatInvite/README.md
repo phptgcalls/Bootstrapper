@@ -9,7 +9,7 @@ privacyKeyChatInvite#500e6dfa = PrivacyKey;
 ```
 
 * ID : `#500e6dfa`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 46](../../layer/46/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/privacyKeyChatInvite/](https://tl.liveproto.dev/constructor/privacyKeyChatInvite/)
 * Telegram docs : [core.telegram.org/constructor/privacyKeyChatInvite](https://core.telegram.org/constructor/privacyKeyChatInvite)

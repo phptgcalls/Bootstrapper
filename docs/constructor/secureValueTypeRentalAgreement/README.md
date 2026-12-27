@@ -9,7 +9,7 @@ secureValueTypeRentalAgreement#8b883488 = SecureValueType;
 ```
 
 * ID : `#8b883488`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 80](../../layer/80/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/secureValueTypeRentalAgreement/](https://tl.liveproto.dev/constructor/secureValueTypeRentalAgreement/)
 * Telegram docs : [core.telegram.org/constructor/secureValueTypeRentalAgreement](https://core.telegram.org/constructor/secureValueTypeRentalAgreement)

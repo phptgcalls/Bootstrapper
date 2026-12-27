@@ -2,15 +2,16 @@
 
 # premium.getMyBoosts
 
-Obtain which peers are we currently boosting, and how many boost slots we have left
+Obtain which peers are we currently boosting, and how many boost slots we have left.
 
 ```tl
 premium.getMyBoosts#be77b4a = premium.MyBoosts;
 ```
 
 * ID : `#0be77b4a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 166](../../layer/166/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/premium.getMyBoosts/](https://tl.liveproto.dev/method/premium.getMyBoosts/)
 * Telegram docs : [core.telegram.org/method/premium.getMyBoosts](https://core.telegram.org/method/premium.getMyBoosts)
 

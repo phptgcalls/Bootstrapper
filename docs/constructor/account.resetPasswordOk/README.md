@@ -9,7 +9,7 @@ account.resetPasswordOk#e926d63e = account.ResetPasswordResult;
 ```
 
 * ID : `#e926d63e`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 131](../../layer/131/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/account.resetPasswordOk/](https://tl.liveproto.dev/constructor/account.resetPasswordOk/)
 * Telegram docs : [core.telegram.org/constructor/account.resetPasswordOk](https://core.telegram.org/constructor/account.resetPasswordOk)

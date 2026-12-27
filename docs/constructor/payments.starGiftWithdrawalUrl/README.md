@@ -9,7 +9,7 @@ payments.starGiftWithdrawalUrl#84aa3a9c url:string = payments.StarGiftWithdrawal
 ```
 
 * ID : `#84aa3a9c`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 198](../../layer/198/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/payments.starGiftWithdrawalUrl/](https://tl.liveproto.dev/constructor/payments.starGiftWithdrawalUrl/)
 * Telegram docs : [core.telegram.org/constructor/payments.starGiftWithdrawalUrl](https://core.telegram.org/constructor/payments.starGiftWithdrawalUrl)

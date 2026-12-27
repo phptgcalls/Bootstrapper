@@ -9,7 +9,7 @@ contacts.blockedSlice#e1664194 count:int blocked:Vector<PeerBlocked> chats:Vecto
 ```
 
 * ID : `#e1664194`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/contacts.blockedSlice/](https://tl.liveproto.dev/constructor/contacts.blockedSlice/)
 * Telegram docs : [core.telegram.org/constructor/contacts.blockedSlice](https://core.telegram.org/constructor/contacts.blockedSlice)

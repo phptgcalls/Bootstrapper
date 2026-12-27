@@ -7,7 +7,7 @@ inputRichFileDocument#83281dbd id:string document:InputDocument = InputRichFile;
 ```
 
 * ID : `#83281dbd`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 227](../../layer/227/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputRichFileDocument/](https://tl.liveproto.dev/constructor/inputRichFileDocument/)
 * Telegram docs : [core.telegram.org/constructor/inputRichFileDocument](https://core.telegram.org/constructor/inputRichFileDocument)

@@ -9,7 +9,7 @@ channels.sponsoredMessageReportResultChooseOption#846f9e42 title:string options:
 ```
 
 * ID : `#846f9e42`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 177](../../layer/177/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/channels.sponsoredMessageReportResultChooseOption/](https://tl.liveproto.dev/constructor/channels.sponsoredMessageReportResultChooseOption/)
 * Telegram docs : [core.telegram.org/constructor/channels.sponsoredMessageReportResultChooseOption](https://core.telegram.org/constructor/channels.sponsoredMessageReportResultChooseOption)

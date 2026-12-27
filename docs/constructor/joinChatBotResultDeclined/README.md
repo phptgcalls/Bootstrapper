@@ -7,7 +7,7 @@ joinChatBotResultDeclined#efa0194 = JoinChatBotResult;
 ```
 
 * ID : `#0efa0194`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 226](../../layer/226/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/joinChatBotResultDeclined/](https://tl.liveproto.dev/constructor/joinChatBotResultDeclined/)
 * Telegram docs : [core.telegram.org/constructor/joinChatBotResultDeclined](https://core.telegram.org/constructor/joinChatBotResultDeclined)

@@ -9,7 +9,7 @@ phone.groupCallStreamRtmpUrl#2dbf3432 url:string key:string = phone.GroupCallStr
 ```
 
 * ID : `#2dbf3432`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 139](../../layer/139/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/phone.groupCallStreamRtmpUrl/](https://tl.liveproto.dev/constructor/phone.groupCallStreamRtmpUrl/)
 * Telegram docs : [core.telegram.org/constructor/phone.groupCallStreamRtmpUrl](https://core.telegram.org/constructor/phone.groupCallStreamRtmpUrl)

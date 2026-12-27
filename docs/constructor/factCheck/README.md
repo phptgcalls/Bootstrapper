@@ -9,7 +9,7 @@ factCheck#b89bfccf flags:# need_check:flags.0?true country:flags.1?string text:f
 ```
 
 * ID : `#b89bfccf`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 181](../../layer/181/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/factCheck/](https://tl.liveproto.dev/constructor/factCheck/)
 * Telegram docs : [core.telegram.org/constructor/factCheck](https://core.telegram.org/constructor/factCheck)

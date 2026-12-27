@@ -9,7 +9,7 @@ businessAwayMessage#ef156a5c flags:# offline_only:flags.0?true shortcut_id:int s
 ```
 
 * ID : `#ef156a5c`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 176](../../layer/176/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/businessAwayMessage/](https://tl.liveproto.dev/constructor/businessAwayMessage/)
 * Telegram docs : [core.telegram.org/constructor/businessAwayMessage](https://core.telegram.org/constructor/businessAwayMessage)

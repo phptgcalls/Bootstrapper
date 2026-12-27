@@ -9,7 +9,7 @@ inputBotInlineMessageMediaGeo#96929a85 flags:# geo_point:InputGeoPoint heading:f
 ```
 
 * ID : `#96929a85`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 51](../../layer/51/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputBotInlineMessageMediaGeo/](https://tl.liveproto.dev/constructor/inputBotInlineMessageMediaGeo/)
 * Telegram docs : [core.telegram.org/constructor/inputBotInlineMessageMediaGeo](https://core.telegram.org/constructor/inputBotInlineMessageMediaGeo)

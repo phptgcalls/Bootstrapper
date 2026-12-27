@@ -9,7 +9,7 @@ phone.groupCall#9e727aad call:GroupCall participants:Vector<GroupCallParticipant
 ```
 
 * ID : `#9e727aad`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 122](../../layer/122/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/phone.groupCall/](https://tl.liveproto.dev/constructor/phone.groupCall/)
 * Telegram docs : [core.telegram.org/constructor/phone.groupCall](https://core.telegram.org/constructor/phone.groupCall)

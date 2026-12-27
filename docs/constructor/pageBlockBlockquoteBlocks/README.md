@@ -3,11 +3,11 @@
 # pageBlockBlockquoteBlocks
 
 ```tl
-pageBlockBlockquoteBlocks#e6e47c4 blocks:Vector<PageBlock> caption:RichText = PageBlock;
+pageBlockBlockquoteBlocks#2613f896 flags:# collapsed:flags.0?true blocks:Vector<PageBlock> caption:RichText = PageBlock;
 ```
 
-* ID : `#0e6e47c4`
-* Schema : API , Layer 233
+* ID : `#2613f896`
+* Schema : API , Layer 238
 * Added : [Layer 227](../../layer/227/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/pageBlockBlockquoteBlocks/](https://tl.liveproto.dev/constructor/pageBlockBlockquoteBlocks/)
 * Telegram docs : [core.telegram.org/constructor/pageBlockBlockquoteBlocks](https://core.telegram.org/constructor/pageBlockBlockquoteBlocks)
@@ -16,6 +16,8 @@ pageBlockBlockquoteBlocks#e6e47c4 blocks:Vector<PageBlock> caption:RichText = Pa
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
+| `flags` | `#` | Bit field |  |
+| `collapsed` | `true` | Flag `flags.0` |  |
 | `blocks` | `Vector<`[`PageBlock`](../../type/PageBlock/README.md)`>` | Required |  |
 | `caption` | [`RichText`](../../type/RichText/README.md) | Required |  |
 

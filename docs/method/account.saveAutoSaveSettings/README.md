@@ -9,8 +9,9 @@ account.saveAutoSaveSettings#d69b8361 flags:# users:flags.0?true chats:flags.1?t
 ```
 
 * ID : `#d69b8361`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 152](../../layer/152/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.saveAutoSaveSettings/](https://tl.liveproto.dev/method/account.saveAutoSaveSettings/)
 * Telegram docs : [core.telegram.org/method/account.saveAutoSaveSettings](https://core.telegram.org/method/account.saveAutoSaveSettings)
 
@@ -35,7 +36,7 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Related
 

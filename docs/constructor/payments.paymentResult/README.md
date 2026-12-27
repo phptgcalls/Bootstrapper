@@ -9,7 +9,7 @@ payments.paymentResult#4e5f810d updates:Updates = payments.PaymentResult;
 ```
 
 * ID : `#4e5f810d`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 64](../../layer/64/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/payments.paymentResult/](https://tl.liveproto.dev/constructor/payments.paymentResult/)
 * Telegram docs : [core.telegram.org/constructor/payments.paymentResult](https://core.telegram.org/constructor/payments.paymentResult)

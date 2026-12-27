@@ -9,7 +9,7 @@ botBusinessConnection#8f34b2f5 flags:# disabled:flags.1?true connection_id:strin
 ```
 
 * ID : `#8f34b2f5`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 177](../../layer/177/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/botBusinessConnection/](https://tl.liveproto.dev/constructor/botBusinessConnection/)
 * Telegram docs : [core.telegram.org/constructor/botBusinessConnection](https://core.telegram.org/constructor/botBusinessConnection)

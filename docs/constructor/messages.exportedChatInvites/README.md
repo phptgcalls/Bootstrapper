@@ -9,7 +9,7 @@ messages.exportedChatInvites#bdc62dcc count:int invites:Vector<ExportedChatInvit
 ```
 
 * ID : `#bdc62dcc`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 124](../../layer/124/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messages.exportedChatInvites/](https://tl.liveproto.dev/constructor/messages.exportedChatInvites/)
 * Telegram docs : [core.telegram.org/constructor/messages.exportedChatInvites](https://core.telegram.org/constructor/messages.exportedChatInvites)

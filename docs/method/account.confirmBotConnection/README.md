@@ -7,7 +7,7 @@ account.confirmBotConnection#67ed1f68 bot_id:InputUser = Bool;
 ```
 
 * ID : `#67ed1f68`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 226](../../layer/226/README.md)
 * LiveProto TL : [tl.liveproto.dev/method/account.confirmBotConnection/](https://tl.liveproto.dev/method/account.confirmBotConnection/)
 * Telegram docs : [core.telegram.org/method/account.confirmBotConnection](https://core.telegram.org/method/account.confirmBotConnection)

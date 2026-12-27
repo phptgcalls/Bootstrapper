@@ -9,7 +9,7 @@ stickerSet#2dd14edc flags:# archived:flags.1?true official:flags.2?true masks:fl
 ```
 
 * ID : `#2dd14edc`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 29](../../layer/29/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/stickerSet/](https://tl.liveproto.dev/constructor/stickerSet/)
 * Telegram docs : [core.telegram.org/constructor/stickerSet](https://core.telegram.org/constructor/stickerSet)

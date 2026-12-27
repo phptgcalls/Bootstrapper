@@ -2,15 +2,16 @@
 
 # messages.setDefaultReaction
 
-Change default emoji reaction to use in the quick reaction menu: the value is synced across devices and can be fetched using [help.getConfig](../../method/help.getConfig/README.md), reactions\_default field
+Change default emoji reaction to use in the quick reaction menu: the value is synced across devices and can be fetched using [help.getConfig](../../method/help.getConfig/README.md), reactions\_default field.
 
 ```tl
 messages.setDefaultReaction#4f47a016 reaction:Reaction = Bool;
 ```
 
 * ID : `#4f47a016`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 136](../../layer/136/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.setDefaultReaction/](https://tl.liveproto.dev/method/messages.setDefaultReaction/)
 * Telegram docs : [core.telegram.org/method/messages.setDefaultReaction](https://core.telegram.org/method/messages.setDefaultReaction)
 
@@ -30,7 +31,7 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `REACTION_INVALID` | The specified reaction is invalid |
+| 400 | `REACTION_INVALID` | The specified reaction is invalid. |
 
 ## Related
 

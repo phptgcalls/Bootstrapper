@@ -9,7 +9,7 @@ inputGroupCallSlug#fe06823f slug:string = InputGroupCall;
 ```
 
 * ID : `#fe06823f`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 202](../../layer/202/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputGroupCallSlug/](https://tl.liveproto.dev/constructor/inputGroupCallSlug/)
 * Telegram docs : [core.telegram.org/constructor/inputGroupCallSlug](https://core.telegram.org/constructor/inputGroupCallSlug)

@@ -9,7 +9,7 @@ messages.savedDialogs#f83ae221 dialogs:Vector<SavedDialog> messages:Vector<Messa
 ```
 
 * ID : `#f83ae221`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 170](../../layer/170/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messages.savedDialogs/](https://tl.liveproto.dev/constructor/messages.savedDialogs/)
 * Telegram docs : [core.telegram.org/constructor/messages.savedDialogs](https://core.telegram.org/constructor/messages.savedDialogs)

@@ -9,7 +9,7 @@ inputChatlistDialogFilter#f3e0da33 filter_id:int = InputChatlist;
 ```
 
 * ID : `#f3e0da33`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 158](../../layer/158/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputChatlistDialogFilter/](https://tl.liveproto.dev/constructor/inputChatlistDialogFilter/)
 * Telegram docs : [core.telegram.org/constructor/inputChatlistDialogFilter](https://core.telegram.org/constructor/inputChatlistDialogFilter)

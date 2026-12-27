@@ -9,7 +9,7 @@ inputInvoiceStarGiftAuctionBid#1ecafa10 flags:# hide_name:flags.0?true update_bi
 ```
 
 * ID : `#1ecafa10`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 218](../../layer/218/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputInvoiceStarGiftAuctionBid/](https://tl.liveproto.dev/constructor/inputInvoiceStarGiftAuctionBid/)
 * Telegram docs : [core.telegram.org/constructor/inputInvoiceStarGiftAuctionBid](https://core.telegram.org/constructor/inputInvoiceStarGiftAuctionBid)

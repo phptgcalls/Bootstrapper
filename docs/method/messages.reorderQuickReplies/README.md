@@ -2,15 +2,16 @@
 
 # messages.reorderQuickReplies
 
-Reorder quick reply shortcuts
+Reorder quick reply shortcuts.
 
 ```tl
 messages.reorderQuickReplies#60331907 order:Vector<int> = Bool;
 ```
 
 * ID : `#60331907`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 176](../../layer/176/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.reorderQuickReplies/](https://tl.liveproto.dev/method/messages.reorderQuickReplies/)
 * Telegram docs : [core.telegram.org/method/messages.reorderQuickReplies](https://core.telegram.org/method/messages.reorderQuickReplies)
 
@@ -18,7 +19,7 @@ messages.reorderQuickReplies#60331907 order:Vector<int> = Bool;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `order` | `Vector<int>` | Required | IDs of all created quick reply shortcuts, in the desired order |
+| `order` | `Vector<int>` | Required | IDs of all created quick reply shortcuts, in the desired order. |
 
 ## Result
 
@@ -30,7 +31,7 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 403 | `PREMIUM_ACCOUNT_REQUIRED` | A premium account is required to execute this action |
+| 403 | `PREMIUM_ACCOUNT_REQUIRED` | A premium account is required to execute this action. |
 
 ## Related
 

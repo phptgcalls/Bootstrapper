@@ -2,15 +2,16 @@
 
 # messages.sendQuickReplyMessages
 
-Send a quick reply shortcut
+Send a quick reply shortcut .
 
 ```tl
 messages.sendQuickReplyMessages#6c750de1 peer:InputPeer shortcut_id:int id:Vector<int> random_id:Vector<long> = Updates;
 ```
 
 * ID : `#6c750de1`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 176](../../layer/176/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.sendQuickReplyMessages/](https://tl.liveproto.dev/method/messages.sendQuickReplyMessages/)
 * Telegram docs : [core.telegram.org/method/messages.sendQuickReplyMessages](https://core.telegram.org/method/messages.sendQuickReplyMessages)
 
@@ -18,10 +19,10 @@ messages.sendQuickReplyMessages#6c750de1 peer:InputPeer shortcut_id:int id:Vecto
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | The peer where to send the shortcut (users only, for now) |
-| `shortcut_id` | `int` | Required | The ID of the quick reply shortcut to send |
-| `id` | `Vector<int>` | Required | Specify a subset of messages from the shortcut to send; if empty, defaults to all of them |
-| `random_id` | `Vector<long>` | Required | Unique client IDs required to prevent message resending, one for each message we're sending, may be empty (but not recommended). See here for more info on random ID deduplication and [updateMessageID](../../constructor/updateMessageID/README.md) mapping |
+| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | The peer where to send the shortcut (users only, for now). |
+| `shortcut_id` | `int` | Required | The ID of the quick reply shortcut to send. |
+| `id` | `Vector<int>` | Required | Specify a subset of messages from the shortcut to send; if empty, defaults to all of them. |
+| `random_id` | `Vector<long>` | Required | Unique client IDs required to prevent message resending, one for each message we're sending, may be empty (but not recommended). See here for more info on random ID deduplication and [updateMessageID](../../constructor/updateMessageID/README.md) mapping. |
 
 ## Result
 
@@ -33,8 +34,8 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
-| 403 | `PREMIUM_ACCOUNT_REQUIRED` | A premium account is required to execute this action |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
+| 403 | `PREMIUM_ACCOUNT_REQUIRED` | A premium account is required to execute this action. |
 
 ## Related
 

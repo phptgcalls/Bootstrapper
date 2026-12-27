@@ -9,8 +9,9 @@ account.getTmpPassword#449e0b51 password:InputCheckPasswordSRP period:int = acco
 ```
 
 * ID : `#449e0b51`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 64](../../layer/64/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.getTmpPassword/](https://tl.liveproto.dev/method/account.getTmpPassword/)
 * Telegram docs : [core.telegram.org/method/account.getTmpPassword](https://core.telegram.org/method/account.getTmpPassword)
 
@@ -31,9 +32,9 @@ Constructors that can be returned : [`account.tmpPassword`](../../constructor/ac
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `PASSWORD_HASH_INVALID` | The provided password hash is invalid |
-| 400 | `SRP_A_INVALID` | The specified [inputCheckPasswordSRP](../../constructor/inputCheckPasswordSRP/README.md).A value is invalid |
-| 400 | `TMP_PASSWORD_DISABLED` | The temporary password is disabled |
+| 400 | `PASSWORD_HASH_INVALID` | The provided password hash is invalid. |
+| 400 | `SRP_A_INVALID` | The specified [inputCheckPasswordSRP](../../constructor/inputCheckPasswordSRP/README.md).A value is invalid. |
+| 400 | `TMP_PASSWORD_DISABLED` | The temporary password is disabled. |
 
 ## Related
 

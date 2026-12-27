@@ -9,7 +9,7 @@ phone.exportedGroupCallInvite#204bd158 link:string = phone.ExportedGroupCallInvi
 ```
 
 * ID : `#204bd158`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 125](../../layer/125/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/phone.exportedGroupCallInvite/](https://tl.liveproto.dev/constructor/phone.exportedGroupCallInvite/)
 * Telegram docs : [core.telegram.org/constructor/phone.exportedGroupCallInvite](https://core.telegram.org/constructor/phone.exportedGroupCallInvite)

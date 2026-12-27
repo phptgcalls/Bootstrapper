@@ -9,7 +9,7 @@ messages.reactions#eafdf716 hash:long reactions:Vector<Reaction> = messages.Reac
 ```
 
 * ID : `#eafdf716`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 145](../../layer/145/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messages.reactions/](https://tl.liveproto.dev/constructor/messages.reactions/)
 * Telegram docs : [core.telegram.org/constructor/messages.reactions](https://core.telegram.org/constructor/messages.reactions)

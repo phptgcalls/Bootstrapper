@@ -2,15 +2,16 @@
 
 # messages.uploadImportedMedia
 
-Upload a media file associated with an imported chat, click here for more info
+Upload a media file associated with an imported chat, click here for more info .
 
 ```tl
 messages.uploadImportedMedia#2a862092 peer:InputPeer import_id:long file_name:string media:InputMedia = MessageMedia;
 ```
 
 * ID : `#2a862092`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 123](../../layer/123/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.uploadImportedMedia/](https://tl.liveproto.dev/method/messages.uploadImportedMedia/)
 * Telegram docs : [core.telegram.org/method/messages.uploadImportedMedia](https://core.telegram.org/method/messages.uploadImportedMedia)
 
@@ -33,9 +34,9 @@ Constructors that can be returned : [`messageMediaEmpty`](../../constructor/mess
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHAT_ADMIN_REQUIRED` | You must be an admin in this chat to do this |
-| 400 | `IMPORT_ID_INVALID` | The specified import ID is invalid |
-| 400 | `MEDIA_INVALID` | Media invalid |
+| 400 | `CHAT_ADMIN_REQUIRED` | You must be an admin in this chat to do this. |
+| 400 | `IMPORT_ID_INVALID` | The specified import ID is invalid. |
+| 400 | `MEDIA_INVALID` | Media invalid. |
 
 ## Related
 

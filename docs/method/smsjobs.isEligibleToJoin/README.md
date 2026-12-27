@@ -2,15 +2,16 @@
 
 # smsjobs.isEligibleToJoin
 
-Check if we can process SMS jobs (official clients only)
+Check if we can process SMS jobs (official clients only).
 
 ```tl
 smsjobs.isEligibleToJoin#edc39d0 = smsjobs.EligibilityToJoin;
 ```
 
 * ID : `#0edc39d0`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 175](../../layer/175/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/smsjobs.isEligibleToJoin/](https://tl.liveproto.dev/method/smsjobs.isEligibleToJoin/)
 * Telegram docs : [core.telegram.org/method/smsjobs.isEligibleToJoin](https://core.telegram.org/method/smsjobs.isEligibleToJoin)
 
@@ -24,7 +25,7 @@ Constructors that can be returned : [`smsjobs.eligibleToJoin`](../../constructor
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 403 | `NOT_ELIGIBLE` | The current user is not eligible to join the Peer-to-Peer Login Program |
+| 403 | `NOT_ELIGIBLE` | The current user is not eligible to join the Peer-to-Peer Login Program. |
 
 ## Layer history
 

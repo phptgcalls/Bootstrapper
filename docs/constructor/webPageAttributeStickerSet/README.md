@@ -9,7 +9,7 @@ webPageAttributeStickerSet#50cc03d3 flags:# emojis:flags.0?true text_color:flags
 ```
 
 * ID : `#50cc03d3`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 178](../../layer/178/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/webPageAttributeStickerSet/](https://tl.liveproto.dev/constructor/webPageAttributeStickerSet/)
 * Telegram docs : [core.telegram.org/constructor/webPageAttributeStickerSet](https://core.telegram.org/constructor/webPageAttributeStickerSet)

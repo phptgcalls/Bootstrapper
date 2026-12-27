@@ -9,7 +9,7 @@ attachMenuPeerTypeBotPM#c32bfa1a = AttachMenuPeerType;
 ```
 
 * ID : `#c32bfa1a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * LiveProto TL : [tl.liveproto.dev/constructor/attachMenuPeerTypeBotPM/](https://tl.liveproto.dev/constructor/attachMenuPeerTypeBotPM/)
 * Telegram docs : [core.telegram.org/constructor/attachMenuPeerTypeBotPM](https://core.telegram.org/constructor/attachMenuPeerTypeBotPM)
 

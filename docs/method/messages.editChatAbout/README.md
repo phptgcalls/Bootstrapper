@@ -2,15 +2,16 @@
 
 # messages.editChatAbout
 
-Edit the description of a group/supergroup/channel
+Edit the description of a group/supergroup/channel.
 
 ```tl
 messages.editChatAbout#def60797 peer:InputPeer about:string = Bool;
 ```
 
 * ID : `#def60797`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 93](../../layer/93/README.md)
+* Who can use the method : Accounts and bots
 * LiveProto TL : [tl.liveproto.dev/method/messages.editChatAbout/](https://tl.liveproto.dev/method/messages.editChatAbout/)
 * Telegram docs : [core.telegram.org/method/messages.editChatAbout](https://core.telegram.org/method/messages.editChatAbout)
 
@@ -18,7 +19,7 @@ messages.editChatAbout#def60797 peer:InputPeer about:string = Bool;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | The group/supergroup/channel |
+| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | The group/supergroup/channel. |
 | `about` | `string` | Required | The new description |
 
 ## Result
@@ -31,15 +32,15 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNEL_INVALID` | The provided channel is invalid |
-| 400 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup |
-| 400 | `CHAT_ABOUT_NOT_MODIFIED` | About text has not changed |
-| 400 | `CHAT_ABOUT_TOO_LONG` | Chat about too long |
-| 400 | `CHAT_ADMIN_REQUIRED` | You must be an admin in this chat to do this |
-| 400 | `CHAT_ID_INVALID` | The provided chat id is invalid |
-| 400 | `CHAT_NOT_MODIFIED` | No changes were made to chat information because the new information you passed is identical to the current information |
-| 403 | `CHAT_WRITE_FORBIDDEN` | You can't write in this chat |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 400 | `CHANNEL_INVALID` | The provided channel is invalid. |
+| 400 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup. |
+| 400 | `CHAT_ABOUT_NOT_MODIFIED` | About text has not changed. |
+| 400 | `CHAT_ABOUT_TOO_LONG` | Chat about too long. |
+| 400 | `CHAT_ADMIN_REQUIRED` | You must be an admin in this chat to do this. |
+| 400 | `CHAT_ID_INVALID` | The provided chat id is invalid. |
+| 400 | `CHAT_NOT_MODIFIED` | No changes were made to chat information because the new information you passed is identical to the current information. |
+| 403 | `CHAT_WRITE_FORBIDDEN` | You can't write in this chat. |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Related
 

@@ -7,7 +7,7 @@ auth.firebasePnvSignUp#783f6b56 flags:# no_joined_notifications:flags.0?true fir
 ```
 
 * ID : `#783f6b56`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 229](../../layer/229/README.md)
 * LiveProto TL : [tl.liveproto.dev/method/auth.firebasePnvSignUp/](https://tl.liveproto.dev/method/auth.firebasePnvSignUp/)
 * Telegram docs : [core.telegram.org/method/auth.firebasePnvSignUp](https://core.telegram.org/method/auth.firebasePnvSignUp)

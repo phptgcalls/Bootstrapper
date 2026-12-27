@@ -2,15 +2,16 @@
 
 # bots.addPreviewMedia
 
-Add a main mini app preview, see here for more info
+Add a main mini app preview, see here for more info.
 
 ```tl
 bots.addPreviewMedia#17aeb75a bot:InputUser lang_code:string media:InputMedia = BotPreviewMedia;
 ```
 
 * ID : `#17aeb75a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 185](../../layer/185/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/bots.addPreviewMedia/](https://tl.liveproto.dev/method/bots.addPreviewMedia/)
 * Telegram docs : [core.telegram.org/method/bots.addPreviewMedia](https://core.telegram.org/method/bots.addPreviewMedia)
 
@@ -18,9 +19,9 @@ bots.addPreviewMedia#17aeb75a bot:InputUser lang_code:string media:InputMedia = 
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `bot` | [`InputUser`](../../type/InputUser/README.md) | Required | The bot that owns the Main Mini App |
-| `lang_code` | `string` | Required | ISO 639-1 language code, indicating the localization of the preview to add |
-| `media` | [`InputMedia`](../../type/InputMedia/README.md) | Required | The photo/video preview, uploaded using [messages.uploadMedia](../../method/messages.uploadMedia/README.md) |
+| `bot` | [`InputUser`](../../type/InputUser/README.md) | Required | The bot that owns the Main Mini App. |
+| `lang_code` | `string` | Required | ISO 639-1 language code, indicating the localization of the preview to add. |
+| `media` | [`InputMedia`](../../type/InputMedia/README.md) | Required | The photo/video preview, uploaded using [messages.uploadMedia](../../method/messages.uploadMedia/README.md). |
 
 ## Result
 
@@ -32,7 +33,7 @@ Constructors that can be returned : [`botPreviewMedia`](../../constructor/botPre
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `BOT_INVALID` | This is not a valid bot |
+| 400 | `BOT_INVALID` | This is not a valid bot. |
 
 ## Related
 

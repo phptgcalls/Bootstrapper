@@ -7,7 +7,7 @@ textTonAddress#3cd2a36a text:RichText = RichText;
 ```
 
 * ID : `#3cd2a36a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 230](../../layer/230/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/textTonAddress/](https://tl.liveproto.dev/constructor/textTonAddress/)
 * Telegram docs : [core.telegram.org/constructor/textTonAddress](https://core.telegram.org/constructor/textTonAddress)

@@ -9,7 +9,7 @@ updates.differenceTooLong#4afe8f6d pts:int = updates.Difference;
 ```
 
 * ID : `#4afe8f6d`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 58](../../layer/58/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/updates.differenceTooLong/](https://tl.liveproto.dev/constructor/updates.differenceTooLong/)
 * Telegram docs : [core.telegram.org/constructor/updates.differenceTooLong](https://core.telegram.org/constructor/updates.differenceTooLong)

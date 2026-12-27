@@ -2,15 +2,16 @@
 
 # payments.getStarGiftUpgradeAttributes
 
-Obtains the full list of just the collectible attributes that may appear for a gift type once it's upgraded to a collectible gift
+Obtains the full list of just the collectible attributes that may appear for a gift type once it's upgraded to a collectible gift .
 
 ```tl
 payments.getStarGiftUpgradeAttributes#6d038b58 gift_id:long = payments.StarGiftUpgradeAttributes;
 ```
 
 * ID : `#6d038b58`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 220](../../layer/220/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/payments.getStarGiftUpgradeAttributes/](https://tl.liveproto.dev/method/payments.getStarGiftUpgradeAttributes/)
 * Telegram docs : [core.telegram.org/method/payments.getStarGiftUpgradeAttributes](https://core.telegram.org/method/payments.getStarGiftUpgradeAttributes)
 
@@ -30,7 +31,7 @@ Constructors that can be returned : [`payments.starGiftUpgradeAttributes`](../..
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `STARGIFT_INVALID` | The passed gift is invalid |
+| 400 | `STARGIFT_INVALID` | The passed gift is invalid. |
 
 ## Related
 

@@ -9,7 +9,7 @@ pageBlockPullquote#4f4456d3 text:RichText caption:RichText = PageBlock;
 ```
 
 * ID : `#4f4456d3`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 59](../../layer/59/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/pageBlockPullquote/](https://tl.liveproto.dev/constructor/pageBlockPullquote/)
 * Telegram docs : [core.telegram.org/constructor/pageBlockPullquote](https://core.telegram.org/constructor/pageBlockPullquote)

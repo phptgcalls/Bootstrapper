@@ -9,7 +9,7 @@ channelAdminLogEventActionChangeAvailableReactions#be4e0ef8 prev_value:ChatReact
 ```
 
 * ID : `#be4e0ef8`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 136](../../layer/136/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/channelAdminLogEventActionChangeAvailableReactions/](https://tl.liveproto.dev/constructor/channelAdminLogEventActionChangeAvailableReactions/)
 * Telegram docs : [core.telegram.org/constructor/channelAdminLogEventActionChangeAvailableReactions](https://core.telegram.org/constructor/channelAdminLogEventActionChangeAvailableReactions)

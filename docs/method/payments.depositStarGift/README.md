@@ -7,7 +7,7 @@ payments.depositStarGift#c0a2ea9f flags:# hide_sender:flags.0?true peer:InputPee
 ```
 
 * ID : `#c0a2ea9f`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 232](../../layer/232/README.md)
 * LiveProto TL : [tl.liveproto.dev/method/payments.depositStarGift/](https://tl.liveproto.dev/method/payments.depositStarGift/)
 * Telegram docs : [core.telegram.org/method/payments.depositStarGift](https://core.telegram.org/method/payments.depositStarGift)

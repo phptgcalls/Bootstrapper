@@ -9,7 +9,7 @@ channelForbidden#17d493d5 flags:# broadcast:flags.5?true megagroup:flags.8?true 
 ```
 
 * ID : `#17d493d5`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 38](../../layer/38/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/channelForbidden/](https://tl.liveproto.dev/constructor/channelForbidden/)
 * Telegram docs : [core.telegram.org/constructor/channelForbidden](https://core.telegram.org/constructor/channelForbidden)

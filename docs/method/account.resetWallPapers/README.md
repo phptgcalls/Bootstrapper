@@ -2,15 +2,16 @@
 
 # account.resetWallPapers
 
-Delete all installed wallpapers, reverting to the default wallpaper set
+Delete all installed wallpapers, reverting to the default wallpaper set.
 
 ```tl
 account.resetWallPapers#bb3b9804 = Bool;
 ```
 
 * ID : `#bb3b9804`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 95](../../layer/95/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.resetWallPapers/](https://tl.liveproto.dev/method/account.resetWallPapers/)
 * Telegram docs : [core.telegram.org/method/account.resetWallPapers](https://core.telegram.org/method/account.resetWallPapers)
 

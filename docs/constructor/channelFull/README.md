@@ -9,7 +9,7 @@ channelFull#c4c4dd40 flags:# can_view_participants:flags.3?true can_set_username
 ```
 
 * ID : `#c4c4dd40`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 38](../../layer/38/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/channelFull/](https://tl.liveproto.dev/constructor/channelFull/)
 * Telegram docs : [core.telegram.org/constructor/channelFull](https://core.telegram.org/constructor/channelFull)

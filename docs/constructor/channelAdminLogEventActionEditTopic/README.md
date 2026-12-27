@@ -9,7 +9,7 @@ channelAdminLogEventActionEditTopic#f06fe208 prev_topic:ForumTopic new_topic:For
 ```
 
 * ID : `#f06fe208`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 148](../../layer/148/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/channelAdminLogEventActionEditTopic/](https://tl.liveproto.dev/constructor/channelAdminLogEventActionEditTopic/)
 * Telegram docs : [core.telegram.org/constructor/channelAdminLogEventActionEditTopic](https://core.telegram.org/constructor/channelAdminLogEventActionEditTopic)

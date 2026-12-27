@@ -9,7 +9,7 @@ inputPollAnswer#199fed96 flags:# text:TextWithEntities media:flags.0?InputMedia 
 ```
 
 * ID : `#199fed96`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 224](../../layer/224/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputPollAnswer/](https://tl.liveproto.dev/constructor/inputPollAnswer/)
 * Telegram docs : [core.telegram.org/constructor/inputPollAnswer](https://core.telegram.org/constructor/inputPollAnswer)

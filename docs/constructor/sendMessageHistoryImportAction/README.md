@@ -9,7 +9,7 @@ sendMessageHistoryImportAction#dbda9246 progress:int = SendMessageAction;
 ```
 
 * ID : `#dbda9246`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 123](../../layer/123/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/sendMessageHistoryImportAction/](https://tl.liveproto.dev/constructor/sendMessageHistoryImportAction/)
 * Telegram docs : [core.telegram.org/constructor/sendMessageHistoryImportAction](https://core.telegram.org/constructor/sendMessageHistoryImportAction)

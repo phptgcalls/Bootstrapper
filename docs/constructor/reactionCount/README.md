@@ -9,7 +9,7 @@ reactionCount#a3d1cb80 flags:# chosen_order:flags.0?int reaction:Reaction count:
 ```
 
 * ID : `#a3d1cb80`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 136](../../layer/136/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/reactionCount/](https://tl.liveproto.dev/constructor/reactionCount/)
 * Telegram docs : [core.telegram.org/constructor/reactionCount](https://core.telegram.org/constructor/reactionCount)

@@ -9,7 +9,7 @@ inputMessageCallbackQuery#acfa1a7e id:int query_id:long = InputMessage;
 ```
 
 * ID : `#acfa1a7e`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 121](../../layer/121/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputMessageCallbackQuery/](https://tl.liveproto.dev/constructor/inputMessageCallbackQuery/)
 * Telegram docs : [core.telegram.org/constructor/inputMessageCallbackQuery](https://core.telegram.org/constructor/inputMessageCallbackQuery)

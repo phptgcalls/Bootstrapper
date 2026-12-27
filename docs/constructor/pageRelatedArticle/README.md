@@ -9,7 +9,7 @@ pageRelatedArticle#b390dc08 flags:# url:string webpage_id:long title:flags.0?str
 ```
 
 * ID : `#b390dc08`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 88](../../layer/88/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/pageRelatedArticle/](https://tl.liveproto.dev/constructor/pageRelatedArticle/)
 * Telegram docs : [core.telegram.org/constructor/pageRelatedArticle](https://core.telegram.org/constructor/pageRelatedArticle)

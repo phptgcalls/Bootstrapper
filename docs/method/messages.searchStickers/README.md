@@ -9,8 +9,9 @@ messages.searchStickers#29b1c66a flags:# emojis:flags.0?true q:string emoticon:s
 ```
 
 * ID : `#29b1c66a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 195](../../layer/195/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.searchStickers/](https://tl.liveproto.dev/method/messages.searchStickers/)
 * Telegram docs : [core.telegram.org/method/messages.searchStickers](https://core.telegram.org/method/messages.searchStickers)
 
@@ -25,7 +26,7 @@ messages.searchStickers#29b1c66a flags:# emojis:flags.0?true q:string emoticon:s
 | `lang_code` | `Vector<string>` | Required | List of possible IETF language tags of the user's input language; may be empty if unknown |
 | `offset` | `int` | Required | Offset for pagination |
 | `limit` | `int` | Required | Maximum number of results to return, see pagination |
-| `hash` | `long` | Required | Hash used for caching, for more info click here. The hash may be generated locally by using the ids of the returned or stored sticker documents |
+| `hash` | `long` | Required | Hash used for caching, for more info click here. The hash may be generated locally by using the ids of the returned or stored sticker documents. |
 
 ## Result
 

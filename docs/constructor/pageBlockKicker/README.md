@@ -9,7 +9,7 @@ pageBlockKicker#1e148390 text:RichText = PageBlock;
 ```
 
 * ID : `#1e148390`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 88](../../layer/88/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/pageBlockKicker/](https://tl.liveproto.dev/constructor/pageBlockKicker/)
 * Telegram docs : [core.telegram.org/constructor/pageBlockKicker](https://core.telegram.org/constructor/pageBlockKicker)

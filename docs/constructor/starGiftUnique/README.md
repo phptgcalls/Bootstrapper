@@ -5,11 +5,11 @@
 Represents a collectible star gift, see here for more info
 
 ```tl
-starGiftUnique#85f0a9cd flags:# require_premium:flags.6?true resale_ton_only:flags.7?true theme_available:flags.9?true burned:flags.14?true crafted:flags.15?true id:long gift_id:long title:string slug:string num:int owner_id:flags.0?Peer owner_name:flags.1?string owner_address:flags.2?string attributes:Vector<StarGiftAttribute> availability_issued:int availability_total:int gift_address:flags.3?string resell_amount:flags.4?Vector<StarsAmount> released_by:flags.5?Peer value_amount:flags.8?long value_currency:flags.8?string value_usd_amount:flags.8?long theme_peer:flags.10?Peer peer_color:flags.11?PeerColor host_id:flags.12?Peer offer_min_stars:flags.13?int craft_chance_permille:flags.16?int = StarGift;
+starGiftUnique#87214192 flags:# require_premium:flags.6?true resale_ton_only:flags.7?true theme_available:flags.9?true burned:flags.14?true crafted:flags.15?true onchain_sale:flags.17?true fixed_sale:flags.19?true my_sale:flags.21?true offer_min_amount:flags.18?long fee_bps:flags.20?int id:long gift_id:long title:string slug:string num:int owner_id:flags.0?Peer owner_name:flags.1?string owner_address:flags.2?string attributes:Vector<StarGiftAttribute> availability_issued:int availability_total:int gift_address:flags.3?string resell_amount:flags.4?Vector<StarsAmount> released_by:flags.5?Peer value_amount:flags.8?long value_currency:flags.8?string value_usd_amount:flags.8?long theme_peer:flags.10?Peer peer_color:flags.11?PeerColor host_id:flags.12?Peer offer_min_stars:flags.13?int craft_chance_permille:flags.16?int = StarGift;
 ```
 
-* ID : `#85f0a9cd`
-* Schema : API , Layer 233
+* ID : `#87214192`
+* Schema : API , Layer 238
 * Added : [Layer 196](../../layer/196/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/starGiftUnique/](https://tl.liveproto.dev/constructor/starGiftUnique/)
 * Telegram docs : [core.telegram.org/constructor/starGiftUnique](https://core.telegram.org/constructor/starGiftUnique)
@@ -24,6 +24,11 @@ starGiftUnique#85f0a9cd flags:# require_premium:flags.6?true resale_ton_only:fla
 | `theme_available` | `true` | Flag `flags.9` | A chat theme associated to this gift is available, see here for more info on how to use it |
 | `burned` | `true` | Flag `flags.14` | This gift was already used as an ingredient for crafting another collectible gift |
 | `crafted` | `true` | Flag `flags.15` | This collectible gift was obtained by crafting , not by upgrading a regular gift |
+| `onchain_sale` | `true` | Flag `flags.17` |  |
+| `fixed_sale` | `true` | Flag `flags.19` |  |
+| `my_sale` | `true` | Flag `flags.21` |  |
+| `offer_min_amount` | `long` | Optional `flags.18` |  |
+| `fee_bps` | `int` | Optional `flags.20` |  |
 | `id` | `long` | Required | Unique identifier of this collectible gift |
 | `gift_id` | `long` | Required | ID of the regular gift from which this gift was upgraded (all collectible gifts upgraded from the same gift will have the same gift\_id, with different attributes) |
 | `title` | `string` | Required | Collectible title |

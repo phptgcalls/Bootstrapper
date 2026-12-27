@@ -36,7 +36,7 @@ Object contains info on events occurred
 | [`updateReadHistoryOutbox`](../../constructor/updateReadHistoryOutbox/README.md) | `#2f2f21bf` | Outgoing messages were read |
 | [`updateWebPage`](../../constructor/updateWebPage/README.md) | `#7f891213` | An instant view webpage preview was generated |
 | [`updateReadMessagesContents`](../../constructor/updateReadMessagesContents/README.md) | `#f8227181` | Contents of messages in the common message box were read (emitted specifically for messages like voice messages or video, only once the media is watc… |
-| [`updateChannelTooLong`](../../constructor/updateChannelTooLong/README.md) | `#108d941f` | There are new updates in the specified channel, the client must fetch them manually by invoking updates.getChannelDifference as specified in the docu… |
+| [`updateChannelTooLong`](../../constructor/updateChannelTooLong/README.md) | `#97926e24` | There are new updates in the specified channel, the client must fetch them manually by invoking updates.getChannelDifference as specified in the docu… |
 | [`updateChannel`](../../constructor/updateChannel/README.md) | `#635b4c09` | Channel/supergroup (channel and/or channelFull) information was updated |
 | [`updateNewChannelMessage`](../../constructor/updateNewChannelMessage/README.md) | `#62ba04d9` | A new message was sent in a channel/supergroup |
 | [`updateReadChannelInbox`](../../constructor/updateReadChannelInbox/README.md) | `#922e6e10` | Incoming messages in a channel/supergroup were read |
@@ -127,7 +127,7 @@ Object contains info on events occurred
 | [`updateStoriesStealthMode`](../../constructor/updateStoriesStealthMode/README.md) | `#2c084dc1` | Indicates that stories stealth mode was activated |
 | [`updateSentStoryReaction`](../../constructor/updateSentStoryReaction/README.md) | `#7d627683` | Indicates we reacted to a story |
 | [`updateBotChatBoost`](../../constructor/updateBotChatBoost/README.md) | `#904dd49c` | A channel/supergroup boost has changed (bots only) |
-| [`updateChannelViewForumAsMessages`](../../constructor/updateChannelViewForumAsMessages/README.md) | `#07b68920` |  |
+| [`updateChannelViewForumAsMessages`](../../constructor/updateChannelViewForumAsMessages/README.md) | `#07b68920` | Users may also choose to display messages from all topics as if they were sent to a normal group, using a "View as messages" setting in the local cli… |
 | [`updatePeerWallpaper`](../../constructor/updatePeerWallpaper/README.md) | `#ae3f101d` | The wallpaper of a given peer has changed |
 | [`updateBotMessageReaction`](../../constructor/updateBotMessageReaction/README.md) | `#ac21d3ce` | Bots only: a user has changed their reactions on a message with public reactions |
 | [`updateBotMessageReactions`](../../constructor/updateBotMessageReactions/README.md) | `#09cb7759` | Bots only: the number of reactions on a message with anonymous reactions has changed |
@@ -188,6 +188,12 @@ Object contains info on events occurred
 | [`updateBotWidgetCopyQuery`](../../constructor/updateBotWidgetCopyQuery/README.md) | `#fa89bef7` |  |
 | [`updateMessageWidgetData`](../../constructor/updateMessageWidgetData/README.md) | `#bbb078dd` |  |
 | [`updateTranscribedAudioFile`](../../constructor/updateTranscribedAudioFile/README.md) | `#734c2e7b` |  |
+| [`updateBotProfileWidgetQuery`](../../constructor/updateBotProfileWidgetQuery/README.md) | `#a9e0f526` |  |
+| [`updateBotProfileWidgetData`](../../constructor/updateBotProfileWidgetData/README.md) | `#e8c61aa8` |  |
+| [`updateBotProfileWidget`](../../constructor/updateBotProfileWidget/README.md) | `#8ecbfbed` |  |
+| [`updateReadFeed`](../../constructor/updateReadFeed/README.md) | `#74585fb1` |  |
+| [`updateSimBindState`](../../constructor/updateSimBindState/README.md) | `#c5adbac5` |  |
+| [`updateForYouSettings`](../../constructor/updateForYouSettings/README.md) | `#b61725ae` |  |
 
 ## Signature
 
@@ -216,7 +222,7 @@ updateReadHistoryInbox#9e84bc99 flags:# folder_id:flags.0?int peer:Peer top_msg_
 updateReadHistoryOutbox#2f2f21bf peer:Peer max_id:int pts:int pts_count:int = Update;
 updateWebPage#7f891213 webpage:WebPage pts:int pts_count:int = Update;
 updateReadMessagesContents#f8227181 flags:# messages:Vector<int> pts:int pts_count:int date:flags.0?int = Update;
-updateChannelTooLong#108d941f flags:# channel_id:long pts:flags.0?int = Update;
+updateChannelTooLong#97926e24 flags:# channel_id:long pts:flags.0?int last_msg_id:flags.1?int last_msg_date:flags.1?int last_message:flags.2?Message = Update;
 updateChannel#635b4c09 channel_id:long = Update;
 updateNewChannelMessage#62ba04d9 message:Message pts:int pts_count:int = Update;
 updateReadChannelInbox#922e6e10 flags:# folder_id:flags.0?int channel_id:long max_id:int still_unread_count:int pts:int = Update;
@@ -368,6 +374,12 @@ updateInlineBotWidgetQuery#a5f07e08 flags:# query_id:long query_type:WidgetQuery
 updateBotWidgetCopyQuery#fa89bef7 flags:# query_id:long query_type:WidgetQueryType user_id:long data:bytes widget_id:long wallet_card:flags.1?wallet.Card = Update;
 updateMessageWidgetData#bbb078dd flags:# peer:Peer msg_id:int public_data:flags.0?string public_data_hash:flags.0?long chat_data:flags.1?string pts:int pts_count:int = Update;
 updateTranscribedAudioFile#734c2e7b flags:# pending:flags.0?true transcription_id:long text:string = Update;
+updateBotProfileWidgetQuery#a9e0f526 flags:# query_id:long query_type:WidgetQueryType user_id:long data:bytes wallet_card:flags.0?wallet.Card = Update;
+updateBotProfileWidgetData#e8c61aa8 bot_id:long chat_data:string = Update;
+updateBotProfileWidget#8ecbfbed flags:# bot_id:long widget:flags.0?BotProfileWidget = Update;
+updateReadFeed#74585fb1 flags:# filter_id:int max_position:FeedPosition unread_count:flags.0?int unread_muted_count:flags.0?int = Update;
+updateSimBindState#c5adbac5 state:account.SimBindState = Update;
+updateForYouSettings#b61725ae settings:FeedSettings = Update;
 ```
 
 ## Used by

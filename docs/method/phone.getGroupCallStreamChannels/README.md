@@ -2,13 +2,16 @@
 
 # phone.getGroupCallStreamChannels
 
+Get the available stream channels and current playback timestamp of an RTMP-mode video chat, livestream or live story, see here for the full flow. The group call must be joined before invoking this method. Send the request to the media DC specified by [groupCall](../../constructor/groupCall/README.md).stream\_dc\_id.
+
 ```tl
 phone.getGroupCallStreamChannels#1ab21940 call:InputGroupCall = phone.GroupCallStreamChannels;
 ```
 
 * ID : `#1ab21940`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 139](../../layer/139/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/phone.getGroupCallStreamChannels/](https://tl.liveproto.dev/method/phone.getGroupCallStreamChannels/)
 * Telegram docs : [core.telegram.org/method/phone.getGroupCallStreamChannels](https://core.telegram.org/method/phone.getGroupCallStreamChannels)
 
@@ -28,8 +31,8 @@ Constructors that can be returned : [`phone.groupCallStreamChannels`](../../cons
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `GROUPCALL_INVALID` | The specified group call is invalid |
-| 400 | `GROUPCALL_JOIN_MISSING` | You haven't joined this group call |
+| 400 | `GROUPCALL_INVALID` | The specified group call is invalid. |
+| 400 | `GROUPCALL_JOIN_MISSING` | You haven't joined this group call. |
 
 ## Related
 

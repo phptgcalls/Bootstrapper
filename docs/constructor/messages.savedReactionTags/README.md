@@ -9,7 +9,7 @@ messages.savedReactionTags#3259950a tags:Vector<SavedReactionTag> hash:long = me
 ```
 
 * ID : `#3259950a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 171](../../layer/171/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messages.savedReactionTags/](https://tl.liveproto.dev/constructor/messages.savedReactionTags/)
 * Telegram docs : [core.telegram.org/constructor/messages.savedReactionTags](https://core.telegram.org/constructor/messages.savedReactionTags)

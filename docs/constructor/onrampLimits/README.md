@@ -7,7 +7,7 @@ onrampLimits#7be2677e base_currency:string base_min_amount:string base_max_amoun
 ```
 
 * ID : `#7be2677e`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 230](../../layer/230/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/onrampLimits/](https://tl.liveproto.dev/constructor/onrampLimits/)
 * Telegram docs : [core.telegram.org/constructor/onrampLimits](https://core.telegram.org/constructor/onrampLimits)

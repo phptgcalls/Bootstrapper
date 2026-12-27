@@ -7,7 +7,7 @@ dialogCommunity#f78a0973 flags:# pinned:flags.2?true community_id:long notify_se
 ```
 
 * ID : `#f78a0973`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 228](../../layer/228/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/dialogCommunity/](https://tl.liveproto.dev/constructor/dialogCommunity/)
 * Telegram docs : [core.telegram.org/constructor/dialogCommunity](https://core.telegram.org/constructor/dialogCommunity)

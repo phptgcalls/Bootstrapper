@@ -9,7 +9,7 @@ attachMenuPeerTypeChat#509113f = AttachMenuPeerType;
 ```
 
 * ID : `#0509113f`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * LiveProto TL : [tl.liveproto.dev/constructor/attachMenuPeerTypeChat/](https://tl.liveproto.dev/constructor/attachMenuPeerTypeChat/)
 * Telegram docs : [core.telegram.org/constructor/attachMenuPeerTypeChat](https://core.telegram.org/constructor/attachMenuPeerTypeChat)
 

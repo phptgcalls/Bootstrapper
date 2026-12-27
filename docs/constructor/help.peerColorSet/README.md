@@ -9,7 +9,7 @@ help.peerColorSet#26219a58 colors:Vector<int> = help.PeerColorSet;
 ```
 
 * ID : `#26219a58`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 167](../../layer/167/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/help.peerColorSet/](https://tl.liveproto.dev/constructor/help.peerColorSet/)
 * Telegram docs : [core.telegram.org/constructor/help.peerColorSet](https://core.telegram.org/constructor/help.peerColorSet)

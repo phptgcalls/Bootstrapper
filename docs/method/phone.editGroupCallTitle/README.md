@@ -2,15 +2,16 @@
 
 # phone.editGroupCallTitle
 
-Edit the title of a video chat or livestream. This method cannot be used with live stories or conferences, see here for more info
+Edit the title of a video chat or livestream. This method cannot be used with live stories or conferences, see here for more info.
 
 ```tl
 phone.editGroupCallTitle#1ca6ac0a call:InputGroupCall title:string = Updates;
 ```
 
 * ID : `#1ca6ac0a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 125](../../layer/125/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/phone.editGroupCallTitle/](https://tl.liveproto.dev/method/phone.editGroupCallTitle/)
 * Telegram docs : [core.telegram.org/method/phone.editGroupCallTitle](https://core.telegram.org/method/phone.editGroupCallTitle)
 
@@ -31,8 +32,8 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 403 | `GROUPCALL_FORBIDDEN` | The specified group call cannot be used in this context |
-| 400 | `GROUPCALL_INVALID` | The specified group call is invalid |
+| 403 | `GROUPCALL_FORBIDDEN` | The specified group call cannot be used in this context. |
+| 400 | `GROUPCALL_INVALID` | The specified group call is invalid. |
 
 ## Related
 

@@ -7,7 +7,7 @@ wallet.setCardStickers#68509ac flags:# stickers:Vector<InputWalletCardSticker> b
 ```
 
 * ID : `#068509ac`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 232](../../layer/232/README.md)
 * LiveProto TL : [tl.liveproto.dev/method/wallet.setCardStickers/](https://tl.liveproto.dev/method/wallet.setCardStickers/)
 * Telegram docs : [core.telegram.org/method/wallet.setCardStickers](https://core.telegram.org/method/wallet.setCardStickers)

@@ -2,13 +2,16 @@
 
 # auth.exportLoginToken
 
+Generate a login token, for login via QR code. The generated login token should be encoded using base64url, then shown as a tg://login?token=base64encodedtoken deep link in the QR code.
+
 ```tl
 auth.exportLoginToken#b7e085fe api_id:int api_hash:string except_ids:Vector<long> = auth.LoginToken;
 ```
 
 * ID : `#b7e085fe`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 107](../../layer/107/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/auth.exportLoginToken/](https://tl.liveproto.dev/method/auth.exportLoginToken/)
 * Telegram docs : [core.telegram.org/method/auth.exportLoginToken](https://core.telegram.org/method/auth.exportLoginToken)
 
@@ -30,9 +33,9 @@ Constructors that can be returned : [`auth.loginToken`](../../constructor/auth.l
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `API_ID_INVALID` | API ID invalid |
-| 400 | `API_ID_PUBLISHED_FLOOD` | This API id was published somewhere, you can't use it now |
-| 500 | `AUTH_RESTART` | Restart the authorization process |
+| 400 | `API_ID_INVALID` | API ID invalid. |
+| 400 | `API_ID_PUBLISHED_FLOOD` | This API id was published somewhere, you can't use it now. |
+| 500 | `AUTH_RESTART` | Restart the authorization process. |
 
 ## Related
 

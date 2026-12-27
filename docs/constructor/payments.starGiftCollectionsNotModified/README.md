@@ -9,7 +9,7 @@ payments.starGiftCollectionsNotModified#a0ba4f17 = payments.StarGiftCollections;
 ```
 
 * ID : `#a0ba4f17`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 210](../../layer/210/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/payments.starGiftCollectionsNotModified/](https://tl.liveproto.dev/constructor/payments.starGiftCollectionsNotModified/)
 * Telegram docs : [core.telegram.org/constructor/payments.starGiftCollectionsNotModified](https://core.telegram.org/constructor/payments.starGiftCollectionsNotModified)

@@ -9,7 +9,7 @@ secureValueTypeAddress#cbe31e26 = SecureValueType;
 ```
 
 * ID : `#cbe31e26`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 80](../../layer/80/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/secureValueTypeAddress/](https://tl.liveproto.dev/constructor/secureValueTypeAddress/)
 * Telegram docs : [core.telegram.org/constructor/secureValueTypeAddress](https://core.telegram.org/constructor/secureValueTypeAddress)

@@ -9,8 +9,9 @@ account.setContactSignUpNotification#cff43f61 silent:Bool = Bool;
 ```
 
 * ID : `#cff43f61`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 90](../../layer/90/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.setContactSignUpNotification/](https://tl.liveproto.dev/method/account.setContactSignUpNotification/)
 * Telegram docs : [core.telegram.org/method/account.setContactSignUpNotification](https://core.telegram.org/method/account.setContactSignUpNotification)
 

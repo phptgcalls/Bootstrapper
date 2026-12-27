@@ -7,7 +7,7 @@ userWallet#454d2737 flags:# address:string balance:long public_key:flags.0?bytes
 ```
 
 * ID : `#454d2737`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 233](../../layer/233/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/userWallet/](https://tl.liveproto.dev/constructor/userWallet/)
 * Telegram docs : [core.telegram.org/constructor/userWallet](https://core.telegram.org/constructor/userWallet)

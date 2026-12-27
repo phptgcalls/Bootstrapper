@@ -9,7 +9,7 @@ payments.suggestedStarRefBots#b4d5d859 flags:# count:int suggested_bots:Vector<S
 ```
 
 * ID : `#b4d5d859`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 195](../../layer/195/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/payments.suggestedStarRefBots/](https://tl.liveproto.dev/constructor/payments.suggestedStarRefBots/)
 * Telegram docs : [core.telegram.org/constructor/payments.suggestedStarRefBots](https://core.telegram.org/constructor/payments.suggestedStarRefBots)

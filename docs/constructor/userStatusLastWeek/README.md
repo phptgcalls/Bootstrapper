@@ -9,7 +9,7 @@ userStatusLastWeek#541a1d1a flags:# by_me:flags.0?true = UserStatus;
 ```
 
 * ID : `#541a1d1a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 19](../../layer/19/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/userStatusLastWeek/](https://tl.liveproto.dev/constructor/userStatusLastWeek/)
 * Telegram docs : [core.telegram.org/constructor/userStatusLastWeek](https://core.telegram.org/constructor/userStatusLastWeek)

@@ -2,15 +2,16 @@
 
 # chatlists.deleteExportedInvite
 
-Delete a previously created chat folder deep link
+Delete a previously created chat folder deep link .
 
 ```tl
 chatlists.deleteExportedInvite#719c5c5e chatlist:InputChatlist slug:string = Bool;
 ```
 
 * ID : `#719c5c5e`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 158](../../layer/158/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/chatlists.deleteExportedInvite/](https://tl.liveproto.dev/method/chatlists.deleteExportedInvite/)
 * Telegram docs : [core.telegram.org/method/chatlists.deleteExportedInvite](https://core.telegram.org/method/chatlists.deleteExportedInvite)
 
@@ -19,7 +20,7 @@ chatlists.deleteExportedInvite#719c5c5e chatlist:InputChatlist slug:string = Boo
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
 | `chatlist` | [`InputChatlist`](../../type/InputChatlist/README.md) | Required | The related folder |
-| `slug` | `string` | Required | slug obtained from the chat folder deep link |
+| `slug` | `string` | Required | slug obtained from the chat folder deep link . |
 
 ## Result
 
@@ -31,10 +32,10 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `FILTER_ID_INVALID` | The specified filter ID is invalid |
-| 400 | `FILTER_NOT_SUPPORTED` | The specified filter cannot be used in this context |
-| 400 | `INVITE_SLUG_EXPIRED` | The specified chat folder link has expired |
-| 400 | `INVITE_SLUG_INVALID` | The specified invitation slug is invalid |
+| 400 | `FILTER_ID_INVALID` | The specified filter ID is invalid. |
+| 400 | `FILTER_NOT_SUPPORTED` | The specified filter cannot be used in this context. |
+| 400 | `INVITE_SLUG_EXPIRED` | The specified chat folder link has expired. |
+| 400 | `INVITE_SLUG_INVALID` | The specified invitation slug is invalid. |
 
 ## Related
 

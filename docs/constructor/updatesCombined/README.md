@@ -9,7 +9,7 @@ updatesCombined#725b04c3 updates:Vector<Update> users:Vector<User> chats:Vector<
 ```
 
 * ID : `#725b04c3`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/updatesCombined/](https://tl.liveproto.dev/constructor/updatesCombined/)
 * Telegram docs : [core.telegram.org/constructor/updatesCombined](https://core.telegram.org/constructor/updatesCombined)

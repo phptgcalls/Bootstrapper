@@ -9,7 +9,7 @@ messageMediaEmpty#3ded6320 = MessageMedia;
 ```
 
 * ID : `#3ded6320`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messageMediaEmpty/](https://tl.liveproto.dev/constructor/messageMediaEmpty/)
 * Telegram docs : [core.telegram.org/constructor/messageMediaEmpty](https://core.telegram.org/constructor/messageMediaEmpty)

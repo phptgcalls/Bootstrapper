@@ -9,7 +9,7 @@ groupCallParticipant#2a3dc7ac flags:# muted:flags.0?true left:flags.1?true can_s
 ```
 
 * ID : `#2a3dc7ac`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 122](../../layer/122/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/groupCallParticipant/](https://tl.liveproto.dev/constructor/groupCallParticipant/)
 * Telegram docs : [core.telegram.org/constructor/groupCallParticipant](https://core.telegram.org/constructor/groupCallParticipant)

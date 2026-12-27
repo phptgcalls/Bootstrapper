@@ -9,7 +9,7 @@ starsGiveawayOption#94ce852a flags:# extended:flags.0?true default:flags.1?true 
 ```
 
 * ID : `#94ce852a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 187](../../layer/187/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/starsGiveawayOption/](https://tl.liveproto.dev/constructor/starsGiveawayOption/)
 * Telegram docs : [core.telegram.org/constructor/starsGiveawayOption](https://core.telegram.org/constructor/starsGiveawayOption)

@@ -9,7 +9,7 @@ inputInvoiceSlug#c326caef slug:string = InputInvoice;
 ```
 
 * ID : `#c326caef`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * LiveProto TL : [tl.liveproto.dev/constructor/inputInvoiceSlug/](https://tl.liveproto.dev/constructor/inputInvoiceSlug/)
 * Telegram docs : [core.telegram.org/constructor/inputInvoiceSlug](https://core.telegram.org/constructor/inputInvoiceSlug)
 

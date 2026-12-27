@@ -9,7 +9,7 @@ starsTransactionPeerAppStore#b457b375 = StarsTransactionPeer;
 ```
 
 * ID : `#b457b375`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 181](../../layer/181/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/starsTransactionPeerAppStore/](https://tl.liveproto.dev/constructor/starsTransactionPeerAppStore/)
 * Telegram docs : [core.telegram.org/constructor/starsTransactionPeerAppStore](https://core.telegram.org/constructor/starsTransactionPeerAppStore)

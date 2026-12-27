@@ -9,7 +9,7 @@ groupCallDiscarded#7780bcb4 id:long access_hash:long duration:int = GroupCall;
 ```
 
 * ID : `#7780bcb4`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 122](../../layer/122/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/groupCallDiscarded/](https://tl.liveproto.dev/constructor/groupCallDiscarded/)
 * Telegram docs : [core.telegram.org/constructor/groupCallDiscarded](https://core.telegram.org/constructor/groupCallDiscarded)

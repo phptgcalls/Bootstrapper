@@ -2,15 +2,16 @@
 
 # bots.getPopularAppBots
 
-Fetch popular Main Mini Apps, to be used in the apps tab of global search
+Fetch popular Main Mini Apps, to be used in the apps tab of global search .
 
 ```tl
 bots.getPopularAppBots#c2510192 offset:string limit:int = bots.PopularAppBots;
 ```
 
 * ID : `#c2510192`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 185](../../layer/185/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/bots.getPopularAppBots/](https://tl.liveproto.dev/method/bots.getPopularAppBots/)
 * Telegram docs : [core.telegram.org/method/bots.getPopularAppBots](https://core.telegram.org/method/bots.getPopularAppBots)
 
@@ -18,7 +19,7 @@ bots.getPopularAppBots#c2510192 offset:string limit:int = bots.PopularAppBots;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `offset` | `string` | Required | Offset for pagination, initially an empty string, then re-use the next\_offset returned by the previous query |
+| `offset` | `string` | Required | Offset for pagination, initially an empty string, then re-use the next\_offset returned by the previous query. |
 | `limit` | `int` | Required | Maximum number of results to return, see pagination |
 
 ## Result

@@ -2,15 +2,16 @@
 
 # help.getAppConfig
 
-Get app-specific configuration, see client configuration for more info on the result
+Get app-specific configuration, see client configuration for more info on the result.
 
 ```tl
 help.getAppConfig#61e3f854 hash:int = help.AppConfig;
 ```
 
 * ID : `#61e3f854`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 90](../../layer/90/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/help.getAppConfig/](https://tl.liveproto.dev/method/help.getAppConfig/)
 * Telegram docs : [core.telegram.org/method/help.getAppConfig](https://core.telegram.org/method/help.getAppConfig)
 
@@ -18,7 +19,7 @@ help.getAppConfig#61e3f854 hash:int = help.AppConfig;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `hash` | `int` | Required | Hash used for caching, for more info click here |
+| `hash` | `int` | Required | Hash used for caching, for more info click here. |
 
 ## Result
 

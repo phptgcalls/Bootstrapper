@@ -2,15 +2,16 @@
 
 # messages.getEmojiKeywords
 
-Get localized emoji keywords
+Get localized emoji keywords .
 
 ```tl
 messages.getEmojiKeywords#35a0e062 lang_code:string = EmojiKeywordsDifference;
 ```
 
 * ID : `#35a0e062`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 97](../../layer/97/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.getEmojiKeywords/](https://tl.liveproto.dev/method/messages.getEmojiKeywords/)
 * Telegram docs : [core.telegram.org/method/messages.getEmojiKeywords](https://core.telegram.org/method/messages.getEmojiKeywords)
 

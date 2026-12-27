@@ -9,7 +9,7 @@ requestPeerTypeCreateBot#3e81e078 flags:# bot_managed:flags.0?true suggested_nam
 ```
 
 * ID : `#3e81e078`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 224](../../layer/224/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/requestPeerTypeCreateBot/](https://tl.liveproto.dev/constructor/requestPeerTypeCreateBot/)
 * Telegram docs : [core.telegram.org/constructor/requestPeerTypeCreateBot](https://core.telegram.org/constructor/requestPeerTypeCreateBot)

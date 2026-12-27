@@ -7,7 +7,7 @@ pageBlockDocument#38fa3ba3 document_id:long caption:PageCaption = PageBlock;
 ```
 
 * ID : `#38fa3ba3`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 229](../../layer/229/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/pageBlockDocument/](https://tl.liveproto.dev/constructor/pageBlockDocument/)
 * Telegram docs : [core.telegram.org/constructor/pageBlockDocument](https://core.telegram.org/constructor/pageBlockDocument)

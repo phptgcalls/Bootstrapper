@@ -9,7 +9,7 @@ help.countriesList#87d0759e countries:Vector<help.Country> hash:int = help.Count
 ```
 
 * ID : `#87d0759e`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 118](../../layer/118/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/help.countriesList/](https://tl.liveproto.dev/constructor/help.countriesList/)
 * Telegram docs : [core.telegram.org/constructor/help.countriesList](https://core.telegram.org/constructor/help.countriesList)

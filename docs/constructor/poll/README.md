@@ -9,7 +9,7 @@ poll#966e2dbf id:long flags:# closed:flags.0?true public_voters:flags.1?true mul
 ```
 
 * ID : `#966e2dbf`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 91](../../layer/91/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/poll/](https://tl.liveproto.dev/constructor/poll/)
 * Telegram docs : [core.telegram.org/constructor/poll](https://core.telegram.org/constructor/poll)

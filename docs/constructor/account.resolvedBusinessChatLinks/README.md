@@ -9,7 +9,7 @@ account.resolvedBusinessChatLinks#9a23af21 flags:# peer:Peer message:string enti
 ```
 
 * ID : `#9a23af21`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 177](../../layer/177/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/account.resolvedBusinessChatLinks/](https://tl.liveproto.dev/constructor/account.resolvedBusinessChatLinks/)
 * Telegram docs : [core.telegram.org/constructor/account.resolvedBusinessChatLinks](https://core.telegram.org/constructor/account.resolvedBusinessChatLinks)

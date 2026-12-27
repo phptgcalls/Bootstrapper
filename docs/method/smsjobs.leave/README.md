@@ -2,15 +2,16 @@
 
 # smsjobs.leave
 
-Disable SMS jobs (official clients only)
+Disable SMS jobs (official clients only).
 
 ```tl
 smsjobs.leave#9898ad73 = Bool;
 ```
 
 * ID : `#9898ad73`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 175](../../layer/175/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/smsjobs.leave/](https://tl.liveproto.dev/method/smsjobs.leave/)
 * Telegram docs : [core.telegram.org/method/smsjobs.leave](https://core.telegram.org/method/smsjobs.leave)
 
@@ -24,7 +25,7 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `NOT_JOINED` | The current user hasn't joined the Peer-to-Peer Login Program |
+| 400 | `NOT_JOINED` | The current user hasn't joined the Peer-to-Peer Login Program. |
 
 ## Layer history
 

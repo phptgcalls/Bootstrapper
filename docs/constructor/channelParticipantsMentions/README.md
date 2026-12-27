@@ -2,12 +2,14 @@
 
 # channelParticipantsMentions
 
+This filter is used when looking for supergroup members to mention. This filter will automatically remove anonymous admins, and return even non-participant users that replied to a specific thread through the comment section of a channel.
+
 ```tl
 channelParticipantsMentions#e04b5ceb flags:# q:flags.0?string top_msg_id:flags.1?int = ChannelParticipantsFilter;
 ```
 
 * ID : `#e04b5ceb`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 120](../../layer/120/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/channelParticipantsMentions/](https://tl.liveproto.dev/constructor/channelParticipantsMentions/)
 * Telegram docs : [core.telegram.org/constructor/channelParticipantsMentions](https://core.telegram.org/constructor/channelParticipantsMentions)

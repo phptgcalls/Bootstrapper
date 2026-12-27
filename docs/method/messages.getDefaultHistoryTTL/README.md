@@ -2,15 +2,16 @@
 
 # messages.getDefaultHistoryTTL
 
-Gets the default value of the Time-To-Live setting, applied to all new chats
+Gets the default value of the Time-To-Live setting, applied to all new chats.
 
 ```tl
 messages.getDefaultHistoryTTL#658b7188 = DefaultHistoryTTL;
 ```
 
 * ID : `#658b7188`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 150](../../layer/150/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.getDefaultHistoryTTL/](https://tl.liveproto.dev/method/messages.getDefaultHistoryTTL/)
 * Telegram docs : [core.telegram.org/method/messages.getDefaultHistoryTTL](https://core.telegram.org/method/messages.getDefaultHistoryTTL)
 

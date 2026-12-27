@@ -2,15 +2,16 @@
 
 # phone.discardCall
 
-Refuse or end running call, see here for more info on the full flow
+Refuse or end running call, see here for more info on the full flow.
 
 ```tl
 phone.discardCall#b2cbc1c0 flags:# video:flags.0?true peer:InputPhoneCall duration:int reason:PhoneCallDiscardReason connection_id:long = Updates;
 ```
 
 * ID : `#b2cbc1c0`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 65](../../layer/65/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/phone.discardCall/](https://tl.liveproto.dev/method/phone.discardCall/)
 * Telegram docs : [core.telegram.org/method/phone.discardCall](https://core.telegram.org/method/phone.discardCall)
 
@@ -35,9 +36,9 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CALL_ALREADY_ACCEPTED` | The call was already accepted |
-| 500 | `CALL_OCCUPY_FAILED` | The call failed because the user is already making another call |
-| 400 | `CALL_PEER_INVALID` | The provided call peer object is invalid |
+| 400 | `CALL_ALREADY_ACCEPTED` | The call was already accepted. |
+| 500 | `CALL_OCCUPY_FAILED` | The call failed because the user is already making another call. |
+| 400 | `CALL_PEER_INVALID` | The provided call peer object is invalid. |
 
 ## Related
 

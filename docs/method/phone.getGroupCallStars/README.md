@@ -2,15 +2,16 @@
 
 # phone.getGroupCallStars
 
-Fetch a live story's total donations and top donors, see paid live story donations
+Fetch a live story's total donations and top donors, see paid live story donations .
 
 ```tl
 phone.getGroupCallStars#6f636302 call:InputGroupCall = phone.GroupCallStars;
 ```
 
 * ID : `#6f636302`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 217](../../layer/217/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/phone.getGroupCallStars/](https://tl.liveproto.dev/method/phone.getGroupCallStars/)
 * Telegram docs : [core.telegram.org/method/phone.getGroupCallStars](https://core.telegram.org/method/phone.getGroupCallStars)
 
@@ -30,7 +31,7 @@ Constructors that can be returned : [`phone.groupCallStars`](../../constructor/p
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `GROUPCALL_INVALID` | The specified group call is invalid |
+| 400 | `GROUPCALL_INVALID` | The specified group call is invalid. |
 
 ## Related
 

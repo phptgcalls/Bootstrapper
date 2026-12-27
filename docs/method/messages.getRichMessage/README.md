@@ -7,7 +7,7 @@ messages.getRichMessage#501569cf peer:InputPeer id:int = messages.Messages;
 ```
 
 * ID : `#501569cf`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 227](../../layer/227/README.md)
 * LiveProto TL : [tl.liveproto.dev/method/messages.getRichMessage/](https://tl.liveproto.dev/method/messages.getRichMessage/)
 * Telegram docs : [core.telegram.org/method/messages.getRichMessage](https://core.telegram.org/method/messages.getRichMessage)

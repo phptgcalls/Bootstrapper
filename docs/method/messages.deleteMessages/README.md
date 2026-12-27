@@ -2,15 +2,16 @@
 
 # messages.deleteMessages
 
-Deletes messages by their identifiers
+Deletes messages by their identifiers.
 
 ```tl
 messages.deleteMessages#e58e95d2 flags:# revoke:flags.0?true id:Vector<int> = messages.AffectedMessages;
 ```
 
 * ID : `#e58e95d2`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
+* Who can use the method : Accounts and bots , Business connection
 * LiveProto TL : [tl.liveproto.dev/method/messages.deleteMessages/](https://tl.liveproto.dev/method/messages.deleteMessages/)
 * Telegram docs : [core.telegram.org/method/messages.deleteMessages](https://core.telegram.org/method/messages.deleteMessages)
 
@@ -32,11 +33,11 @@ Constructors that can be returned : [`messages.affectedMessages`](../../construc
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 403 | `BOT_ACCESS_FORBIDDEN` | The specified method can be used over a business connection for some operations, but the specified query attempted an operation that is not allowed over a business connection |
-| 400 | `BUSINESS_CONNECTION_INVALID` | The connection\_id passed to the wrapping [invokeWithBusinessConnection](../../method/invokeWithBusinessConnection/README.md) call is invalid |
-| 403 | `MESSAGE_DELETE_FORBIDDEN` | You can't delete one of the messages you tried to delete, most likely because it is a service message |
-| 400 | `MESSAGE_ID_INVALID` | The provided message id is invalid |
-| 400 | `SELF_DELETE_RESTRICTED` | Business bots can't delete messages just for the user, revoke must be set |
+| 403 | `BOT_ACCESS_FORBIDDEN` | The specified method can be used over a business connection for some operations, but the specified query attempted an operation that is not allowed over a business connection. |
+| 400 | `BUSINESS_CONNECTION_INVALID` | The connection\_id passed to the wrapping [invokeWithBusinessConnection](../../method/invokeWithBusinessConnection/README.md) call is invalid. |
+| 403 | `MESSAGE_DELETE_FORBIDDEN` | You can't delete one of the messages you tried to delete, most likely because it is a service message. |
+| 400 | `MESSAGE_ID_INVALID` | The provided message id is invalid. |
+| 400 | `SELF_DELETE_RESTRICTED` | Business bots can't delete messages just for the user, revoke must be set. |
 
 ## Related
 

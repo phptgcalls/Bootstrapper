@@ -9,7 +9,7 @@ phone.groupCallStreamChannels#d0e482b2 channels:Vector<GroupCallStreamChannel> =
 ```
 
 * ID : `#d0e482b2`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 139](../../layer/139/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/phone.groupCallStreamChannels/](https://tl.liveproto.dev/constructor/phone.groupCallStreamChannels/)
 * Telegram docs : [core.telegram.org/constructor/phone.groupCallStreamChannels](https://core.telegram.org/constructor/phone.groupCallStreamChannels)

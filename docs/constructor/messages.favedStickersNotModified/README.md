@@ -9,7 +9,7 @@ messages.favedStickersNotModified#9e8fa6d3 = messages.FavedStickers;
 ```
 
 * ID : `#9e8fa6d3`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 71](../../layer/71/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messages.favedStickersNotModified/](https://tl.liveproto.dev/constructor/messages.favedStickersNotModified/)
 * Telegram docs : [core.telegram.org/constructor/messages.favedStickersNotModified](https://core.telegram.org/constructor/messages.favedStickersNotModified)

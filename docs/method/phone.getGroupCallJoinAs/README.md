@@ -2,15 +2,16 @@
 
 # phone.getGroupCallJoinAs
 
-Get a list of peers that can be used to join a video chat or livestream , presenting yourself as a specific user/channel
+Get a list of peers that can be used to join a video chat or livestream , presenting yourself as a specific user/channel.
 
 ```tl
 phone.getGroupCallJoinAs#ef7c213a peer:InputPeer = phone.JoinAsPeers;
 ```
 
 * ID : `#ef7c213a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 125](../../layer/125/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/phone.getGroupCallJoinAs/](https://tl.liveproto.dev/method/phone.getGroupCallJoinAs/)
 * Telegram docs : [core.telegram.org/method/phone.getGroupCallJoinAs](https://core.telegram.org/method/phone.getGroupCallJoinAs)
 
@@ -18,7 +19,7 @@ phone.getGroupCallJoinAs#ef7c213a peer:InputPeer = phone.JoinAsPeers;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | The basic group, supergroup or channel whose video chat/livestream we're trying to join; cannot target a live story |
+| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | The basic group, supergroup or channel whose video chat/livestream we're trying to join; cannot target a live story. |
 
 ## Result
 
@@ -30,8 +31,8 @@ Constructors that can be returned : [`phone.joinAsPeers`](../../constructor/phon
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNEL_INVALID` | The provided channel is invalid |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 400 | `CHANNEL_INVALID` | The provided channel is invalid. |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Related
 

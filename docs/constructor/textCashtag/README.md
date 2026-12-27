@@ -7,7 +7,7 @@ textCashtag#7b9e1801 text:RichText = RichText;
 ```
 
 * ID : `#7b9e1801`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 227](../../layer/227/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/textCashtag/](https://tl.liveproto.dev/constructor/textCashtag/)
 * Telegram docs : [core.telegram.org/constructor/textCashtag](https://core.telegram.org/constructor/textCashtag)

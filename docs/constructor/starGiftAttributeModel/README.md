@@ -9,7 +9,7 @@ starGiftAttributeModel#565251e2 flags:# crafted:flags.0?true name:string documen
 ```
 
 * ID : `#565251e2`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 196](../../layer/196/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/starGiftAttributeModel/](https://tl.liveproto.dev/constructor/starGiftAttributeModel/)
 * Telegram docs : [core.telegram.org/constructor/starGiftAttributeModel](https://core.telegram.org/constructor/starGiftAttributeModel)

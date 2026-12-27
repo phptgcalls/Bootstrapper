@@ -7,7 +7,7 @@ textButton#afc79cd6 flags:# text:RichText type:InlineButtonType style:flags.0?Ri
 ```
 
 * ID : `#afc79cd6`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 229](../../layer/229/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/textButton/](https://tl.liveproto.dev/constructor/textButton/)
 * Telegram docs : [core.telegram.org/constructor/textButton](https://core.telegram.org/constructor/textButton)

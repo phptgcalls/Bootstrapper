@@ -9,7 +9,7 @@ inputPrivacyKeyStatusTimestamp#4f96cb18 = InputPrivacyKey;
 ```
 
 * ID : `#4f96cb18`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 19](../../layer/19/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputPrivacyKeyStatusTimestamp/](https://tl.liveproto.dev/constructor/inputPrivacyKeyStatusTimestamp/)
 * Telegram docs : [core.telegram.org/constructor/inputPrivacyKeyStatusTimestamp](https://core.telegram.org/constructor/inputPrivacyKeyStatusTimestamp)

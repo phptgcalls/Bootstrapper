@@ -9,8 +9,9 @@ account.saveWallPaper#6c5a5b37 wallpaper:InputWallPaper unsave:Bool settings:Wal
 ```
 
 * ID : `#6c5a5b37`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 95](../../layer/95/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.saveWallPaper/](https://tl.liveproto.dev/method/account.saveWallPaper/)
 * Telegram docs : [core.telegram.org/method/account.saveWallPaper](https://core.telegram.org/method/account.saveWallPaper)
 
@@ -32,7 +33,7 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `WALLPAPER_INVALID` | The specified wallpaper is invalid |
+| 400 | `WALLPAPER_INVALID` | The specified wallpaper is invalid. |
 
 ## Related
 

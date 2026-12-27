@@ -9,7 +9,7 @@ inputBotInlineMessageMediaVenue#417bbf11 flags:# geo_point:InputGeoPoint title:s
 ```
 
 * ID : `#417bbf11`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 51](../../layer/51/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputBotInlineMessageMediaVenue/](https://tl.liveproto.dev/constructor/inputBotInlineMessageMediaVenue/)
 * Telegram docs : [core.telegram.org/constructor/inputBotInlineMessageMediaVenue](https://core.telegram.org/constructor/inputBotInlineMessageMediaVenue)

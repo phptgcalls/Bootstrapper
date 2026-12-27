@@ -2,15 +2,16 @@
 
 # messages.getPinnedSavedDialogs
 
-Get pinned saved dialogs, see here for more info
+Get pinned saved dialogs, see here for more info.
 
 ```tl
 messages.getPinnedSavedDialogs#d63d94e0 = messages.SavedDialogs;
 ```
 
 * ID : `#d63d94e0`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 170](../../layer/170/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.getPinnedSavedDialogs/](https://tl.liveproto.dev/method/messages.getPinnedSavedDialogs/)
 * Telegram docs : [core.telegram.org/method/messages.getPinnedSavedDialogs](https://core.telegram.org/method/messages.getPinnedSavedDialogs)
 

@@ -9,7 +9,7 @@ help.passportConfig#a098d6af hash:int countries_langs:DataJSON = help.PassportCo
 ```
 
 * ID : `#a098d6af`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 85](../../layer/85/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/help.passportConfig/](https://tl.liveproto.dev/constructor/help.passportConfig/)
 * Telegram docs : [core.telegram.org/constructor/help.passportConfig](https://core.telegram.org/constructor/help.passportConfig)

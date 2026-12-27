@@ -2,15 +2,16 @@
 
 # account.unregisterDevice
 
-Deletes a device by its token, stops sending PUSH-notifications to it
+Deletes a device by its token, stops sending PUSH-notifications to it.
 
 ```tl
 account.unregisterDevice#6a0d3206 token_type:int token:string other_uids:Vector<long> = Bool;
 ```
 
 * ID : `#6a0d3206`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.unregisterDevice/](https://tl.liveproto.dev/method/account.unregisterDevice/)
 * Telegram docs : [core.telegram.org/method/account.unregisterDevice](https://core.telegram.org/method/account.unregisterDevice)
 
@@ -18,8 +19,8 @@ account.unregisterDevice#6a0d3206 token_type:int token:string other_uids:Vector<
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `token_type` | `int` | Required | Device token type, see PUSH updates for the possible values |
-| `token` | `string` | Required | Device token, see PUSH updates for the possible values |
+| `token_type` | `int` | Required | Device token type, see PUSH updates for the possible values. |
+| `token` | `string` | Required | Device token, see PUSH updates for the possible values. |
 | `other_uids` | `Vector<long>` | Required | List of user identifiers of other users currently using the client |
 
 ## Result
@@ -32,7 +33,7 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `TOKEN_INVALID` | The provided token is invalid |
+| 400 | `TOKEN_INVALID` | The provided token is invalid. |
 
 ## Related
 

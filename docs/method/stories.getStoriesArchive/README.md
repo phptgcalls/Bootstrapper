@@ -2,15 +2,16 @@
 
 # stories.getStoriesArchive
 
-Fetch the story archive of a peer we control
+Fetch the story archive of a peer we control.
 
 ```tl
 stories.getStoriesArchive#b4352016 peer:InputPeer offset_id:int limit:int = stories.Stories;
 ```
 
 * ID : `#b4352016`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 160](../../layer/160/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/stories.getStoriesArchive/](https://tl.liveproto.dev/method/stories.getStoriesArchive/)
 * Telegram docs : [core.telegram.org/method/stories.getStoriesArchive](https://core.telegram.org/method/stories.getStoriesArchive)
 
@@ -32,8 +33,8 @@ Constructors that can be returned : [`stories.stories`](../../constructor/storie
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHAT_ADMIN_REQUIRED` | You must be an admin in this chat to do this |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 400 | `CHAT_ADMIN_REQUIRED` | You must be an admin in this chat to do this. |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Related
 

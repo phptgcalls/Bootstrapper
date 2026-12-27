@@ -9,8 +9,9 @@ messages.getWebPagePreview#570d6f6f flags:# message:string entities:flags.3?Vect
 ```
 
 * ID : `#570d6f6f`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 26](../../layer/26/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.getWebPagePreview/](https://tl.liveproto.dev/method/messages.getWebPagePreview/)
 * Telegram docs : [core.telegram.org/method/messages.getWebPagePreview](https://core.telegram.org/method/messages.getWebPagePreview)
 
@@ -32,8 +33,8 @@ Constructors that can be returned : [`messages.webPagePreview`](../../constructo
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `ENTITY_BOUNDS_INVALID` | A specified entity offset or length is invalid, see here for info on how to properly compute the entity offset/length |
-| 400 | `MESSAGE_EMPTY` | The provided message is empty |
+| 400 | `ENTITY_BOUNDS_INVALID` | A specified entity offset or length is invalid, see here for info on how to properly compute the entity offset/length. |
+| 400 | `MESSAGE_EMPTY` | The provided message is empty. |
 
 ## Related
 

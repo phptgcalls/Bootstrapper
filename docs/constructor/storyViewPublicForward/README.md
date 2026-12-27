@@ -9,7 +9,7 @@ storyViewPublicForward#9083670b flags:# blocked:flags.0?true blocked_my_stories_
 ```
 
 * ID : `#9083670b`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 168](../../layer/168/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/storyViewPublicForward/](https://tl.liveproto.dev/constructor/storyViewPublicForward/)
 * Telegram docs : [core.telegram.org/constructor/storyViewPublicForward](https://core.telegram.org/constructor/storyViewPublicForward)

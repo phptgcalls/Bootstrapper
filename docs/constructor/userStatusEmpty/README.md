@@ -9,7 +9,7 @@ userStatusEmpty#9d05049 = UserStatus;
 ```
 
 * ID : `#09d05049`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/userStatusEmpty/](https://tl.liveproto.dev/constructor/userStatusEmpty/)
 * Telegram docs : [core.telegram.org/constructor/userStatusEmpty](https://core.telegram.org/constructor/userStatusEmpty)

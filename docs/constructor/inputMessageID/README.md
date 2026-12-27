@@ -9,7 +9,7 @@ inputMessageID#a676a322 id:int = InputMessage;
 ```
 
 * ID : `#a676a322`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 76](../../layer/76/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputMessageID/](https://tl.liveproto.dev/constructor/inputMessageID/)
 * Telegram docs : [core.telegram.org/constructor/inputMessageID](https://core.telegram.org/constructor/inputMessageID)

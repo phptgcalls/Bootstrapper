@@ -9,7 +9,7 @@ inputStorePaymentPremiumSubscription#a6751e66 flags:# restore:flags.0?true upgra
 ```
 
 * ID : `#a6751e66`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 144](../../layer/144/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputStorePaymentPremiumSubscription/](https://tl.liveproto.dev/constructor/inputStorePaymentPremiumSubscription/)
 * Telegram docs : [core.telegram.org/constructor/inputStorePaymentPremiumSubscription](https://core.telegram.org/constructor/inputStorePaymentPremiumSubscription)

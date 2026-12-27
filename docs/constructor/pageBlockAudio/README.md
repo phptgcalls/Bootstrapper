@@ -9,7 +9,7 @@ pageBlockAudio#804361ea audio_id:long caption:PageCaption = PageBlock;
 ```
 
 * ID : `#804361ea`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 68](../../layer/68/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/pageBlockAudio/](https://tl.liveproto.dev/constructor/pageBlockAudio/)
 * Telegram docs : [core.telegram.org/constructor/pageBlockAudio](https://core.telegram.org/constructor/pageBlockAudio)

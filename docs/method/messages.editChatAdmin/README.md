@@ -2,15 +2,16 @@
 
 # messages.editChatAdmin
 
-Make a user admin in a basic group
+Make a user admin in a basic group.
 
 ```tl
 messages.editChatAdmin#a85bd1c2 chat_id:long user_id:InputUser is_admin:Bool = Bool;
 ```
 
 * ID : `#a85bd1c2`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 40](../../layer/40/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.editChatAdmin/](https://tl.liveproto.dev/method/messages.editChatAdmin/)
 * Telegram docs : [core.telegram.org/method/messages.editChatAdmin](https://core.telegram.org/method/messages.editChatAdmin)
 
@@ -32,10 +33,10 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHAT_ID_INVALID` | The provided chat id is invalid |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
-| 400 | `USER_ID_INVALID` | The provided user ID is invalid |
-| 400 | `USER_NOT_PARTICIPANT` | You're not a member of this supergroup/channel |
+| 400 | `CHAT_ID_INVALID` | The provided chat id is invalid. |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
+| 400 | `USER_ID_INVALID` | The provided user ID is invalid. |
+| 400 | `USER_NOT_PARTICIPANT` | You're not a member of this supergroup/channel. |
 
 ## Related
 

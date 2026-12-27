@@ -2,15 +2,16 @@
 
 # messages.getMessageReactionsList
 
-Get message reaction list, along with the sender of each reaction
+Get message reaction list, along with the sender of each reaction.
 
 ```tl
 messages.getMessageReactionsList#461b3f48 flags:# peer:InputPeer id:int reaction:flags.0?Reaction offset:flags.1?string limit:int = messages.MessageReactionsList;
 ```
 
 * ID : `#461b3f48`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 136](../../layer/136/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.getMessageReactionsList/](https://tl.liveproto.dev/method/messages.getMessageReactionsList/)
 * Telegram docs : [core.telegram.org/method/messages.getMessageReactionsList](https://core.telegram.org/method/messages.getMessageReactionsList)
 
@@ -22,7 +23,7 @@ messages.getMessageReactionsList#461b3f48 flags:# peer:InputPeer id:int reaction
 | `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | Peer |
 | `id` | `int` | Required | Message ID |
 | `reaction` | [`Reaction`](../../type/Reaction/README.md) | Optional `flags.0` | Get only reactions of this type |
-| `offset` | `string` | Optional `flags.1` | Offset for pagination (taken from the next\_offset field of the returned [messages.MessageReactionsList](../../type/messages.MessageReactionsList/README.md)); empty in the first request |
+| `offset` | `string` | Optional `flags.1` | Offset for pagination (taken from the next\_offset field of the returned [messages.MessageReactionsList](../../type/messages.MessageReactionsList/README.md)); empty in the first request. |
 | `limit` | `int` | Required | Maximum number of results to return, see pagination |
 
 ## Result
@@ -35,9 +36,9 @@ Constructors that can be returned : [`messages.messageReactionsList`](../../cons
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 403 | `BROADCAST_FORBIDDEN` | Channel poll voters and reactions cannot be fetched to prevent deanonymization |
-| 400 | `CHANNEL_INVALID` | The provided channel is invalid |
-| 400 | `MSG_ID_INVALID` | Invalid message ID provided |
+| 403 | `BROADCAST_FORBIDDEN` | Channel poll voters and reactions cannot be fetched to prevent deanonymization. |
+| 400 | `CHANNEL_INVALID` | The provided channel is invalid. |
+| 400 | `MSG_ID_INVALID` | Invalid message ID provided. |
 
 ## Related
 

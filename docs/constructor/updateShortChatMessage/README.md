@@ -9,7 +9,7 @@ updateShortChatMessage#4d6deea5 flags:# out:flags.1?true mentioned:flags.4?true 
 ```
 
 * ID : `#4d6deea5`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/updateShortChatMessage/](https://tl.liveproto.dev/constructor/updateShortChatMessage/)
 * Telegram docs : [core.telegram.org/constructor/updateShortChatMessage](https://core.telegram.org/constructor/updateShortChatMessage)

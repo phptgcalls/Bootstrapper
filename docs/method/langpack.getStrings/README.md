@@ -9,8 +9,9 @@ langpack.getStrings#efea3803 lang_pack:string lang_code:string keys:Vector<strin
 ```
 
 * ID : `#efea3803`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 67](../../layer/67/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/langpack.getStrings/](https://tl.liveproto.dev/method/langpack.getStrings/)
 * Telegram docs : [core.telegram.org/method/langpack.getStrings](https://core.telegram.org/method/langpack.getStrings)
 
@@ -18,8 +19,8 @@ langpack.getStrings#efea3803 lang_pack:string lang_code:string keys:Vector<strin
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `lang_pack` | `string` | Required | Platform identifier (i.e. android, tdesktop, etc) |
-| `lang_code` | `string` | Required | Either an ISO 639-1 language code or a language pack name obtained from a language pack link |
+| `lang_pack` | `string` | Required | Platform identifier (i.e. android, tdesktop, etc). |
+| `lang_code` | `string` | Required | Either an ISO 639-1 language code or a language pack name obtained from a language pack link. |
 | `keys` | `Vector<string>` | Required | Strings to get |
 
 ## Result
@@ -32,8 +33,8 @@ Constructors that can be returned : [`langPackString`](../../constructor/langPac
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `LANG_CODE_NOT_SUPPORTED` | The specified language code is not supported |
-| 400 | `LANG_PACK_INVALID` | The provided language pack is invalid |
+| 400 | `LANG_CODE_NOT_SUPPORTED` | The specified language code is not supported. |
+| 400 | `LANG_PACK_INVALID` | The provided language pack is invalid. |
 
 ## Layer history
 

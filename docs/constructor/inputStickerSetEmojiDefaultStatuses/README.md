@@ -9,7 +9,7 @@ inputStickerSetEmojiDefaultStatuses#29d0f5ee = InputStickerSet;
 ```
 
 * ID : `#29d0f5ee`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 145](../../layer/145/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputStickerSetEmojiDefaultStatuses/](https://tl.liveproto.dev/constructor/inputStickerSetEmojiDefaultStatuses/)
 * Telegram docs : [core.telegram.org/constructor/inputStickerSetEmojiDefaultStatuses](https://core.telegram.org/constructor/inputStickerSetEmojiDefaultStatuses)

@@ -9,7 +9,7 @@ exportedMessageLink#5dab1af4 link:string html:string = ExportedMessageLink;
 ```
 
 * ID : `#5dab1af4`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 48](../../layer/48/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/exportedMessageLink/](https://tl.liveproto.dev/constructor/exportedMessageLink/)
 * Telegram docs : [core.telegram.org/constructor/exportedMessageLink](https://core.telegram.org/constructor/exportedMessageLink)

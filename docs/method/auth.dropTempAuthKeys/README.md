@@ -9,8 +9,9 @@ auth.dropTempAuthKeys#8e48a188 except_auth_keys:Vector<long> = Bool;
 ```
 
 * ID : `#8e48a188`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 56](../../layer/56/README.md)
+* Who can use the method : Accounts and bots
 * LiveProto TL : [tl.liveproto.dev/method/auth.dropTempAuthKeys/](https://tl.liveproto.dev/method/auth.dropTempAuthKeys/)
 * Telegram docs : [core.telegram.org/method/auth.dropTempAuthKeys](https://core.telegram.org/method/auth.dropTempAuthKeys)
 
@@ -18,7 +19,7 @@ auth.dropTempAuthKeys#8e48a188 except_auth_keys:Vector<long> = Bool;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `except_auth_keys` | `Vector<long>` | Required | The auth keys that shouldn't be dropped |
+| `except_auth_keys` | `Vector<long>` | Required | The auth keys that shouldn't be dropped. |
 
 ## Result
 

@@ -7,7 +7,7 @@ messages.requestChatJoinWebView#ba9ee679 flags:# query_id:long theme_params:flag
 ```
 
 * ID : `#ba9ee679`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 228](../../layer/228/README.md)
 * LiveProto TL : [tl.liveproto.dev/method/messages.requestChatJoinWebView/](https://tl.liveproto.dev/method/messages.requestChatJoinWebView/)
 * Telegram docs : [core.telegram.org/method/messages.requestChatJoinWebView](https://core.telegram.org/method/messages.requestChatJoinWebView)

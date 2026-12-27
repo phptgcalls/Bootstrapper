@@ -9,7 +9,7 @@ starGiftAuctionAcquiredGift#42b00348 flags:# name_hidden:flags.0?true peer:Peer 
 ```
 
 * ID : `#42b00348`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 218](../../layer/218/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/starGiftAuctionAcquiredGift/](https://tl.liveproto.dev/constructor/starGiftAuctionAcquiredGift/)
 * Telegram docs : [core.telegram.org/constructor/starGiftAuctionAcquiredGift](https://core.telegram.org/constructor/starGiftAuctionAcquiredGift)

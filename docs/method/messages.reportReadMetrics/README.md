@@ -2,15 +2,16 @@
 
 # messages.reportReadMetrics
 
-Report viewport read metrics for visible messages, indicating how long each message stayed in the chat viewport, see here for more info on the full flow
+Report viewport read metrics for visible messages, indicating how long each message stayed in the chat viewport, see here for more info on the full flow.
 
 ```tl
 messages.reportReadMetrics#4067c5e6 peer:InputPeer metrics:Vector<InputMessageReadMetric> = Bool;
 ```
 
 * ID : `#4067c5e6`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 224](../../layer/224/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.reportReadMetrics/](https://tl.liveproto.dev/method/messages.reportReadMetrics/)
 * Telegram docs : [core.telegram.org/method/messages.reportReadMetrics](https://core.telegram.org/method/messages.reportReadMetrics)
 

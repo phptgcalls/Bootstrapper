@@ -9,8 +9,9 @@ channels.getFullChannel#8736a09 channel:InputChannel = messages.ChatFull;
 ```
 
 * ID : `#08736a09`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 38](../../layer/38/README.md)
+* Who can use the method : Accounts and bots
 * LiveProto TL : [tl.liveproto.dev/method/channels.getFullChannel/](https://tl.liveproto.dev/method/channels.getFullChannel/)
 * Telegram docs : [core.telegram.org/method/channels.getFullChannel](https://core.telegram.org/method/channels.getFullChannel)
 
@@ -30,11 +31,11 @@ Constructors that can be returned : [`messages.chatFull`](../../constructor/mess
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNEL_INVALID` | The provided channel is invalid |
-| 406 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup |
-| 403 | `CHANNEL_PUBLIC_GROUP_NA` | channel/supergroup not available |
-| 400 | `CHAT_NOT_MODIFIED` | No changes were made to chat information because the new information you passed is identical to the current information |
-| 400 | `MSG_ID_INVALID` | Invalid message ID provided |
+| 400 | `CHANNEL_INVALID` | The provided channel is invalid. |
+| 406 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup. |
+| 403 | `CHANNEL_PUBLIC_GROUP_NA` | channel/supergroup not available. |
+| 400 | `CHAT_NOT_MODIFIED` | No changes were made to chat information because the new information you passed is identical to the current information. |
+| 400 | `MSG_ID_INVALID` | Invalid message ID provided. |
 
 ## Related
 

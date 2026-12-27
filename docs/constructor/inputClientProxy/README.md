@@ -9,7 +9,7 @@ inputClientProxy#75588b3f address:string port:int = InputClientProxy;
 ```
 
 * ID : `#75588b3f`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 78](../../layer/78/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputClientProxy/](https://tl.liveproto.dev/constructor/inputClientProxy/)
 * Telegram docs : [core.telegram.org/constructor/inputClientProxy](https://core.telegram.org/constructor/inputClientProxy)

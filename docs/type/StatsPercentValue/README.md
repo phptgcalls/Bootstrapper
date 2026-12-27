@@ -12,7 +12,7 @@ Channel statistics percentage
 
 | Constructor | ID | Description |
 | --- | --- | --- |
-| [`statsPercentValue`](../../constructor/statsPercentValue/README.md) | `#cbce2fe0` |  |
+| [`statsPercentValue`](../../constructor/statsPercentValue/README.md) | `#cbce2fe0` | Channel statistics percentage. Compute the percentage simply by doing part \* total / 100 |
 
 ## Signature
 

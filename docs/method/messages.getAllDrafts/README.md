@@ -2,13 +2,16 @@
 
 # messages.getAllDrafts
 
+Return all message drafts. Returns all the latest [updateDraftMessage](../../constructor/updateDraftMessage/README.md) updates related to all chats with drafts.
+
 ```tl
 messages.getAllDrafts#6a3f8d65 = Updates;
 ```
 
 * ID : `#6a3f8d65`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 53](../../layer/53/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.getAllDrafts/](https://tl.liveproto.dev/method/messages.getAllDrafts/)
 * Telegram docs : [core.telegram.org/method/messages.getAllDrafts](https://core.telegram.org/method/messages.getAllDrafts)
 

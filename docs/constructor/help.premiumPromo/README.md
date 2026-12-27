@@ -9,7 +9,7 @@ help.premiumPromo#5334759c status_text:string status_entities:Vector<MessageEnti
 ```
 
 * ID : `#5334759c`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 143](../../layer/143/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/help.premiumPromo/](https://tl.liveproto.dev/constructor/help.premiumPromo/)
 * Telegram docs : [core.telegram.org/constructor/help.premiumPromo](https://core.telegram.org/constructor/help.premiumPromo)

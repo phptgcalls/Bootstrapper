@@ -9,7 +9,7 @@ messages.stickers#30a6ec7e hash:long stickers:Vector<Document> = messages.Sticke
 ```
 
 * ID : `#30a6ec7e`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 22](../../layer/22/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messages.stickers/](https://tl.liveproto.dev/constructor/messages.stickers/)
 * Telegram docs : [core.telegram.org/constructor/messages.stickers](https://core.telegram.org/constructor/messages.stickers)

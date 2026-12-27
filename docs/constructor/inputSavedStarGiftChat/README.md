@@ -9,7 +9,7 @@ inputSavedStarGiftChat#f101aa7f peer:InputPeer saved_id:long = InputSavedStarGif
 ```
 
 * ID : `#f101aa7f`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 198](../../layer/198/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputSavedStarGiftChat/](https://tl.liveproto.dev/constructor/inputSavedStarGiftChat/)
 * Telegram docs : [core.telegram.org/constructor/inputSavedStarGiftChat](https://core.telegram.org/constructor/inputSavedStarGiftChat)

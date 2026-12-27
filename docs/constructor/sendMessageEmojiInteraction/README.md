@@ -9,7 +9,7 @@ sendMessageEmojiInteraction#25972bcb emoticon:string msg_id:int interaction:Data
 ```
 
 * ID : `#25972bcb`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 133](../../layer/133/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/sendMessageEmojiInteraction/](https://tl.liveproto.dev/constructor/sendMessageEmojiInteraction/)
 * Telegram docs : [core.telegram.org/constructor/sendMessageEmojiInteraction](https://core.telegram.org/constructor/sendMessageEmojiInteraction)

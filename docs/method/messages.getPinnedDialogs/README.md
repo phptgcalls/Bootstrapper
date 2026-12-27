@@ -9,8 +9,9 @@ messages.getPinnedDialogs#d6b94df2 folder_id:int = messages.PeerDialogs;
 ```
 
 * ID : `#d6b94df2`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 61](../../layer/61/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.getPinnedDialogs/](https://tl.liveproto.dev/method/messages.getPinnedDialogs/)
 * Telegram docs : [core.telegram.org/method/messages.getPinnedDialogs](https://core.telegram.org/method/messages.getPinnedDialogs)
 
@@ -30,7 +31,7 @@ Constructors that can be returned : [`messages.peerDialogs`](../../constructor/m
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `FOLDER_ID_INVALID` | Invalid folder ID |
+| 400 | `FOLDER_ID_INVALID` | Invalid folder ID. |
 
 ## Related
 

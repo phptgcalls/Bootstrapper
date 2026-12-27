@@ -9,8 +9,9 @@ messages.getAttachMenuBot#77216192 bot:InputUser = AttachMenuBotsBot;
 ```
 
 * ID : `#77216192`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 140](../../layer/140/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.getAttachMenuBot/](https://tl.liveproto.dev/method/messages.getAttachMenuBot/)
 * Telegram docs : [core.telegram.org/method/messages.getAttachMenuBot](https://core.telegram.org/method/messages.getAttachMenuBot)
 
@@ -30,7 +31,7 @@ Constructors that can be returned : [`attachMenuBotsBot`](../../constructor/atta
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `BOT_INVALID` | This is not a valid bot |
+| 400 | `BOT_INVALID` | This is not a valid bot. |
 
 ## Related
 

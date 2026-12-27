@@ -7,7 +7,7 @@ botInlineMessageRichMessage#a617e7b flags:# reply_markup:flags.2?ReplyMarkup ric
 ```
 
 * ID : `#0a617e7b`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 227](../../layer/227/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/botInlineMessageRichMessage/](https://tl.liveproto.dev/constructor/botInlineMessageRichMessage/)
 * Telegram docs : [core.telegram.org/constructor/botInlineMessageRichMessage](https://core.telegram.org/constructor/botInlineMessageRichMessage)

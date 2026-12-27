@@ -9,8 +9,9 @@ messages.reportSpam#cf1592db peer:InputPeer = Bool;
 ```
 
 * ID : `#cf1592db`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 37](../../layer/37/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.reportSpam/](https://tl.liveproto.dev/method/messages.reportSpam/)
 * Telegram docs : [core.telegram.org/method/messages.reportSpam](https://core.telegram.org/method/messages.reportSpam)
 
@@ -30,13 +31,13 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup |
-| 400 | `MSG_ID_INVALID` | Invalid message ID provided |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 400 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup. |
+| 400 | `MSG_ID_INVALID` | Invalid message ID provided. |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Related
 
-[`messages.reportEncryptedSpam`](../../method/messages.reportEncryptedSpam/README.md)
+[`messages.reportEncryptedSpam`](../../method/messages.reportEncryptedSpam/README.md) , [`messages.reportNotSpam`](../../method/messages.reportNotSpam/README.md)
 
 ## Layer history
 

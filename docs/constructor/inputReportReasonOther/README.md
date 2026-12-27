@@ -9,7 +9,7 @@ inputReportReasonOther#c1e4a2b1 = ReportReason;
 ```
 
 * ID : `#c1e4a2b1`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 43](../../layer/43/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputReportReasonOther/](https://tl.liveproto.dev/constructor/inputReportReasonOther/)
 * Telegram docs : [core.telegram.org/constructor/inputReportReasonOther](https://core.telegram.org/constructor/inputReportReasonOther)

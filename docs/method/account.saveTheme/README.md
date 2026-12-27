@@ -9,8 +9,9 @@ account.saveTheme#f257106c theme:InputTheme unsave:Bool = Bool;
 ```
 
 * ID : `#f257106c`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 105](../../layer/105/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.saveTheme/](https://tl.liveproto.dev/method/account.saveTheme/)
 * Telegram docs : [core.telegram.org/method/account.saveTheme](https://core.telegram.org/method/account.saveTheme)
 
@@ -31,7 +32,7 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `THEME_INVALID` | Invalid theme provided |
+| 400 | `THEME_INVALID` | Invalid theme provided. |
 
 ## Related
 

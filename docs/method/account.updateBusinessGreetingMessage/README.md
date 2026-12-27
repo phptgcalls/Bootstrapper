@@ -2,15 +2,16 @@
 
 # account.updateBusinessGreetingMessage
 
-Set a list of Telegram Business greeting messages
+Set a list of Telegram Business greeting messages.
 
 ```tl
 account.updateBusinessGreetingMessage#66cdafc4 flags:# message:flags.0?InputBusinessGreetingMessage = Bool;
 ```
 
 * ID : `#66cdafc4`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 176](../../layer/176/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.updateBusinessGreetingMessage/](https://tl.liveproto.dev/method/account.updateBusinessGreetingMessage/)
 * Telegram docs : [core.telegram.org/method/account.updateBusinessGreetingMessage](https://core.telegram.org/method/account.updateBusinessGreetingMessage)
 
@@ -19,7 +20,7 @@ account.updateBusinessGreetingMessage#66cdafc4 flags:# message:flags.0?InputBusi
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
 | `flags` | `#` | Bit field | Flags, see TL conditional fields |
-| `message` | [`InputBusinessGreetingMessage`](../../type/InputBusinessGreetingMessage/README.md) | Optional `flags.0` | Greeting message configuration and contents |
+| `message` | [`InputBusinessGreetingMessage`](../../type/InputBusinessGreetingMessage/README.md) | Optional `flags.0` | Greeting message configuration and contents. |
 
 ## Result
 

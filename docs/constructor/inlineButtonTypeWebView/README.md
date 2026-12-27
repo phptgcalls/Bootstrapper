@@ -7,7 +7,7 @@ inlineButtonTypeWebView#3bcab5b4 url:string = InlineButtonType;
 ```
 
 * ID : `#3bcab5b4`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 229](../../layer/229/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inlineButtonTypeWebView/](https://tl.liveproto.dev/constructor/inlineButtonTypeWebView/)
 * Telegram docs : [core.telegram.org/constructor/inlineButtonTypeWebView](https://core.telegram.org/constructor/inlineButtonTypeWebView)

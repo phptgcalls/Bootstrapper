@@ -9,8 +9,9 @@ messages.getStickerSet#c8a0ec74 stickerset:InputStickerSet hash:int = messages.S
 ```
 
 * ID : `#c8a0ec74`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 29](../../layer/29/README.md)
+* Who can use the method : Accounts and bots
 * LiveProto TL : [tl.liveproto.dev/method/messages.getStickerSet/](https://tl.liveproto.dev/method/messages.getStickerSet/)
 * Telegram docs : [core.telegram.org/method/messages.getStickerSet](https://core.telegram.org/method/messages.getStickerSet)
 
@@ -31,8 +32,8 @@ Constructors that can be returned : [`messages.stickerSet`](../../constructor/me
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `EMOTICON_STICKERPACK_MISSING` | [inputStickerSetDice](../../constructor/inputStickerSetDice/README.md).emoji cannot be empty |
-| 406 | `STICKERSET_INVALID` | The provided sticker set is invalid |
+| 400 | `EMOTICON_STICKERPACK_MISSING` | [inputStickerSetDice](../../constructor/inputStickerSetDice/README.md).emoji cannot be empty. |
+| 406 | `STICKERSET_INVALID` | The provided sticker set is invalid. |
 
 ## Related
 

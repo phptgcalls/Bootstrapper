@@ -9,7 +9,7 @@ starsTransactionPeerAds#60682812 = StarsTransactionPeer;
 ```
 
 * ID : `#60682812`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 183](../../layer/183/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/starsTransactionPeerAds/](https://tl.liveproto.dev/constructor/starsTransactionPeerAds/)
 * Telegram docs : [core.telegram.org/constructor/starsTransactionPeerAds](https://core.telegram.org/constructor/starsTransactionPeerAds)

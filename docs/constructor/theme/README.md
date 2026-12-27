@@ -9,7 +9,7 @@ theme#a00e67d6 flags:# creator:flags.0?true default:flags.1?true for_chat:flags.
 ```
 
 * ID : `#a00e67d6`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 105](../../layer/105/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/theme/](https://tl.liveproto.dev/constructor/theme/)
 * Telegram docs : [core.telegram.org/constructor/theme](https://core.telegram.org/constructor/theme)

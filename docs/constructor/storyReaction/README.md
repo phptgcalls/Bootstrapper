@@ -9,7 +9,7 @@ storyReaction#6090d6d5 peer_id:Peer date:int reaction:Reaction = StoryReaction;
 ```
 
 * ID : `#6090d6d5`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 168](../../layer/168/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/storyReaction/](https://tl.liveproto.dev/constructor/storyReaction/)
 * Telegram docs : [core.telegram.org/constructor/storyReaction](https://core.telegram.org/constructor/storyReaction)

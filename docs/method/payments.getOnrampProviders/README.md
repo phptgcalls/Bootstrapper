@@ -7,7 +7,7 @@ payments.getOnrampProviders#3f3e00dc flags:# crypto_currency:flags.0?string = Ve
 ```
 
 * ID : `#3f3e00dc`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 230](../../layer/230/README.md)
 * LiveProto TL : [tl.liveproto.dev/method/payments.getOnrampProviders/](https://tl.liveproto.dev/method/payments.getOnrampProviders/)
 * Telegram docs : [core.telegram.org/method/payments.getOnrampProviders](https://core.telegram.org/method/payments.getOnrampProviders)

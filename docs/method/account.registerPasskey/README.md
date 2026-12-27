@@ -2,15 +2,16 @@
 
 # account.registerPasskey
 
-Complete passkey registration for the current account, see here for more info on the full flow
+Complete passkey registration for the current account, see here for more info on the full flow.
 
 ```tl
 account.registerPasskey#55b41fd6 credential:InputPasskeyCredential = Passkey;
 ```
 
 * ID : `#55b41fd6`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 219](../../layer/219/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.registerPasskey/](https://tl.liveproto.dev/method/account.registerPasskey/)
 * Telegram docs : [core.telegram.org/method/account.registerPasskey](https://core.telegram.org/method/account.registerPasskey)
 
@@ -18,7 +19,7 @@ account.registerPasskey#55b41fd6 credential:InputPasskeyCredential = Passkey;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `credential` | [`InputPasskeyCredential`](../../type/InputPasskeyCredential/README.md) | Required | Registration result |
+| `credential` | [`InputPasskeyCredential`](../../type/InputPasskeyCredential/README.md) | Required | Registration result. |
 
 ## Result
 
@@ -30,8 +31,8 @@ Constructors that can be returned : [`passkey`](../../constructor/passkey/README
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CREDENTIAL_INVALID` | The specified credential is invalid |
-| 400 | `PASSKEY_ORIGIN_MISMATCH` | Third-party clients currently don't support passkeys even when changing the origin |
+| 400 | `CREDENTIAL_INVALID` | The specified credential is invalid. |
+| 400 | `PASSKEY_ORIGIN_MISMATCH` | Third-party clients currently don't support passkeys even when changing the origin. |
 
 ## Related
 

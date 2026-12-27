@@ -2,15 +2,16 @@
 
 # payments.getStarGiftAuctionAcquiredGifts
 
-Fetches all the gifts that the current user won in an auction
+Fetches all the gifts that the current user won in an auction.
 
 ```tl
 payments.getStarGiftAuctionAcquiredGifts#6ba2cbec gift_id:long = payments.StarGiftAuctionAcquiredGifts;
 ```
 
 * ID : `#6ba2cbec`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 218](../../layer/218/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/payments.getStarGiftAuctionAcquiredGifts/](https://tl.liveproto.dev/method/payments.getStarGiftAuctionAcquiredGifts/)
 * Telegram docs : [core.telegram.org/method/payments.getStarGiftAuctionAcquiredGifts](https://core.telegram.org/method/payments.getStarGiftAuctionAcquiredGifts)
 
@@ -18,7 +19,7 @@ payments.getStarGiftAuctionAcquiredGifts#6ba2cbec gift_id:long = payments.StarGi
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `gift_id` | `long` | Required | The gift ID linked to the auction |
+| `gift_id` | `long` | Required | The gift ID linked to the auction. |
 
 ## Result
 
@@ -30,7 +31,7 @@ Constructors that can be returned : [`payments.starGiftAuctionAcquiredGifts`](..
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `STARGIFT_INVALID` | The passed gift is invalid |
+| 400 | `STARGIFT_INVALID` | The passed gift is invalid. |
 
 ## Related
 

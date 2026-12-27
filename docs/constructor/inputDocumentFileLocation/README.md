@@ -9,7 +9,7 @@ inputDocumentFileLocation#bad07584 id:long access_hash:long file_reference:bytes
 ```
 
 * ID : `#bad07584`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 10](../../layer/10/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputDocumentFileLocation/](https://tl.liveproto.dev/constructor/inputDocumentFileLocation/)
 * Telegram docs : [core.telegram.org/constructor/inputDocumentFileLocation](https://core.telegram.org/constructor/inputDocumentFileLocation)

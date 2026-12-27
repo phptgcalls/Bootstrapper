@@ -9,7 +9,7 @@ contacts.contacts#eae87e42 contacts:Vector<Contact> saved_count:int users:Vector
 ```
 
 * ID : `#eae87e42`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/contacts.contacts/](https://tl.liveproto.dev/constructor/contacts.contacts/)
 * Telegram docs : [core.telegram.org/constructor/contacts.contacts](https://core.telegram.org/constructor/contacts.contacts)

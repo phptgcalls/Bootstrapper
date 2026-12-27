@@ -9,7 +9,7 @@ chatlists.exportedChatlistInvite#10e6e3a6 filter:DialogFilter invite:ExportedCha
 ```
 
 * ID : `#10e6e3a6`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 158](../../layer/158/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/chatlists.exportedChatlistInvite/](https://tl.liveproto.dev/constructor/chatlists.exportedChatlistInvite/)
 * Telegram docs : [core.telegram.org/constructor/chatlists.exportedChatlistInvite](https://core.telegram.org/constructor/chatlists.exportedChatlistInvite)

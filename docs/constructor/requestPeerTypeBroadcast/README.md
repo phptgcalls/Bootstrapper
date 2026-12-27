@@ -9,7 +9,7 @@ requestPeerTypeBroadcast#339bef6c flags:# creator:flags.0?true has_username:flag
 ```
 
 * ID : `#339bef6c`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 152](../../layer/152/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/requestPeerTypeBroadcast/](https://tl.liveproto.dev/constructor/requestPeerTypeBroadcast/)
 * Telegram docs : [core.telegram.org/constructor/requestPeerTypeBroadcast](https://core.telegram.org/constructor/requestPeerTypeBroadcast)

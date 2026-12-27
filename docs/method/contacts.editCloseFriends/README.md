@@ -2,15 +2,16 @@
 
 # contacts.editCloseFriends
 
-Edit the close friends list, see here for more info
+Edit the close friends list, see here for more info.
 
 ```tl
 contacts.editCloseFriends#ba6705f0 id:Vector<long> = Bool;
 ```
 
 * ID : `#ba6705f0`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 160](../../layer/160/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/contacts.editCloseFriends/](https://tl.liveproto.dev/method/contacts.editCloseFriends/)
 * Telegram docs : [core.telegram.org/method/contacts.editCloseFriends](https://core.telegram.org/method/contacts.editCloseFriends)
 
@@ -18,7 +19,7 @@ contacts.editCloseFriends#ba6705f0 id:Vector<long> = Bool;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `id` | `Vector<long>` | Required | Full list of user IDs of close friends, see here for more info |
+| `id` | `Vector<long>` | Required | Full list of user IDs of close friends, see here for more info. |
 
 ## Result
 

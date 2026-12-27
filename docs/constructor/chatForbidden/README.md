@@ -9,7 +9,7 @@ chatForbidden#6592a1a7 id:long title:string = Chat;
 ```
 
 * ID : `#6592a1a7`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/chatForbidden/](https://tl.liveproto.dev/constructor/chatForbidden/)
 * Telegram docs : [core.telegram.org/constructor/chatForbidden](https://core.telegram.org/constructor/chatForbidden)

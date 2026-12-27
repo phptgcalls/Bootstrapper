@@ -9,7 +9,7 @@ channel#7ad15240 flags:# creator:flags.0?true left:flags.2?true broadcast:flags.
 ```
 
 * ID : `#7ad15240`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 38](../../layer/38/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/channel/](https://tl.liveproto.dev/constructor/channel/)
 * Telegram docs : [core.telegram.org/constructor/channel](https://core.telegram.org/constructor/channel)

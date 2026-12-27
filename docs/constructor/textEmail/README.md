@@ -9,7 +9,7 @@ textEmail#de5a0dd6 text:RichText email:string = RichText;
 ```
 
 * ID : `#de5a0dd6`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 59](../../layer/59/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/textEmail/](https://tl.liveproto.dev/constructor/textEmail/)
 * Telegram docs : [core.telegram.org/constructor/textEmail](https://core.telegram.org/constructor/textEmail)

@@ -9,8 +9,9 @@ messages.getRecentReactions#39461db2 limit:int hash:long = messages.Reactions;
 ```
 
 * ID : `#39461db2`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 145](../../layer/145/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.getRecentReactions/](https://tl.liveproto.dev/method/messages.getRecentReactions/)
 * Telegram docs : [core.telegram.org/method/messages.getRecentReactions](https://core.telegram.org/method/messages.getRecentReactions)
 
@@ -19,7 +20,7 @@ messages.getRecentReactions#39461db2 limit:int hash:long = messages.Reactions;
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
 | `limit` | `int` | Required | Maximum number of results to return, see pagination |
-| `hash` | `long` | Required | Hash used for caching, for more info click here |
+| `hash` | `long` | Required | Hash used for caching, for more info click here. |
 
 ## Result
 

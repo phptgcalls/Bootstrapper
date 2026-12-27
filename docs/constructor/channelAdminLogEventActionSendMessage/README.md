@@ -9,7 +9,7 @@ channelAdminLogEventActionSendMessage#278f2868 message:Message = ChannelAdminLog
 ```
 
 * ID : `#278f2868`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 135](../../layer/135/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/channelAdminLogEventActionSendMessage/](https://tl.liveproto.dev/constructor/channelAdminLogEventActionSendMessage/)
 * Telegram docs : [core.telegram.org/constructor/channelAdminLogEventActionSendMessage](https://core.telegram.org/constructor/channelAdminLogEventActionSendMessage)

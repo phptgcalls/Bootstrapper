@@ -7,7 +7,7 @@ inputInlineButtonTypeUrlAuth#9961bcb4 flags:# request_write_access:flags.0?true 
 ```
 
 * ID : `#9961bcb4`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 229](../../layer/229/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputInlineButtonTypeUrlAuth/](https://tl.liveproto.dev/constructor/inputInlineButtonTypeUrlAuth/)
 * Telegram docs : [core.telegram.org/constructor/inputInlineButtonTypeUrlAuth](https://core.telegram.org/constructor/inputInlineButtonTypeUrlAuth)

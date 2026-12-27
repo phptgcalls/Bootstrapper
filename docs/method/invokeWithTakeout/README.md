@@ -2,15 +2,16 @@
 
 # invokeWithTakeout
 
-Invoke a method within a takeout session, see here for more info
+Invoke a method within a takeout session, see here for more info.
 
 ```tl
 invokeWithTakeout#aca9fd2e {X:Type} takeout_id:long query:!X = X;
 ```
 
 * ID : `#aca9fd2e`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 81](../../layer/81/README.md)
+* Who can use the method : Accounts and bots
 * LiveProto TL : [tl.liveproto.dev/method/invokeWithTakeout/](https://tl.liveproto.dev/method/invokeWithTakeout/)
 * Telegram docs : [core.telegram.org/method/invokeWithTakeout](https://core.telegram.org/method/invokeWithTakeout)
 

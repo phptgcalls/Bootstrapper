@@ -9,7 +9,7 @@ pollAnswer#4b7d786a flags:# text:TextWithEntities option:bytes media:flags.0?Mes
 ```
 
 * ID : `#4b7d786a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 91](../../layer/91/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/pollAnswer/](https://tl.liveproto.dev/constructor/pollAnswer/)
 * Telegram docs : [core.telegram.org/constructor/pollAnswer](https://core.telegram.org/constructor/pollAnswer)

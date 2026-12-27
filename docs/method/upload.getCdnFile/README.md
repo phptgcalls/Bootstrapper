@@ -2,15 +2,16 @@
 
 # upload.getCdnFile
 
-Download a CDN file
+Download a CDN file.
 
 ```tl
 upload.getCdnFile#395f69da file_token:bytes offset:long limit:int = upload.CdnFile;
 ```
 
 * ID : `#395f69da`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 66](../../layer/66/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/upload.getCdnFile/](https://tl.liveproto.dev/method/upload.getCdnFile/)
 * Telegram docs : [core.telegram.org/method/upload.getCdnFile](https://core.telegram.org/method/upload.getCdnFile)
 
@@ -32,8 +33,8 @@ Constructors that can be returned : [`upload.cdnFileReuploadNeeded`](../../const
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `FILE_TOKEN_INVALID` | The master DC did not accept the file\_token (e.g., the token has expired). Continue downloading the file from the master DC using [upload.getFile](../../method/upload.getFile/README.md) |
-| 404 | `METHOD_INVALID` | The specified method is invalid |
+| 400 | `FILE_TOKEN_INVALID` | The master DC did not accept the file\_token (e.g., the token has expired). Continue downloading the file from the master DC using [upload.getFile](../../method/upload.getFile/README.md). |
+| 404 | `METHOD_INVALID` | The specified method is invalid. |
 
 ## Related
 

@@ -7,7 +7,7 @@ wallet.getNfts#8c12f3a4 offset:string limit:int = wallet.NftItems;
 ```
 
 * ID : `#8c12f3a4`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 230](../../layer/230/README.md)
 * LiveProto TL : [tl.liveproto.dev/method/wallet.getNfts/](https://tl.liveproto.dev/method/wallet.getNfts/)
 * Telegram docs : [core.telegram.org/method/wallet.getNfts](https://core.telegram.org/method/wallet.getNfts)

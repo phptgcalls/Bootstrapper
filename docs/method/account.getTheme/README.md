@@ -9,8 +9,9 @@ account.getTheme#3a5869ec format:string theme:InputTheme = Theme;
 ```
 
 * ID : `#3a5869ec`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 105](../../layer/105/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.getTheme/](https://tl.liveproto.dev/method/account.getTheme/)
 * Telegram docs : [core.telegram.org/method/account.getTheme](https://core.telegram.org/method/account.getTheme)
 
@@ -31,9 +32,9 @@ Constructors that can be returned : [`theme`](../../constructor/theme/README.md)
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `THEME_FORMAT_INVALID` | Invalid theme format provided |
-| 400 | `THEME_INVALID` | Invalid theme provided |
-| 400 | `THEME_SLUG_INVALID` | The specified theme slug is invalid |
+| 400 | `THEME_FORMAT_INVALID` | Invalid theme format provided. |
+| 400 | `THEME_INVALID` | Invalid theme provided. |
+| 400 | `THEME_SLUG_INVALID` | The specified theme slug is invalid. |
 
 ## Related
 

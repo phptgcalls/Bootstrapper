@@ -7,7 +7,7 @@ wallet.proofChallenge#99e41707 payload:string expires:int domain:string = wallet
 ```
 
 * ID : `#99e41707`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 230](../../layer/230/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/wallet.proofChallenge/](https://tl.liveproto.dev/constructor/wallet.proofChallenge/)
 * Telegram docs : [core.telegram.org/constructor/wallet.proofChallenge](https://core.telegram.org/constructor/wallet.proofChallenge)

@@ -2,15 +2,16 @@
 
 # stories.togglePeerStoriesHidden
 
-Hide the active stories of a user, preventing them from being displayed on the action bar on the homescreen, see here for more info
+Hide the active stories of a user, preventing them from being displayed on the action bar on the homescreen, see here for more info.
 
 ```tl
 stories.togglePeerStoriesHidden#bd0415c4 peer:InputPeer hidden:Bool = Bool;
 ```
 
 * ID : `#bd0415c4`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 164](../../layer/164/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/stories.togglePeerStoriesHidden/](https://tl.liveproto.dev/method/stories.togglePeerStoriesHidden/)
 * Telegram docs : [core.telegram.org/method/stories.togglePeerStoriesHidden](https://core.telegram.org/method/stories.togglePeerStoriesHidden)
 
@@ -18,8 +19,8 @@ stories.togglePeerStoriesHidden#bd0415c4 peer:InputPeer hidden:Bool = Bool;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | Peer whose stories should be (un)hidden |
-| `hidden` | [`Bool`](../../type/Bool/README.md) | Required | Whether to hide or unhide stories |
+| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | Peer whose stories should be (un)hidden. |
+| `hidden` | [`Bool`](../../type/Bool/README.md) | Required | Whether to hide or unhide stories. |
 
 ## Result
 
@@ -31,7 +32,7 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Related
 

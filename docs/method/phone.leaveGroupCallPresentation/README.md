@@ -2,15 +2,16 @@
 
 # phone.leaveGroupCallPresentation
 
-Stop screen sharing in a non-RTMP video chat/livestream or conference. Presentations are not supported in live stories or RTMP-mode video chats/livestreams, see here for more info
+Stop screen sharing in a non-RTMP video chat/livestream or conference. Presentations are not supported in live stories or RTMP-mode video chats/livestreams, see here for more info.
 
 ```tl
 phone.leaveGroupCallPresentation#1c50d144 call:InputGroupCall = Updates;
 ```
 
 * ID : `#1c50d144`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 129](../../layer/129/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/phone.leaveGroupCallPresentation/](https://tl.liveproto.dev/method/phone.leaveGroupCallPresentation/)
 * Telegram docs : [core.telegram.org/method/phone.leaveGroupCallPresentation](https://core.telegram.org/method/phone.leaveGroupCallPresentation)
 
@@ -30,7 +31,7 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `GROUPCALL_INVALID` | The specified group call is invalid |
+| 400 | `GROUPCALL_INVALID` | The specified group call is invalid. |
 
 ## Related
 

@@ -9,7 +9,7 @@ inputFile#f52ff27f id:long parts:int name:string md5_checksum:string = InputFile
 ```
 
 * ID : `#f52ff27f`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputFile/](https://tl.liveproto.dev/constructor/inputFile/)
 * Telegram docs : [core.telegram.org/constructor/inputFile](https://core.telegram.org/constructor/inputFile)

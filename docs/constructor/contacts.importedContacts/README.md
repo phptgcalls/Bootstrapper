@@ -9,7 +9,7 @@ contacts.importedContacts#77d01c3b imported:Vector<ImportedContact> popular_invi
 ```
 
 * ID : `#77d01c3b`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/contacts.importedContacts/](https://tl.liveproto.dev/constructor/contacts.importedContacts/)
 * Telegram docs : [core.telegram.org/constructor/contacts.importedContacts](https://core.telegram.org/constructor/contacts.importedContacts)

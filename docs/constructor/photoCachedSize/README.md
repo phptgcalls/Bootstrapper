@@ -9,7 +9,7 @@ photoCachedSize#21e1ad6 type:string w:int h:int bytes:bytes = PhotoSize;
 ```
 
 * ID : `#021e1ad6`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/photoCachedSize/](https://tl.liveproto.dev/constructor/photoCachedSize/)
 * Telegram docs : [core.telegram.org/constructor/photoCachedSize](https://core.telegram.org/constructor/photoCachedSize)

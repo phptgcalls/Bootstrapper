@@ -9,7 +9,7 @@ aiComposeToneExample#f1d628ec from:TextWithEntities to:TextWithEntities = AiComp
 ```
 
 * ID : `#f1d628ec`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 225](../../layer/225/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/aiComposeToneExample/](https://tl.liveproto.dev/constructor/aiComposeToneExample/)
 * Telegram docs : [core.telegram.org/constructor/aiComposeToneExample](https://core.telegram.org/constructor/aiComposeToneExample)

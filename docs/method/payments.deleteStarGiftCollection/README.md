@@ -2,15 +2,16 @@
 
 # payments.deleteStarGiftCollection
 
-Delete a star gift collection
+Delete a star gift collection .
 
 ```tl
 payments.deleteStarGiftCollection#ad5648e8 peer:InputPeer collection_id:int = Bool;
 ```
 
 * ID : `#ad5648e8`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 210](../../layer/210/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/payments.deleteStarGiftCollection/](https://tl.liveproto.dev/method/payments.deleteStarGiftCollection/)
 * Telegram docs : [core.telegram.org/method/payments.deleteStarGiftCollection](https://core.telegram.org/method/payments.deleteStarGiftCollection)
 
@@ -18,8 +19,8 @@ payments.deleteStarGiftCollection#ad5648e8 peer:InputPeer collection_id:int = Bo
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | Peer that owns the collection |
-| `collection_id` | `int` | Required | ID of the collection |
+| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | Peer that owns the collection. |
+| `collection_id` | `int` | Required | ID of the collection. |
 
 ## Result
 
@@ -31,7 +32,7 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Related
 

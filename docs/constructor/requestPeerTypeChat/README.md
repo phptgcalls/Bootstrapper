@@ -9,7 +9,7 @@ requestPeerTypeChat#c9f06e1b flags:# creator:flags.0?true bot_participant:flags.
 ```
 
 * ID : `#c9f06e1b`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 152](../../layer/152/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/requestPeerTypeChat/](https://tl.liveproto.dev/constructor/requestPeerTypeChat/)
 * Telegram docs : [core.telegram.org/constructor/requestPeerTypeChat](https://core.telegram.org/constructor/requestPeerTypeChat)

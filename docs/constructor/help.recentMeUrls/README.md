@@ -9,7 +9,7 @@ help.recentMeUrls#e0310d7 urls:Vector<RecentMeUrl> chats:Vector<Chat> users:Vect
 ```
 
 * ID : `#0e0310d7`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 72](../../layer/72/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/help.recentMeUrls/](https://tl.liveproto.dev/constructor/help.recentMeUrls/)
 * Telegram docs : [core.telegram.org/constructor/help.recentMeUrls](https://core.telegram.org/constructor/help.recentMeUrls)

@@ -9,7 +9,7 @@ contactStatus#16d9703b user_id:long status:UserStatus = ContactStatus;
 ```
 
 * ID : `#16d9703b`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/contactStatus/](https://tl.liveproto.dev/constructor/contactStatus/)
 * Telegram docs : [core.telegram.org/constructor/contactStatus](https://core.telegram.org/constructor/contactStatus)

@@ -9,7 +9,7 @@ langPackString#cad181f6 key:string value:string = LangPackString;
 ```
 
 * ID : `#cad181f6`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 67](../../layer/67/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/langPackString/](https://tl.liveproto.dev/constructor/langPackString/)
 * Telegram docs : [core.telegram.org/constructor/langPackString](https://core.telegram.org/constructor/langPackString)

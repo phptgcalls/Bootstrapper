@@ -9,7 +9,7 @@ starRefProgram#dd0c66f2 flags:# bot_id:long commission_permille:int duration_mon
 ```
 
 * ID : `#dd0c66f2`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 195](../../layer/195/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/starRefProgram/](https://tl.liveproto.dev/constructor/starRefProgram/)
 * Telegram docs : [core.telegram.org/constructor/starRefProgram](https://core.telegram.org/constructor/starRefProgram)

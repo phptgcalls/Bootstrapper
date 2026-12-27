@@ -7,7 +7,7 @@ payments.displayStarGift#4aa5f0fe flags:# peer:flags.0?InputPeer slug:string = B
 ```
 
 * ID : `#4aa5f0fe`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 232](../../layer/232/README.md)
 * LiveProto TL : [tl.liveproto.dev/method/payments.displayStarGift/](https://tl.liveproto.dev/method/payments.displayStarGift/)
 * Telegram docs : [core.telegram.org/method/payments.displayStarGift](https://core.telegram.org/method/payments.displayStarGift)

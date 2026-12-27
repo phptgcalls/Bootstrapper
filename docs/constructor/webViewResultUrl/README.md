@@ -9,7 +9,7 @@ webViewResultUrl#4d22ff98 flags:# fullsize:flags.1?true fullscreen:flags.2?true 
 ```
 
 * ID : `#4d22ff98`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 140](../../layer/140/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/webViewResultUrl/](https://tl.liveproto.dev/constructor/webViewResultUrl/)
 * Telegram docs : [core.telegram.org/constructor/webViewResultUrl](https://core.telegram.org/constructor/webViewResultUrl)

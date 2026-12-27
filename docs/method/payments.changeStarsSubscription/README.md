@@ -2,15 +2,16 @@
 
 # payments.changeStarsSubscription
 
-Activate or deactivate a Telegram Star subscription
+Activate or deactivate a Telegram Star subscription .
 
 ```tl
 payments.changeStarsSubscription#c7770878 flags:# peer:InputPeer subscription_id:string canceled:flags.0?Bool = Bool;
 ```
 
 * ID : `#c7770878`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 186](../../layer/186/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/payments.changeStarsSubscription/](https://tl.liveproto.dev/method/payments.changeStarsSubscription/)
 * Telegram docs : [core.telegram.org/method/payments.changeStarsSubscription](https://core.telegram.org/method/payments.changeStarsSubscription)
 
@@ -19,9 +20,9 @@ payments.changeStarsSubscription#c7770878 flags:# peer:InputPeer subscription_id
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
 | `flags` | `#` | Bit field | Flags, see TL conditional fields |
-| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | Always pass [inputPeerSelf](../../constructor/inputPeerSelf/README.md) |
-| `subscription_id` | `string` | Required | ID of the subscription |
-| `canceled` | [`Bool`](../../type/Bool/README.md) | Optional `flags.0` | Whether to cancel or reactivate the subscription |
+| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | Always pass [inputPeerSelf](../../constructor/inputPeerSelf/README.md). |
+| `subscription_id` | `string` | Required | ID of the subscription. |
+| `canceled` | [`Bool`](../../type/Bool/README.md) | Optional `flags.0` | Whether to cancel or reactivate the subscription. |
 
 ## Result
 
@@ -33,7 +34,7 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Related
 

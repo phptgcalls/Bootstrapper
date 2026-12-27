@@ -9,7 +9,7 @@ auth.sentCodeTypeSmsWord#a416ac81 flags:# beginning:flags.0?string = auth.SentCo
 ```
 
 * ID : `#a416ac81`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 179](../../layer/179/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/auth.sentCodeTypeSmsWord/](https://tl.liveproto.dev/constructor/auth.sentCodeTypeSmsWord/)
 * Telegram docs : [core.telegram.org/constructor/auth.sentCodeTypeSmsWord](https://core.telegram.org/constructor/auth.sentCodeTypeSmsWord)

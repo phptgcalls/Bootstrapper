@@ -9,7 +9,7 @@ notifyChats#c007cec3 = NotifyPeer;
 ```
 
 * ID : `#c007cec3`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 14](../../layer/14/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/notifyChats/](https://tl.liveproto.dev/constructor/notifyChats/)
 * Telegram docs : [core.telegram.org/constructor/notifyChats](https://core.telegram.org/constructor/notifyChats)

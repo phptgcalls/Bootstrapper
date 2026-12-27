@@ -9,7 +9,7 @@ privacyKeyNoPaidMessages#17d348d2 = PrivacyKey;
 ```
 
 * ID : `#17d348d2`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 200](../../layer/200/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/privacyKeyNoPaidMessages/](https://tl.liveproto.dev/constructor/privacyKeyNoPaidMessages/)
 * Telegram docs : [core.telegram.org/constructor/privacyKeyNoPaidMessages](https://core.telegram.org/constructor/privacyKeyNoPaidMessages)

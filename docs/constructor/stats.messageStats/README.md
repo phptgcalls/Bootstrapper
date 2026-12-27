@@ -9,7 +9,7 @@ stats.messageStats#7fe91c14 views_graph:StatsGraph reactions_by_emotion_graph:St
 ```
 
 * ID : `#7fe91c14`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 119](../../layer/119/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/stats.messageStats/](https://tl.liveproto.dev/constructor/stats.messageStats/)
 * Telegram docs : [core.telegram.org/constructor/stats.messageStats](https://core.telegram.org/constructor/stats.messageStats)

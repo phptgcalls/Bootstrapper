@@ -9,7 +9,7 @@ chatInvitePublicJoinRequests#ed107ab7 = ExportedChatInvite;
 ```
 
 * ID : `#ed107ab7`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * LiveProto TL : [tl.liveproto.dev/constructor/chatInvitePublicJoinRequests/](https://tl.liveproto.dev/constructor/chatInvitePublicJoinRequests/)
 * Telegram docs : [core.telegram.org/constructor/chatInvitePublicJoinRequests](https://core.telegram.org/constructor/chatInvitePublicJoinRequests)
 

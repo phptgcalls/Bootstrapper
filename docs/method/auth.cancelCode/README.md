@@ -9,8 +9,9 @@ auth.cancelCode#1f040578 phone_number:string phone_code_hash:string = Bool;
 ```
 
 * ID : `#1f040578`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 50](../../layer/50/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/auth.cancelCode/](https://tl.liveproto.dev/method/auth.cancelCode/)
 * Telegram docs : [core.telegram.org/method/auth.cancelCode](https://core.telegram.org/method/auth.cancelCode)
 
@@ -31,8 +32,8 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `PHONE_CODE_EXPIRED` | The phone code you provided has expired |
-| 406 | `PHONE_NUMBER_INVALID` | The phone number is invalid |
+| 400 | `PHONE_CODE_EXPIRED` | The phone code you provided has expired. |
+| 406 | `PHONE_NUMBER_INVALID` | The phone number is invalid. |
 
 ## Related
 

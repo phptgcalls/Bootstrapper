@@ -2,15 +2,16 @@
 
 # messages.getQuickReplies
 
-Fetch basic info about all existing quick reply shortcuts
+Fetch basic info about all existing quick reply shortcuts.
 
 ```tl
 messages.getQuickReplies#d483f2a8 hash:long = messages.QuickReplies;
 ```
 
 * ID : `#d483f2a8`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 176](../../layer/176/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.getQuickReplies/](https://tl.liveproto.dev/method/messages.getQuickReplies/)
 * Telegram docs : [core.telegram.org/method/messages.getQuickReplies](https://core.telegram.org/method/messages.getQuickReplies)
 

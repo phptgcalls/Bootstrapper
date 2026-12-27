@@ -2,12 +2,14 @@
 
 # stickerSetFullCovered
 
+Stickerset preview with all stickers of the stickerset included. Currently used only for custom emoji stickersets, to avoid a further call to [messages.getStickerSet](../../method/messages.getStickerSet/README.md).
+
 ```tl
 stickerSetFullCovered#40d13c0e set:StickerSet packs:Vector<StickerPack> keywords:Vector<StickerKeyword> documents:Vector<Document> = StickerSetCovered;
 ```
 
 * ID : `#40d13c0e`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 144](../../layer/144/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/stickerSetFullCovered/](https://tl.liveproto.dev/constructor/stickerSetFullCovered/)
 * Telegram docs : [core.telegram.org/constructor/stickerSetFullCovered](https://core.telegram.org/constructor/stickerSetFullCovered)
@@ -18,7 +20,7 @@ stickerSetFullCovered#40d13c0e set:StickerSet packs:Vector<StickerPack> keywords
 | --- | --- | --- | --- |
 | `set` | [`StickerSet`](../../type/StickerSet/README.md) | Required | Stickerset |
 | `packs` | `Vector<`[`StickerPack`](../../type/StickerPack/README.md)`>` | Required | Emoji information about every sticker in the stickerset |
-| `keywords` | `Vector<`[`StickerKeyword`](../../type/StickerKeyword/README.md)`>` | Required | Keywords for some or every sticker in the stickerset |
+| `keywords` | `Vector<`[`StickerKeyword`](../../type/StickerKeyword/README.md)`>` | Required | Keywords for some or every sticker in the stickerset. |
 | `documents` | `Vector<`[`Document`](../../type/Document/README.md)`>` | Required | Stickers |
 
 ## Type

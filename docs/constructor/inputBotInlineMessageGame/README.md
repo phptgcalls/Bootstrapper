@@ -9,7 +9,7 @@ inputBotInlineMessageGame#4b425864 flags:# reply_markup:flags.2?ReplyMarkup = In
 ```
 
 * ID : `#4b425864`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 57](../../layer/57/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputBotInlineMessageGame/](https://tl.liveproto.dev/constructor/inputBotInlineMessageGame/)
 * Telegram docs : [core.telegram.org/constructor/inputBotInlineMessageGame](https://core.telegram.org/constructor/inputBotInlineMessageGame)

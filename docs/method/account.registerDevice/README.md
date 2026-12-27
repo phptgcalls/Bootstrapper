@@ -9,8 +9,9 @@ account.registerDevice#ec86017a flags:# no_muted:flags.0?true token_type:int tok
 ```
 
 * ID : `#ec86017a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.registerDevice/](https://tl.liveproto.dev/method/account.registerDevice/)
 * Telegram docs : [core.telegram.org/method/account.registerDevice](https://core.telegram.org/method/account.registerDevice)
 
@@ -19,10 +20,10 @@ account.registerDevice#ec86017a flags:# no_muted:flags.0?true token_type:int tok
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
 | `flags` | `#` | Bit field | Flags, see TL conditional fields |
-| `no_muted` | `true` | Flag `flags.0` | Avoid receiving (silent and invisible background) notifications. Useful to save battery |
-| `token_type` | `int` | Required | Device token type, see PUSH updates for the possible values |
-| `token` | `string` | Required | Device token, see PUSH updates for the possible values |
-| `app_sandbox` | [`Bool`](../../type/Bool/README.md) | Required | If ([boolTrue](../../constructor/boolTrue/README.md)) is transmitted, a sandbox-certificate will be used during transmission |
+| `no_muted` | `true` | Flag `flags.0` | Avoid receiving (silent and invisible background) notifications. Useful to save battery. |
+| `token_type` | `int` | Required | Device token type, see PUSH updates for the possible values. |
+| `token` | `string` | Required | Device token, see PUSH updates for the possible values. |
+| `app_sandbox` | [`Bool`](../../type/Bool/README.md) | Required | If ([boolTrue](../../constructor/boolTrue/README.md)) is transmitted, a sandbox-certificate will be used during transmission. |
 | `secret` | `bytes` | Required | For FCM and APNS VoIP, optional encryption key used to encrypt push notifications |
 | `other_uids` | `Vector<long>` | Required | List of user identifiers of other users currently using the client |
 
@@ -36,12 +37,12 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `TOKEN_EMPTY` | The specified token is empty |
-| 400 | `TOKEN_INVALID` | The provided token is invalid |
-| 400 | `TOKEN_TYPE_INVALID` | The specified token type is invalid |
-| 400 | `WEBPUSH_AUTH_INVALID` | The specified web push authentication secret is invalid |
-| 400 | `WEBPUSH_KEY_INVALID` | The specified web push elliptic curve Diffie-Hellman public key is invalid |
-| 400 | `WEBPUSH_TOKEN_INVALID` | The specified web push token is invalid |
+| 400 | `TOKEN_EMPTY` | The specified token is empty. |
+| 400 | `TOKEN_INVALID` | The provided token is invalid. |
+| 400 | `TOKEN_TYPE_INVALID` | The specified token type is invalid. |
+| 400 | `WEBPUSH_AUTH_INVALID` | The specified web push authentication secret is invalid. |
+| 400 | `WEBPUSH_KEY_INVALID` | The specified web push elliptic curve Diffie-Hellman public key is invalid. |
+| 400 | `WEBPUSH_TOKEN_INVALID` | The specified web push token is invalid. |
 
 ## Related
 

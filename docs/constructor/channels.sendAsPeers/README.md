@@ -9,7 +9,7 @@ channels.sendAsPeers#f496b0c6 peers:Vector<SendAsPeer> chats:Vector<Chat> users:
 ```
 
 * ID : `#f496b0c6`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 135](../../layer/135/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/channels.sendAsPeers/](https://tl.liveproto.dev/constructor/channels.sendAsPeers/)
 * Telegram docs : [core.telegram.org/constructor/channels.sendAsPeers](https://core.telegram.org/constructor/channels.sendAsPeers)

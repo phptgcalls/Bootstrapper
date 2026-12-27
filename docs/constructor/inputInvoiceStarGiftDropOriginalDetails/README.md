@@ -9,7 +9,7 @@ inputInvoiceStarGiftDropOriginalDetails#923d8d1 stargift:InputSavedStarGift = In
 ```
 
 * ID : `#0923d8d1`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 215](../../layer/215/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputInvoiceStarGiftDropOriginalDetails/](https://tl.liveproto.dev/constructor/inputInvoiceStarGiftDropOriginalDetails/)
 * Telegram docs : [core.telegram.org/constructor/inputInvoiceStarGiftDropOriginalDetails](https://core.telegram.org/constructor/inputInvoiceStarGiftDropOriginalDetails)

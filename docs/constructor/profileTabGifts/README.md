@@ -9,7 +9,7 @@ profileTabGifts#4d4bd46a = ProfileTab;
 ```
 
 * ID : `#4d4bd46a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 213](../../layer/213/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/profileTabGifts/](https://tl.liveproto.dev/constructor/profileTabGifts/)
 * Telegram docs : [core.telegram.org/constructor/profileTabGifts](https://core.telegram.org/constructor/profileTabGifts)

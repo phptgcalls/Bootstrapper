@@ -9,7 +9,7 @@ chatInvitePeek#61695cb0 chat:Chat expires:int = ChatInvite;
 ```
 
 * ID : `#61695cb0`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 115](../../layer/115/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/chatInvitePeek/](https://tl.liveproto.dev/constructor/chatInvitePeek/)
 * Telegram docs : [core.telegram.org/constructor/chatInvitePeek](https://core.telegram.org/constructor/chatInvitePeek)

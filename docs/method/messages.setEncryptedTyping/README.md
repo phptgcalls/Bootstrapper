@@ -2,15 +2,16 @@
 
 # messages.setEncryptedTyping
 
-Send typing event by the current user to a secret chat
+Send typing event by the current user to a secret chat.
 
 ```tl
 messages.setEncryptedTyping#791451ed peer:InputEncryptedChat typing:Bool = Bool;
 ```
 
 * ID : `#791451ed`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 8](../../layer/8/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.setEncryptedTyping/](https://tl.liveproto.dev/method/messages.setEncryptedTyping/)
 * Telegram docs : [core.telegram.org/method/messages.setEncryptedTyping](https://core.telegram.org/method/messages.setEncryptedTyping)
 
@@ -31,7 +32,7 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHAT_ID_INVALID` | The provided chat id is invalid |
+| 400 | `CHAT_ID_INVALID` | The provided chat id is invalid. |
 
 ## Related
 

@@ -9,8 +9,9 @@ help.setBotUpdatesStatus#ec22cfcd pending_updates_count:int message:string = Boo
 ```
 
 * ID : `#ec22cfcd`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 58](../../layer/58/README.md)
+* Who can use the method : Bots only
 * LiveProto TL : [tl.liveproto.dev/method/help.setBotUpdatesStatus/](https://tl.liveproto.dev/method/help.setBotUpdatesStatus/)
 * Telegram docs : [core.telegram.org/method/help.setBotUpdatesStatus](https://core.telegram.org/method/help.setBotUpdatesStatus)
 
@@ -31,7 +32,7 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `USER_BOT_REQUIRED` | This method can only be called by a bot |
+| 400 | `USER_BOT_REQUIRED` | This method can only be called by a bot. |
 
 ## Layer history
 

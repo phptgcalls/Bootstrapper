@@ -2,15 +2,16 @@
 
 # payments.fulfillStarsSubscription
 
-Re-join a private channel associated to an active Telegram Star subscription
+Re-join a private channel associated to an active Telegram Star subscription .
 
 ```tl
 payments.fulfillStarsSubscription#cc5bebb3 peer:InputPeer subscription_id:string = Bool;
 ```
 
 * ID : `#cc5bebb3`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 186](../../layer/186/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/payments.fulfillStarsSubscription/](https://tl.liveproto.dev/method/payments.fulfillStarsSubscription/)
 * Telegram docs : [core.telegram.org/method/payments.fulfillStarsSubscription](https://core.telegram.org/method/payments.fulfillStarsSubscription)
 
@@ -18,8 +19,8 @@ payments.fulfillStarsSubscription#cc5bebb3 peer:InputPeer subscription_id:string
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | Always pass [inputPeerSelf](../../constructor/inputPeerSelf/README.md) |
-| `subscription_id` | `string` | Required | ID of the subscription |
+| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | Always pass [inputPeerSelf](../../constructor/inputPeerSelf/README.md). |
+| `subscription_id` | `string` | Required | ID of the subscription. |
 
 ## Result
 
@@ -31,7 +32,7 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Related
 

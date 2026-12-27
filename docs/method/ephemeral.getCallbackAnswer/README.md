@@ -7,7 +7,7 @@ ephemeral.getCallbackAnswer#3fa464c8 flags:# peer:InputPeer id:int data:flags.1?
 ```
 
 * ID : `#3fa464c8`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 228](../../layer/228/README.md)
 * LiveProto TL : [tl.liveproto.dev/method/ephemeral.getCallbackAnswer/](https://tl.liveproto.dev/method/ephemeral.getCallbackAnswer/)
 * Telegram docs : [core.telegram.org/method/ephemeral.getCallbackAnswer](https://core.telegram.org/method/ephemeral.getCallbackAnswer)

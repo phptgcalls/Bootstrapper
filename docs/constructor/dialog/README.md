@@ -5,11 +5,11 @@
 Chat
 
 ```tl
-dialog#fc89f7f3 flags:# pinned:flags.2?true unread_mark:flags.3?true view_forum_as_messages:flags.6?true peer:Peer top_message:int read_inbox_max_id:int read_outbox_max_id:int unread_count:int unread_mentions_count:int unread_reactions_count:int unread_poll_votes_count:int notify_settings:PeerNotifySettings pts:flags.0?int draft:flags.1?DraftMessage folder_id:flags.4?int ttl_period:flags.5?int = Dialog;
+dialog#fc89f7f3 flags:# pinned:flags.2?true unread_mark:flags.3?true view_forum_as_messages:flags.6?true spam:flags.7?true peer:Peer top_message:int read_inbox_max_id:int read_outbox_max_id:int unread_count:int unread_mentions_count:int unread_reactions_count:int unread_poll_votes_count:int notify_settings:PeerNotifySettings pts:flags.0?int draft:flags.1?DraftMessage folder_id:flags.4?int ttl_period:flags.5?int = Dialog;
 ```
 
 * ID : `#fc89f7f3`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/dialog/](https://tl.liveproto.dev/constructor/dialog/)
 * Telegram docs : [core.telegram.org/constructor/dialog](https://core.telegram.org/constructor/dialog)
@@ -22,6 +22,7 @@ dialog#fc89f7f3 flags:# pinned:flags.2?true unread_mark:flags.3?true view_forum_
 | `pinned` | `true` | Flag `flags.2` | Is the dialog pinned |
 | `unread_mark` | `true` | Flag `flags.3` | Whether the chat was manually marked as unread |
 | `view_forum_as_messages` | `true` | Flag `flags.6` | Users may also choose to display messages from all topics of a forum as if they were sent to a normal group, using a "View as messages" setting in the local client. This setting only affects the current account, and is synced to other logged in sessions using the [channels.toggleViewForumAsMessages](../../method/channels.toggleViewForumAsMessages/README.md) method; invoking this method will update the value of this flag |
+| `spam` | `true` | Flag `flags.7` |  |
 | `peer` | [`Peer`](../../type/Peer/README.md) | Required | The chat |
 | `top_message` | `int` | Required | The latest message ID |
 | `read_inbox_max_id` | `int` | Required | Position up to which all incoming messages are read |

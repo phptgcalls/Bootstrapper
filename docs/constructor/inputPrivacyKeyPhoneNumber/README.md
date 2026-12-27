@@ -9,7 +9,7 @@ inputPrivacyKeyPhoneNumber#352dafa = InputPrivacyKey;
 ```
 
 * ID : `#0352dafa`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 100](../../layer/100/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputPrivacyKeyPhoneNumber/](https://tl.liveproto.dev/constructor/inputPrivacyKeyPhoneNumber/)
 * Telegram docs : [core.telegram.org/constructor/inputPrivacyKeyPhoneNumber](https://core.telegram.org/constructor/inputPrivacyKeyPhoneNumber)

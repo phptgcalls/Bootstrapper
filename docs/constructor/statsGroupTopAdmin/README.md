@@ -9,7 +9,7 @@ statsGroupTopAdmin#d7584c87 user_id:long deleted:int kicked:int banned:int = Sta
 ```
 
 * ID : `#d7584c87`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 116](../../layer/116/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/statsGroupTopAdmin/](https://tl.liveproto.dev/constructor/statsGroupTopAdmin/)
 * Telegram docs : [core.telegram.org/constructor/statsGroupTopAdmin](https://core.telegram.org/constructor/statsGroupTopAdmin)

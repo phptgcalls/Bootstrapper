@@ -9,8 +9,9 @@ messages.report#fc78af9b peer:InputPeer id:Vector<int> option:bytes message:stri
 ```
 
 * ID : `#fc78af9b`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 76](../../layer/76/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.report/](https://tl.liveproto.dev/method/messages.report/)
 * Telegram docs : [core.telegram.org/method/messages.report](https://core.telegram.org/method/messages.report)
 
@@ -33,11 +34,11 @@ Constructors that can be returned : [`reportResultChooseOption`](../../construct
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNEL_INVALID` | The provided channel is invalid |
-| 400 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup |
-| 400 | `MESSAGE_REQUIRED` | A non-empty list of IDs must be passed to id |
-| 400 | `OPTION_INVALID` | Invalid option selected |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 400 | `CHANNEL_INVALID` | The provided channel is invalid. |
+| 400 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup. |
+| 400 | `MESSAGE_REQUIRED` | A non-empty list of IDs must be passed to id. |
+| 400 | `OPTION_INVALID` | Invalid option selected. |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Layer history
 

@@ -9,7 +9,7 @@ statsGraphAsync#4a27eb2d token:string = StatsGraph;
 ```
 
 * ID : `#4a27eb2d`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 111](../../layer/111/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/statsGraphAsync/](https://tl.liveproto.dev/constructor/statsGraphAsync/)
 * Telegram docs : [core.telegram.org/constructor/statsGraphAsync](https://core.telegram.org/constructor/statsGraphAsync)

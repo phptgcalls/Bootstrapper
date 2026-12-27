@@ -7,7 +7,7 @@ joinChatBotResultWebView#d6e3b813 url:string = JoinChatBotResult;
 ```
 
 * ID : `#d6e3b813`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 226](../../layer/226/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/joinChatBotResultWebView/](https://tl.liveproto.dev/constructor/joinChatBotResultWebView/)
 * Telegram docs : [core.telegram.org/constructor/joinChatBotResultWebView](https://core.telegram.org/constructor/joinChatBotResultWebView)

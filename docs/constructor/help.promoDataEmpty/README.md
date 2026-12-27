@@ -9,7 +9,7 @@ help.promoDataEmpty#98f6ac75 expires:int = help.PromoData;
 ```
 
 * ID : `#98f6ac75`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 113](../../layer/113/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/help.promoDataEmpty/](https://tl.liveproto.dev/constructor/help.promoDataEmpty/)
 * Telegram docs : [core.telegram.org/constructor/help.promoDataEmpty](https://core.telegram.org/constructor/help.promoDataEmpty)

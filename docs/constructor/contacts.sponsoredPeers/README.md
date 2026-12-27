@@ -9,7 +9,7 @@ contacts.sponsoredPeers#eb032884 peers:Vector<SponsoredPeer> chats:Vector<Chat> 
 ```
 
 * ID : `#eb032884`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 201](../../layer/201/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/contacts.sponsoredPeers/](https://tl.liveproto.dev/constructor/contacts.sponsoredPeers/)
 * Telegram docs : [core.telegram.org/constructor/contacts.sponsoredPeers](https://core.telegram.org/constructor/contacts.sponsoredPeers)

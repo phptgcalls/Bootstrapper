@@ -2,15 +2,16 @@
 
 # messages.receivedMessages
 
-Confirms receipt of messages by a client, cancels PUSH-notification sending
+Confirms receipt of messages by a client, cancels PUSH-notification sending.
 
 ```tl
 messages.receivedMessages#5a954c0 max_id:int = Vector<ReceivedNotifyMessage>;
 ```
 
 * ID : `#05a954c0`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.receivedMessages/](https://tl.liveproto.dev/method/messages.receivedMessages/)
 * Telegram docs : [core.telegram.org/method/messages.receivedMessages](https://core.telegram.org/method/messages.receivedMessages)
 
@@ -18,7 +19,7 @@ messages.receivedMessages#5a954c0 max_id:int = Vector<ReceivedNotifyMessage>;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `max_id` | `int` | Required | Maximum message ID available in a client |
+| `max_id` | `int` | Required | Maximum message ID available in a client. |
 
 ## Result
 

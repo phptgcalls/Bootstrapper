@@ -9,8 +9,9 @@ messages.checkChatInvite#3eadb1bb hash:string = ChatInvite;
 ```
 
 * ID : `#3eadb1bb`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 28](../../layer/28/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.checkChatInvite/](https://tl.liveproto.dev/method/messages.checkChatInvite/)
 * Telegram docs : [core.telegram.org/method/messages.checkChatInvite](https://core.telegram.org/method/messages.checkChatInvite)
 
@@ -18,7 +19,7 @@ messages.checkChatInvite#3eadb1bb hash:string = ChatInvite;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `hash` | `string` | Required | Invite hash from chat invite deep link |
+| `hash` | `string` | Required | Invite hash from chat invite deep link . |
 
 ## Result
 
@@ -30,10 +31,10 @@ Constructors that can be returned : [`chatInviteAlready`](../../constructor/chat
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 406 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup |
-| 400 | `INVITE_HASH_EMPTY` | The invite hash is empty |
-| 406 | `INVITE_HASH_EXPIRED` | The invite link has expired |
-| 400 | `INVITE_HASH_INVALID` | The invite hash is invalid |
+| 406 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup. |
+| 400 | `INVITE_HASH_EMPTY` | The invite hash is empty. |
+| 406 | `INVITE_HASH_EXPIRED` | The invite link has expired. |
+| 400 | `INVITE_HASH_INVALID` | The invite hash is invalid. |
 
 ## Related
 

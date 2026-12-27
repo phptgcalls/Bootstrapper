@@ -9,7 +9,7 @@ messages.foundStickerSetsNotModified#d54b65d = messages.FoundStickerSets;
 ```
 
 * ID : `#0d54b65d`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 76](../../layer/76/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messages.foundStickerSetsNotModified/](https://tl.liveproto.dev/constructor/messages.foundStickerSetsNotModified/)
 * Telegram docs : [core.telegram.org/constructor/messages.foundStickerSetsNotModified](https://core.telegram.org/constructor/messages.foundStickerSetsNotModified)

@@ -7,7 +7,7 @@ wallet.tonConnectCloseSession#d63f61ce flags:# session_id:long body:flags.0?byte
 ```
 
 * ID : `#d63f61ce`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 230](../../layer/230/README.md)
 * LiveProto TL : [tl.liveproto.dev/method/wallet.tonConnectCloseSession/](https://tl.liveproto.dev/method/wallet.tonConnectCloseSession/)
 * Telegram docs : [core.telegram.org/method/wallet.tonConnectCloseSession](https://core.telegram.org/method/wallet.tonConnectCloseSession)

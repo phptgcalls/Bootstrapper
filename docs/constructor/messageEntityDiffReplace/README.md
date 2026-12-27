@@ -9,7 +9,7 @@ messageEntityDiffReplace#c6c1e5a7 offset:int length:int old_text:string = Messag
 ```
 
 * ID : `#c6c1e5a7`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 224](../../layer/224/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messageEntityDiffReplace/](https://tl.liveproto.dev/constructor/messageEntityDiffReplace/)
 * Telegram docs : [core.telegram.org/constructor/messageEntityDiffReplace](https://core.telegram.org/constructor/messageEntityDiffReplace)

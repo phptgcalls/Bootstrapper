@@ -9,7 +9,7 @@ attachMenuBotsBot#93bf667f bot:AttachMenuBot users:Vector<User> = AttachMenuBots
 ```
 
 * ID : `#93bf667f`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 140](../../layer/140/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/attachMenuBotsBot/](https://tl.liveproto.dev/constructor/attachMenuBotsBot/)
 * Telegram docs : [core.telegram.org/constructor/attachMenuBotsBot](https://core.telegram.org/constructor/attachMenuBotsBot)

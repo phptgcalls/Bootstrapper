@@ -9,7 +9,7 @@ langPackDifference#f385c1f6 lang_code:string from_version:int version:int string
 ```
 
 * ID : `#f385c1f6`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 67](../../layer/67/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/langPackDifference/](https://tl.liveproto.dev/constructor/langPackDifference/)
 * Telegram docs : [core.telegram.org/constructor/langPackDifference](https://core.telegram.org/constructor/langPackDifference)

@@ -9,7 +9,7 @@ messageRange#ae30253 min_id:int max_id:int = MessageRange;
 ```
 
 * ID : `#0ae30253`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 38](../../layer/38/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messageRange/](https://tl.liveproto.dev/constructor/messageRange/)
 * Telegram docs : [core.telegram.org/constructor/messageRange](https://core.telegram.org/constructor/messageRange)

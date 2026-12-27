@@ -9,8 +9,9 @@ channels.toggleSignatures#418d549c flags:# signatures_enabled:flags.0?true profi
 ```
 
 * ID : `#418d549c`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 48](../../layer/48/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/channels.toggleSignatures/](https://tl.liveproto.dev/method/channels.toggleSignatures/)
 * Telegram docs : [core.telegram.org/method/channels.toggleSignatures](https://core.telegram.org/method/channels.toggleSignatures)
 
@@ -19,8 +20,8 @@ channels.toggleSignatures#418d549c flags:# signatures_enabled:flags.0?true profi
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
 | `flags` | `#` | Bit field | Flags, see TL conditional fields |
-| `signatures_enabled` | `true` | Flag `flags.0` | If set, enables message signatures |
-| `profiles_enabled` | `true` | Flag `flags.1` | If set, messages from channel admins will link to their profiles, just like for group messages: can only be set if the signatures\_enabled flag is set |
+| `signatures_enabled` | `true` | Flag `flags.0` | If set, enables message signatures. |
+| `profiles_enabled` | `true` | Flag `flags.1` | If set, messages from channel admins will link to their profiles, just like for group messages: can only be set if the signatures\_enabled flag is set. |
 | `channel` | [`InputChannel`](../../type/InputChannel/README.md) | Required | Channel |
 
 ## Result
@@ -33,10 +34,10 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNEL_INVALID` | The provided channel is invalid |
-| 400 | `CHAT_ADMIN_REQUIRED` | You must be an admin in this chat to do this |
-| 400 | `CHAT_ID_INVALID` | The provided chat id is invalid |
-| 400 | `CHAT_NOT_MODIFIED` | No changes were made to chat information because the new information you passed is identical to the current information |
+| 400 | `CHANNEL_INVALID` | The provided channel is invalid. |
+| 400 | `CHAT_ADMIN_REQUIRED` | You must be an admin in this chat to do this. |
+| 400 | `CHAT_ID_INVALID` | The provided chat id is invalid. |
+| 400 | `CHAT_NOT_MODIFIED` | No changes were made to chat information because the new information you passed is identical to the current information. |
 
 ## Layer history
 

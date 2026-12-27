@@ -9,7 +9,7 @@ inputBusinessAwayMessage#832175e0 flags:# offline_only:flags.0?true shortcut_id:
 ```
 
 * ID : `#832175e0`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 176](../../layer/176/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputBusinessAwayMessage/](https://tl.liveproto.dev/constructor/inputBusinessAwayMessage/)
 * Telegram docs : [core.telegram.org/constructor/inputBusinessAwayMessage](https://core.telegram.org/constructor/inputBusinessAwayMessage)

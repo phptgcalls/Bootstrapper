@@ -9,8 +9,9 @@ stories.getChatsToSend#a56a8b60 = messages.Chats;
 ```
 
 * ID : `#a56a8b60`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 164](../../layer/164/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/stories.getChatsToSend/](https://tl.liveproto.dev/method/stories.getChatsToSend/)
 * Telegram docs : [core.telegram.org/method/stories.getChatsToSend](https://core.telegram.org/method/stories.getChatsToSend)
 

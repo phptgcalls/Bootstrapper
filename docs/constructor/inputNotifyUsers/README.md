@@ -9,7 +9,7 @@ inputNotifyUsers#193b4417 = InputNotifyPeer;
 ```
 
 * ID : `#193b4417`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputNotifyUsers/](https://tl.liveproto.dev/constructor/inputNotifyUsers/)
 * Telegram docs : [core.telegram.org/constructor/inputNotifyUsers](https://core.telegram.org/constructor/inputNotifyUsers)

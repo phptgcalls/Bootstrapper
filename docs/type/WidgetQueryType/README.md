@@ -24,13 +24,13 @@ widgetQueryTypeSentTransaction#ff3b33b4 wallet:UserWallet msg_hash:string = Widg
 
 ## Used by
 
-### Accepted by 1
+### Accepted by 2
 
-[`messages.getBotWidgetQueryAnswer`](../../method/messages.getBotWidgetQueryAnswer/README.md)
+[`bots.getProfileWidgetQueryAnswer`](../../method/bots.getProfileWidgetQueryAnswer/README.md) , [`messages.getBotWidgetQueryAnswer`](../../method/messages.getBotWidgetQueryAnswer/README.md)
 
-### Contained in 3
+### Contained in 4
 
-[`updateBotWidgetCopyQuery`](../../constructor/updateBotWidgetCopyQuery/README.md) , [`updateBotWidgetQuery`](../../constructor/updateBotWidgetQuery/README.md) , [`updateInlineBotWidgetQuery`](../../constructor/updateInlineBotWidgetQuery/README.md)
+[`updateBotProfileWidgetQuery`](../../constructor/updateBotProfileWidgetQuery/README.md) , [`updateBotWidgetCopyQuery`](../../constructor/updateBotWidgetCopyQuery/README.md) , [`updateBotWidgetQuery`](../../constructor/updateBotWidgetQuery/README.md) , [`updateInlineBotWidgetQuery`](../../constructor/updateInlineBotWidgetQuery/README.md)
 
 ## Layer history
 

@@ -9,7 +9,7 @@ payments.checkCanSendGiftResultOk#374fa7ad = payments.CheckCanSendGiftResult;
 ```
 
 * ID : `#374fa7ad`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 213](../../layer/213/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/payments.checkCanSendGiftResultOk/](https://tl.liveproto.dev/constructor/payments.checkCanSendGiftResultOk/)
 * Telegram docs : [core.telegram.org/constructor/payments.checkCanSendGiftResultOk](https://core.telegram.org/constructor/payments.checkCanSendGiftResultOk)

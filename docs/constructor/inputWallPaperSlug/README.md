@@ -9,7 +9,7 @@ inputWallPaperSlug#72091c80 slug:string = InputWallPaper;
 ```
 
 * ID : `#72091c80`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 93](../../layer/93/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputWallPaperSlug/](https://tl.liveproto.dev/constructor/inputWallPaperSlug/)
 * Telegram docs : [core.telegram.org/constructor/inputWallPaperSlug](https://core.telegram.org/constructor/inputWallPaperSlug)

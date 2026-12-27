@@ -2,15 +2,16 @@
 
 # payments.getUniqueStarGift
 
-Obtain info about a collectible gift using a slug obtained from a collectible gift link
+Obtain info about a collectible gift using a slug obtained from a collectible gift link .
 
 ```tl
 payments.getUniqueStarGift#a1974d72 slug:string = payments.UniqueStarGift;
 ```
 
 * ID : `#a1974d72`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 197](../../layer/197/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/payments.getUniqueStarGift/](https://tl.liveproto.dev/method/payments.getUniqueStarGift/)
 * Telegram docs : [core.telegram.org/method/payments.getUniqueStarGift](https://core.telegram.org/method/payments.getUniqueStarGift)
 
@@ -18,7 +19,7 @@ payments.getUniqueStarGift#a1974d72 slug:string = payments.UniqueStarGift;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `slug` | `string` | Required | The slug |
+| `slug` | `string` | Required | The slug. |
 
 ## Result
 
@@ -30,7 +31,7 @@ Constructors that can be returned : [`payments.uniqueStarGift`](../../constructo
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `STARGIFT_SLUG_INVALID` | The specified gift slug is invalid |
+| 400 | `STARGIFT_SLUG_INVALID` | The specified gift slug is invalid. |
 
 ## Related
 

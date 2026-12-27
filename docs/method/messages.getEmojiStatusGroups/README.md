@@ -2,15 +2,16 @@
 
 # messages.getEmojiStatusGroups
 
-Represents a list of emoji categories, to be used when selecting custom emojis to set as custom emoji status
+Represents a list of emoji categories, to be used when selecting custom emojis to set as custom emoji status.
 
 ```tl
 messages.getEmojiStatusGroups#2ecd56cd hash:int = messages.EmojiGroups;
 ```
 
 * ID : `#2ecd56cd`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 152](../../layer/152/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.getEmojiStatusGroups/](https://tl.liveproto.dev/method/messages.getEmojiStatusGroups/)
 * Telegram docs : [core.telegram.org/method/messages.getEmojiStatusGroups](https://core.telegram.org/method/messages.getEmojiStatusGroups)
 
@@ -18,7 +19,7 @@ messages.getEmojiStatusGroups#2ecd56cd hash:int = messages.EmojiGroups;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `hash` | `int` | Required | Hash used for caching, for more info click here |
+| `hash` | `int` | Required | Hash used for caching, for more info click here. |
 
 ## Result
 

@@ -9,8 +9,9 @@ account.getAutoDownloadSettings#56da0b3f = account.AutoDownloadSettings;
 ```
 
 * ID : `#56da0b3f`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 96](../../layer/96/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.getAutoDownloadSettings/](https://tl.liveproto.dev/method/account.getAutoDownloadSettings/)
 * Telegram docs : [core.telegram.org/method/account.getAutoDownloadSettings](https://core.telegram.org/method/account.getAutoDownloadSettings)
 

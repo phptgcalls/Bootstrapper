@@ -7,7 +7,7 @@ botInlineMessageWidget#baa17834 flags:# invert_media:flags.5?true width:int heig
 ```
 
 * ID : `#baa17834`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 233](../../layer/233/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/botInlineMessageWidget/](https://tl.liveproto.dev/constructor/botInlineMessageWidget/)
 * Telegram docs : [core.telegram.org/constructor/botInlineMessageWidget](https://core.telegram.org/constructor/botInlineMessageWidget)

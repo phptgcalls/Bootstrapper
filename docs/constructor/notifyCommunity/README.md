@@ -7,7 +7,7 @@ notifyCommunity#be376999 community_id:long = NotifyPeer;
 ```
 
 * ID : `#be376999`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 228](../../layer/228/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/notifyCommunity/](https://tl.liveproto.dev/constructor/notifyCommunity/)
 * Telegram docs : [core.telegram.org/constructor/notifyCommunity](https://core.telegram.org/constructor/notifyCommunity)

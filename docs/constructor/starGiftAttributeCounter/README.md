@@ -9,7 +9,7 @@ starGiftAttributeCounter#2eb1b658 attribute:StarGiftAttributeId count:int = Star
 ```
 
 * ID : `#2eb1b658`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 203](../../layer/203/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/starGiftAttributeCounter/](https://tl.liveproto.dev/constructor/starGiftAttributeCounter/)
 * Telegram docs : [core.telegram.org/constructor/starGiftAttributeCounter](https://core.telegram.org/constructor/starGiftAttributeCounter)

@@ -9,7 +9,7 @@ messages.availableEffects#bddb616e hash:int effects:Vector<AvailableEffect> docu
 ```
 
 * ID : `#bddb616e`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 180](../../layer/180/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messages.availableEffects/](https://tl.liveproto.dev/constructor/messages.availableEffects/)
 * Telegram docs : [core.telegram.org/constructor/messages.availableEffects](https://core.telegram.org/constructor/messages.availableEffects)

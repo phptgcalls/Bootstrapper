@@ -9,7 +9,7 @@ themeSettings#fa58b6d4 flags:# message_colors_animated:flags.2?true base_theme:B
 ```
 
 * ID : `#fa58b6d4`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 107](../../layer/107/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/themeSettings/](https://tl.liveproto.dev/constructor/themeSettings/)
 * Telegram docs : [core.telegram.org/constructor/themeSettings](https://core.telegram.org/constructor/themeSettings)
@@ -32,7 +32,7 @@ themeSettings#fa58b6d4 flags:# message_colors_animated:flags.2?true base_theme:B
 
 ## Related
 
-[`inputThemeSettings`](../../constructor/inputThemeSettings/README.md) , [`theme`](../../constructor/theme/README.md) , [`chatTheme`](../../constructor/chatTheme/README.md) , [`codeSettings`](../../constructor/codeSettings/README.md) , [`inputTheme`](../../constructor/inputTheme/README.md) , [`peerSettings`](../../constructor/peerSettings/README.md) , [`updateTheme`](../../constructor/updateTheme/README.md) , [`autoDownloadSettings`](../../constructor/autoDownloadSettings/README.md)
+[`inputThemeSettings`](../../constructor/inputThemeSettings/README.md) , [`theme`](../../constructor/theme/README.md) , [`chatTheme`](../../constructor/chatTheme/README.md) , [`codeSettings`](../../constructor/codeSettings/README.md) , [`feedSettings`](../../constructor/feedSettings/README.md) , [`inputTheme`](../../constructor/inputTheme/README.md) , [`peerSettings`](../../constructor/peerSettings/README.md) , [`updateTheme`](../../constructor/updateTheme/README.md)
 
 ## Layer history
 

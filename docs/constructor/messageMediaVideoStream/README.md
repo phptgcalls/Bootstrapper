@@ -9,7 +9,7 @@ messageMediaVideoStream#ca5cab89 flags:# rtmp_stream:flags.0?true call:InputGrou
 ```
 
 * ID : `#ca5cab89`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 217](../../layer/217/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messageMediaVideoStream/](https://tl.liveproto.dev/constructor/messageMediaVideoStream/)
 * Telegram docs : [core.telegram.org/constructor/messageMediaVideoStream](https://core.telegram.org/constructor/messageMediaVideoStream)

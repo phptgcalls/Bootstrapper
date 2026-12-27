@@ -9,7 +9,7 @@ stories.foundStories#e2de7737 flags:# count:int stories:Vector<FoundStory> next_
 ```
 
 * ID : `#e2de7737`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 182](../../layer/182/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/stories.foundStories/](https://tl.liveproto.dev/constructor/stories.foundStories/)
 * Telegram docs : [core.telegram.org/constructor/stories.foundStories](https://core.telegram.org/constructor/stories.foundStories)

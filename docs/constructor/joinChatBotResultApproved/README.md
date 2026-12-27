@@ -7,7 +7,7 @@ joinChatBotResultApproved#ae152a69 = JoinChatBotResult;
 ```
 
 * ID : `#ae152a69`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 226](../../layer/226/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/joinChatBotResultApproved/](https://tl.liveproto.dev/constructor/joinChatBotResultApproved/)
 * Telegram docs : [core.telegram.org/constructor/joinChatBotResultApproved](https://core.telegram.org/constructor/joinChatBotResultApproved)

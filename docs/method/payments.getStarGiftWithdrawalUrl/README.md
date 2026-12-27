@@ -2,15 +2,16 @@
 
 # payments.getStarGiftWithdrawalUrl
 
-Convert a collectible gift to an NFT on the TON blockchain
+Convert a collectible gift to an NFT on the TON blockchain.
 
 ```tl
 payments.getStarGiftWithdrawalUrl#c8ca817b flags:# stargift:InputSavedStarGift tmp_password:bytes = payments.StarGiftWithdrawalUrl;
 ```
 
 * ID : `#c8ca817b`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 198](../../layer/198/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/payments.getStarGiftWithdrawalUrl/](https://tl.liveproto.dev/method/payments.getStarGiftWithdrawalUrl/)
 * Telegram docs : [core.telegram.org/method/payments.getStarGiftWithdrawalUrl](https://core.telegram.org/method/payments.getStarGiftWithdrawalUrl)
 
@@ -19,7 +20,7 @@ payments.getStarGiftWithdrawalUrl#c8ca817b flags:# stargift:InputSavedStarGift t
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
 | `flags` | `#` | Bit field |  |
-| `stargift` | [`InputSavedStarGift`](../../type/InputSavedStarGift/README.md) | Required | The collectible gift to export |
+| `stargift` | [`InputSavedStarGift`](../../type/InputSavedStarGift/README.md) | Required | The collectible gift to export. |
 | `tmp_password` | `bytes` | Required |  |
 
 ## Result
@@ -32,9 +33,9 @@ Constructors that can be returned : [`payments.starGiftWithdrawalUrl`](../../con
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `PASSWORD_HASH_INVALID` | The provided password hash is invalid |
-| 400 | `PASSWORD_TOO_FRESH_%d` | The password was modified less than 24 hours ago, try again in %d seconds |
-| 400 | `SESSION_TOO_FRESH_%d` | This session was created less than 24 hours ago, try again in %d seconds |
+| 400 | `PASSWORD_HASH_INVALID` | The provided password hash is invalid. |
+| 400 | `PASSWORD_TOO_FRESH_%d` | The password was modified less than 24 hours ago, try again in %d seconds. |
+| 400 | `SESSION_TOO_FRESH_%d` | This session was created less than 24 hours ago, try again in %d seconds. |
 
 ## Related
 

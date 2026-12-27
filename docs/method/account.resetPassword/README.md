@@ -9,8 +9,9 @@ account.resetPassword#9308ce1b = account.ResetPasswordResult;
 ```
 
 * ID : `#9308ce1b`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 131](../../layer/131/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.resetPassword/](https://tl.liveproto.dev/method/account.resetPassword/)
 * Telegram docs : [core.telegram.org/method/account.resetPassword](https://core.telegram.org/method/account.resetPassword)
 
@@ -24,7 +25,7 @@ Constructors that can be returned : [`account.resetPasswordFailedWait`](../../co
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `PASSWORD_EMPTY` | The provided password is empty |
+| 400 | `PASSWORD_EMPTY` | The provided password is empty. |
 
 ## Related
 

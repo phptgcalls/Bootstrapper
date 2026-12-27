@@ -2,15 +2,16 @@
 
 # invokeAfterMsg
 
-Invokes a query after successful completion of one of the previous queries
+Invokes a query after successful completion of one of the previous queries.
 
 ```tl
 invokeAfterMsg#cb9f372d {X:Type} msg_id:long query:!X = X;
 ```
 
 * ID : `#cb9f372d`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
+* Who can use the method : Accounts and bots
 * LiveProto TL : [tl.liveproto.dev/method/invokeAfterMsg/](https://tl.liveproto.dev/method/invokeAfterMsg/)
 * Telegram docs : [core.telegram.org/method/invokeAfterMsg](https://core.telegram.org/method/invokeAfterMsg)
 

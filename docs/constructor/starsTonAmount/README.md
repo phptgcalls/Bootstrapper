@@ -9,7 +9,7 @@ starsTonAmount#74aee3e0 amount:long = StarsAmount;
 ```
 
 * ID : `#74aee3e0`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 206](../../layer/206/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/starsTonAmount/](https://tl.liveproto.dev/constructor/starsTonAmount/)
 * Telegram docs : [core.telegram.org/constructor/starsTonAmount](https://core.telegram.org/constructor/starsTonAmount)

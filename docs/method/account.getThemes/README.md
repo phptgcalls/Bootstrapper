@@ -9,8 +9,9 @@ account.getThemes#7206e458 format:string hash:long = account.Themes;
 ```
 
 * ID : `#7206e458`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 105](../../layer/105/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.getThemes/](https://tl.liveproto.dev/method/account.getThemes/)
 * Telegram docs : [core.telegram.org/method/account.getThemes](https://core.telegram.org/method/account.getThemes)
 
@@ -19,7 +20,7 @@ account.getThemes#7206e458 format:string hash:long = account.Themes;
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
 | `format` | `string` | Required | Theme format, a string that identifies the theming engines supported by the client |
-| `hash` | `long` | Required | Hash used for caching, for more info click here |
+| `hash` | `long` | Required | Hash used for caching, for more info click here. |
 
 ## Result
 

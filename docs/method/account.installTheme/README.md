@@ -9,8 +9,9 @@ account.installTheme#c727bb3b flags:# dark:flags.0?true theme:flags.1?InputTheme
 ```
 
 * ID : `#c727bb3b`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 105](../../layer/105/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.installTheme/](https://tl.liveproto.dev/method/account.installTheme/)
 * Telegram docs : [core.telegram.org/method/account.installTheme](https://core.telegram.org/method/account.installTheme)
 

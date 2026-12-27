@@ -2,13 +2,16 @@
 
 # messages.editQuickReplyShortcut
 
+Rename a quick reply shortcut. This will emit an [updateQuickReplies](../../constructor/updateQuickReplies/README.md) update to other logged-in sessions.
+
 ```tl
 messages.editQuickReplyShortcut#5c003cef shortcut_id:int shortcut:string = Bool;
 ```
 
 * ID : `#5c003cef`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 176](../../layer/176/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.editQuickReplyShortcut/](https://tl.liveproto.dev/method/messages.editQuickReplyShortcut/)
 * Telegram docs : [core.telegram.org/method/messages.editQuickReplyShortcut](https://core.telegram.org/method/messages.editQuickReplyShortcut)
 
@@ -16,8 +19,8 @@ messages.editQuickReplyShortcut#5c003cef shortcut_id:int shortcut:string = Bool;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `shortcut_id` | `int` | Required | Shortcut ID |
-| `shortcut` | `string` | Required | New shortcut name |
+| `shortcut_id` | `int` | Required | Shortcut ID. |
+| `shortcut` | `string` | Required | New shortcut name. |
 
 ## Result
 
@@ -29,8 +32,8 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 403 | `PREMIUM_ACCOUNT_REQUIRED` | A premium account is required to execute this action |
-| 400 | `SHORTCUT_INVALID` | The specified shortcut is invalid |
+| 403 | `PREMIUM_ACCOUNT_REQUIRED` | A premium account is required to execute this action. |
+| 400 | `SHORTCUT_INVALID` | The specified shortcut is invalid. |
 
 ## Related
 

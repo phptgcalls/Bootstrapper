@@ -9,7 +9,7 @@ starsSubscriptionPricing#5416d58 period:int amount:long = StarsSubscriptionPrici
 ```
 
 * ID : `#05416d58`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 186](../../layer/186/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/starsSubscriptionPricing/](https://tl.liveproto.dev/constructor/starsSubscriptionPricing/)
 * Telegram docs : [core.telegram.org/constructor/starsSubscriptionPricing](https://core.telegram.org/constructor/starsSubscriptionPricing)

@@ -2,15 +2,16 @@
 
 # messages.getDefaultTagReactions
 
-Fetch a default recommended list of saved message tag reactions
+Fetch a default recommended list of saved message tag reactions.
 
 ```tl
 messages.getDefaultTagReactions#bdf93428 hash:long = messages.Reactions;
 ```
 
 * ID : `#bdf93428`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 171](../../layer/171/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.getDefaultTagReactions/](https://tl.liveproto.dev/method/messages.getDefaultTagReactions/)
 * Telegram docs : [core.telegram.org/method/messages.getDefaultTagReactions](https://core.telegram.org/method/messages.getDefaultTagReactions)
 
@@ -18,7 +19,7 @@ messages.getDefaultTagReactions#bdf93428 hash:long = messages.Reactions;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `hash` | `long` | Required | Hash used for caching, for more info click here |
+| `hash` | `long` | Required | Hash used for caching, for more info click here. |
 
 ## Result
 

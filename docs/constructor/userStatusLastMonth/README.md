@@ -9,7 +9,7 @@ userStatusLastMonth#65899777 flags:# by_me:flags.0?true = UserStatus;
 ```
 
 * ID : `#65899777`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 19](../../layer/19/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/userStatusLastMonth/](https://tl.liveproto.dev/constructor/userStatusLastMonth/)
 * Telegram docs : [core.telegram.org/constructor/userStatusLastMonth](https://core.telegram.org/constructor/userStatusLastMonth)

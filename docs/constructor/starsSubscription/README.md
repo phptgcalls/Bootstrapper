@@ -9,7 +9,7 @@ starsSubscription#2e6eab1a flags:# canceled:flags.0?true can_refulfill:flags.1?t
 ```
 
 * ID : `#2e6eab1a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 186](../../layer/186/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/starsSubscription/](https://tl.liveproto.dev/constructor/starsSubscription/)
 * Telegram docs : [core.telegram.org/constructor/starsSubscription](https://core.telegram.org/constructor/starsSubscription)

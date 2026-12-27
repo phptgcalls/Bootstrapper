@@ -2,15 +2,16 @@
 
 # auth.exportAuthorization
 
-Returns data for copying authorization to another data-center
+Returns data for copying authorization to another data-center.
 
 ```tl
 auth.exportAuthorization#e5bfffcd dc_id:int = auth.ExportedAuthorization;
 ```
 
 * ID : `#e5bfffcd`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
+* Who can use the method : Accounts and bots
 * LiveProto TL : [tl.liveproto.dev/method/auth.exportAuthorization/](https://tl.liveproto.dev/method/auth.exportAuthorization/)
 * Telegram docs : [core.telegram.org/method/auth.exportAuthorization](https://core.telegram.org/method/auth.exportAuthorization)
 
@@ -30,7 +31,7 @@ Constructors that can be returned : [`auth.exportedAuthorization`](../../constru
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `DC_ID_INVALID` | The provided DC ID is invalid |
+| 400 | `DC_ID_INVALID` | The provided DC ID is invalid. |
 
 ## Related
 

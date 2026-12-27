@@ -9,7 +9,7 @@ pageBlockEmbedPost#f259a80b url:string webpage_id:long author_photo_id:long auth
 ```
 
 * ID : `#f259a80b`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 59](../../layer/59/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/pageBlockEmbedPost/](https://tl.liveproto.dev/constructor/pageBlockEmbedPost/)
 * Telegram docs : [core.telegram.org/constructor/pageBlockEmbedPost](https://core.telegram.org/constructor/pageBlockEmbedPost)

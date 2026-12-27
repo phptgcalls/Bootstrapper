@@ -7,7 +7,7 @@ webDomainException#933ca597 flags:# domain:string url:string title:string favico
 ```
 
 * ID : `#933ca597`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 226](../../layer/226/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/webDomainException/](https://tl.liveproto.dev/constructor/webDomainException/)
 * Telegram docs : [core.telegram.org/constructor/webDomainException](https://core.telegram.org/constructor/webDomainException)

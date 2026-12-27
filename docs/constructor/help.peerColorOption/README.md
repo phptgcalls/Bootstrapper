@@ -9,7 +9,7 @@ help.peerColorOption#adec6ebe flags:# hidden:flags.0?true color_id:int colors:fl
 ```
 
 * ID : `#adec6ebe`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 167](../../layer/167/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/help.peerColorOption/](https://tl.liveproto.dev/constructor/help.peerColorOption/)
 * Telegram docs : [core.telegram.org/constructor/help.peerColorOption](https://core.telegram.org/constructor/help.peerColorOption)

@@ -9,8 +9,9 @@ payments.getPaymentReceipt#2478d1cc peer:InputPeer msg_id:int = payments.Payment
 ```
 
 * ID : `#2478d1cc`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 64](../../layer/64/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/payments.getPaymentReceipt/](https://tl.liveproto.dev/method/payments.getPaymentReceipt/)
 * Telegram docs : [core.telegram.org/method/payments.getPaymentReceipt](https://core.telegram.org/method/payments.getPaymentReceipt)
 
@@ -31,7 +32,7 @@ Constructors that can be returned : [`payments.paymentReceipt`](../../constructo
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `MESSAGE_ID_INVALID` | The provided message id is invalid |
+| 400 | `MESSAGE_ID_INVALID` | The provided message id is invalid. |
 
 ## Related
 

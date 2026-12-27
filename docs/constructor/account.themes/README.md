@@ -9,7 +9,7 @@ account.themes#9a3d8c6d hash:long themes:Vector<Theme> = account.Themes;
 ```
 
 * ID : `#9a3d8c6d`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 105](../../layer/105/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/account.themes/](https://tl.liveproto.dev/constructor/account.themes/)
 * Telegram docs : [core.telegram.org/constructor/account.themes](https://core.telegram.org/constructor/account.themes)

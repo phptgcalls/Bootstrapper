@@ -9,7 +9,7 @@ storyViewPublicRepost#bd74cf49 flags:# blocked:flags.0?true blocked_my_stories_f
 ```
 
 * ID : `#bd74cf49`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 168](../../layer/168/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/storyViewPublicRepost/](https://tl.liveproto.dev/constructor/storyViewPublicRepost/)
 * Telegram docs : [core.telegram.org/constructor/storyViewPublicRepost](https://core.telegram.org/constructor/storyViewPublicRepost)

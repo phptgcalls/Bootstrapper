@@ -9,7 +9,7 @@ pageBlockMap#a44f3ef6 geo:GeoPoint zoom:int w:int h:int caption:PageCaption = Pa
 ```
 
 * ID : `#a44f3ef6`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 88](../../layer/88/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/pageBlockMap/](https://tl.liveproto.dev/constructor/pageBlockMap/)
 * Telegram docs : [core.telegram.org/constructor/pageBlockMap](https://core.telegram.org/constructor/pageBlockMap)

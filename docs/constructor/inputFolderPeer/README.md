@@ -9,7 +9,7 @@ inputFolderPeer#fbd2c296 peer:InputPeer folder_id:int = InputFolderPeer;
 ```
 
 * ID : `#fbd2c296`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 99](../../layer/99/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputFolderPeer/](https://tl.liveproto.dev/constructor/inputFolderPeer/)
 * Telegram docs : [core.telegram.org/constructor/inputFolderPeer](https://core.telegram.org/constructor/inputFolderPeer)

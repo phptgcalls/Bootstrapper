@@ -9,7 +9,7 @@ inputQuickReplyShortcutId#1190cf1 shortcut_id:int = InputQuickReplyShortcut;
 ```
 
 * ID : `#01190cf1`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 176](../../layer/176/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputQuickReplyShortcutId/](https://tl.liveproto.dev/constructor/inputQuickReplyShortcutId/)
 * Telegram docs : [core.telegram.org/constructor/inputQuickReplyShortcutId](https://core.telegram.org/constructor/inputQuickReplyShortcutId)

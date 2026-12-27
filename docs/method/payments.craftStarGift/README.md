@@ -2,15 +2,16 @@
 
 # payments.craftStarGift
 
-Craft a new collectible gift by combining 1 to 4 owned collectible gifts of the same base gift type
+Craft a new collectible gift by combining 1 to 4 owned collectible gifts of the same base gift type.
 
 ```tl
 payments.craftStarGift#b0f9684f stargift:Vector<InputSavedStarGift> = Updates;
 ```
 
 * ID : `#b0f9684f`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 222](../../layer/222/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/payments.craftStarGift/](https://tl.liveproto.dev/method/payments.craftStarGift/)
 * Telegram docs : [core.telegram.org/method/payments.craftStarGift](https://core.telegram.org/method/payments.craftStarGift)
 
@@ -18,7 +19,7 @@ payments.craftStarGift#b0f9684f stargift:Vector<InputSavedStarGift> = Updates;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `stargift` | `Vector<`[`InputSavedStarGift`](../../type/InputSavedStarGift/README.md)`>` | Required | 1 to 4 owned collectible gifts of the same type to use for crafting . The first gift's ID is reused if crafting succeeds |
+| `stargift` | `Vector<`[`InputSavedStarGift`](../../type/InputSavedStarGift/README.md)`>` | Required | 1 to 4 owned collectible gifts of the same type to use for crafting . The first gift's ID is reused if crafting succeeds. |
 
 ## Result
 
@@ -30,7 +31,7 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `SAVED_ID_EMPTY` | The passed [inputSavedStarGiftChat](../../constructor/inputSavedStarGiftChat/README.md).saved\_id is empty |
+| 400 | `SAVED_ID_EMPTY` | The passed [inputSavedStarGiftChat](../../constructor/inputSavedStarGiftChat/README.md).saved\_id is empty. |
 
 ## Related
 

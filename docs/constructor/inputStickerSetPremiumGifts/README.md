@@ -9,7 +9,7 @@ inputStickerSetPremiumGifts#c88b3b02 = InputStickerSet;
 ```
 
 * ID : `#c88b3b02`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 144](../../layer/144/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputStickerSetPremiumGifts/](https://tl.liveproto.dev/constructor/inputStickerSetPremiumGifts/)
 * Telegram docs : [core.telegram.org/constructor/inputStickerSetPremiumGifts](https://core.telegram.org/constructor/inputStickerSetPremiumGifts)

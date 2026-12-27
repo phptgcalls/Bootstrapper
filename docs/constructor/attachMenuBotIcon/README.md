@@ -9,7 +9,7 @@ attachMenuBotIcon#b2a7386b flags:# name:string icon:Document colors:flags.0?Vect
 ```
 
 * ID : `#b2a7386b`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 140](../../layer/140/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/attachMenuBotIcon/](https://tl.liveproto.dev/constructor/attachMenuBotIcon/)
 * Telegram docs : [core.telegram.org/constructor/attachMenuBotIcon](https://core.telegram.org/constructor/attachMenuBotIcon)

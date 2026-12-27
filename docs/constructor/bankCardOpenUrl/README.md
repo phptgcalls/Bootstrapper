@@ -9,7 +9,7 @@ bankCardOpenUrl#f568028a url:string name:string = BankCardOpenUrl;
 ```
 
 * ID : `#f568028a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 110](../../layer/110/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/bankCardOpenUrl/](https://tl.liveproto.dev/constructor/bankCardOpenUrl/)
 * Telegram docs : [core.telegram.org/constructor/bankCardOpenUrl](https://core.telegram.org/constructor/bankCardOpenUrl)

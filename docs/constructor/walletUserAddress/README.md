@@ -7,7 +7,7 @@ walletUserAddress#fe78eecc flags:# user_id:flags.0?long address:string public_ke
 ```
 
 * ID : `#fe78eecc`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 230](../../layer/230/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/walletUserAddress/](https://tl.liveproto.dev/constructor/walletUserAddress/)
 * Telegram docs : [core.telegram.org/constructor/walletUserAddress](https://core.telegram.org/constructor/walletUserAddress)

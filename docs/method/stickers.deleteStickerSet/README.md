@@ -2,15 +2,16 @@
 
 # stickers.deleteStickerSet
 
-Deletes a stickerset we created
+Deletes a stickerset we created.
 
 ```tl
 stickers.deleteStickerSet#87704394 stickerset:InputStickerSet = Bool;
 ```
 
 * ID : `#87704394`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 153](../../layer/153/README.md)
+* Who can use the method : Accounts and bots
 * LiveProto TL : [tl.liveproto.dev/method/stickers.deleteStickerSet/](https://tl.liveproto.dev/method/stickers.deleteStickerSet/)
 * Telegram docs : [core.telegram.org/method/stickers.deleteStickerSet](https://core.telegram.org/method/stickers.deleteStickerSet)
 
@@ -30,7 +31,7 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `STICKERSET_INVALID` | The provided sticker set is invalid |
+| 400 | `STICKERSET_INVALID` | The provided sticker set is invalid. |
 
 ## Related
 

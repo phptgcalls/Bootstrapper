@@ -9,7 +9,7 @@ botCommandScopePeerUser#a1321f3 peer:InputPeer user_id:InputUser = BotCommandSco
 ```
 
 * ID : `#0a1321f3`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 130](../../layer/130/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/botCommandScopePeerUser/](https://tl.liveproto.dev/constructor/botCommandScopePeerUser/)
 * Telegram docs : [core.telegram.org/constructor/botCommandScopePeerUser](https://core.telegram.org/constructor/botCommandScopePeerUser)

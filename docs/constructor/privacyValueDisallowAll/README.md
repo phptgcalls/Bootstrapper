@@ -9,7 +9,7 @@ privacyValueDisallowAll#8b73e763 = PrivacyRule;
 ```
 
 * ID : `#8b73e763`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 19](../../layer/19/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/privacyValueDisallowAll/](https://tl.liveproto.dev/constructor/privacyValueDisallowAll/)
 * Telegram docs : [core.telegram.org/constructor/privacyValueDisallowAll](https://core.telegram.org/constructor/privacyValueDisallowAll)

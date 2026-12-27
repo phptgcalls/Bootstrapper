@@ -9,7 +9,7 @@ contacts.contactBirthdays#114ff30d contacts:Vector<ContactBirthday> users:Vector
 ```
 
 * ID : `#114ff30d`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 177](../../layer/177/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/contacts.contactBirthdays/](https://tl.liveproto.dev/constructor/contacts.contactBirthdays/)
 * Telegram docs : [core.telegram.org/constructor/contacts.contactBirthdays](https://core.telegram.org/constructor/contacts.contactBirthdays)

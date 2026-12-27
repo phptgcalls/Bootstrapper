@@ -9,7 +9,7 @@ paidReactionPrivacyDefault#206ad49e = PaidReactionPrivacy;
 ```
 
 * ID : `#206ad49e`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 199](../../layer/199/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/paidReactionPrivacyDefault/](https://tl.liveproto.dev/constructor/paidReactionPrivacyDefault/)
 * Telegram docs : [core.telegram.org/constructor/paidReactionPrivacyDefault](https://core.telegram.org/constructor/paidReactionPrivacyDefault)

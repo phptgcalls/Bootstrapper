@@ -9,7 +9,7 @@ channelAdminLogEventActionParticipantLeave#f89777f2 = ChannelAdminLogEventAction
 ```
 
 * ID : `#f89777f2`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 68](../../layer/68/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/channelAdminLogEventActionParticipantLeave/](https://tl.liveproto.dev/constructor/channelAdminLogEventActionParticipantLeave/)
 * Telegram docs : [core.telegram.org/constructor/channelAdminLogEventActionParticipantLeave](https://core.telegram.org/constructor/channelAdminLogEventActionParticipantLeave)

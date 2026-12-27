@@ -9,7 +9,7 @@ inputPasskeyResponseLogin#c31fc14a client_data:DataJSON authenticator_data:bytes
 ```
 
 * ID : `#c31fc14a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 219](../../layer/219/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputPasskeyResponseLogin/](https://tl.liveproto.dev/constructor/inputPasskeyResponseLogin/)
 * Telegram docs : [core.telegram.org/constructor/inputPasskeyResponseLogin](https://core.telegram.org/constructor/inputPasskeyResponseLogin)

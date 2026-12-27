@@ -9,7 +9,7 @@ messages.transcribedAudio#cfb9d957 flags:# pending:flags.0?true transcription_id
 ```
 
 * ID : `#cfb9d957`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 143](../../layer/143/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messages.transcribedAudio/](https://tl.liveproto.dev/constructor/messages.transcribedAudio/)
 * Telegram docs : [core.telegram.org/constructor/messages.transcribedAudio](https://core.telegram.org/constructor/messages.transcribedAudio)

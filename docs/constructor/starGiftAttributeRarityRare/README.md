@@ -9,7 +9,7 @@ starGiftAttributeRarityRare#f08d516b = StarGiftAttributeRarity;
 ```
 
 * ID : `#f08d516b`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 222](../../layer/222/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/starGiftAttributeRarityRare/](https://tl.liveproto.dev/constructor/starGiftAttributeRarityRare/)
 * Telegram docs : [core.telegram.org/constructor/starGiftAttributeRarityRare](https://core.telegram.org/constructor/starGiftAttributeRarityRare)

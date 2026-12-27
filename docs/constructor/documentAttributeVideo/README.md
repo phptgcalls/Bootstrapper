@@ -9,7 +9,7 @@ documentAttributeVideo#43c57c48 flags:# round_message:flags.0?true supports_stre
 ```
 
 * ID : `#43c57c48`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 22](../../layer/22/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/documentAttributeVideo/](https://tl.liveproto.dev/constructor/documentAttributeVideo/)
 * Telegram docs : [core.telegram.org/constructor/documentAttributeVideo](https://core.telegram.org/constructor/documentAttributeVideo)

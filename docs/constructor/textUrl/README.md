@@ -9,7 +9,7 @@ textUrl#3c2884c1 text:RichText url:string webpage_id:long = RichText;
 ```
 
 * ID : `#3c2884c1`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 59](../../layer/59/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/textUrl/](https://tl.liveproto.dev/constructor/textUrl/)
 * Telegram docs : [core.telegram.org/constructor/textUrl](https://core.telegram.org/constructor/textUrl)

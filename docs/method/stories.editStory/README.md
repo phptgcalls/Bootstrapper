@@ -9,8 +9,9 @@ stories.editStory#2c63a72b flags:# peer:InputPeer id:int media:flags.0?InputMedi
 ```
 
 * ID : `#2c63a72b`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 160](../../layer/160/README.md)
+* Who can use the method : Accounts and bots
 * LiveProto TL : [tl.liveproto.dev/method/stories.editStory/](https://tl.liveproto.dev/method/stories.editStory/)
 * Telegram docs : [core.telegram.org/method/stories.editStory](https://core.telegram.org/method/stories.editStory)
 
@@ -19,14 +20,14 @@ stories.editStory#2c63a72b flags:# peer:InputPeer id:int media:flags.0?InputMedi
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
 | `flags` | `#` | Bit field | Flags, see TL conditional fields |
-| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | Peer where the story was posted |
-| `id` | `int` | Required | ID of story to edit |
-| `media` | [`InputMedia`](../../type/InputMedia/README.md) | Optional `flags.0` | If specified, replaces the story media |
-| `media_areas` | `Vector<`[`MediaArea`](../../type/MediaArea/README.md)`>` | Optional `flags.3` | Media areas associated to the story, see here for more info |
-| `caption` | `string` | Optional `flags.1` | If specified, replaces the story caption |
-| `entities` | `Vector<`[`MessageEntity`](../../type/MessageEntity/README.md)`>` | Optional `flags.1` | Message entities for styled text in the caption, if allowed by the stories\_entities client configuration parameter |
-| `privacy_rules` | `Vector<`[`InputPrivacyRule`](../../type/InputPrivacyRule/README.md)`>` | Optional `flags.2` | If specified, alters the privacy settings of the story, changing who can or can't view the story |
-| `music` | [`InputDocument`](../../type/InputDocument/README.md) | Optional `flags.4` | If set, the new audio track to play as background music for the story |
+| `peer` | [`InputPeer`](../../type/InputPeer/README.md) | Required | Peer where the story was posted. |
+| `id` | `int` | Required | ID of story to edit. |
+| `media` | [`InputMedia`](../../type/InputMedia/README.md) | Optional `flags.0` | If specified, replaces the story media. |
+| `media_areas` | `Vector<`[`MediaArea`](../../type/MediaArea/README.md)`>` | Optional `flags.3` | Media areas associated to the story, see here for more info. |
+| `caption` | `string` | Optional `flags.1` | If specified, replaces the story caption. |
+| `entities` | `Vector<`[`MessageEntity`](../../type/MessageEntity/README.md)`>` | Optional `flags.1` | Message entities for styled text in the caption, if allowed by the stories\_entities client configuration parameter . |
+| `privacy_rules` | `Vector<`[`InputPrivacyRule`](../../type/InputPrivacyRule/README.md)`>` | Optional `flags.2` | If specified, alters the privacy settings of the story, changing who can or can't view the story. |
+| `music` | [`InputDocument`](../../type/InputDocument/README.md) | Optional `flags.4` | If set, the new audio track to play as background music for the story. |
 
 ## Result
 
@@ -38,8 +39,8 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
-| 400 | `STORY_NOT_MODIFIED` | The new story information you passed is equal to the previous story information, thus it wasn't modified |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
+| 400 | `STORY_NOT_MODIFIED` | The new story information you passed is equal to the previous story information, thus it wasn't modified. |
 
 ## Related
 

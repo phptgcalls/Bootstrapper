@@ -9,7 +9,7 @@ botInlineMediaResult#17db940b flags:# id:string type:string photo:flags.0?Photo 
 ```
 
 * ID : `#17db940b`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 51](../../layer/51/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/botInlineMediaResult/](https://tl.liveproto.dev/constructor/botInlineMediaResult/)
 * Telegram docs : [core.telegram.org/constructor/botInlineMediaResult](https://core.telegram.org/constructor/botInlineMediaResult)

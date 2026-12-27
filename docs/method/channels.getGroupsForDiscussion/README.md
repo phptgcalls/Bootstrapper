@@ -2,15 +2,16 @@
 
 # channels.getGroupsForDiscussion
 
-Get all groups that can be used as discussion groups
+Get all groups that can be used as discussion groups.
 
 ```tl
 channels.getGroupsForDiscussion#f5dad378 = messages.Chats;
 ```
 
 * ID : `#f5dad378`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 100](../../layer/100/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/channels.getGroupsForDiscussion/](https://tl.liveproto.dev/method/channels.getGroupsForDiscussion/)
 * Telegram docs : [core.telegram.org/method/channels.getGroupsForDiscussion](https://core.telegram.org/method/channels.getGroupsForDiscussion)
 

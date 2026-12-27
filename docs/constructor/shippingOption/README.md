@@ -9,7 +9,7 @@ shippingOption#b6213cdf id:string title:string prices:Vector<LabeledPrice> = Shi
 ```
 
 * ID : `#b6213cdf`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 64](../../layer/64/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/shippingOption/](https://tl.liveproto.dev/constructor/shippingOption/)
 * Telegram docs : [core.telegram.org/constructor/shippingOption](https://core.telegram.org/constructor/shippingOption)

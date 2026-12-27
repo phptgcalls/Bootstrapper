@@ -9,7 +9,7 @@ messageMediaStory#68cb6283 flags:# via_mention:flags.1?true peer:Peer id:int sto
 ```
 
 * ID : `#68cb6283`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 160](../../layer/160/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messageMediaStory/](https://tl.liveproto.dev/constructor/messageMediaStory/)
 * Telegram docs : [core.telegram.org/constructor/messageMediaStory](https://core.telegram.org/constructor/messageMediaStory)

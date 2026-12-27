@@ -9,8 +9,9 @@ bots.setBotMenuButton#4504d54f user_id:InputUser button:BotMenuButton = Bool;
 ```
 
 * ID : `#4504d54f`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 140](../../layer/140/README.md)
+* Who can use the method : Bots only
 * LiveProto TL : [tl.liveproto.dev/method/bots.setBotMenuButton/](https://tl.liveproto.dev/method/bots.setBotMenuButton/)
 * Telegram docs : [core.telegram.org/method/bots.setBotMenuButton](https://core.telegram.org/method/bots.setBotMenuButton)
 
@@ -31,14 +32,14 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `BUTTON_INVALID` | The specified button is invalid |
-| 400 | `BUTTON_TEXT_INVALID` | The specified button text is invalid |
-| 400 | `BUTTON_URL_INVALID` | Button URL invalid |
-| 400 | `USER_BOT_REQUIRED` | This method can only be called by a bot |
+| 400 | `BUTTON_INVALID` | The specified button is invalid. |
+| 400 | `BUTTON_TEXT_INVALID` | The specified button text is invalid. |
+| 400 | `BUTTON_URL_INVALID` | Button URL invalid. |
+| 400 | `USER_BOT_REQUIRED` | This method can only be called by a bot. |
 
 ## Related
 
-[`bots.getBotMenuButton`](../../method/bots.getBotMenuButton/README.md) , [`bots.setBotCommands`](../../method/bots.setBotCommands/README.md) , [`bots.setBotInfo`](../../method/bots.setBotInfo/README.md) , [`bots.createBot`](../../method/bots.createBot/README.md) , [`bots.setBotBroadcastDefaultAdminRights`](../../method/bots.setBotBroadcastDefaultAdminRights/README.md) , [`bots.setBotGroupDefaultAdminRights`](../../method/bots.setBotGroupDefaultAdminRights/README.md) , [`bots.exportBotToken`](../../method/bots.exportBotToken/README.md) , [`bots.getAdminedBots`](../../method/bots.getAdminedBots/README.md)
+[`bots.getBotMenuButton`](../../method/bots.getBotMenuButton/README.md) , [`bots.setBotCommands`](../../method/bots.setBotCommands/README.md) , [`bots.setBotInfo`](../../method/bots.setBotInfo/README.md) , [`bots.setBotSettings`](../../method/bots.setBotSettings/README.md) , [`bots.createBot`](../../method/bots.createBot/README.md) , [`bots.setBotBroadcastDefaultAdminRights`](../../method/bots.setBotBroadcastDefaultAdminRights/README.md) , [`bots.setBotGroupDefaultAdminRights`](../../method/bots.setBotGroupDefaultAdminRights/README.md) , [`bots.exportBotToken`](../../method/bots.exportBotToken/README.md)
 
 ## Layer history
 

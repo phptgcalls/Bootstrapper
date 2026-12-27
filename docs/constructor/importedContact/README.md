@@ -9,7 +9,7 @@ importedContact#c13e3c50 user_id:long client_id:long = ImportedContact;
 ```
 
 * ID : `#c13e3c50`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/importedContact/](https://tl.liveproto.dev/constructor/importedContact/)
 * Telegram docs : [core.telegram.org/constructor/importedContact](https://core.telegram.org/constructor/importedContact)

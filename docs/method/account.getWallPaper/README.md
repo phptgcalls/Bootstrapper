@@ -9,8 +9,9 @@ account.getWallPaper#fc8ddbea wallpaper:InputWallPaper = WallPaper;
 ```
 
 * ID : `#fc8ddbea`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 93](../../layer/93/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.getWallPaper/](https://tl.liveproto.dev/method/account.getWallPaper/)
 * Telegram docs : [core.telegram.org/method/account.getWallPaper](https://core.telegram.org/method/account.getWallPaper)
 
@@ -30,7 +31,7 @@ Constructors that can be returned : [`wallPaper`](../../constructor/wallPaper/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `WALLPAPER_INVALID` | The specified wallpaper is invalid |
+| 400 | `WALLPAPER_INVALID` | The specified wallpaper is invalid. |
 
 ## Related
 

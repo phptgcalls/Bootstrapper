@@ -9,7 +9,7 @@ starGiftAttributePattern#4e7085ea name:string document:Document rarity:StarGiftA
 ```
 
 * ID : `#4e7085ea`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 196](../../layer/196/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/starGiftAttributePattern/](https://tl.liveproto.dev/constructor/starGiftAttributePattern/)
 * Telegram docs : [core.telegram.org/constructor/starGiftAttributePattern](https://core.telegram.org/constructor/starGiftAttributePattern)

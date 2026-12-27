@@ -9,8 +9,9 @@ account.reportPeer#c5ba3d86 peer:InputPeer reason:ReportReason message:string = 
 ```
 
 * ID : `#c5ba3d86`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 43](../../layer/43/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.reportPeer/](https://tl.liveproto.dev/method/account.reportPeer/)
 * Telegram docs : [core.telegram.org/method/account.reportPeer](https://core.telegram.org/method/account.reportPeer)
 
@@ -32,8 +33,8 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 400 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup. |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Related
 

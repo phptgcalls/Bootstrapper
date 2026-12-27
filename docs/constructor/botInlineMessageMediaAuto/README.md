@@ -9,7 +9,7 @@ botInlineMessageMediaAuto#764cf810 flags:# invert_media:flags.3?true message:str
 ```
 
 * ID : `#764cf810`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 45](../../layer/45/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/botInlineMessageMediaAuto/](https://tl.liveproto.dev/constructor/botInlineMessageMediaAuto/)
 * Telegram docs : [core.telegram.org/constructor/botInlineMessageMediaAuto](https://core.telegram.org/constructor/botInlineMessageMediaAuto)

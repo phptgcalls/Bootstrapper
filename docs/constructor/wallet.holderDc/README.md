@@ -7,7 +7,7 @@ wallet.holderDc#f9d612ef dc:int public_key:bytes = wallet.HolderDc;
 ```
 
 * ID : `#f9d612ef`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 230](../../layer/230/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/wallet.holderDc/](https://tl.liveproto.dev/constructor/wallet.holderDc/)
 * Telegram docs : [core.telegram.org/constructor/wallet.holderDc](https://core.telegram.org/constructor/wallet.holderDc)

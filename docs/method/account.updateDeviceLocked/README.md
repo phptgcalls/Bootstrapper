@@ -2,15 +2,16 @@
 
 # account.updateDeviceLocked
 
-When client-side passcode lock feature is enabled, will not show message texts in incoming PUSH notifications
+When client-side passcode lock feature is enabled, will not show message texts in incoming PUSH notifications.
 
 ```tl
 account.updateDeviceLocked#38df3532 period:int = Bool;
 ```
 
 * ID : `#38df3532`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 22](../../layer/22/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.updateDeviceLocked/](https://tl.liveproto.dev/method/account.updateDeviceLocked/)
 * Telegram docs : [core.telegram.org/method/account.updateDeviceLocked](https://core.telegram.org/method/account.updateDeviceLocked)
 
@@ -18,7 +19,7 @@ account.updateDeviceLocked#38df3532 period:int = Bool;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `period` | `int` | Required | Inactivity period after which to start hiding message texts in PUSH notifications |
+| `period` | `int` | Required | Inactivity period after which to start hiding message texts in PUSH notifications. |
 
 ## Result
 

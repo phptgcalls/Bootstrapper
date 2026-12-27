@@ -2,15 +2,16 @@
 
 # account.getCollectibleEmojiStatuses
 
-Obtain a list of emoji statuses for owned or hosted collectible gifts
+Obtain a list of emoji statuses for owned or hosted collectible gifts .
 
 ```tl
 account.getCollectibleEmojiStatuses#2e7b4543 hash:long = account.EmojiStatuses;
 ```
 
 * ID : `#2e7b4543`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 198](../../layer/198/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.getCollectibleEmojiStatuses/](https://tl.liveproto.dev/method/account.getCollectibleEmojiStatuses/)
 * Telegram docs : [core.telegram.org/method/account.getCollectibleEmojiStatuses](https://core.telegram.org/method/account.getCollectibleEmojiStatuses)
 

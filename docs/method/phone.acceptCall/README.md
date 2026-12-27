@@ -2,15 +2,16 @@
 
 # phone.acceptCall
 
-Accept incoming call, see here for more info on the full flow
+Accept incoming call, see here for more info on the full flow.
 
 ```tl
 phone.acceptCall#3bd2b4a0 peer:InputPhoneCall g_b:bytes protocol:PhoneCallProtocol = phone.PhoneCall;
 ```
 
 * ID : `#3bd2b4a0`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 65](../../layer/65/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/phone.acceptCall/](https://tl.liveproto.dev/method/phone.acceptCall/)
 * Telegram docs : [core.telegram.org/method/phone.acceptCall](https://core.telegram.org/method/phone.acceptCall)
 
@@ -32,13 +33,13 @@ Constructors that can be returned : [`phone.phoneCall`](../../constructor/phone.
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CALL_ALREADY_ACCEPTED` | The call was already accepted |
-| 400 | `CALL_ALREADY_DECLINED` | The call was already declined |
-| 500 | `CALL_OCCUPY_FAILED` | The call failed because the user is already making another call |
-| 400 | `CALL_PEER_INVALID` | The provided call peer object is invalid |
-| 406 | `CALL_PROTOCOL_COMPAT_LAYER_INVALID` | The other side of the call does not support any of the VoIP protocols supported by the local client, as specified by the protocol.layer and protocol.library\_versions fields |
-| 400 | `CALL_PROTOCOL_FLAGS_INVALID` | Call protocol flags invalid |
-| 400 | `CALL_PROTOCOL_LAYER_INVALID` | The specified protocol layer version range is invalid |
+| 400 | `CALL_ALREADY_ACCEPTED` | The call was already accepted. |
+| 400 | `CALL_ALREADY_DECLINED` | The call was already declined. |
+| 500 | `CALL_OCCUPY_FAILED` | The call failed because the user is already making another call. |
+| 400 | `CALL_PEER_INVALID` | The provided call peer object is invalid. |
+| 406 | `CALL_PROTOCOL_COMPAT_LAYER_INVALID` | The other side of the call does not support any of the VoIP protocols supported by the local client, as specified by the protocol.layer and protocol.library\_versions fields. |
+| 400 | `CALL_PROTOCOL_FLAGS_INVALID` | Call protocol flags invalid. |
+| 400 | `CALL_PROTOCOL_LAYER_INVALID` | The specified protocol layer version range is invalid. |
 
 ## Related
 

@@ -2,15 +2,16 @@
 
 # contacts.getBlocked
 
-Returns the list of blocked users
+Returns the list of blocked users.
 
 ```tl
 contacts.getBlocked#9a868f80 flags:# my_stories_from:flags.0?true offset:int limit:int = contacts.Blocked;
 ```
 
 * ID : `#9a868f80`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/contacts.getBlocked/](https://tl.liveproto.dev/method/contacts.getBlocked/)
 * Telegram docs : [core.telegram.org/method/contacts.getBlocked](https://core.telegram.org/method/contacts.getBlocked)
 
@@ -19,7 +20,7 @@ contacts.getBlocked#9a868f80 flags:# my_stories_from:flags.0?true offset:int lim
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
 | `flags` | `#` | Bit field | Flags, see TL conditional fields |
-| `my_stories_from` | `true` | Flag `flags.0` | Whether to fetch the story blocklist; if not set, will fetch the main blocklist. See here for differences between the two |
+| `my_stories_from` | `true` | Flag `flags.0` | Whether to fetch the story blocklist; if not set, will fetch the main blocklist. See here for differences between the two. |
 | `offset` | `int` | Required | The number of list elements to be skipped |
 | `limit` | `int` | Required | The number of list elements to be returned |
 

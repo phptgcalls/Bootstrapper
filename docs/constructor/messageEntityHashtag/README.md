@@ -9,7 +9,7 @@ messageEntityHashtag#6f635b0d offset:int length:int = MessageEntity;
 ```
 
 * ID : `#6f635b0d`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 34](../../layer/34/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messageEntityHashtag/](https://tl.liveproto.dev/constructor/messageEntityHashtag/)
 * Telegram docs : [core.telegram.org/constructor/messageEntityHashtag](https://core.telegram.org/constructor/messageEntityHashtag)

@@ -2,15 +2,16 @@
 
 # account.deleteAutoSaveExceptions
 
-Clear all peer-specific autosave settings
+Clear all peer-specific autosave settings.
 
 ```tl
 account.deleteAutoSaveExceptions#53bc0020 = Bool;
 ```
 
 * ID : `#53bc0020`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 152](../../layer/152/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.deleteAutoSaveExceptions/](https://tl.liveproto.dev/method/account.deleteAutoSaveExceptions/)
 * Telegram docs : [core.telegram.org/method/account.deleteAutoSaveExceptions](https://core.telegram.org/method/account.deleteAutoSaveExceptions)
 

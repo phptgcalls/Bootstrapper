@@ -9,7 +9,7 @@ dialogFilterSuggested#77744d4a filter:DialogFilter description:string = DialogFi
 ```
 
 * ID : `#77744d4a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 111](../../layer/111/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/dialogFilterSuggested/](https://tl.liveproto.dev/constructor/dialogFilterSuggested/)
 * Telegram docs : [core.telegram.org/constructor/dialogFilterSuggested](https://core.telegram.org/constructor/dialogFilterSuggested)

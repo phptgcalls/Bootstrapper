@@ -2,15 +2,16 @@
 
 # auth.signUp
 
-Registers a validated phone number in the system
+Registers a validated phone number in the system.
 
 ```tl
 auth.signUp#aac7b717 flags:# no_joined_notifications:flags.0?true phone_number:string phone_code_hash:string first_name:string last_name:string = auth.Authorization;
 ```
 
 * ID : `#aac7b717`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/auth.signUp/](https://tl.liveproto.dev/method/auth.signUp/)
 * Telegram docs : [core.telegram.org/method/auth.signUp](https://core.telegram.org/method/auth.signUp)
 
@@ -19,7 +20,7 @@ auth.signUp#aac7b717 flags:# no_joined_notifications:flags.0?true phone_number:s
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
 | `flags` | `#` | Bit field | Flags, see TL conditional fields |
-| `no_joined_notifications` | `true` | Flag `flags.0` | If set, users on Telegram that have already added phone\_number to their contacts will not receive signup notifications about this user |
+| `no_joined_notifications` | `true` | Flag `flags.0` | If set, users on Telegram that have already added phone\_number to their contacts will not receive signup notifications about this user. |
 | `phone_number` | `string` | Required | Phone number in the international format |
 | `phone_code_hash` | `string` | Required | SMS-message ID |
 | `first_name` | `string` | Required | New user first name |
@@ -35,14 +36,14 @@ Constructors that can be returned : [`auth.authorization`](../../constructor/aut
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `FIRSTNAME_INVALID` | The first name is invalid |
-| 400 | `LASTNAME_INVALID` | The last name is invalid |
-| 400 | `PHONE_CODE_EMPTY` | phone\_code is missing |
-| 400 | `PHONE_CODE_EXPIRED` | The phone code you provided has expired |
-| 400 | `PHONE_CODE_INVALID` | The provided phone code is invalid |
-| 400 | `PHONE_NUMBER_FLOOD` | You asked for the code too many times |
-| 406 | `PHONE_NUMBER_INVALID` | The phone number is invalid |
-| 400 | `PHONE_NUMBER_OCCUPIED` | The phone number is already in use |
+| 400 | `FIRSTNAME_INVALID` | The first name is invalid. |
+| 400 | `LASTNAME_INVALID` | The last name is invalid. |
+| 400 | `PHONE_CODE_EMPTY` | phone\_code is missing. |
+| 400 | `PHONE_CODE_EXPIRED` | The phone code you provided has expired. |
+| 400 | `PHONE_CODE_INVALID` | The provided phone code is invalid. |
+| 400 | `PHONE_NUMBER_FLOOD` | You asked for the code too many times. |
+| 406 | `PHONE_NUMBER_INVALID` | The phone number is invalid. |
+| 400 | `PHONE_NUMBER_OCCUPIED` | The phone number is already in use. |
 
 ## Related
 

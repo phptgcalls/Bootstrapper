@@ -7,7 +7,7 @@ wallet.cardSticker#f3010cba coordinates:MediaAreaCoordinates nft:wallet.NftItem 
 ```
 
 * ID : `#f3010cba`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 232](../../layer/232/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/wallet.cardSticker/](https://tl.liveproto.dev/constructor/wallet.cardSticker/)
 * Telegram docs : [core.telegram.org/constructor/wallet.cardSticker](https://core.telegram.org/constructor/wallet.cardSticker)

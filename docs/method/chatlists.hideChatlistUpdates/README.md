@@ -2,15 +2,16 @@
 
 # chatlists.hideChatlistUpdates
 
-Dismiss new pending peers recently added to a chat folder deep link
+Dismiss new pending peers recently added to a chat folder deep link .
 
 ```tl
 chatlists.hideChatlistUpdates#66e486fb chatlist:InputChatlist = Bool;
 ```
 
 * ID : `#66e486fb`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 158](../../layer/158/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/chatlists.hideChatlistUpdates/](https://tl.liveproto.dev/method/chatlists.hideChatlistUpdates/)
 * Telegram docs : [core.telegram.org/method/chatlists.hideChatlistUpdates](https://core.telegram.org/method/chatlists.hideChatlistUpdates)
 
@@ -30,8 +31,8 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `FILTER_ID_INVALID` | The specified filter ID is invalid |
-| 400 | `FILTER_NOT_SUPPORTED` | The specified filter cannot be used in this context |
+| 400 | `FILTER_ID_INVALID` | The specified filter ID is invalid. |
+| 400 | `FILTER_NOT_SUPPORTED` | The specified filter cannot be used in this context. |
 
 ## Related
 

@@ -2,15 +2,16 @@
 
 # messages.getEmojiKeywordsLanguages
 
-Obtain a list of related languages that must be used when fetching emoji keyword lists
+Obtain a list of related languages that must be used when fetching emoji keyword lists .
 
 ```tl
 messages.getEmojiKeywordsLanguages#4e9963b2 lang_codes:Vector<string> = Vector<EmojiLanguage>;
 ```
 
 * ID : `#4e9963b2`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 98](../../layer/98/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.getEmojiKeywordsLanguages/](https://tl.liveproto.dev/method/messages.getEmojiKeywordsLanguages/)
 * Telegram docs : [core.telegram.org/method/messages.getEmojiKeywordsLanguages](https://core.telegram.org/method/messages.getEmojiKeywordsLanguages)
 

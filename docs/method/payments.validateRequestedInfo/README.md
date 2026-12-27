@@ -9,8 +9,9 @@ payments.validateRequestedInfo#b6c8f12b flags:# save:flags.0?true invoice:InputI
 ```
 
 * ID : `#b6c8f12b`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 64](../../layer/64/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/payments.validateRequestedInfo/](https://tl.liveproto.dev/method/payments.validateRequestedInfo/)
 * Telegram docs : [core.telegram.org/method/payments.validateRequestedInfo](https://core.telegram.org/method/payments.validateRequestedInfo)
 
@@ -33,8 +34,8 @@ Constructors that can be returned : [`payments.validatedRequestedInfo`](../../co
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `MESSAGE_ID_INVALID` | The provided message id is invalid |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 400 | `MESSAGE_ID_INVALID` | The provided message id is invalid. |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Related
 

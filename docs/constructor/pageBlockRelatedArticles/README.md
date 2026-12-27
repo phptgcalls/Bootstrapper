@@ -9,7 +9,7 @@ pageBlockRelatedArticles#16115a96 title:RichText articles:Vector<PageRelatedArti
 ```
 
 * ID : `#16115a96`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 88](../../layer/88/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/pageBlockRelatedArticles/](https://tl.liveproto.dev/constructor/pageBlockRelatedArticles/)
 * Telegram docs : [core.telegram.org/constructor/pageBlockRelatedArticles](https://core.telegram.org/constructor/pageBlockRelatedArticles)

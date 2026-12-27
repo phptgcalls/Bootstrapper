@@ -2,15 +2,16 @@
 
 # phone.editGroupCallParticipant
 
-Edit information about a participant of a non-RTMP video chat/livestream or conference. The raise\_hand field is only supported in video chats/livestreams, see here for more info
+Edit information about a participant of a non-RTMP video chat/livestream or conference. The raise\_hand field is only supported in video chats/livestreams, see here for more info.
 
 ```tl
 phone.editGroupCallParticipant#a5273abf flags:# call:InputGroupCall participant:InputPeer muted:flags.0?Bool volume:flags.1?int raise_hand:flags.2?Bool video_stopped:flags.3?Bool video_paused:flags.4?Bool presentation_paused:flags.5?Bool = Updates;
 ```
 
 * ID : `#a5273abf`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 125](../../layer/125/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/phone.editGroupCallParticipant/](https://tl.liveproto.dev/method/phone.editGroupCallParticipant/)
 * Telegram docs : [core.telegram.org/method/phone.editGroupCallParticipant](https://core.telegram.org/method/phone.editGroupCallParticipant)
 
@@ -38,14 +39,14 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 403 | `GROUPCALL_FORBIDDEN` | The specified group call cannot be used in this context |
-| 400 | `GROUPCALL_INVALID` | The specified group call is invalid |
-| 400 | `PARTICIPANT_JOIN_MISSING` | Trying to enable a presentation, when the user hasn't joined the Video Chat with [phone.joinGroupCall](../../method/phone.joinGroupCall/README.md) |
-| 400 | `RAISE_HAND_FORBIDDEN` | You cannot raise your hand |
-| 400 | `USER_ID_INVALID` | The provided user ID is invalid |
-| 400 | `USER_VOLUME_INVALID` | The specified user volume is invalid |
-| 400 | `VIDEO_PAUSE_FORBIDDEN` | You cannot pause the video stream |
-| 400 | `VIDEO_STOP_FORBIDDEN` | You cannot stop the video stream |
+| 403 | `GROUPCALL_FORBIDDEN` | The specified group call cannot be used in this context. |
+| 400 | `GROUPCALL_INVALID` | The specified group call is invalid. |
+| 400 | `PARTICIPANT_JOIN_MISSING` | Trying to enable a presentation, when the user hasn't joined the Video Chat with [phone.joinGroupCall](../../method/phone.joinGroupCall/README.md). |
+| 400 | `RAISE_HAND_FORBIDDEN` | You cannot raise your hand. |
+| 400 | `USER_ID_INVALID` | The provided user ID is invalid. |
+| 400 | `USER_VOLUME_INVALID` | The specified user volume is invalid. |
+| 400 | `VIDEO_PAUSE_FORBIDDEN` | You cannot pause the video stream. |
+| 400 | `VIDEO_STOP_FORBIDDEN` | You cannot stop the video stream. |
 
 ## Related
 

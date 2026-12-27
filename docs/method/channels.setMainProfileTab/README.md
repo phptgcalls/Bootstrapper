@@ -2,15 +2,16 @@
 
 # channels.setMainProfileTab
 
-Changes the main profile tab of a channel, see here for more info
+Changes the main profile tab of a channel, see here for more info.
 
 ```tl
 channels.setMainProfileTab#3583fcb1 channel:InputChannel tab:ProfileTab = Bool;
 ```
 
 * ID : `#3583fcb1`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 213](../../layer/213/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/channels.setMainProfileTab/](https://tl.liveproto.dev/method/channels.setMainProfileTab/)
 * Telegram docs : [core.telegram.org/method/channels.setMainProfileTab](https://core.telegram.org/method/channels.setMainProfileTab)
 
@@ -18,8 +19,8 @@ channels.setMainProfileTab#3583fcb1 channel:InputChannel tab:ProfileTab = Bool;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `channel` | [`InputChannel`](../../type/InputChannel/README.md) | Required | The channel |
-| `tab` | [`ProfileTab`](../../type/ProfileTab/README.md) | Required | The tab to set as main tab |
+| `channel` | [`InputChannel`](../../type/InputChannel/README.md) | Required | The channel. |
+| `tab` | [`ProfileTab`](../../type/ProfileTab/README.md) | Required | The tab to set as main tab. |
 
 ## Result
 
@@ -31,7 +32,7 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNEL_INVALID` | The provided channel is invalid |
+| 400 | `CHANNEL_INVALID` | The provided channel is invalid. |
 
 ## Layer history
 

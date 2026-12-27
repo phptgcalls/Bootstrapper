@@ -2,15 +2,16 @@
 
 # upload.saveFilePart
 
-Saves a part of file for further sending to one of the methods
+Saves a part of file for further sending to one of the methods.
 
 ```tl
 upload.saveFilePart#b304a621 file_id:long file_part:int bytes:bytes = Bool;
 ```
 
 * ID : `#b304a621`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
+* Who can use the method : Accounts and bots
 * LiveProto TL : [tl.liveproto.dev/method/upload.saveFilePart/](https://tl.liveproto.dev/method/upload.saveFilePart/)
 * Telegram docs : [core.telegram.org/method/upload.saveFilePart](https://core.telegram.org/method/upload.saveFilePart)
 
@@ -32,9 +33,9 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `FILE_PART_EMPTY` | The provided file part is empty |
-| 400 | `FILE_PART_INVALID` | The file part number is invalid |
-| 400 | `MSG_ID_INVALID` | Invalid message ID provided |
+| 400 | `FILE_PART_EMPTY` | The provided file part is empty. |
+| 400 | `FILE_PART_INVALID` | The file part number is invalid. |
+| 400 | `MSG_ID_INVALID` | Invalid message ID provided. |
 
 ## Related
 

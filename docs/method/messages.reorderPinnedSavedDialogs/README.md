@@ -2,15 +2,16 @@
 
 # messages.reorderPinnedSavedDialogs
 
-Reorder pinned saved message dialogs
+Reorder pinned saved message dialogs .
 
 ```tl
 messages.reorderPinnedSavedDialogs#8b716587 flags:# force:flags.0?true order:Vector<InputDialogPeer> = Bool;
 ```
 
 * ID : `#8b716587`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 170](../../layer/170/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.reorderPinnedSavedDialogs/](https://tl.liveproto.dev/method/messages.reorderPinnedSavedDialogs/)
 * Telegram docs : [core.telegram.org/method/messages.reorderPinnedSavedDialogs](https://core.telegram.org/method/messages.reorderPinnedSavedDialogs)
 
@@ -19,7 +20,7 @@ messages.reorderPinnedSavedDialogs#8b716587 flags:# force:flags.0?true order:Vec
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
 | `flags` | `#` | Bit field | Flags, see TL conditional fields |
-| `force` | `true` | Flag `flags.0` | If set, dialogs pinned server-side but not present in the order field will be unpinned |
+| `force` | `true` | Flag `flags.0` | If set, dialogs pinned server-side but not present in the order field will be unpinned. |
 | `order` | `Vector<`[`InputDialogPeer`](../../type/InputDialogPeer/README.md)`>` | Required | New dialog order |
 
 ## Result

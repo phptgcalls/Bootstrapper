@@ -3,11 +3,11 @@
 # communityFull
 
 ```tl
-communityFull#cbb7a507 flags:# id:long about:string chat_photo:Photo linked_peers:Vector<CommunityPeer> admins_count:flags.1?int kicked_count:flags.2?int peer_link_requests_pending:flags.0?int = ChatFull;
+communityFull#706702fb flags:# id:long about:string chat_photo:Photo linked_peers:Vector<CommunityPeer> notify_settings:flags.3?PeerNotifySettings admins_count:flags.1?int kicked_count:flags.2?int peer_link_requests_pending:flags.0?int = ChatFull;
 ```
 
-* ID : `#cbb7a507`
-* Schema : API , Layer 233
+* ID : `#706702fb`
+* Schema : API , Layer 238
 * Added : [Layer 228](../../layer/228/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/communityFull/](https://tl.liveproto.dev/constructor/communityFull/)
 * Telegram docs : [core.telegram.org/constructor/communityFull](https://core.telegram.org/constructor/communityFull)
@@ -21,6 +21,7 @@ communityFull#cbb7a507 flags:# id:long about:string chat_photo:Photo linked_peer
 | `about` | `string` | Required |  |
 | `chat_photo` | [`Photo`](../../type/Photo/README.md) | Required |  |
 | `linked_peers` | `Vector<`[`CommunityPeer`](../../type/CommunityPeer/README.md)`>` | Required |  |
+| `notify_settings` | [`PeerNotifySettings`](../../type/PeerNotifySettings/README.md) | Optional `flags.3` |  |
 | `admins_count` | `int` | Optional `flags.1` |  |
 | `kicked_count` | `int` | Optional `flags.2` |  |
 | `peer_link_requests_pending` | `int` | Optional `flags.0` |  |

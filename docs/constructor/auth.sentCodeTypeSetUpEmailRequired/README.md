@@ -9,7 +9,7 @@ auth.sentCodeTypeSetUpEmailRequired#a5491dea flags:# apple_signin_allowed:flags.
 ```
 
 * ID : `#a5491dea`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 145](../../layer/145/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/auth.sentCodeTypeSetUpEmailRequired/](https://tl.liveproto.dev/constructor/auth.sentCodeTypeSetUpEmailRequired/)
 * Telegram docs : [core.telegram.org/constructor/auth.sentCodeTypeSetUpEmailRequired](https://core.telegram.org/constructor/auth.sentCodeTypeSetUpEmailRequired)

@@ -9,8 +9,9 @@ contacts.getSponsoredPeers#b6c8c393 q:string = contacts.SponsoredPeers;
 ```
 
 * ID : `#b6c8c393`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 201](../../layer/201/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/contacts.getSponsoredPeers/](https://tl.liveproto.dev/method/contacts.getSponsoredPeers/)
 * Telegram docs : [core.telegram.org/method/contacts.getSponsoredPeers](https://core.telegram.org/method/contacts.getSponsoredPeers)
 
@@ -30,7 +31,7 @@ Constructors that can be returned : [`contacts.sponsoredPeersEmpty`](../../const
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `SEARCH_QUERY_EMPTY` | The search query is empty |
+| 400 | `SEARCH_QUERY_EMPTY` | The search query is empty. |
 
 ## Related
 

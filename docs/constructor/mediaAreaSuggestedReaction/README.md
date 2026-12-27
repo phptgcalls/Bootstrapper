@@ -9,7 +9,7 @@ mediaAreaSuggestedReaction#14455871 flags:# dark:flags.0?true flipped:flags.1?tr
 ```
 
 * ID : `#14455871`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 164](../../layer/164/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/mediaAreaSuggestedReaction/](https://tl.liveproto.dev/constructor/mediaAreaSuggestedReaction/)
 * Telegram docs : [core.telegram.org/constructor/mediaAreaSuggestedReaction](https://core.telegram.org/constructor/mediaAreaSuggestedReaction)

@@ -2,15 +2,16 @@
 
 # chatlists.checkChatlistInvite
 
-Obtain information about a chat folder deep link
+Obtain information about a chat folder deep link .
 
 ```tl
 chatlists.checkChatlistInvite#41c10fff slug:string = chatlists.ChatlistInvite;
 ```
 
 * ID : `#41c10fff`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 158](../../layer/158/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/chatlists.checkChatlistInvite/](https://tl.liveproto.dev/method/chatlists.checkChatlistInvite/)
 * Telegram docs : [core.telegram.org/method/chatlists.checkChatlistInvite](https://core.telegram.org/method/chatlists.checkChatlistInvite)
 
@@ -30,8 +31,8 @@ Constructors that can be returned : [`chatlists.chatlistInviteAlready`](../../co
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `INVITE_SLUG_EMPTY` | The specified invite slug is empty |
-| 400 | `INVITE_SLUG_EXPIRED` | The specified chat folder link has expired |
+| 400 | `INVITE_SLUG_EMPTY` | The specified invite slug is empty. |
+| 400 | `INVITE_SLUG_EXPIRED` | The specified chat folder link has expired. |
 
 ## Related
 

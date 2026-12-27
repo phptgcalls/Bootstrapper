@@ -9,7 +9,7 @@ photoSizeEmpty#e17e23c type:string = PhotoSize;
 ```
 
 * ID : `#0e17e23c`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/photoSizeEmpty/](https://tl.liveproto.dev/constructor/photoSizeEmpty/)
 * Telegram docs : [core.telegram.org/constructor/photoSizeEmpty](https://core.telegram.org/constructor/photoSizeEmpty)

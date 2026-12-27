@@ -7,7 +7,7 @@ exportedNoPaidMessagesToken#695dd042 flags:# token:string url:string expires:fla
 ```
 
 * ID : `#695dd042`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 232](../../layer/232/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/exportedNoPaidMessagesToken/](https://tl.liveproto.dev/constructor/exportedNoPaidMessagesToken/)
 * Telegram docs : [core.telegram.org/constructor/exportedNoPaidMessagesToken](https://core.telegram.org/constructor/exportedNoPaidMessagesToken)

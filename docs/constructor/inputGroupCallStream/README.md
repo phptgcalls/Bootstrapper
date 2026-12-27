@@ -9,7 +9,7 @@ inputGroupCallStream#598a92a flags:# call:InputGroupCall time_ms:long scale:int 
 ```
 
 * ID : `#0598a92a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 125](../../layer/125/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputGroupCallStream/](https://tl.liveproto.dev/constructor/inputGroupCallStream/)
 * Telegram docs : [core.telegram.org/constructor/inputGroupCallStream](https://core.telegram.org/constructor/inputGroupCallStream)

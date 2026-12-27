@@ -9,7 +9,7 @@ channelAdminLogEventActionChangeLocation#e6b76ae prev_value:ChannelLocation new_
 ```
 
 * ID : `#0e6b76ae`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 102](../../layer/102/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/channelAdminLogEventActionChangeLocation/](https://tl.liveproto.dev/constructor/channelAdminLogEventActionChangeLocation/)
 * Telegram docs : [core.telegram.org/constructor/channelAdminLogEventActionChangeLocation](https://core.telegram.org/constructor/channelAdminLogEventActionChangeLocation)

@@ -9,8 +9,9 @@ account.uploadWallPaper#e39a8f03 flags:# for_chat:flags.0?true file:InputFile mi
 ```
 
 * ID : `#e39a8f03`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 95](../../layer/95/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.uploadWallPaper/](https://tl.liveproto.dev/method/account.uploadWallPaper/)
 * Telegram docs : [core.telegram.org/method/account.uploadWallPaper](https://core.telegram.org/method/account.uploadWallPaper)
 
@@ -19,7 +20,7 @@ account.uploadWallPaper#e39a8f03 flags:# for_chat:flags.0?true file:InputFile mi
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
 | `flags` | `#` | Bit field | Flags, see TL conditional fields |
-| `for_chat` | `true` | Flag `flags.0` | Set this flag when uploading wallpapers to be passed to [messages.setChatWallPaper](../../method/messages.setChatWallPaper/README.md) |
+| `for_chat` | `true` | Flag `flags.0` | Set this flag when uploading wallpapers to be passed to [messages.setChatWallPaper](../../method/messages.setChatWallPaper/README.md). |
 | `file` | [`InputFile`](../../type/InputFile/README.md) | Required | The JPG/PNG wallpaper |
 | `mime_type` | `string` | Required | MIME type of uploaded wallpaper |
 | `settings` | [`WallPaperSettings`](../../type/WallPaperSettings/README.md) | Required | Wallpaper settings |
@@ -34,8 +35,8 @@ Constructors that can be returned : [`wallPaper`](../../constructor/wallPaper/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `WALLPAPER_FILE_INVALID` | The specified wallpaper file is invalid |
-| 400 | `WALLPAPER_MIME_INVALID` | The specified wallpaper MIME type is invalid |
+| 400 | `WALLPAPER_FILE_INVALID` | The specified wallpaper file is invalid. |
+| 400 | `WALLPAPER_MIME_INVALID` | The specified wallpaper MIME type is invalid. |
 
 ## Related
 

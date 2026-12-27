@@ -9,7 +9,7 @@ webPagePending#b0d13e47 flags:# id:long url:flags.0?string date:int = WebPage;
 ```
 
 * ID : `#b0d13e47`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 26](../../layer/26/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/webPagePending/](https://tl.liveproto.dev/constructor/webPagePending/)
 * Telegram docs : [core.telegram.org/constructor/webPagePending](https://core.telegram.org/constructor/webPagePending)

@@ -9,7 +9,7 @@ inputPrivacyKeyProfilePhoto#5719bacc = InputPrivacyKey;
 ```
 
 * ID : `#5719bacc`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 97](../../layer/97/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputPrivacyKeyProfilePhoto/](https://tl.liveproto.dev/constructor/inputPrivacyKeyProfilePhoto/)
 * Telegram docs : [core.telegram.org/constructor/inputPrivacyKeyProfilePhoto](https://core.telegram.org/constructor/inputPrivacyKeyProfilePhoto)

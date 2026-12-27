@@ -2,15 +2,16 @@
 
 # updates.getChannelDifference
 
-Returns the difference between the current state of updates of a certain channel and transmitted
+Returns the difference between the current state of updates of a certain channel and transmitted.
 
 ```tl
 updates.getChannelDifference#3173d78 flags:# force:flags.0?true channel:InputChannel filter:ChannelMessagesFilter pts:int limit:int = updates.ChannelDifference;
 ```
 
 * ID : `#03173d78`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 38](../../layer/38/README.md)
+* Who can use the method : Accounts and bots
 * LiveProto TL : [tl.liveproto.dev/method/updates.getChannelDifference/](https://tl.liveproto.dev/method/updates.getChannelDifference/)
 * Telegram docs : [core.telegram.org/method/updates.getChannelDifference](https://core.telegram.org/method/updates.getChannelDifference)
 
@@ -35,20 +36,20 @@ Constructors that can be returned : [`updates.channelDifferenceEmpty`](../../con
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNEL_INVALID` | The provided channel is invalid |
-| 406 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup |
-| 403 | `CHANNEL_PUBLIC_GROUP_NA` | channel/supergroup not available |
-| 400 | `CHAT_NOT_MODIFIED` | No changes were made to chat information because the new information you passed is identical to the current information |
-| 403 | `CHAT_WRITE_FORBIDDEN` | You can't write in this chat |
-| 400 | `FROM_MESSAGE_BOT_DISABLED` | Bots can't use fromMessage min constructors |
-| 400 | `FROZEN_PARTICIPANT_MISSING` | The current account is frozen, and cannot access the specified peer |
-| 400 | `MSG_ID_INVALID` | Invalid message ID provided |
-| 400 | `PERSISTENT_TIMESTAMP_EMPTY` | Persistent timestamp empty |
-| 400 | `PERSISTENT_TIMESTAMP_INVALID` | Persistent timestamp invalid |
-| 500 | `PERSISTENT_TIMESTAMP_OUTDATED` | Channel internal replication issues, try again later (treat this like an RPC\_CALL\_FAIL) |
-| 400 | `PINNED_DIALOGS_TOO_MUCH` | Too many pinned dialogs |
-| 400 | `RANGES_INVALID` | Invalid range provided |
-| 400 | `USER_BANNED_IN_CHANNEL` | You're banned from sending messages in supergroups/channels |
+| 400 | `CHANNEL_INVALID` | The provided channel is invalid. |
+| 406 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup. |
+| 403 | `CHANNEL_PUBLIC_GROUP_NA` | channel/supergroup not available. |
+| 400 | `CHAT_NOT_MODIFIED` | No changes were made to chat information because the new information you passed is identical to the current information. |
+| 403 | `CHAT_WRITE_FORBIDDEN` | You can't write in this chat. |
+| 400 | `FROM_MESSAGE_BOT_DISABLED` | Bots can't use fromMessage min constructors. |
+| 400 | `FROZEN_PARTICIPANT_MISSING` | The current account is frozen, and cannot access the specified peer. |
+| 400 | `MSG_ID_INVALID` | Invalid message ID provided. |
+| 400 | `PERSISTENT_TIMESTAMP_EMPTY` | Persistent timestamp empty. |
+| 400 | `PERSISTENT_TIMESTAMP_INVALID` | Persistent timestamp invalid. |
+| 500 | `PERSISTENT_TIMESTAMP_OUTDATED` | Channel internal replication issues, try again later (treat this like an RPC\_CALL\_FAIL). |
+| 400 | `PINNED_DIALOGS_TOO_MUCH` | Too many pinned dialogs. |
+| 400 | `RANGES_INVALID` | Invalid range provided. |
+| 400 | `USER_BANNED_IN_CHANNEL` | You're banned from sending messages in supergroups/channels. |
 
 ## Related
 

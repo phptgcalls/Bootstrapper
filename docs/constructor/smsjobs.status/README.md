@@ -9,7 +9,7 @@ smsjobs.status#2aee9191 flags:# allow_international:flags.0?true recent_sent:int
 ```
 
 * ID : `#2aee9191`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 175](../../layer/175/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/smsjobs.status/](https://tl.liveproto.dev/constructor/smsjobs.status/)
 * Telegram docs : [core.telegram.org/constructor/smsjobs.status](https://core.telegram.org/constructor/smsjobs.status)

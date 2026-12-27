@@ -9,7 +9,7 @@ phoneCallAccepted#3660c311 flags:# video:flags.6?true id:long access_hash:long d
 ```
 
 * ID : `#3660c311`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 65](../../layer/65/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/phoneCallAccepted/](https://tl.liveproto.dev/constructor/phoneCallAccepted/)
 * Telegram docs : [core.telegram.org/constructor/phoneCallAccepted](https://core.telegram.org/constructor/phoneCallAccepted)

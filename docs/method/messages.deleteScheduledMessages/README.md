@@ -9,8 +9,9 @@ messages.deleteScheduledMessages#59ae2b16 peer:InputPeer id:Vector<int> = Update
 ```
 
 * ID : `#59ae2b16`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 105](../../layer/105/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.deleteScheduledMessages/](https://tl.liveproto.dev/method/messages.deleteScheduledMessages/)
 * Telegram docs : [core.telegram.org/method/messages.deleteScheduledMessages](https://core.telegram.org/method/messages.deleteScheduledMessages)
 
@@ -31,9 +32,9 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNEL_INVALID` | The provided channel is invalid |
-| 403 | `MESSAGE_DELETE_FORBIDDEN` | You can't delete one of the messages you tried to delete, most likely because it is a service message |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 400 | `CHANNEL_INVALID` | The provided channel is invalid. |
+| 403 | `MESSAGE_DELETE_FORBIDDEN` | You can't delete one of the messages you tried to delete, most likely because it is a service message. |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Related
 

@@ -2,15 +2,16 @@
 
 # messages.getSavedGifs
 
-Get saved GIFs
+Get saved GIFs.
 
 ```tl
 messages.getSavedGifs#5cf09635 hash:long = messages.SavedGifs;
 ```
 
 * ID : `#5cf09635`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 44](../../layer/44/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.getSavedGifs/](https://tl.liveproto.dev/method/messages.getSavedGifs/)
 * Telegram docs : [core.telegram.org/method/messages.getSavedGifs](https://core.telegram.org/method/messages.getSavedGifs)
 
@@ -18,7 +19,7 @@ messages.getSavedGifs#5cf09635 hash:long = messages.SavedGifs;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `hash` | `long` | Required | Hash used for caching, for more info click here |
+| `hash` | `long` | Required | Hash used for caching, for more info click here. |
 
 ## Result
 

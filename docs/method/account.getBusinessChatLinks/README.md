@@ -2,15 +2,16 @@
 
 # account.getBusinessChatLinks
 
-List all created business chat deep links
+List all created business chat deep links .
 
 ```tl
 account.getBusinessChatLinks#6f70dde1 = account.BusinessChatLinks;
 ```
 
 * ID : `#6f70dde1`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 177](../../layer/177/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.getBusinessChatLinks/](https://tl.liveproto.dev/method/account.getBusinessChatLinks/)
 * Telegram docs : [core.telegram.org/method/account.getBusinessChatLinks](https://core.telegram.org/method/account.getBusinessChatLinks)
 

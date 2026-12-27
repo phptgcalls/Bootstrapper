@@ -9,7 +9,7 @@ stats.pollStats#2999beed votes_graph:StatsGraph = stats.PollStats;
 ```
 
 * ID : `#2999beed`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 225](../../layer/225/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/stats.pollStats/](https://tl.liveproto.dev/constructor/stats.pollStats/)
 * Telegram docs : [core.telegram.org/constructor/stats.pollStats](https://core.telegram.org/constructor/stats.pollStats)

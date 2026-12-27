@@ -7,7 +7,7 @@ pageButton#692a5488 flags:# text:RichText type:InlineButtonType style:flags.0?Ri
 ```
 
 * ID : `#692a5488`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 229](../../layer/229/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/pageButton/](https://tl.liveproto.dev/constructor/pageButton/)
 * Telegram docs : [core.telegram.org/constructor/pageButton](https://core.telegram.org/constructor/pageButton)

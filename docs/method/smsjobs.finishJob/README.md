@@ -2,15 +2,16 @@
 
 # smsjobs.finishJob
 
-Finish an SMS job (official clients only)
+Finish an SMS job (official clients only).
 
 ```tl
 smsjobs.finishJob#4f1ebf24 flags:# job_id:string error:flags.0?string = Bool;
 ```
 
 * ID : `#4f1ebf24`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 175](../../layer/175/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/smsjobs.finishJob/](https://tl.liveproto.dev/method/smsjobs.finishJob/)
 * Telegram docs : [core.telegram.org/method/smsjobs.finishJob](https://core.telegram.org/method/smsjobs.finishJob)
 
@@ -19,8 +20,8 @@ smsjobs.finishJob#4f1ebf24 flags:# job_id:string error:flags.0?string = Bool;
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
 | `flags` | `#` | Bit field | Flags, see TL conditional fields |
-| `job_id` | `string` | Required | Job ID |
-| `error` | `string` | Optional `flags.0` | If failed, the error |
+| `job_id` | `string` | Required | Job ID. |
+| `error` | `string` | Optional `flags.0` | If failed, the error. |
 
 ## Result
 
@@ -32,7 +33,7 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `SMSJOB_ID_INVALID` | The specified job ID is invalid |
+| 400 | `SMSJOB_ID_INVALID` | The specified job ID is invalid. |
 
 ## Related
 

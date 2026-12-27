@@ -59,7 +59,7 @@ Compared with layer 74
 + updateReadFeed#994852a9 feed_id:int max_position:FeedPosition = Update;
 ```
 
-[`dialogPeer`](../../constructor/dialogPeer/README.md) , [`inputDialogPeer`](../../constructor/inputDialogPeer/README.md)
+[`dialogPeer`](../../constructor/dialogPeer/README.md) , [`feedPosition`](../../constructor/feedPosition/README.md) , [`inputDialogPeer`](../../constructor/inputDialogPeer/README.md) , [`updateReadFeed`](../../constructor/updateReadFeed/README.md)
 
 ### Changed 3
 
@@ -78,6 +78,6 @@ Compared with layer 74
 
 ### Added 6
 
-`channels.FeedSources` , `FeedBroadcasts` , `FeedPosition` , `messages.FeedMessages`
+`channels.FeedSources` , `FeedBroadcasts` , `messages.FeedMessages`
 
-[`DialogPeer`](../../type/DialogPeer/README.md) , [`InputDialogPeer`](../../type/InputDialogPeer/README.md)
+[`DialogPeer`](../../type/DialogPeer/README.md) , [`FeedPosition`](../../type/FeedPosition/README.md) , [`InputDialogPeer`](../../type/InputDialogPeer/README.md)

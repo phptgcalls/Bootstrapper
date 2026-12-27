@@ -2,15 +2,16 @@
 
 # account.updateNotifySettings
 
-Edits notification settings from a given user/group, from all users/all groups
+Edits notification settings from a given user/group, from all users/all groups.
 
 ```tl
 account.updateNotifySettings#84be5b93 peer:InputNotifyPeer settings:InputPeerNotifySettings = Bool;
 ```
 
 * ID : `#84be5b93`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.updateNotifySettings/](https://tl.liveproto.dev/method/account.updateNotifySettings/)
 * Telegram docs : [core.telegram.org/method/account.updateNotifySettings](https://core.telegram.org/method/account.updateNotifySettings)
 
@@ -31,11 +32,11 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNEL_INVALID` | The provided channel is invalid |
-| 400 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup |
-| 400 | `MSG_ID_INVALID` | Invalid message ID provided |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
-| 400 | `SETTINGS_INVALID` | Invalid settings were provided |
+| 400 | `CHANNEL_INVALID` | The provided channel is invalid. |
+| 400 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup. |
+| 400 | `MSG_ID_INVALID` | Invalid message ID provided. |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
+| 400 | `SETTINGS_INVALID` | Invalid settings were provided. |
 
 ## Related
 

@@ -9,7 +9,7 @@ messageEntityDiffDelete#652c1c5 offset:int length:int = MessageEntity;
 ```
 
 * ID : `#0652c1c5`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 224](../../layer/224/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messageEntityDiffDelete/](https://tl.liveproto.dev/constructor/messageEntityDiffDelete/)
 * Telegram docs : [core.telegram.org/constructor/messageEntityDiffDelete](https://core.telegram.org/constructor/messageEntityDiffDelete)

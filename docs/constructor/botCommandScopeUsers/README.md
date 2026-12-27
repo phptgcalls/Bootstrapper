@@ -9,7 +9,7 @@ botCommandScopeUsers#3c4f04d8 = BotCommandScope;
 ```
 
 * ID : `#3c4f04d8`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 130](../../layer/130/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/botCommandScopeUsers/](https://tl.liveproto.dev/constructor/botCommandScopeUsers/)
 * Telegram docs : [core.telegram.org/constructor/botCommandScopeUsers](https://core.telegram.org/constructor/botCommandScopeUsers)

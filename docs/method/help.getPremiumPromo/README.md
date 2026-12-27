@@ -9,8 +9,9 @@ help.getPremiumPromo#b81b93d4 = help.PremiumPromo;
 ```
 
 * ID : `#b81b93d4`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 143](../../layer/143/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/help.getPremiumPromo/](https://tl.liveproto.dev/method/help.getPremiumPromo/)
 * Telegram docs : [core.telegram.org/method/help.getPremiumPromo](https://core.telegram.org/method/help.getPremiumPromo)
 

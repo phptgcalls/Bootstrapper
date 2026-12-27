@@ -7,7 +7,7 @@ account.webBrowserSettingsNotModified#c31c8f4e = account.WebBrowserSettings;
 ```
 
 * ID : `#c31c8f4e`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 226](../../layer/226/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/account.webBrowserSettingsNotModified/](https://tl.liveproto.dev/constructor/account.webBrowserSettingsNotModified/)
 * Telegram docs : [core.telegram.org/constructor/account.webBrowserSettingsNotModified](https://core.telegram.org/constructor/account.webBrowserSettingsNotModified)

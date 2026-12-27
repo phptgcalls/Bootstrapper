@@ -2,15 +2,16 @@
 
 # payments.convertStarGift
 
-Convert a received gift into Telegram Stars: this will permanently destroy the gift, converting it into [starGift](../../constructor/starGift/README.md).convert\_stars Telegram Stars, added to the user's balance
+Convert a received gift into Telegram Stars: this will permanently destroy the gift, converting it into [starGift](../../constructor/starGift/README.md).convert\_stars Telegram Stars, added to the user's balance.
 
 ```tl
 payments.convertStarGift#74bf076b stargift:InputSavedStarGift = Bool;
 ```
 
 * ID : `#74bf076b`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 189](../../layer/189/README.md)
+* Who can use the method : Accounts only , Business connection
 * LiveProto TL : [tl.liveproto.dev/method/payments.convertStarGift/](https://tl.liveproto.dev/method/payments.convertStarGift/)
 * Telegram docs : [core.telegram.org/method/payments.convertStarGift](https://core.telegram.org/method/payments.convertStarGift)
 
@@ -18,7 +19,7 @@ payments.convertStarGift#74bf076b stargift:InputSavedStarGift = Bool;
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `stargift` | [`InputSavedStarGift`](../../type/InputSavedStarGift/README.md) | Required | The gift to convert |
+| `stargift` | [`InputSavedStarGift`](../../type/InputSavedStarGift/README.md) | Required | The gift to convert. |
 
 ## Result
 
@@ -30,11 +31,11 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `BUSINESS_CONNECTION_INVALID` | The connection\_id passed to the wrapping [invokeWithBusinessConnection](../../method/invokeWithBusinessConnection/README.md) call is invalid |
-| 400 | `MESSAGE_ID_INVALID` | The provided message id is invalid |
-| 400 | `SAVED_ID_EMPTY` | The passed [inputSavedStarGiftChat](../../constructor/inputSavedStarGiftChat/README.md).saved\_id is empty |
-| 400 | `STARGIFT_PEER_INVALID` | The specified [inputSavedStarGiftChat](../../constructor/inputSavedStarGiftChat/README.md).peer is invalid |
-| 400 | `USER_ID_INVALID` | The provided user ID is invalid |
+| 400 | `BUSINESS_CONNECTION_INVALID` | The connection\_id passed to the wrapping [invokeWithBusinessConnection](../../method/invokeWithBusinessConnection/README.md) call is invalid. |
+| 400 | `MESSAGE_ID_INVALID` | The provided message id is invalid. |
+| 400 | `SAVED_ID_EMPTY` | The passed [inputSavedStarGiftChat](../../constructor/inputSavedStarGiftChat/README.md).saved\_id is empty. |
+| 400 | `STARGIFT_PEER_INVALID` | The specified [inputSavedStarGiftChat](../../constructor/inputSavedStarGiftChat/README.md).peer is invalid. |
+| 400 | `USER_ID_INVALID` | The provided user ID is invalid. |
 
 ## Related
 

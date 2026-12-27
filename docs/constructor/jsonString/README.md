@@ -9,7 +9,7 @@ jsonString#b71e767a value:string = JSONValue;
 ```
 
 * ID : `#b71e767a`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 90](../../layer/90/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/jsonString/](https://tl.liveproto.dev/constructor/jsonString/)
 * Telegram docs : [core.telegram.org/constructor/jsonString](https://core.telegram.org/constructor/jsonString)

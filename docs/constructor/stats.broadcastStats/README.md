@@ -9,7 +9,7 @@ stats.broadcastStats#396ca5fc period:StatsDateRangeDays followers:StatsAbsValueA
 ```
 
 * ID : `#396ca5fc`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 111](../../layer/111/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/stats.broadcastStats/](https://tl.liveproto.dev/constructor/stats.broadcastStats/)
 * Telegram docs : [core.telegram.org/constructor/stats.broadcastStats](https://core.telegram.org/constructor/stats.broadcastStats)

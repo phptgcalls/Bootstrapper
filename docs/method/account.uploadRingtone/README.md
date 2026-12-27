@@ -2,15 +2,16 @@
 
 # account.uploadRingtone
 
-Upload notification sound, use [account.saveRingtone](../../method/account.saveRingtone/README.md) to convert it and add it to the list of saved notification sounds
+Upload notification sound, use [account.saveRingtone](../../method/account.saveRingtone/README.md) to convert it and add it to the list of saved notification sounds.
 
 ```tl
 account.uploadRingtone#831a83a2 file:InputFile file_name:string mime_type:string = Document;
 ```
 
 * ID : `#831a83a2`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 140](../../layer/140/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.uploadRingtone/](https://tl.liveproto.dev/method/account.uploadRingtone/)
 * Telegram docs : [core.telegram.org/method/account.uploadRingtone](https://core.telegram.org/method/account.uploadRingtone)
 
@@ -32,7 +33,7 @@ Constructors that can be returned : [`documentEmpty`](../../constructor/document
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `RINGTONE_MIME_INVALID` | The MIME type for the ringtone is invalid |
+| 400 | `RINGTONE_MIME_INVALID` | The MIME type for the ringtone is invalid. |
 
 ## Related
 

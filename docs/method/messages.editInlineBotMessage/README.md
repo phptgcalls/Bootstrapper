@@ -9,8 +9,9 @@ messages.editInlineBotMessage#a423bb51 flags:# no_webpage:flags.1?true invert_me
 ```
 
 * ID : `#a423bb51`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 51](../../layer/51/README.md)
+* Who can use the method : Accounts and bots
 * LiveProto TL : [tl.liveproto.dev/method/messages.editInlineBotMessage/](https://tl.liveproto.dev/method/messages.editInlineBotMessage/)
 * Telegram docs : [core.telegram.org/method/messages.editInlineBotMessage](https://core.telegram.org/method/messages.editInlineBotMessage)
 
@@ -20,7 +21,7 @@ messages.editInlineBotMessage#a423bb51 flags:# no_webpage:flags.1?true invert_me
 | --- | --- | --- | --- |
 | `flags` | `#` | Bit field | Flags, see TL conditional fields |
 | `no_webpage` | `true` | Flag `flags.1` | Disable webpage preview |
-| `invert_media` | `true` | Flag `flags.16` | If set, any eventual webpage preview will be shown on top of the message instead of at the bottom |
+| `invert_media` | `true` | Flag `flags.16` | If set, any eventual webpage preview will be shown on top of the message instead of at the bottom. |
 | `id` | [`InputBotInlineMessageID`](../../type/InputBotInlineMessageID/README.md) | Required | Sent inline message ID |
 | `message` | `string` | Optional `flags.11` | Message |
 | `media` | [`InputMedia`](../../type/InputMedia/README.md) | Optional `flags.14` | Media |
@@ -38,10 +39,10 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `BUTTON_DATA_INVALID` | The data of one or more of the buttons you provided is invalid |
-| 400 | `ENTITY_BOUNDS_INVALID` | A specified entity offset or length is invalid, see here for info on how to properly compute the entity offset/length |
-| 400 | `MESSAGE_ID_INVALID` | The provided message id is invalid |
-| 400 | `MESSAGE_NOT_MODIFIED` | The provided message data is identical to the previous message data, the message wasn't modified |
+| 400 | `BUTTON_DATA_INVALID` | The data of one or more of the buttons you provided is invalid. |
+| 400 | `ENTITY_BOUNDS_INVALID` | A specified entity offset or length is invalid, see here for info on how to properly compute the entity offset/length. |
+| 400 | `MESSAGE_ID_INVALID` | The provided message id is invalid. |
+| 400 | `MESSAGE_NOT_MODIFIED` | The provided message data is identical to the previous message data, the message wasn't modified. |
 
 ## Related
 

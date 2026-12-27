@@ -9,7 +9,7 @@ dataJSON#7d748d04 data:string = DataJSON;
 ```
 
 * ID : `#7d748d04`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * LiveProto TL : [tl.liveproto.dev/constructor/dataJSON/](https://tl.liveproto.dev/constructor/dataJSON/)
 * Telegram docs : [core.telegram.org/constructor/dataJSON](https://core.telegram.org/constructor/dataJSON)
 

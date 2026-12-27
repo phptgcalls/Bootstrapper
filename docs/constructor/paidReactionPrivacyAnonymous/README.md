@@ -9,7 +9,7 @@ paidReactionPrivacyAnonymous#1f0c1ad9 = PaidReactionPrivacy;
 ```
 
 * ID : `#1f0c1ad9`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 199](../../layer/199/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/paidReactionPrivacyAnonymous/](https://tl.liveproto.dev/constructor/paidReactionPrivacyAnonymous/)
 * Telegram docs : [core.telegram.org/constructor/paidReactionPrivacyAnonymous](https://core.telegram.org/constructor/paidReactionPrivacyAnonymous)

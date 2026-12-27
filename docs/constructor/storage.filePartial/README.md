@@ -9,7 +9,7 @@ storage.filePartial#40bc6f52 = storage.FileType;
 ```
 
 * ID : `#40bc6f52`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 1](../../layer/1/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/storage.filePartial/](https://tl.liveproto.dev/constructor/storage.filePartial/)
 * Telegram docs : [core.telegram.org/constructor/storage.filePartial](https://core.telegram.org/constructor/storage.filePartial)

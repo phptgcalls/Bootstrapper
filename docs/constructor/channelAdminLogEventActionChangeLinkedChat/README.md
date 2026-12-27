@@ -9,7 +9,7 @@ channelAdminLogEventActionChangeLinkedChat#50c7ac8 prev_value:long new_value:lon
 ```
 
 * ID : `#050c7ac8`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 100](../../layer/100/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/channelAdminLogEventActionChangeLinkedChat/](https://tl.liveproto.dev/constructor/channelAdminLogEventActionChangeLinkedChat/)
 * Telegram docs : [core.telegram.org/constructor/channelAdminLogEventActionChangeLinkedChat](https://core.telegram.org/constructor/channelAdminLogEventActionChangeLinkedChat)

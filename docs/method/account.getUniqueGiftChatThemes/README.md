@@ -2,15 +2,16 @@
 
 # account.getUniqueGiftChatThemes
 
-Obtain all chat themes associated to owned or hosted collectible gifts
+Obtain all chat themes associated to owned or hosted collectible gifts .
 
 ```tl
 account.getUniqueGiftChatThemes#e42ce9c9 offset:string limit:int hash:long = account.ChatThemes;
 ```
 
 * ID : `#e42ce9c9`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 214](../../layer/214/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/account.getUniqueGiftChatThemes/](https://tl.liveproto.dev/method/account.getUniqueGiftChatThemes/)
 * Telegram docs : [core.telegram.org/method/account.getUniqueGiftChatThemes](https://core.telegram.org/method/account.getUniqueGiftChatThemes)
 
@@ -18,9 +19,9 @@ account.getUniqueGiftChatThemes#e42ce9c9 offset:string limit:int hash:long = acc
 
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
-| `offset` | `string` | Required | Offset for pagination, intially an empty string, then equal the value of the last returned [account.chatThemes](../../constructor/account.chatThemes/README.md).next\_offset (if set) |
-| `limit` | `int` | Required | Maximum number of results to return, see pagination. Note that the server may return less than limit results, even if the actual number of remaining results is \>= limit, paginate to fetch them all |
-| `hash` | `long` | Required | Hash from a previously returned [account.chatThemes](../../constructor/account.chatThemes/README.md) constructor, to avoid returning any result if the theme list hasn't changed |
+| `offset` | `string` | Required | Offset for pagination, intially an empty string, then equal the value of the last returned [account.chatThemes](../../constructor/account.chatThemes/README.md).next\_offset (if set). |
+| `limit` | `int` | Required | Maximum number of results to return, see pagination. Note that the server may return less than limit results, even if the actual number of remaining results is \>= limit, paginate to fetch them all. |
+| `hash` | `long` | Required | Hash from a previously returned [account.chatThemes](../../constructor/account.chatThemes/README.md) constructor, to avoid returning any result if the theme list hasn't changed. |
 
 ## Result
 

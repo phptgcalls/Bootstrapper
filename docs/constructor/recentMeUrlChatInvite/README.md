@@ -9,7 +9,7 @@ recentMeUrlChatInvite#eb49081d url:string chat_invite:ChatInvite = RecentMeUrl;
 ```
 
 * ID : `#eb49081d`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 72](../../layer/72/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/recentMeUrlChatInvite/](https://tl.liveproto.dev/constructor/recentMeUrlChatInvite/)
 * Telegram docs : [core.telegram.org/constructor/recentMeUrlChatInvite](https://core.telegram.org/constructor/recentMeUrlChatInvite)

@@ -2,15 +2,16 @@
 
 # aicompose.getTone
 
-Fetch information about a single AI composer tone , for example to resolve a shared tone deep link
+Fetch information about a single AI composer tone , for example to resolve a shared tone deep link.
 
 ```tl
 aicompose.getTone#b2e8ba03 tone:InputAiComposeTone = aicompose.Tones;
 ```
 
 * ID : `#b2e8ba03`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 225](../../layer/225/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/aicompose.getTone/](https://tl.liveproto.dev/method/aicompose.getTone/)
 * Telegram docs : [core.telegram.org/method/aicompose.getTone](https://core.telegram.org/method/aicompose.getTone)
 
@@ -30,7 +31,7 @@ Constructors that can be returned : [`aicompose.tonesNotModified`](../../constru
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `AICOMPOSE_TONE_INVALID` | The specified tone is invalid |
+| 400 | `AICOMPOSE_TONE_INVALID` | The specified tone is invalid. |
 
 ## Related
 

@@ -2,15 +2,16 @@
 
 # bots.exportBotToken
 
-Export the bot token of a managed bot ; can only be called by the manager bot
+Export the bot token of a managed bot ; can only be called by the manager bot.
 
 ```tl
 bots.exportBotToken#bd0d99eb bot:InputUser revoke:Bool = bots.ExportedBotToken;
 ```
 
 * ID : `#bd0d99eb`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 224](../../layer/224/README.md)
+* Who can use the method : Bots only
 * LiveProto TL : [tl.liveproto.dev/method/bots.exportBotToken/](https://tl.liveproto.dev/method/bots.exportBotToken/)
 * Telegram docs : [core.telegram.org/method/bots.exportBotToken](https://core.telegram.org/method/bots.exportBotToken)
 
@@ -31,8 +32,8 @@ Constructors that can be returned : [`bots.exportedBotToken`](../../constructor/
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `BOT_INVALID` | This is not a valid bot |
-| 400 | `USER_BOT_REQUIRED` | This method can only be called by a bot |
+| 400 | `BOT_INVALID` | This is not a valid bot. |
+| 400 | `USER_BOT_REQUIRED` | This method can only be called by a bot. |
 
 ## Related
 

@@ -9,7 +9,7 @@ statsGroupTopPoster#9d04af9b user_id:long messages:int avg_chars:int = StatsGrou
 ```
 
 * ID : `#9d04af9b`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 116](../../layer/116/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/statsGroupTopPoster/](https://tl.liveproto.dev/constructor/statsGroupTopPoster/)
 * Telegram docs : [core.telegram.org/constructor/statsGroupTopPoster](https://core.telegram.org/constructor/statsGroupTopPoster)

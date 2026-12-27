@@ -9,7 +9,7 @@ mediaAreaUrl#37381085 coordinates:MediaAreaCoordinates url:string = MediaArea;
 ```
 
 * ID : `#37381085`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 182](../../layer/182/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/mediaAreaUrl/](https://tl.liveproto.dev/constructor/mediaAreaUrl/)
 * Telegram docs : [core.telegram.org/constructor/mediaAreaUrl](https://core.telegram.org/constructor/mediaAreaUrl)

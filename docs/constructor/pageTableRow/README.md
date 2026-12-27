@@ -9,7 +9,7 @@ pageTableRow#e0c0c5e5 cells:Vector<PageTableCell> = PageTableRow;
 ```
 
 * ID : `#e0c0c5e5`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 88](../../layer/88/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/pageTableRow/](https://tl.liveproto.dev/constructor/pageTableRow/)
 * Telegram docs : [core.telegram.org/constructor/pageTableRow](https://core.telegram.org/constructor/pageTableRow)

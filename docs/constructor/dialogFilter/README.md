@@ -9,7 +9,7 @@ dialogFilter#aa472651 flags:# contacts:flags.0?true non_contacts:flags.1?true gr
 ```
 
 * ID : `#aa472651`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 111](../../layer/111/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/dialogFilter/](https://tl.liveproto.dev/constructor/dialogFilter/)
 * Telegram docs : [core.telegram.org/constructor/dialogFilter](https://core.telegram.org/constructor/dialogFilter)

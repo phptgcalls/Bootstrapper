@@ -14,7 +14,7 @@ Stickerset preview
 | --- | --- | --- |
 | [`stickerSetCovered`](../../constructor/stickerSetCovered/README.md) | `#6410a5d2` | Stickerset with a single sticker as preview |
 | [`stickerSetMultiCovered`](../../constructor/stickerSetMultiCovered/README.md) | `#3407e51b` | Stickerset, with multiple stickers as preview |
-| [`stickerSetFullCovered`](../../constructor/stickerSetFullCovered/README.md) | `#40d13c0e` |  |
+| [`stickerSetFullCovered`](../../constructor/stickerSetFullCovered/README.md) | `#40d13c0e` | Stickerset preview with all stickers of the stickerset included. Currently used only for custom emoji stickersets, to avoid a further call to message… |
 | [`stickerSetNoCovered`](../../constructor/stickerSetNoCovered/README.md) | `#77b15d1c` | Just the stickerset information, with no previews |
 
 ## Signature

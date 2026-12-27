@@ -9,7 +9,7 @@ inputStorePaymentStarsGiveaway#751f08fa flags:# only_new_subscribers:flags.0?tru
 ```
 
 * ID : `#751f08fa`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 187](../../layer/187/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputStorePaymentStarsGiveaway/](https://tl.liveproto.dev/constructor/inputStorePaymentStarsGiveaway/)
 * Telegram docs : [core.telegram.org/constructor/inputStorePaymentStarsGiveaway](https://core.telegram.org/constructor/inputStorePaymentStarsGiveaway)

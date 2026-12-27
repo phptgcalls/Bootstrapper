@@ -9,8 +9,9 @@ messages.deletePollAnswer#ac8505a5 peer:InputPeer msg_id:int option:bytes = Upda
 ```
 
 * ID : `#ac8505a5`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 224](../../layer/224/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.deletePollAnswer/](https://tl.liveproto.dev/method/messages.deletePollAnswer/)
 * Telegram docs : [core.telegram.org/method/messages.deletePollAnswer](https://core.telegram.org/method/messages.deletePollAnswer)
 
@@ -32,7 +33,7 @@ Constructors that can be returned : [`updatesTooLong`](../../constructor/updates
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `PEER_ID_INVALID` | The provided peer id is invalid |
+| 400 | `PEER_ID_INVALID` | The provided peer id is invalid. |
 
 ## Related
 

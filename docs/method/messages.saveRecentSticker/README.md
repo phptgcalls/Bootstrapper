@@ -9,8 +9,9 @@ messages.saveRecentSticker#392718f8 flags:# attached:flags.0?true id:InputDocume
 ```
 
 * ID : `#392718f8`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 54](../../layer/54/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.saveRecentSticker/](https://tl.liveproto.dev/method/messages.saveRecentSticker/)
 * Telegram docs : [core.telegram.org/method/messages.saveRecentSticker](https://core.telegram.org/method/messages.saveRecentSticker)
 
@@ -33,7 +34,7 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `STICKER_ID_INVALID` | The provided sticker ID is invalid |
+| 400 | `STICKER_ID_INVALID` | The provided sticker ID is invalid. |
 
 ## Related
 

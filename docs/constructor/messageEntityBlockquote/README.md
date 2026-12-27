@@ -9,7 +9,7 @@ messageEntityBlockquote#f1ccaaac flags:# collapsed:flags.0?true offset:int lengt
 ```
 
 * ID : `#f1ccaaac`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 101](../../layer/101/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messageEntityBlockquote/](https://tl.liveproto.dev/constructor/messageEntityBlockquote/)
 * Telegram docs : [core.telegram.org/constructor/messageEntityBlockquote](https://core.telegram.org/constructor/messageEntityBlockquote)

@@ -9,7 +9,7 @@ messages.recentStickersNotModified#b17f890 = messages.RecentStickers;
 ```
 
 * ID : `#0b17f890`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 54](../../layer/54/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messages.recentStickersNotModified/](https://tl.liveproto.dev/constructor/messages.recentStickersNotModified/)
 * Telegram docs : [core.telegram.org/constructor/messages.recentStickersNotModified](https://core.telegram.org/constructor/messages.recentStickersNotModified)

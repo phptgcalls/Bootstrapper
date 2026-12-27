@@ -7,7 +7,7 @@ inlineButtonTypeUserProfile#3fa33fcf user_id:long = InlineButtonType;
 ```
 
 * ID : `#3fa33fcf`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 229](../../layer/229/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inlineButtonTypeUserProfile/](https://tl.liveproto.dev/constructor/inlineButtonTypeUserProfile/)
 * Telegram docs : [core.telegram.org/constructor/inlineButtonTypeUserProfile](https://core.telegram.org/constructor/inlineButtonTypeUserProfile)

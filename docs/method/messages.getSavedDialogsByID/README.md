@@ -2,15 +2,16 @@
 
 # messages.getSavedDialogsByID
 
-Obtain information about specific saved message dialogs or monoforum topics
+Obtain information about specific saved message dialogs or monoforum topics .
 
 ```tl
 messages.getSavedDialogsByID#6f6f9c96 flags:# parent_peer:flags.1?InputPeer ids:Vector<InputPeer> = messages.SavedDialogs;
 ```
 
 * ID : `#6f6f9c96`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 204](../../layer/204/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/messages.getSavedDialogsByID/](https://tl.liveproto.dev/method/messages.getSavedDialogsByID/)
 * Telegram docs : [core.telegram.org/method/messages.getSavedDialogsByID](https://core.telegram.org/method/messages.getSavedDialogsByID)
 
@@ -19,8 +20,8 @@ messages.getSavedDialogsByID#6f6f9c96 flags:# parent_peer:flags.1?InputPeer ids:
 | Name | Type | Presence | Description |
 | --- | --- | --- | --- |
 | `flags` | `#` | Bit field | Flags, see TL conditional fields |
-| `parent_peer` | [`InputPeer`](../../type/InputPeer/README.md) | Optional `flags.1` | If set, fetches monoforum topics , otherwise fetches saved message dialogs |
-| `ids` | `Vector<`[`InputPeer`](../../type/InputPeer/README.md)`>` | Required | IDs of dialogs (topics) to fetch |
+| `parent_peer` | [`InputPeer`](../../type/InputPeer/README.md) | Optional `flags.1` | If set, fetches monoforum topics , otherwise fetches saved message dialogs . |
+| `ids` | `Vector<`[`InputPeer`](../../type/InputPeer/README.md)`>` | Required | IDs of dialogs (topics) to fetch. |
 
 ## Result
 

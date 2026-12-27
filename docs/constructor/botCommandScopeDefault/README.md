@@ -9,7 +9,7 @@ botCommandScopeDefault#2f6cb2ab = BotCommandScope;
 ```
 
 * ID : `#2f6cb2ab`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 130](../../layer/130/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/botCommandScopeDefault/](https://tl.liveproto.dev/constructor/botCommandScopeDefault/)
 * Telegram docs : [core.telegram.org/constructor/botCommandScopeDefault](https://core.telegram.org/constructor/botCommandScopeDefault)

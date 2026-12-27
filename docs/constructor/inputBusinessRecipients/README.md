@@ -9,7 +9,7 @@ inputBusinessRecipients#6f8b32aa flags:# existing_chats:flags.0?true new_chats:f
 ```
 
 * ID : `#6f8b32aa`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 176](../../layer/176/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/inputBusinessRecipients/](https://tl.liveproto.dev/constructor/inputBusinessRecipients/)
 * Telegram docs : [core.telegram.org/constructor/inputBusinessRecipients](https://core.telegram.org/constructor/inputBusinessRecipients)

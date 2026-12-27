@@ -2,15 +2,16 @@
 
 # smsjobs.join
 
-Enable SMS jobs (official clients only)
+Enable SMS jobs (official clients only).
 
 ```tl
 smsjobs.join#a74ece2d = Bool;
 ```
 
 * ID : `#a74ece2d`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 175](../../layer/175/README.md)
+* Who can use the method : Accounts only
 * LiveProto TL : [tl.liveproto.dev/method/smsjobs.join/](https://tl.liveproto.dev/method/smsjobs.join/)
 * Telegram docs : [core.telegram.org/method/smsjobs.join](https://core.telegram.org/method/smsjobs.join)
 
@@ -24,7 +25,7 @@ Constructors that can be returned : [`boolFalse`](../../constructor/boolFalse/RE
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `NOT_ELIGIBLE` | The current user is not eligible to join the Peer-to-Peer Login Program |
+| 400 | `NOT_ELIGIBLE` | The current user is not eligible to join the Peer-to-Peer Login Program. |
 
 ## Layer history
 

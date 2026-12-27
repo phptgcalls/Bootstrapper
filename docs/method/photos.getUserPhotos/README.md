@@ -2,15 +2,16 @@
 
 # photos.getUserPhotos
 
-Returns the list of user photos
+Returns the list of user photos.
 
 ```tl
 photos.getUserPhotos#91cd32a8 user_id:InputUser offset:int max_id:long limit:int = photos.Photos;
 ```
 
 * ID : `#91cd32a8`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 2](../../layer/2/README.md)
+* Who can use the method : Accounts and bots
 * LiveProto TL : [tl.liveproto.dev/method/photos.getUserPhotos/](https://tl.liveproto.dev/method/photos.getUserPhotos/)
 * Telegram docs : [core.telegram.org/method/photos.getUserPhotos](https://core.telegram.org/method/photos.getUserPhotos)
 
@@ -20,7 +21,7 @@ photos.getUserPhotos#91cd32a8 user_id:InputUser offset:int max_id:long limit:int
 | --- | --- | --- | --- |
 | `user_id` | [`InputUser`](../../type/InputUser/README.md) | Required | User ID |
 | `offset` | `int` | Required | Number of list elements to be skipped |
-| `max_id` | `long` | Required | If a positive value was transferred, the method will return only photos with IDs less than the set one. This parameter is often useful when refetching file references , as in conjuction with limit=1 and offset=-1 the photo object with the id specified in max\_id can be fetched |
+| `max_id` | `long` | Required | If a positive value was transferred, the method will return only photos with IDs less than the set one. This parameter is often useful when refetching file references , as in conjuction with limit=1 and offset=-1 the photo object with the id specified in max\_id can be fetched. |
 | `limit` | `int` | Required | Number of list elements to be returned |
 
 ## Result
@@ -33,10 +34,10 @@ Constructors that can be returned : [`photos.photos`](../../constructor/photos.p
 
 | Code | Error | Description |
 | --- | --- | --- |
-| 400 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup |
-| 400 | `MAX_ID_INVALID` | The provided max ID is invalid |
-| 400 | `MSG_ID_INVALID` | Invalid message ID provided |
-| 400 | `USER_ID_INVALID` | The provided user ID is invalid |
+| 400 | `CHANNEL_PRIVATE` | You haven't joined this channel/supergroup. |
+| 400 | `MAX_ID_INVALID` | The provided max ID is invalid. |
+| 400 | `MSG_ID_INVALID` | Invalid message ID provided. |
+| 400 | `USER_ID_INVALID` | The provided user ID is invalid. |
 
 ## Related
 

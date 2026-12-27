@@ -9,7 +9,7 @@ messageFwdHeader#4e4df4bb flags:# imported:flags.7?true saved_out:flags.11?true 
 ```
 
 * ID : `#4e4df4bb`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 48](../../layer/48/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/messageFwdHeader/](https://tl.liveproto.dev/constructor/messageFwdHeader/)
 * Telegram docs : [core.telegram.org/constructor/messageFwdHeader](https://core.telegram.org/constructor/messageFwdHeader)

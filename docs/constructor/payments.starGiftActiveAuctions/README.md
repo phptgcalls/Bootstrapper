@@ -9,7 +9,7 @@ payments.starGiftActiveAuctions#aef6abbc auctions:Vector<StarGiftActiveAuctionSt
 ```
 
 * ID : `#aef6abbc`
-* Schema : API , Layer 233
+* Schema : API , Layer 238
 * Added : [Layer 218](../../layer/218/README.md)
 * LiveProto TL : [tl.liveproto.dev/constructor/payments.starGiftActiveAuctions/](https://tl.liveproto.dev/constructor/payments.starGiftActiveAuctions/)
 * Telegram docs : [core.telegram.org/constructor/payments.starGiftActiveAuctions](https://core.telegram.org/constructor/payments.starGiftActiveAuctions)
